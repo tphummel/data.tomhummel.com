@@ -1245,11 +1245,11 @@ Raw bytes from persistent regions whose meaning is unknown, kept so later work h
 
 ### Supporting files
 
-All paths are relative to `tools/ffta-save/`.
+All paths are relative to `static/ffta/`.
 
 | File | What it is |
 |---|---|
-| `report.html` | This report, styled and self-contained. Open it in a browser. |
+| `index.html` | This report, styled and self-contained. Open it in a browser. |
 | `report.md` | The same content as Markdown. |
 | `input/ffta.sav` | The cartridge save the report was built from, unmodified (64 KiB). |
 | `data/save.json` | Every decoded value, including each unit's raw 264-byte record and the raw bytes of each quest, map and monster record. |

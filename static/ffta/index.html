@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clan Pin Pals · FFTA save report</title><style>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FFTA</title><style>
 :root{--bg:#f4efe3;--card:#fffdf7;--ink:#26211a;--mute:#756b5a;--line:#ddd2bb;--accent:#1f5f5b;--gold:#a87b1f}
 @media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1d2024;--ink:#e8e2d4;--mute:#9a9281;--line:#343840;--accent:#6fc3b8;--gold:#dcae52}}
 *{box-sizing:border-box}
@@ -34,7 +34,7 @@ svg circle{fill:var(--card);stroke:var(--gold);stroke-width:2}
 svg circle.f3{fill:var(--gold)}
 svg text{fill:var(--ink);font-size:12px;text-anchor:middle}
 svg .num{font-weight:700;font-size:11px}
-</style><body><header><p class="kicker">Final Fantasy Tactics Advance · save report</p><h1>Clan Pin Pals</h1><p>Led by Marche</p><dl><div><dt>Play time</dt><dd>95:09:28</dd></div><div><dt>In-game date</dt><dd>Madmoon 17</dd></div><div><dt>Gil</dt><dd>1,582,070</dd></div><div><dt>Missions cleared</dt><dd>191</dd></div><div><dt>Clan level</dt><dd>51</dd></div><div><dt>Units</dt><dd>19</dd></div><div><dt>Distinct items</dt><dd>282</dd></div><div><dt>Areas placed</dt><dd>30/30</dd></div></dl></header>
+</style><body><header><p class="kicker">Final Fantasy Tactics Advance</p><h1>Clan Pin Pals</h1><p>Led by Marche</p><dl><div><dt>Play time</dt><dd>95:09:28</dd></div><div><dt>In-game date</dt><dd>Madmoon 17</dd></div><div><dt>Gil</dt><dd>1,582,070</dd></div><div><dt>Missions cleared</dt><dd>191</dd></div><div><dt>Clan level</dt><dd>51</dd></div><div><dt>Units</dt><dd>19</dd></div><div><dt>Distinct items</dt><dd>282</dd></div><div><dt>Areas placed</dt><dd>30/30</dd></div></dl></header>
 <nav><a href="#clan">Clan</a><a href="#roster">Roster</a><a href="#units">Unit dossiers</a><a href="#map">World map</a><a href="#quests">Quest list</a><a href="#armory">Armory and supplies</a><a href="#missing">Not in the armory (86)</a><a href="#mission-items">Mission items</a><a href="#monster-bank">Monster bank</a><a href="#save-file">Inside the save file</a><a href="#appendix">Appendix</a></nav>
 <h2 id="clan">Clan</h2>
 <p>The game&#x27;s eight clan skills are Combat, Magic, Smithing, Craft, Appraise, Gather, Negotiate, Track. The save holds the run of numbers below next to the clan name. The first matches the clan level. Which of the others belongs to which skill has not been established, so they are not labelled.</p>
@@ -243,7 +243,7 @@ svg .num{font-weight:700;font-size:11px}
 <h4>0x1F3C (15 sorted 16-bit values)</h4><pre>09 00 16 00 18 00 24 00 58 00 5b 00 6d 00 7a 00 7d 00 7e 00 87 00 9d 00 a0 00 ab 00 ae 00 00 00</pre><h4>0x1F68 (8 bytes after gil)</h4><pre>00 05 06 10 d5 00 00 00</pre><h4>0x1F70 (bit flags)</h4><pre>e2 ef ff df f7 7f 48 10 28 08 00 00 00 00 00 00</pre><h4>0x1FB0 (bit flags)</h4><pre>ff ff ff 0f 00 f8 ef ef 0f 40 02 6e 01 03 00 00</pre><h4>0x1FD0 (bit flags, probably mission related)</h4><pre>ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e</pre><h4>0x2000 (mixed)</h4><pre>00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 18 03 00 01 18 00 00 01 00 00 00 00 2d 00 07 00 00 00 00 00 00 00 00 00 00 00</pre>
 <section id="appendix"><h2>Appendix: files and methodology</h2>
 <h3>Supporting files</h3>
-<p>All paths are relative to <code>tools/ffta-save/</code>.</p>
+<p>All paths are relative to <code>static/ffta/</code>.</p>
 <table>
 <thead>
 <tr>
@@ -253,7 +253,7 @@ svg .num{font-weight:700;font-size:11px}
 </thead>
 <tbody>
 <tr>
-<td><code>report.html</code></td>
+<td><code>index.html</code></td>
 <td>This report, styled and self-contained. Open it in a browser.</td>
 </tr>
 <tr>

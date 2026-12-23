@@ -2,7 +2,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["markdown"]
 # ///
-"""Build report.html and report.md from data/save.json and METHODOLOGY.md.
+"""Build index.html and report.md from data/save.json and METHODOLOGY.md.
 
 Usage: uv run render.py
 """
@@ -77,7 +77,7 @@ def hero(doc, d, copies):
              ("Units", len(d["units"])), ("Distinct items", len(owned)),
              ("Areas placed", f"{sum(1 for a in d['world_map'] if a['position'])}/30")]
     doc.both(f"# Clan {d['clan']}\n\n*Final Fantasy Tactics Advance · player {d['player']}*\n",
-             f'<header><p class="kicker">Final Fantasy Tactics Advance · save report</p>'
+             f'<header><p class="kicker">Final Fantasy Tactics Advance</p>'
              f'<h1>Clan {escape(d["clan"])}</h1><p>Led by {escape(d["player"])}</p><dl>'
              + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts) + "</dl></header>")
     doc.md.append("\n".join(["| Field | Value |", "|---|---|"] + [f"| {k} | {v} |" for k, v in facts]) + "\n")
@@ -308,12 +308,12 @@ def main():
     nav = "<nav>" + "".join(f'<a href="#{a}">{escape(t)}</a>' for a, t in doc.toc) + "</nav>"
     doc.html.insert(nav_at, nav)
     (HERE / "report.md").write_text("\n".join(doc.md))
-    (HERE / "report.html").write_text(
+    (HERE / "index.html").write_text(
         '<!doctype html><html lang="en"><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
-        f"<title>Clan {escape(d['clan'])} · FFTA save report</title><style>{CSS}</style><body>"
+        f"<title>FFTA</title><style>{CSS}</style><body>"
         + "\n".join(doc.html) + "</body></html>\n")
-    print("wrote report.md and report.html")
+    print("wrote report.md and index.html")
 
 
 if __name__ == "__main__":
