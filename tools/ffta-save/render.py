@@ -1,0 +1,320 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["markdown"]
+# ///
+"""Build report.html and report.md from data/save.json and METHODOLOGY.md.
+
+Usage: uv run render.py
+"""
+import json
+import re
+from collections import Counter
+from html import escape
+from pathlib import Path
+
+import markdown
+
+HERE = Path(__file__).parent
+STATS = ["HP", "Max HP", "MP", "Max MP", "W.Atk", "W.Def", "M.Pow", "M.Res"]
+SHOWN = ["Max HP", "Max MP", "W.Atk", "W.Def", "M.Pow", "M.Res", "Speed"]
+ITEM_STATS = ["attack", "defense", "power", "resistance", "speed", "evade", "move", "jump"]
+# (column, row) for map positions 1..30, laid out after the community diagram
+# cited in METHODOLOGY.md. Adjacency lines are deliberately not drawn.
+MAP_XY = {1: (0, 1), 2: (1, 0), 3: (2, 1), 4: (3, 0), 5: (4, 1), 6: (6, 1), 7: (6, 2), 8: (8, 1),
+          9: (10, 1), 10: (8, 2), 11: (8, 4), 12: (10, 3), 13: (10, 5), 14: (10, 6), 15: (6, 6),
+          16: (6, 7), 17: (7, 8), 18: (4, 6), 19: (4, 5), 20: (4, 7), 21: (3, 8), 22: (0, 8),
+          23: (2, 7), 24: (2, 6), 25: (0, 6), 26: (6, 5), 27: (2, 4), 28: (4, 3), 29: (4, 2),
+          30: (2, 2)}
+
+
+class Doc:
+    """Collects each block once and emits both Markdown and HTML."""
+
+    def __init__(self):
+        self.md, self.html, self.toc = [], [], []
+
+    def heading(self, level, title, anchor=None):
+        anchor = anchor or re.sub(r"\W+", "-", title.lower()).strip("-")
+        self.md.append(f"{'#' * level} {title}\n")
+        self.html.append(f'<h{level} id="{anchor}">{escape(title)}</h{level}>')
+        if level == 2:
+            self.toc.append((anchor, title))
+
+    def para(self, text):
+        self.md.append(text + "\n")
+        self.html.append(f"<p>{escape(text)}</p>")
+
+    def table(self, head, rows, numeric=(), cls=""):
+        cell = lambda c: str(c).replace("|", "\\|")
+        self.md.append("\n".join(
+            ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
+            + ["| " + " | ".join(cell(c) for c in r) + " |" for r in rows]) + "\n")
+        td = lambda tag, i, c: f'<{tag}{" class=n" if i in numeric else ""}>{escape(str(c))}</{tag}>'
+        self.html.append(
+            f'<div class="scroll"><table class="{cls}"><thead><tr>'
+            + "".join(td("th", i, h) for i, h in enumerate(head)) + "</tr></thead><tbody>"
+            + "".join("<tr>" + "".join(td("td", i, c) for i, c in enumerate(r)) + "</tr>" for r in rows)
+            + "</tbody></table></div>")
+
+    def both(self, md, html):
+        self.md.append(md)
+        self.html.append(html)
+
+
+def unique_abilities(unit):
+    return {a["index"]: a for j in unit["jobs"] for a in j["abilities"]}.values()
+
+
+def bar(done, total):
+    pct = round(100 * done / total) if total else 0
+    return f'<span class="bar"><i style="width:{pct}%"></i></span><small>{done}/{total}</small>'
+
+
+def hero(doc, d, copies):
+    owned = d["inventory"]
+    facts = [("Play time", d["play_time"]), ("In-game date", d["date"]), ("Gil", f"{d['gil']:,}"),
+             ("Missions cleared", d["missions_cleared"]), ("Clan level", d["clan_level"]),
+             ("Units", len(d["units"])), ("Distinct items", len(owned)),
+             ("Areas placed", f"{sum(1 for a in d['world_map'] if a['position'])}/30")]
+    doc.both(f"# Clan {d['clan']}\n\n*Final Fantasy Tactics Advance · player {d['player']}*\n",
+             f'<header><p class="kicker">Final Fantasy Tactics Advance · save report</p>'
+             f'<h1>Clan {escape(d["clan"])}</h1><p>Led by {escape(d["player"])}</p><dl>'
+             + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts) + "</dl></header>")
+    doc.md.append("\n".join(["| Field | Value |", "|---|---|"] + [f"| {k} | {v} |" for k, v in facts]) + "\n")
+
+
+def clan(doc, d):
+    doc.heading(2, "Clan")
+    values = d["clan_values_0x21b4"]
+    doc.para("The game's eight clan skills are " + ", ".join(d["clan_skill_names"])
+             + ". The save holds the run of numbers below next to the clan name. The first matches "
+             "the clan level. Which of the others belongs to which skill has not been established, "
+             "so they are not labelled.")
+    doc.table([f"Byte {i}" for i in range(len(values))], [values], numeric=range(len(values)))
+
+
+def roster(doc, d):
+    doc.heading(2, "Roster")
+    rows = []
+    for u in d["units"]:
+        ab = unique_abilities(u)
+        rows.append([u["name"], u["race"], u["job"], u["level"], u["exp"], u["judge_points"],
+                     *[u["speed"] if s == "Speed" else u["stats"][s] for s in SHOWN],
+                     f"{sum(a['mastered'] for a in ab)}/{len(ab)}" if ab else "n/a"])
+    doc.table(["Name", "Race", "Job", "Lv", "EXP", "JP", "HP", "MP", *SHOWN[2:], "Mastered"],
+              rows, numeric=range(3, 14))
+
+
+def units(doc, d):
+    doc.heading(2, "Unit dossiers", "units")
+    doc.para("Each job table lists every ability that job can teach. “Within reach” means an item "
+             "already in your inventory teaches it and the unit has not mastered it.")
+    items = {i["name"]: i for i in d["inventory"]}
+    for u in d["units"]:
+        doc.heading(3, f"{u['name']} · level {u['level']} {u['race']} {u['job']}", f"unit-{u['slot']}")
+        stats = " · ".join(f"{s} {u['speed'] if s == 'Speed' else u['stats'][s]}" for s in SHOWN)
+        doc.para(f"{stats} · EXP {u['exp']} · JP {u['judge_points']}")
+        doc.para(f"Commands: {', '.join(u['command_sets']) or 'none'}. "
+                 f"Reaction: {u['reaction']}. Support: {u['support']}. Combo: {u['combo']}.")
+        gear = []
+        for name in u["equipment"]:
+            i = items.get(name)
+            if i:
+                bonus = ", ".join(f"{k} {i[k]:+d}" for k in ITEM_STATS if i[k])
+                gear.append([name, i["type"], bonus or "none"])
+        doc.table(["Equipped", "Type", "Stat values"], gear)
+        if not u["jobs"]:
+            doc.para("This unit's job has its own command set, which the decoder does not read.")
+            continue
+        rows_md, rows_html, reach = [], [], {}
+        for j in u["jobs"]:
+            ab = j["abilities"]
+            done = sum(a["mastered"] for a in ab)
+            chips = []
+            for a in ab:
+                state = "m" if a["mastered"] else "p" if a["ap"] else "o"
+                title = f"{a['kind']} · {a['ap']}/{a['cost']} AP"
+                label = a["name"] + (f" {a['ap']}/{a['cost']}" if state == "p" else "")
+                chips.append(f'<span class="chip {state}" title="{title}">{escape(label)}</span>')
+            pick = lambda s: ", ".join(
+                a["name"] + (f" ({a['ap']}/{a['cost']})" if s == "p" else "")
+                for a in ab
+                if ("m" if a["mastered"] else "p" if a["ap"] else "o") == s) or "none"
+            rows_md.append(f"| {j['job']} | {done}/{len(ab)} | {pick('m')} | {pick('p')} | {pick('o')} |")
+            rows_html.append(f"<tr><th>{escape(j['job'])}<br>{bar(done, len(ab))}</th>"
+                             f"<td>{''.join(chips)}</td></tr>")
+            for a in ab:
+                if not a["mastered"]:
+                    for i in d["inventory"]:
+                        if any(t["race"] == u["race"] and t["job"] == j["job"] and t["ability"] == a["name"]
+                               for t in i["teaches"]):
+                            reach.setdefault(f"{a['name']} ({j['job']})", []).append(i["name"])
+        doc.both("\n".join(["| Job | Mastered | Abilities mastered | In progress (AP) | Not started |",
+                            "|---|---|---|---|---|", *rows_md]) + "\n",
+                 f'<details{" open" if u["slot"] <= 6 else ""}><summary>Abilities by job</summary>'
+                 f'<table class="jobs">{"".join(rows_html)}</table></details>')
+        if reach:
+            lines = [[k, ", ".join(v)] for k, v in reach.items()]
+            doc.both(f"**Within reach ({len(lines)}):** "
+                     + "; ".join(f"{k} from {v}" for k, v in lines) + "\n",
+                     f"<details><summary>Within reach: {len(lines)} abilities</summary><table>"
+                     + "".join(f"<tr><th>{escape(k)}</th><td>{escape(v)}</td></tr>" for k, v in lines)
+                     + "</table></details>")
+
+
+def world(doc, d):
+    doc.heading(2, "World map", "map")
+    doc.para("Where each area symbol sits. Positions come from the save; the layout of the 30 "
+             "positions follows a community diagram, and roads between them are not drawn.")
+    nodes = []
+    for a in d["world_map"]:
+        if a["position"] not in MAP_XY:
+            continue
+        x, y = MAP_XY[a["position"]]
+        x, y = 60 + x * 98, 36 + y * 76
+        words = a["area"].split()
+        label = "".join(f'<tspan x="{x}" dy="{0 if n == 0 else 13}">{escape(w)}</tspan>'
+                        for n, w in enumerate(words))
+        nodes.append(f'<circle class="f{a["flag"]}" cx="{x}" cy="{y}" r="15"/>'
+                     f'<text class="num" x="{x}" y="{y + 4}">{a["position"]}</text>'
+                     f'<text x="{x}" y="{y + 30}">{label}</text>')
+    rows = [[a["position"], a["area"], a["flag"]] for a in sorted(d["world_map"], key=lambda a: a["position"])]
+    doc.html.append('<div class="scroll"><svg viewBox="0 0 1100 690" role="img" '
+                    'aria-label="World map placement">' + "".join(nodes) + "</svg></div>")
+    doc.para("The flag column is the raw first byte of each record. Its meaning is not established "
+             "(filled circles on the map are flag 3).")
+    doc.table(["Position", "Area", "Flag"], rows, numeric=(0, 2))
+
+
+def quests(doc, d):
+    doc.heading(2, "Quest list", "quests")
+    doc.para(f"The {len(d['quests'])} entries in the clan's quest list at the time of saving, with "
+             "their item rewards and days left before they expire. Law card rewards are shown as ID numbers.")
+    doc.table(["Quest", "Days left", "Item rewards", "Law card IDs"],
+              [[q["name"], q["days_left"] if q["days_left"] is not None else "no limit",
+                ", ".join(q["reward_items"]) or "none",
+                ", ".join(map(str, q["law_card_ids"])) or "none"] for q in d["quests"]])
+
+
+def armory(doc, d):
+    doc.heading(2, "Armory and supplies", "armory")
+    inv = d["inventory"]
+    doc.para(f"{sum(i['total'] for i in inv):,} pieces across {len(inv)} distinct items. At the ROM's "
+             f"listed sell prices the lot is worth {sum(i['sell'] * i['total'] for i in inv):,} gil.")
+    order = list(dict.fromkeys(i["type"] for i in sorted(inv, key=lambda i: i["id"])))
+    for kind in order:
+        group = sorted((i for i in inv if i["type"] == kind), key=lambda i: i["id"])
+        doc.heading(3, f"{kind} ({len(group)})", "type-" + re.sub(r"\W+", "-", kind.lower()))
+        used = [k for k in ITEM_STATS if any(i[k] for i in group)]
+        doc.table(["Item", "Own", "Worn", "Sell", *[k.title() for k in used], "Teaches"],
+                  [[i["name"], i["total"], i["equipped"], i["sell"], *[i[k] for k in used],
+                    "; ".join(f"{t['ability']} ({t['race']} {t['job']})" for t in i["teaches"]) or "none"]
+                   for i in group], numeric=range(1, 4 + len(used)))
+
+    missing = d["equipment_not_in_inventory"]
+    doc.heading(2, f"Not in the armory ({len(missing)})", "missing")
+    doc.para("Equipment in the ROM that is not in the inventory now. This does not show whether "
+             "you ever owned it.")
+    doc.table(["Type", "Items"], [[k, ", ".join(i["name"] for i in missing if i["type"] == k)]
+                                  for k in dict.fromkeys(i["type"] for i in missing)])
+
+
+def collections(doc, d):
+    doc.heading(2, "Mission items", "mission-items")
+    counts = Counter(d["mission_items"])
+    doc.para(f"{len(d['mission_items'])} of 64 slots filled.")
+    doc.table(["Item", "Count"], sorted(counts.items()), numeric=(1,))
+    doc.heading(2, "Monster bank")
+    doc.para(f"{len(d['monster_bank'])} of 20 pens have data. A record with level 0 and zero stats "
+             "has only its active marker set.")
+    doc.table(["Pen", "Species", "Level", "Affection", "HP", "MP", "W.Atk", "W.Def", "M.Pow", "M.Res"],
+              [[m["pen"], m["species"], m["level"], m["affection"], *m["stats"].values()]
+               for m in d["monster_bank"]], numeric=(0, *range(2, 10)))
+
+
+def save_file(doc, save):
+    d = save["latest"]
+    doc.heading(2, "Inside the save file", "save-file")
+    doc.table(["Header sector", "Sector chain", "Slot byte", "Write counter", "Checksum"],
+              [[c["sector"], ", ".join(map(str, c["chain"])), c["slot_byte"], c["counter"],
+                "ok" if c["crc_ok"] else "does not match"] for c in save["copies"]], numeric=(0, 2, 3))
+    for o in save["other_copies"]:
+        diff = o["differs_in"]
+        doc.para(f"The copy with write counter {o['counter']} differs from the one reported here in: "
+                 f"{', '.join(diff)}. It shows play time {diff.get('play_time', d['play_time'])} and "
+                 f"date {diff.get('date', d['date'])}. Differences under units and quests are in raw "
+                 "bytes unless the decoded values above say otherwise.")
+    doc.heading(3, "Not yet decoded")
+    doc.para("Raw bytes from persistent regions whose meaning is unknown, kept so later work has a "
+             "starting point.")
+    doc.both("```\n" + "\n".join(f"{k}\n  {v}" for k, v in d["undecoded"].items()) + "\n```\n",
+             "".join(f"<h4>{escape(k)}</h4><pre>{escape(v)}</pre>" for k, v in d["undecoded"].items()))
+
+
+CSS = """
+:root{--bg:#f4efe3;--card:#fffdf7;--ink:#26211a;--mute:#756b5a;--line:#ddd2bb;--accent:#1f5f5b;--gold:#a87b1f}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1d2024;--ink:#e8e2d4;--mute:#9a9281;--line:#343840;--accent:#6fc3b8;--gold:#dcae52}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1180px;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.2}
+h1{font-size:3.2rem;margin:.1em 0}
+h2{font-size:1.9rem;margin:2.4em 0 .6em;border-bottom:3px double var(--gold);padding-bottom:.2em}
+h3{font-size:1.25rem;margin:2em 0 .4em;color:var(--accent)}
+a{color:var(--accent)}
+header{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:8px;padding:28px}
+.kicker{margin:0;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--mute)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 0}
+dl div{border-left:3px solid var(--accent);padding-left:10px}
+dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+dd{margin:0;font-size:1.5rem;font-variant-numeric:tabular-nums}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);margin:.6em 0;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top}
+thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.n{text-align:right;font-variant-numeric:tabular-nums}
+.jobs th{width:150px;white-space:nowrap}
+.chip{display:inline-block;margin:2px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mute);font-size:.82rem}
+.chip.m{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.chip.p{border-color:var(--gold);color:var(--gold);font-weight:600}
+.bar{display:inline-block;width:80px;height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-right:6px}
+.bar i{display:block;height:100%;background:var(--accent)}
+details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
+pre{background:var(--card);border:1px solid var(--line);padding:10px;white-space:pre-wrap;word-break:break-all;font-size:.78rem}
+code{font-size:.9em}
+svg{min-width:900px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px}
+svg circle{fill:var(--card);stroke:var(--gold);stroke-width:2}
+svg circle.f3{fill:var(--gold)}
+svg text{fill:var(--ink);font-size:12px;text-anchor:middle}
+svg .num{font-weight:700;font-size:11px}
+"""
+
+
+def main():
+    save = json.loads((HERE / "data/save.json").read_text())
+    d = save["latest"]
+    doc = Doc()
+    hero(doc, d, save["copies"])
+    nav_at = len(doc.html)
+    for section in (clan, roster, units, world, quests, armory, collections):
+        section(doc, d)
+    save_file(doc, save)
+
+    appendix = (HERE / "METHODOLOGY.md").read_text()
+    doc.toc.append(("appendix", "Appendix"))
+    doc.both(appendix, '<section id="appendix">'
+             + markdown.markdown(appendix, extensions=["tables", "fenced_code"]) + "</section>")
+
+    nav = "<nav>" + "".join(f'<a href="#{a}">{escape(t)}</a>' for a, t in doc.toc) + "</nav>"
+    doc.html.insert(nav_at, nav)
+    (HERE / "report.md").write_text("\n".join(doc.md))
+    (HERE / "report.html").write_text(
+        '<!doctype html><html lang="en"><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">'
+        f"<title>Clan {escape(d['clan'])} · FFTA save report</title><style>{CSS}</style><body>"
+        + "\n".join(doc.html) + "</body></html>\n")
+    print("wrote report.md and report.html")
+
+
+if __name__ == "__main__":
+    main()

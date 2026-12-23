@@ -1,0 +1,1332 @@
+# Clan Pin Pals
+
+*Final Fantasy Tactics Advance · player Marche*
+
+| Field | Value |
+|---|---|
+| Play time | 95:09:28 |
+| In-game date | Madmoon 17 |
+| Gil | 1,582,070 |
+| Missions cleared | 191 |
+| Clan level | 51 |
+| Units | 19 |
+| Distinct items | 282 |
+| Areas placed | 30/30 |
+
+## Clan
+
+The game's eight clan skills are Combat, Magic, Smithing, Craft, Appraise, Gather, Negotiate, Track. The save holds the run of numbers below next to the clan name. The first matches the clan level. Which of the others belongs to which skill has not been established, so they are not labelled.
+
+| Byte 0 | Byte 1 | Byte 2 | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 | Byte 8 | Byte 9 | Byte 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 51 | 50 | 45 | 40 | 50 | 40 | 44 | 30 | 39 | 70 | 43 |
+
+## Roster
+
+| Name | Race | Job | Lv | EXP | JP | HP | MP | W.Atk | W.Def | M.Pow | M.Res | Speed | Mastered |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Marche | Hume | Paladin | 50 | 11 | 5 | 395 | 90 | 509 | 496 | 404 | 452 | 167 | 46/138 |
+| Montblanc | Moogle | Thief | 50 | 99 | 0 | 315 | 186 | 397 | 487 | 452 | 528 | 166 | 32/86 |
+| Galor | Bangaa | Bishop | 49 | 36 | 0 | 413 | 93 | 505 | 483 | 407 | 380 | 164 | 44/76 |
+| Benton | Nu Mou | Black Mage | 50 | 10 | 1 | 320 | 356 | 363 | 426 | 533 | 527 | 158 | 46/93 |
+| Gilbert | Hume | Ninja | 49 | 74 | 7 | 349 | 120 | 447 | 416 | 413 | 458 | 183 | 32/138 |
+| Liza | Viera | Assassin | 49 | 18 | 9 | 329 | 213 | 457 | 419 | 486 | 436 | 202 | 33/84 |
+| Babus | Unique | Runeseeker | 33 | 2 | 0 | 269 | 345 | 354 | 216 | 377 | 259 | 146 | n/a |
+| Shara (inferred) | Viera | Sniper | 38 | 0 | 0 | 258 | 96 | 439 | 320 | 363 | 356 | 175 | 6/84 |
+| Elvos | Viera | Sniper | 44 | 0 | 0 | 298 | 114 | 500 | 364 | 409 | 401 | 189 | 4/84 |
+| Jon | Hume | Black Mage | 41 | 0 | 0 | 275 | 236 | 312 | 373 | 424 | 414 | 158 | 4/138 |
+| Etoile | Viera | Red Mage | 42 | 0 | 0 | 310 | 130 | 417 | 394 | 429 | 400 | 155 | 2/84 |
+| Lizzo | Bangaa | Warrior | 42 | 0 | 0 | 294 | 58 | 416 | 389 | 428 | 350 | 171 | 1/76 |
+| Janeth | Viera | Fencer | 42 | 0 | 0 | 353 | 54 | 438 | 420 | 394 | 369 | 180 | 1/84 |
+| Augusto | Bangaa | White Monk | 42 | 0 | 0 | 295 | 55 | 415 | 389 | 427 | 346 | 172 | 3/76 |
+| Jareth | Moogle | Mog Knight | 42 | 0 | 0 | 336 | 121 | 387 | 452 | 372 | 459 | 156 | 4/86 |
+| Nina | Viera | White Mage | 42 | 0 | 0 | 281 | 231 | 323 | 369 | 458 | 389 | 168 | 4/84 |
+| Elmon | Nu Mou | Black Mage | 42 | 0 | 0 | 250 | 261 | 320 | 345 | 472 | 525 | 135 | 4/93 |
+| Ritz (inferred) | Viera | Fencer | 46 | 0 | 0 | 387 | 57 | 468 | 448 | 414 | 396 | 186 | 7/84 |
+| Darios | Hume | Soldier | 43 | 0 | 0 | 398 | 61 | 464 | 457 | 318 | 377 | 156 | 1/138 |
+
+## Unit dossiers
+
+Each job table lists every ability that job can teach. “Within reach” means an item already in your inventory teaches it and the unit has not mastered it.
+
+### Marche · level 50 Hume Paladin
+
+Max HP 395 · Max MP 90 · W.Atk 509 · W.Def 496 · M.Pow 404 · M.Res 452 · Speed 167 · EXP 11 · JP 5
+
+Commands: Paladin, Thief. Reaction: Bonecrusher. Support: Double Sword. Combo: Knight Combo.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Bangaa Helm | Helmet | defense +16, resistance +6 |
+| Lordly Robe | Robe | defense +28, resistance +42 |
+| Excalibur2 | Knight Sword | attack +87, power +3, speed +4, evade +5 |
+| Sequence | Knight Sword | attack +32, defense +2, power +5, resistance +2, speed +2, evade +2, move +1, jump +1 |
+| Dash Boots | Shoes | defense +2, move +1 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Soldier | 7/11 | First Aid, Mindbreak, Speedbreak, Provoke, Sensor, Shieldbearer, Combat Combo | none | Powerbreak, Magicbreak, Mug, Monkey Grip |
+| Paladin | 9/11 | Nurse, Defense, Cover, Drop Weapon, Parley, Saint Cross, Holy Blade, Weapon Def+, Knight Combo | none | Subdue, Reflex |
+| Fighter | 11/12 | Rush, Wild Swing, Beatdown, Blitz, Air Render, Far Fist, Air Blast, Backdraft, Bonecrusher, Strikeback, Doublehand | none | Fight Combo |
+| Thief | 9/12 | Steal: Armor, Steal: Shield, Steal: Helm, Steal: Weapon, Steal: Gil, Steal: EXP, Steal: JP, Steal: Ability, Maintenance | none | Steal: Access., Counter, Thief Combo |
+| Ninja | 10/11 | Throw, Wood Veil, Fire Veil, Earth Veil, Metal Veil, Water Veil, Unspell, Oblivion, Last Haste, Double Sword | none | Ninja Combo |
+| White Mage | 0/11 | none | none | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Black Mage | 0/12 | none | none | Fire, Fira, Firaga, Thunder, Thundara, Thundaga, Blizzard, Blizzara, Blizzaga, Return Magic, Geomancy, Black Combo |
+| Illusionist | 0/11 | none | none | Prominence, Tempest, Freezeblink, Star Cross, Stardust, Deluge, Soil Evidence, Wild Tornado, Absorb MP, Half MP, Spell Combo |
+| Blue Mage | 0/24 | none | none | Goblin Punch, Magic Hammer, Acid, Blowup, Mighty Guard, Guard-Off, Dragon Force, Night, Twister, LV3 Def-less, Matra Magic, Poison Claw, Hastebreak, Bad Breath, Stare, Roulette, Drain Touch, LV? S-Flare, White Wind, Angel Whisper, Damage > MP, Immunity, Learning, Blue Combo |
+| Archer | 0/11 | none | Cupid (40/200) | Boost, Aim: Legs, Aim: Arm, Burial, Take Aim, Faster, Blackout, Block Arrows, Concentrate, Bow Combo |
+| Hunter | 0/12 | none | none | Sonic Boom, Oust, Advice, Aim: Vitals, Hunting, Addle, Ultima Shot, Sidewinder, Capture, Auto-Regen, Weapon Atk+, Hunt Combo |
+
+**Within reach (58):** Powerbreak (Soldier) from Barong; Magicbreak (Soldier) from Ancient Sword; Mug (Soldier) from Diamond Sword; Monkey Grip (Soldier) from Vigilante; Subdue (Paladin) from Ancient Sword; Steal: Access. (Thief) from Jambiya; Counter (Thief) from Brigandine; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Fire (Black Mage) from Rod; Fira (Black Mage) from Firewheel Rod; Firaga (Black Mage) from Flame Rod; Thunder (Black Mage) from Rod; Thundara (Black Mage) from Thunder Rod; Thundaga (Black Mage) from Thor Rod; Blizzard (Black Mage) from Rod; Blizzara (Black Mage) from Sleet Rod; Return Magic (Black Mage) from Black Robe; Geomancy (Black Mage) from Sage Robe; Prominence (Illusionist) from Firewheel Rod; Tempest (Illusionist) from Thunder Rod; Freezeblink (Illusionist) from Sleet Rod; Stardust (Illusionist) from Stardust Rod; Soil Evidence (Illusionist) from Terre Rod; Wild Tornado (Illusionist) from Thor Rod; Absorb MP (Illusionist) from Lordly Robe; Half MP (Illusionist) from Light Robe; Damage > MP (Blue Mage) from Judo Uniform; Immunity (Blue Mage) from Survival Vest; Learning (Blue Mage) from Blue Saber; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Concentrate (Archer) from Target Bow; Sonic Boom (Hunter) from Cranequin; Oust (Hunter) from Windslash Bow; Advice (Hunter) from Twin Bow; Aim: Vitals (Hunter) from Fey Bow; Addle (Hunter) from Master Bow; Ultima Shot (Hunter) from Seventh Heaven; Sidewinder (Hunter) from Hades Bow; Capture (Hunter) from Ranger Bow; Auto-Regen (Hunter) from Gaia Gear; Weapon Atk+ (Hunter) from Nike Bow
+
+### Montblanc · level 50 Moogle Thief
+
+Max HP 315 · Max MP 186 · W.Atk 397 · W.Def 487 · M.Pow 452 · M.Res 528 · Speed 166 · EXP 99 · JP 0
+
+Commands: Thief, Time Mage. Reaction: Counter. Support: Shieldbearer. Combo: Gun Combo.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Acacia Hat | Hat | defense +2, power +5, resistance +2, speed +2, evade +5, move +1, jump +1 |
+| Dark Gear | Clothing | defense +32, resistance +3, speed +2, evade +1 |
+| Jack Knife | Knife | attack +22, evade +1 |
+| La Seraphica | Shield | resistance +5, evade +15 |
+| Dash Boots | Shoes | defense +2, move +1 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Animist | 1/10 | Tail Wag | none | Sheep Count, 100% Wool, Cuisine, Chocobo Rush, Frogsong, Friend, Catnip, Block Arrows, Animal Combo |
+| Mog Knight | 7/11 | Mog Attack, Mog Lance, Mog Shield, Mog Peek, Mog Aid, Last Haste, Shieldbearer | none | Mog Guard, Mog Rush, Ultima Charge, Charge Combo |
+| Gunner | 1/10 | Gun Combo | Silenshot (170/200) | Fireshot, Boltshot, Iceshot, Confushot, Charmshot, Blindshot, Stopshot, Concentrate |
+| Thief | 8/12 | Steal: Armor, Steal: Access., Steal: Helm, Steal: Weapon, Steal: Gil, Steal: EXP, Steal: Ability, Counter | none | Steal: Shield, Steal: JP, Maintenance, Thief Combo |
+| Juggler | 0/10 | none | none | Hurl, Ring, Firebomb, Ball, Dagger, Smile, Gil Toss, Catch, Return Fire, Juggle Combo |
+| Gadgeteer | 0/11 | none | Gold Battery (40/200), Damage > MP (40/300) | Red Spring, Blue Screw, Green Gear, Silver Disc, Black Ingot, Chroma Gem, Yellow Spring, Auto-Regen, Gadget Combo |
+| Black Mage | 8/12 | Fire, Fira, Firaga, Thunder, Thundara, Thundaga, Blizzard, Blizzara | none | Blizzaga, Return Magic, Geomancy, Black Combo |
+| Time Mage | 7/10 | Haste, Quicken, Slow, Reflect, Silence, Quarter, Demi | none | Stop, Last Quicken, Time Combo |
+
+**Within reach (43):** Sheep Count (Animist) from Glass Bell; 100% Wool (Animist) from Earth Bell; Cuisine (Animist) from Heal Chime; Chocobo Rush (Animist) from Satyr Flute; Frogsong (Animist) from Aona Flute; Friend (Animist) from Blood Strings; Catnip (Animist) from War Trumpet; Block Arrows (Animist) from Green Beret; Mog Guard (Mog Knight) from Kwigon Blade; Mog Rush (Mog Knight) from Shadow Blade; Fireshot (Gunner) from Aiot Gun; Boltshot (Gunner) from Riot Gun; Iceshot (Gunner) from Giot Gun; Confushot (Gunner) from Chaos Rifle; Blindshot (Gunner) from Silver Cannon; Silenshot (Gunner) from Lost Gun; Stopshot (Gunner) from Outsider; Concentrate (Gunner) from Longbarrel; Steal: Shield (Thief) from Scramasax; Steal: JP (Thief) from Orichalcum; Maintenance (Thief) from Adaman Vest; Hurl (Juggler) from Kris Knife; Ring (Juggler) from Rondell Dagger; Firebomb (Juggler) from Khukuri; Ball (Juggler) from Scramasax; Dagger (Juggler) from Jambiya; Smile (Juggler) from Orichalcum; Gil Toss (Juggler) from Jack Knife; Catch (Juggler) from Chain Plate; Return Fire (Juggler) from Power Sash; Red Spring (Gadgeteer) from Rising Sun; Blue Screw (Gadgeteer) from White Fangs; Green Gear (Gadgeteer) from Sick Knuckles; Silver Disc (Gadgeteer) from Hard Knuckles; Gold Battery (Gadgeteer) from Cat Claws; Black Ingot (Gadgeteer) from Death Claws; Chroma Gem (Gadgeteer) from Dream Claws; Yellow Spring (Gadgeteer) from Survivor; Auto-Regen (Gadgeteer) from Gaia Gear; Damage > MP (Gadgeteer) from Judo Uniform; Return Magic (Black Mage) from Black Robe; Geomancy (Black Mage) from Sage Robe; Last Quicken (Time Mage) from Lordly Robe
+
+### Galor · level 49 Bangaa Bishop
+
+Max HP 413 · Max MP 93 · W.Atk 505 · W.Def 483 · M.Pow 407 · M.Res 380 · Speed 164 · EXP 36 · JP 0
+
+Commands: Bishop, Defender. Reaction: Strikeback. Support: Shieldbearer. Combo: Defend Combo.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Headband | Hat | attack +5, defense +6, resistance +2 |
+| Spring Staff | Staff | attack +28, resistance +5 |
+| Sacri Shield | Shield | defense +5, resistance +5, evade +10 |
+| Dash Boots | Shoes | defense +2, move +1 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Warrior | 6/11 | First Aid, Mindbreak, Speedbreak, Greased Bolt, Downsize, Shieldbearer | none | Powerbreak, Magicbreak, Body Slam, Monkey Grip, Combat Combo |
+| Dragoon | 10/10 | Jump, Lancet, Wyrmtamer, Fire Breath, Bolt Breath, Ice Breath, Wyrmkiller, Bangaa Cry, Dragonheart, Dragon Combo | none | none |
+| Defender | 9/11 | Tremor, Meltdown, Drop Weapon, Hibernate, Mow Down, Aura, Expert Guard, Last Berserk, Defend Combo | none | Defense, Weapon Def+ |
+| Gladiator | 8/11 | Rush, Wild Swing, Beatdown, Fire Sword, Bolt Sword, Ice Sword, Strikeback, Doublehand | none | Blitz, Ultima Sword, Sword Combo |
+| White Monk | 9/11 | Whirlwind, Earth Render, Far Fist, Chakra, Revive, Exorcise, Holy Sign, Reflex, Counter | none | Air Render, Monk Combo |
+| Bishop | 2/11 | Cura, Water | Aero (50/200) | Dispel, Holy, Barrier, Judge, Break, Return Magic, Half MP, Pray Combo |
+| Templar | 0/11 | none | none | Astra, Warcry, Rasp, Cheer, Silence, Soul Sphere, Haste, Lifebreak, Bonecrusher, Weapon Atk+, Sacred Combo |
+
+**Within reach (26):** Powerbreak (Warrior) from Samson Sword; Magicbreak (Warrior) from Falchion; Body Slam (Warrior) from Striborg; Combat Combo (Warrior) from Mythril Sword; Defense (Defender) from Lionheart; Weapon Def+ (Defender) from Diamond Armor; Blitz (Gladiator) from Sun Blade; Air Render (White Monk) from Kaiser Knuckles; Dispel (Bishop) from Bless Staff; Holy (Bishop) from Nirvana Staff; Barrier (Bishop) from Garnet Staff; Judge (Bishop) from Cheer Staff; Aero (Bishop) from Judge Staff; Break (Bishop) from Snake Staff; Return Magic (Bishop) from Black Robe; Half MP (Bishop) from Light Robe; Astra (Templar) from SaveTheQueen; Warcry (Templar) from Javelin; Rasp (Templar) from Apocalypse; Cheer (Templar) from Partisan; Silence (Templar) from Ragnarok; Soul Sphere (Templar) from Arch Sword; Haste (Templar) from Lohengrin; Lifebreak (Templar) from Kain's Lance; Weapon Atk+ (Templar) from Trident; Sacred Combo (Templar) from Mythril Brand
+
+### Benton · level 50 Nu Mou Black Mage
+
+Max HP 320 · Max MP 356 · W.Atk 363 · W.Def 426 · M.Pow 533 · M.Res 527 · Speed 158 · EXP 10 · JP 1
+
+Commands: Black Mage, White Mage. Reaction: Reflex. Support: Half MP. Combo: Wise Combo.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Headband | Hat | attack +5, defense +6, resistance +2 |
+| Sage Robe | Robe | defense +24, resistance +52 |
+| Thor Rod | Rod | attack +27, power +2 |
+| Angel Ring | Accessory | none |
+| Dash Boots | Shoes | defense +2, move +1 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| White Mage | 10/11 | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP | none | White Combo |
+| Black Mage | 10/12 | Fire, Fira, Firaga, Thunder, Thundara, Thundaga, Blizzard, Blizzara, Return Magic, Geomancy | none | Blizzaga, Black Combo |
+| Time Mage | 1/10 | Haste | Quicken (130/300) | Slow, Reflect, Stop, Silence, Quarter, Demi, Last Quicken, Time Combo |
+| Illusionist | 6/11 | Prominence, Tempest, Freezeblink, Soil Evidence, Wild Tornado, Half MP | none | Star Cross, Stardust, Deluge, Absorb MP, Spell Combo |
+| Alchemist | 8/10 | Astra, Death, Meteor, Rasp, Poison, Toad, Maintenance, Gold Combo | none | Flare, Magic Pow+ |
+| Beastmaster | 3/16 | Goblin, Flan, Bomb | Immunity (200/300) | Dragon, Lamia, Bug, Tonberry, Panther, Malboro, Floateye, Undead, Fairy, Rockbeast, Last Haste, Beast Combo |
+| Morpher | 0/11 | none | none | Goblin, Flan, Bomb, Dragon, Lamia, Bug, Panther, Malboro, Floateye, Damage > MP, Morph Combo |
+| Sage | 8/12 | Drain, Water, Aero, Raise, Giga Flare, Reflex, Weapon Def+, Wise Combo | Blind (30/100) | Bio, Ultima Blow, Shieldbearer |
+
+**Within reach (30):** Quicken (Time Mage) from Thor Rod; Slow (Time Mage) from Terre Rod; Reflect (Time Mage) from Thunder Rod; Silence (Time Mage) from Sleet Rod; Quarter (Time Mage) from Force Rod; Demi (Time Mage) from Stardust Rod; Last Quicken (Time Mage) from Lordly Robe; Stardust (Illusionist) from Stardust Rod; Absorb MP (Illusionist) from Lordly Robe; Flare (Alchemist) from Lotus Mace; Magic Pow+ (Alchemist) from Morning Star; Dragon (Beastmaster) from Earth Bell; Lamia (Beastmaster) from Glass Bell; Bug (Beastmaster) from Fairy Harp; Tonberry (Beastmaster) from Blood Strings; Panther (Beastmaster) from War Trumpet; Malboro (Beastmaster) from Aona Flute; Floateye (Beastmaster) from Black Quena; Undead (Beastmaster) from Black Quena; Fairy (Beastmaster) from Fairy Harp; Rockbeast (Beastmaster) from Conch Shell; Last Haste (Beastmaster) from Ninja Gear; Immunity (Beastmaster) from Survival Vest; Flan (Morpher) from Flan Soul; Bug (Morpher) from Bug Soul; Damage > MP (Morpher) from Judo Uniform; Morph Combo (Morpher) from Mythril Soul; Blind (Sage) from Druid Mace; Bio (Sage) from Mandragora; Shieldbearer (Sage) from Round Shield
+
+### Gilbert · level 49 Hume Ninja
+
+Max HP 349 · Max MP 120 · W.Atk 447 · W.Def 416 · M.Pow 413 · M.Res 458 · Speed 183 · EXP 74 · JP 7
+
+Commands: Ninja, Thief. Reaction: Counter. Support: Double Sword. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Headband | Hat | attack +5, defense +6, resistance +2 |
+| Ashura | Katana | attack +33 |
+| Ashura | Katana | attack +33 |
+| Dash Boots | Shoes | defense +2, move +1 |
+| Bone Armlets | Armlets | attack +3, defense +6, resistance +8, evade +5 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Soldier | 0/11 | none | Powerbreak (40/200), Mindbreak (50/200) | First Aid, Magicbreak, Speedbreak, Mug, Provoke, Sensor, Monkey Grip, Shieldbearer, Combat Combo |
+| Paladin | 0/11 | none | none | Nurse, Defense, Cover, Subdue, Drop Weapon, Parley, Saint Cross, Holy Blade, Reflex, Weapon Def+, Knight Combo |
+| Fighter | 0/12 | none | none | Rush, Wild Swing, Beatdown, Blitz, Air Render, Far Fist, Air Blast, Backdraft, Bonecrusher, Strikeback, Doublehand, Fight Combo |
+| Thief | 6/12 | Steal: Armor, Steal: Shield, Steal: Access., Steal: Helm, Steal: EXP, Counter | none | Steal: Weapon, Steal: Gil, Steal: JP, Steal: Ability, Maintenance, Thief Combo |
+| Ninja | 3/11 | Wood Veil, Fire Veil, Double Sword | none | Throw, Earth Veil, Metal Veil, Water Veil, Unspell, Oblivion, Last Haste, Ninja Combo |
+| White Mage | 1/11 | Life | Cure (50/100) | Cura, Curaga, Esuna, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Black Mage | 5/12 | Fire, Firaga, Thunder, Blizzard, Return Magic | Fira (40/200) | Thundara, Thundaga, Blizzara, Blizzaga, Geomancy, Black Combo |
+| Illusionist | 0/11 | none | none | Prominence, Tempest, Freezeblink, Star Cross, Stardust, Deluge, Soil Evidence, Wild Tornado, Absorb MP, Half MP, Spell Combo |
+| Blue Mage | 0/24 | none | none | Goblin Punch, Magic Hammer, Acid, Blowup, Mighty Guard, Guard-Off, Dragon Force, Night, Twister, LV3 Def-less, Matra Magic, Poison Claw, Hastebreak, Bad Breath, Stare, Roulette, Drain Touch, LV? S-Flare, White Wind, Angel Whisper, Damage > MP, Immunity, Learning, Blue Combo |
+| Archer | 9/11 | Boost, Aim: Legs, Aim: Arm, Burial, Take Aim, Faster, Blackout, Block Arrows, Concentrate | Cupid (60/200) | Bow Combo |
+| Hunter | 8/12 | Sonic Boom, Oust, Advice, Ultima Shot, Sidewinder, Capture, Auto-Regen, Weapon Atk+ | Aim: Vitals (230/300) | Hunting, Addle, Hunt Combo |
+
+**Within reach (72):** First Aid (Soldier) from Shortsword; Powerbreak (Soldier) from Barong; Mindbreak (Soldier) from Buster Sword; Magicbreak (Soldier) from Ancient Sword; Speedbreak (Soldier) from Silver Sword; Mug (Soldier) from Diamond Sword; Provoke (Soldier) from Blood Sword; Sensor (Soldier) from Burglar Sword; Monkey Grip (Soldier) from Vigilante; Shieldbearer (Soldier) from Bronze Shield, Opal Shield; Combat Combo (Soldier) from Mythril Sword; Nurse (Paladin) from Defender; Defense (Paladin) from Lionheart; Cover (Paladin) from SaveTheQueen; Subdue (Paladin) from Ancient Sword; Drop Weapon (Paladin) from Ragnarok; Parley (Paladin) from Barong; Saint Cross (Paladin) from Arch Sword; Holy Blade (Paladin) from Excalibur; Weapon Def+ (Paladin) from Diamond Armor; Knight Combo (Paladin) from Mythril Brand; Rush (Fighter) from Sweep Blade; Wild Swing (Fighter) from Ogun Blade; Beatdown (Fighter) from Shadow Blade; Blitz (Fighter) from Sun Blade; Air Render (Fighter) from Atmos Blade; Far Fist (Fighter) from Kwigon Blade; Air Blast (Fighter) from Air Blade; Backdraft (Fighter) from Flametongue; Bonecrusher (Fighter) from Ninja Gear; Strikeback (Fighter) from Wygar; Doublehand (Fighter) from Venus Blade; Steal: Weapon (Thief) from Sword Breaker; Steal: Gil (Thief) from Jack Knife; Steal: JP (Thief) from Orichalcum; Steal: Ability (Thief) from Cinquedea; Maintenance (Thief) from Adaman Vest; Throw (Ninja) from Ninja Knife; Earth Veil (Ninja) from Osafune; Metal Veil (Ninja) from Kikuichimonji; Water Veil (Ninja) from Murasame; Unspell (Ninja) from Heaven's Cloud; Oblivion (Ninja) from Masamune; Last Haste (Ninja) from Ninja Gear; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Fira (Black Mage) from Firewheel Rod; Thundara (Black Mage) from Thunder Rod; Thundaga (Black Mage) from Thor Rod; Blizzara (Black Mage) from Sleet Rod; Geomancy (Black Mage) from Sage Robe; Prominence (Illusionist) from Firewheel Rod; Tempest (Illusionist) from Thunder Rod; Freezeblink (Illusionist) from Sleet Rod; Stardust (Illusionist) from Stardust Rod; Soil Evidence (Illusionist) from Terre Rod; Wild Tornado (Illusionist) from Thor Rod; Absorb MP (Illusionist) from Lordly Robe; Half MP (Illusionist) from Light Robe; Damage > MP (Blue Mage) from Judo Uniform; Immunity (Blue Mage) from Survival Vest; Learning (Blue Mage) from Blue Saber; Cupid (Archer) from Artemis Bow; Aim: Vitals (Hunter) from Fey Bow; Addle (Hunter) from Master Bow
+
+### Liza · level 49 Viera Assassin
+
+Max HP 329 · Max MP 213 · W.Atk 457 · W.Def 419 · M.Pow 486 · M.Res 436 · Speed 202 · EXP 18 · JP 9
+
+Commands: Assassin, Sniper. Reaction: Auto-Regen. Support: Concentrate. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Zanmato | Katana | attack +22, power +2 |
+| Tiara | Hat | defense +8, resistance +20 |
+| Power Sash | Clothing | attack +2, defense +34, resistance +10 |
+| Dash Boots | Shoes | defense +2, move +1 |
+| Genji Armlets | Armlets | attack +5, defense +10, power +2, resistance +5 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Fencer | 6/11 | Swarmstrike, Featherblow, Swallowtail, Manastrike, Piercethrough, Shieldbearer | none | Shadowstick, Checkmate, Nighthawk, Reflex, Lunge Combo |
+| Elementalist | 6/10 | Fire Whip, Earth Heal, White Flame, Shining Air, Heavy Dust, Elementalshift | none | Evil Gaze, Sliprain, Absorb MP, Spirit Combo |
+| Red Mage | 1/11 | Cure | Blizzard (80/100) | Barrier, Fire, Thunder, Sleep, Poison, Doublecast, Catch, Magic Pow+, Red Combo |
+| White Mage | 1/11 | Cure | Turbo MP (160/300) | Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, White Combo |
+| Summoner | 0/10 | none | none | Unicorn, Ifrit, Ramuh, Shiva, Kirin, Carbuncle, Phoenix, Madeen, Half MP, Summon Combo |
+| Archer | 4/11 | Boost, Aim: Legs, Aim: Arm, Concentrate | none | Cupid, Burial, Take Aim, Faster, Blackout, Block Arrows, Bow Combo |
+| Assassin | 9/10 | Shadowbind, Last Breath, Aphonia, Nightmare, Ague, Rockseal, Oblivion, Ultima Masher, Return Fire | none | Killer Combo |
+| Sniper | 6/10 | Doubleshot, Beso Toxico, Death Sickle, Conceal, Aim: Armor, Auto-Regen | none | Doom Archer, Aim: Weapon, Aim: Wallet, Sniper Combo |
+
+**Within reach (39):** Checkmate (Fencer) from Gupti Aga; Nighthawk (Fencer) from Joyeuse; Reflex (Fencer) from Mirage Vest; Evil Gaze (Elementalist) from Joyeuse; Absorb MP (Elementalist) from Lordly Robe; Barrier (Red Mage) from Mage Masher; Fire (Red Mage) from Scarlette; Thunder (Red Mage) from Stinger; Blizzard (Red Mage) from Flamberge; Sleep (Red Mage) from Estoc; Doublecast (Red Mage) from Madu; Catch (Red Mage) from Chain Plate; Magic Pow+ (Red Mage) from Colichemarde; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Unicorn (Summoner) from Pure Staff; Ifrit (Summoner) from Guard Staff; Ramuh (Summoner) from Judge Staff; Shiva (Summoner) from Snake Staff; Kirin (Summoner) from Cure Staff; Carbuncle (Summoner) from Garnet Staff; Phoenix (Summoner) from Nirvana Staff; Madeen (Summoner) from Cheer Staff; Half MP (Summoner) from Light Robe; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Doom Archer (Sniper) from Max's Oathbow; Aim: Weapon (Sniper) from Master Bow
+
+### Babus · level 33 Unique Runeseeker
+
+Max HP 269 · Max MP 345 · W.Atk 354 · W.Def 216 · M.Pow 377 · M.Res 259 · Speed 146 · EXP 2 · JP 0
+
+Commands: set #63. Reaction: -. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Headband | Hat | attack +5, defense +6, resistance +2 |
+| Light Robe | Robe | defense +25, resistance +40 |
+| Mythril Mace | Mace | attack +32, power +2, resistance +5, jump +1 |
+| Aegis Shield | Shield | defense +5, resistance +5, evade +10 |
+| Red Boots | Shoes | defense +3, resistance +5, evade +2 |
+
+This unit's job has its own command set, which the decoder does not read.
+
+### Shara (inferred) · level 38 Viera Sniper
+
+Max HP 258 · Max MP 96 · W.Atk 439 · W.Def 320 · M.Pow 363 · M.Res 356 · Speed 175 · EXP 0 · JP 0
+
+Commands: Sniper. Reaction: Auto-Regen. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Ribbon | Ribbon | defense +2, resistance +5 |
+| Ninja Gear | Clothing | defense +30, resistance +6, speed +1, evade +2 |
+| Twin Bow | Great Bow | attack +31 |
+| Feather Boots | Shoes | defense +3 |
+| Bracers | Armlets | attack +5, defense +12 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Fencer | 0/11 | none | none | Swarmstrike, Shadowstick, Checkmate, Featherblow, Swallowtail, Manastrike, Piercethrough, Nighthawk, Reflex, Shieldbearer, Lunge Combo |
+| Elementalist | 0/10 | none | none | Fire Whip, Earth Heal, White Flame, Shining Air, Evil Gaze, Heavy Dust, Sliprain, Elementalshift, Absorb MP, Spirit Combo |
+| Red Mage | 0/11 | none | none | Barrier, Fire, Thunder, Blizzard, Cure, Sleep, Poison, Doublecast, Catch, Magic Pow+, Red Combo |
+| White Mage | 0/11 | none | none | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Summoner | 0/10 | none | none | Unicorn, Ifrit, Ramuh, Shiva, Kirin, Carbuncle, Phoenix, Madeen, Half MP, Summon Combo |
+| Archer | 0/11 | none | none | Boost, Aim: Legs, Aim: Arm, Cupid, Burial, Take Aim, Faster, Blackout, Block Arrows, Concentrate, Bow Combo |
+| Assassin | 0/10 | none | none | Shadowbind, Last Breath, Aphonia, Nightmare, Ague, Rockseal, Oblivion, Ultima Masher, Return Fire, Killer Combo |
+| Sniper | 6/10 | Doubleshot, Death Sickle, Doom Archer, Aim: Armor, Aim: Weapon, Auto-Regen | none | Beso Toxico, Conceal, Aim: Wallet, Sniper Combo |
+
+**Within reach (66):** Swarmstrike (Fencer) from Stinger; Checkmate (Fencer) from Gupti Aga; Featherblow (Fencer) from Estoc; Swallowtail (Fencer) from Djinn Flyssa; Manastrike (Fencer) from Mage Masher; Piercethrough (Fencer) from Flamberge; Nighthawk (Fencer) from Joyeuse; Reflex (Fencer) from Mirage Vest; Shieldbearer (Fencer) from Bronze Shield, Round Shield; Fire Whip (Elementalist) from Scarlette; Earth Heal (Elementalist) from Fleuret; White Flame (Elementalist) from Flamberge; Shining Air (Elementalist) from Djinn Flyssa; Evil Gaze (Elementalist) from Joyeuse; Heavy Dust (Elementalist) from Estoc; Elementalshift (Elementalist) from Epeprism; Absorb MP (Elementalist) from Lordly Robe; Barrier (Red Mage) from Mage Masher; Fire (Red Mage) from Scarlette; Thunder (Red Mage) from Stinger; Blizzard (Red Mage) from Flamberge; Cure (Red Mage) from Fleuret; Sleep (Red Mage) from Estoc; Doublecast (Red Mage) from Madu; Catch (Red Mage) from Chain Plate; Magic Pow+ (Red Mage) from Colichemarde; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Unicorn (Summoner) from Pure Staff; Ifrit (Summoner) from Guard Staff; Ramuh (Summoner) from Judge Staff; Shiva (Summoner) from Snake Staff; Kirin (Summoner) from Cure Staff; Carbuncle (Summoner) from Garnet Staff; Phoenix (Summoner) from Nirvana Staff; Madeen (Summoner) from Cheer Staff; Half MP (Summoner) from Light Robe; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Concentrate (Archer) from Target Bow; Shadowbind (Assassin) from Fey Bow; Last Breath (Assassin) from Petalchaser; Aphonia (Assassin) from Murasame; Nightmare (Assassin) from Kikuichimonji; Ague (Assassin) from Ranger Bow; Rockseal (Assassin) from Kotetsu; Oblivion (Assassin) from Masamune; Ultima Masher (Assassin) from Zanmato; Return Fire (Assassin) from Power Sash; Beso Toxico (Sniper) from Cranequin; Conceal (Sniper) from Windslash Bow
+
+### Elvos · level 44 Viera Sniper
+
+Max HP 298 · Max MP 114 · W.Atk 500 · W.Def 364 · M.Pow 409 · M.Res 401 · Speed 189 · EXP 0 · JP 0
+
+Commands: Sniper. Reaction: -. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Ribbon | Ribbon | defense +2, resistance +5 |
+| Ninja Gear | Clothing | defense +30, resistance +6, speed +1, evade +2 |
+| Fey Bow | Great Bow | attack +31, evade +2 |
+| Feather Boots | Shoes | defense +3 |
+| Thief Armlets | Armlets | attack +3, defense +3 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Fencer | 0/11 | none | none | Swarmstrike, Shadowstick, Checkmate, Featherblow, Swallowtail, Manastrike, Piercethrough, Nighthawk, Reflex, Shieldbearer, Lunge Combo |
+| Elementalist | 0/10 | none | none | Fire Whip, Earth Heal, White Flame, Shining Air, Evil Gaze, Heavy Dust, Sliprain, Elementalshift, Absorb MP, Spirit Combo |
+| Red Mage | 0/11 | none | none | Barrier, Fire, Thunder, Blizzard, Cure, Sleep, Poison, Doublecast, Catch, Magic Pow+, Red Combo |
+| White Mage | 0/11 | none | none | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Summoner | 0/10 | none | none | Unicorn, Ifrit, Ramuh, Shiva, Kirin, Carbuncle, Phoenix, Madeen, Half MP, Summon Combo |
+| Archer | 0/11 | none | none | Boost, Aim: Legs, Aim: Arm, Cupid, Burial, Take Aim, Faster, Blackout, Block Arrows, Concentrate, Bow Combo |
+| Assassin | 0/10 | none | none | Shadowbind, Last Breath, Aphonia, Nightmare, Ague, Rockseal, Oblivion, Ultima Masher, Return Fire, Killer Combo |
+| Sniper | 4/10 | Doubleshot, Death Sickle, Doom Archer, Aim: Armor | none | Beso Toxico, Conceal, Aim: Weapon, Aim: Wallet, Auto-Regen, Sniper Combo |
+
+**Within reach (68):** Swarmstrike (Fencer) from Stinger; Checkmate (Fencer) from Gupti Aga; Featherblow (Fencer) from Estoc; Swallowtail (Fencer) from Djinn Flyssa; Manastrike (Fencer) from Mage Masher; Piercethrough (Fencer) from Flamberge; Nighthawk (Fencer) from Joyeuse; Reflex (Fencer) from Mirage Vest; Shieldbearer (Fencer) from Bronze Shield, Round Shield; Fire Whip (Elementalist) from Scarlette; Earth Heal (Elementalist) from Fleuret; White Flame (Elementalist) from Flamberge; Shining Air (Elementalist) from Djinn Flyssa; Evil Gaze (Elementalist) from Joyeuse; Heavy Dust (Elementalist) from Estoc; Elementalshift (Elementalist) from Epeprism; Absorb MP (Elementalist) from Lordly Robe; Barrier (Red Mage) from Mage Masher; Fire (Red Mage) from Scarlette; Thunder (Red Mage) from Stinger; Blizzard (Red Mage) from Flamberge; Cure (Red Mage) from Fleuret; Sleep (Red Mage) from Estoc; Doublecast (Red Mage) from Madu; Catch (Red Mage) from Chain Plate; Magic Pow+ (Red Mage) from Colichemarde; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Unicorn (Summoner) from Pure Staff; Ifrit (Summoner) from Guard Staff; Ramuh (Summoner) from Judge Staff; Shiva (Summoner) from Snake Staff; Kirin (Summoner) from Cure Staff; Carbuncle (Summoner) from Garnet Staff; Phoenix (Summoner) from Nirvana Staff; Madeen (Summoner) from Cheer Staff; Half MP (Summoner) from Light Robe; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Concentrate (Archer) from Target Bow; Shadowbind (Assassin) from Fey Bow; Last Breath (Assassin) from Petalchaser; Aphonia (Assassin) from Murasame; Nightmare (Assassin) from Kikuichimonji; Ague (Assassin) from Ranger Bow; Rockseal (Assassin) from Kotetsu; Oblivion (Assassin) from Masamune; Ultima Masher (Assassin) from Zanmato; Return Fire (Assassin) from Power Sash; Beso Toxico (Sniper) from Cranequin; Conceal (Sniper) from Windslash Bow; Aim: Weapon (Sniper) from Master Bow; Auto-Regen (Sniper) from Gaia Gear
+
+### Jon · level 41 Hume Black Mage
+
+Max HP 275 · Max MP 236 · W.Atk 312 · W.Def 373 · M.Pow 424 · M.Res 414 · Speed 158 · EXP 0 · JP 0
+
+Commands: Black Mage. Reaction: -. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Wizard Hat | Hat | defense +3, power +1, resistance +10 |
+| Mistle Robe | Robe | defense +19, resistance +30 |
+| Firewheel Rod | Rod | attack +21, power +2 |
+| Magic Ring | Accessory | power +3, resistance +10 |
+| Scarab | Accessory | defense +2, resistance +8 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Soldier | 0/11 | none | none | First Aid, Powerbreak, Mindbreak, Magicbreak, Speedbreak, Mug, Provoke, Sensor, Monkey Grip, Shieldbearer, Combat Combo |
+| Paladin | 0/11 | none | none | Nurse, Defense, Cover, Subdue, Drop Weapon, Parley, Saint Cross, Holy Blade, Reflex, Weapon Def+, Knight Combo |
+| Fighter | 0/12 | none | none | Rush, Wild Swing, Beatdown, Blitz, Air Render, Far Fist, Air Blast, Backdraft, Bonecrusher, Strikeback, Doublehand, Fight Combo |
+| Thief | 0/12 | none | none | Steal: Armor, Steal: Shield, Steal: Access., Steal: Helm, Steal: Weapon, Steal: Gil, Steal: EXP, Steal: JP, Steal: Ability, Counter, Maintenance, Thief Combo |
+| Ninja | 0/11 | none | none | Throw, Wood Veil, Fire Veil, Earth Veil, Metal Veil, Water Veil, Unspell, Oblivion, Last Haste, Double Sword, Ninja Combo |
+| White Mage | 0/11 | none | none | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Black Mage | 4/12 | Fire, Fira, Thunder, Blizzard | none | Firaga, Thundara, Thundaga, Blizzara, Blizzaga, Return Magic, Geomancy, Black Combo |
+| Illusionist | 0/11 | none | none | Prominence, Tempest, Freezeblink, Star Cross, Stardust, Deluge, Soil Evidence, Wild Tornado, Absorb MP, Half MP, Spell Combo |
+| Blue Mage | 0/24 | none | none | Goblin Punch, Magic Hammer, Acid, Blowup, Mighty Guard, Guard-Off, Dragon Force, Night, Twister, LV3 Def-less, Matra Magic, Poison Claw, Hastebreak, Bad Breath, Stare, Roulette, Drain Touch, LV? S-Flare, White Wind, Angel Whisper, Damage > MP, Immunity, Learning, Blue Combo |
+| Archer | 0/11 | none | none | Boost, Aim: Legs, Aim: Arm, Cupid, Burial, Take Aim, Faster, Blackout, Block Arrows, Concentrate, Bow Combo |
+| Hunter | 0/12 | none | none | Sonic Boom, Oust, Advice, Aim: Vitals, Hunting, Addle, Ultima Shot, Sidewinder, Capture, Auto-Regen, Weapon Atk+, Hunt Combo |
+
+**Within reach (100):** First Aid (Soldier) from Shortsword; Powerbreak (Soldier) from Barong; Mindbreak (Soldier) from Buster Sword; Magicbreak (Soldier) from Ancient Sword; Speedbreak (Soldier) from Silver Sword; Mug (Soldier) from Diamond Sword; Provoke (Soldier) from Blood Sword; Sensor (Soldier) from Burglar Sword; Monkey Grip (Soldier) from Vigilante; Shieldbearer (Soldier) from Bronze Shield, Opal Shield; Combat Combo (Soldier) from Mythril Sword; Nurse (Paladin) from Defender; Defense (Paladin) from Lionheart; Cover (Paladin) from SaveTheQueen; Subdue (Paladin) from Ancient Sword; Drop Weapon (Paladin) from Ragnarok; Parley (Paladin) from Barong; Saint Cross (Paladin) from Arch Sword; Holy Blade (Paladin) from Excalibur; Weapon Def+ (Paladin) from Diamond Armor; Knight Combo (Paladin) from Mythril Brand; Rush (Fighter) from Sweep Blade; Wild Swing (Fighter) from Ogun Blade; Beatdown (Fighter) from Shadow Blade; Blitz (Fighter) from Sun Blade; Air Render (Fighter) from Atmos Blade; Far Fist (Fighter) from Kwigon Blade; Air Blast (Fighter) from Air Blade; Backdraft (Fighter) from Flametongue; Bonecrusher (Fighter) from Ninja Gear; Strikeback (Fighter) from Wygar; Doublehand (Fighter) from Venus Blade; Steal: Armor (Thief) from Rondell Dagger; Steal: Shield (Thief) from Scramasax; Steal: Access. (Thief) from Jambiya; Steal: Helm (Thief) from Kard; Steal: Weapon (Thief) from Sword Breaker; Steal: Gil (Thief) from Jack Knife; Steal: EXP (Thief) from Khukuri; Steal: JP (Thief) from Orichalcum; Steal: Ability (Thief) from Cinquedea; Counter (Thief) from Brigandine; Maintenance (Thief) from Adaman Vest; Throw (Ninja) from Ninja Knife; Wood Veil (Ninja) from Kotetsu; Fire Veil (Ninja) from Ashura; Earth Veil (Ninja) from Osafune; Metal Veil (Ninja) from Kikuichimonji; Water Veil (Ninja) from Murasame; Unspell (Ninja) from Heaven's Cloud; Oblivion (Ninja) from Masamune; Last Haste (Ninja) from Ninja Gear; Double Sword (Ninja) from Nosada; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Firaga (Black Mage) from Flame Rod; Thundara (Black Mage) from Thunder Rod; Thundaga (Black Mage) from Thor Rod; Blizzara (Black Mage) from Sleet Rod; Return Magic (Black Mage) from Black Robe; Geomancy (Black Mage) from Sage Robe; Prominence (Illusionist) from Firewheel Rod; Tempest (Illusionist) from Thunder Rod; Freezeblink (Illusionist) from Sleet Rod; Stardust (Illusionist) from Stardust Rod; Soil Evidence (Illusionist) from Terre Rod; Wild Tornado (Illusionist) from Thor Rod; Absorb MP (Illusionist) from Lordly Robe; Half MP (Illusionist) from Light Robe; Damage > MP (Blue Mage) from Judo Uniform; Immunity (Blue Mage) from Survival Vest; Learning (Blue Mage) from Blue Saber; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Concentrate (Archer) from Target Bow; Sonic Boom (Hunter) from Cranequin; Oust (Hunter) from Windslash Bow; Advice (Hunter) from Twin Bow; Aim: Vitals (Hunter) from Fey Bow; Addle (Hunter) from Master Bow; Ultima Shot (Hunter) from Seventh Heaven; Sidewinder (Hunter) from Hades Bow; Capture (Hunter) from Ranger Bow; Auto-Regen (Hunter) from Gaia Gear; Weapon Atk+ (Hunter) from Nike Bow
+
+### Etoile · level 42 Viera Red Mage
+
+Max HP 310 · Max MP 130 · W.Atk 417 · W.Def 394 · M.Pow 429 · M.Res 400 · Speed 155 · EXP 0 · JP 0
+
+Commands: Red Mage. Reaction: Catch. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Headband | Hat | attack +5, defense +6, resistance +2 |
+| Chain Plate | Clothing | defense +28, resistance +4 |
+| Stinger | Rapier | attack +25, speed +2 |
+| Scarab | Accessory | defense +2, resistance +8 |
+| Magic Ring | Accessory | power +3, resistance +10 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Fencer | 0/11 | none | none | Swarmstrike, Shadowstick, Checkmate, Featherblow, Swallowtail, Manastrike, Piercethrough, Nighthawk, Reflex, Shieldbearer, Lunge Combo |
+| Elementalist | 0/10 | none | none | Fire Whip, Earth Heal, White Flame, Shining Air, Evil Gaze, Heavy Dust, Sliprain, Elementalshift, Absorb MP, Spirit Combo |
+| Red Mage | 2/11 | Thunder, Catch | none | Barrier, Fire, Blizzard, Cure, Sleep, Poison, Doublecast, Magic Pow+, Red Combo |
+| White Mage | 0/11 | none | none | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Summoner | 0/10 | none | none | Unicorn, Ifrit, Ramuh, Shiva, Kirin, Carbuncle, Phoenix, Madeen, Half MP, Summon Combo |
+| Archer | 0/11 | none | none | Boost, Aim: Legs, Aim: Arm, Cupid, Burial, Take Aim, Faster, Blackout, Block Arrows, Concentrate, Bow Combo |
+| Assassin | 0/10 | none | none | Shadowbind, Last Breath, Aphonia, Nightmare, Ague, Rockseal, Oblivion, Ultima Masher, Return Fire, Killer Combo |
+| Sniper | 0/10 | none | none | Doubleshot, Beso Toxico, Death Sickle, Conceal, Doom Archer, Aim: Armor, Aim: Weapon, Aim: Wallet, Auto-Regen, Sniper Combo |
+
+**Within reach (70):** Swarmstrike (Fencer) from Stinger; Checkmate (Fencer) from Gupti Aga; Featherblow (Fencer) from Estoc; Swallowtail (Fencer) from Djinn Flyssa; Manastrike (Fencer) from Mage Masher; Piercethrough (Fencer) from Flamberge; Nighthawk (Fencer) from Joyeuse; Reflex (Fencer) from Mirage Vest; Shieldbearer (Fencer) from Bronze Shield, Round Shield; Fire Whip (Elementalist) from Scarlette; Earth Heal (Elementalist) from Fleuret; White Flame (Elementalist) from Flamberge; Shining Air (Elementalist) from Djinn Flyssa; Evil Gaze (Elementalist) from Joyeuse; Heavy Dust (Elementalist) from Estoc; Elementalshift (Elementalist) from Epeprism; Absorb MP (Elementalist) from Lordly Robe; Barrier (Red Mage) from Mage Masher; Fire (Red Mage) from Scarlette; Blizzard (Red Mage) from Flamberge; Cure (Red Mage) from Fleuret; Sleep (Red Mage) from Estoc; Doublecast (Red Mage) from Madu; Magic Pow+ (Red Mage) from Colichemarde; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Unicorn (Summoner) from Pure Staff; Ifrit (Summoner) from Guard Staff; Ramuh (Summoner) from Judge Staff; Shiva (Summoner) from Snake Staff; Kirin (Summoner) from Cure Staff; Carbuncle (Summoner) from Garnet Staff; Phoenix (Summoner) from Nirvana Staff; Madeen (Summoner) from Cheer Staff; Half MP (Summoner) from Light Robe; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Concentrate (Archer) from Target Bow; Shadowbind (Assassin) from Fey Bow; Last Breath (Assassin) from Petalchaser; Aphonia (Assassin) from Murasame; Nightmare (Assassin) from Kikuichimonji; Ague (Assassin) from Ranger Bow; Rockseal (Assassin) from Kotetsu; Oblivion (Assassin) from Masamune; Ultima Masher (Assassin) from Zanmato; Return Fire (Assassin) from Power Sash; Doubleshot (Sniper) from Twin Bow; Beso Toxico (Sniper) from Cranequin; Death Sickle (Sniper) from Hades Bow; Conceal (Sniper) from Windslash Bow; Doom Archer (Sniper) from Max's Oathbow; Aim: Armor (Sniper) from Fey Bow; Aim: Weapon (Sniper) from Master Bow; Auto-Regen (Sniper) from Gaia Gear
+
+### Lizzo · level 42 Bangaa Warrior
+
+Max HP 294 · Max MP 58 · W.Atk 416 · W.Def 389 · M.Pow 428 · M.Res 350 · Speed 171 · EXP 0 · JP 0
+
+Commands: Warrior. Reaction: -. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Wizard Hat | Hat | defense +3, power +1, resistance +10 |
+| Brigandine | Clothing | defense +37, resistance +6 |
+| Shortsword | Sword | attack +25 |
+| Aegis Shield | Shield | defense +5, resistance +5, evade +10 |
+| Gauntlets | Armlets | attack +5, defense +5 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Warrior | 1/11 | First Aid | none | Powerbreak, Mindbreak, Magicbreak, Speedbreak, Body Slam, Greased Bolt, Downsize, Monkey Grip, Shieldbearer, Combat Combo |
+| Dragoon | 0/10 | none | none | Jump, Lancet, Wyrmtamer, Fire Breath, Bolt Breath, Ice Breath, Wyrmkiller, Bangaa Cry, Dragonheart, Dragon Combo |
+| Defender | 0/11 | none | none | Tremor, Meltdown, Defense, Drop Weapon, Hibernate, Mow Down, Aura, Expert Guard, Last Berserk, Weapon Def+, Defend Combo |
+| Gladiator | 0/11 | none | none | Rush, Wild Swing, Beatdown, Blitz, Fire Sword, Bolt Sword, Ice Sword, Ultima Sword, Strikeback, Doublehand, Sword Combo |
+| White Monk | 0/11 | none | none | Whirlwind, Air Render, Earth Render, Far Fist, Chakra, Revive, Exorcise, Holy Sign, Reflex, Counter, Monk Combo |
+| Bishop | 0/11 | none | none | Cura, Dispel, Holy, Barrier, Judge, Water, Aero, Break, Return Magic, Half MP, Pray Combo |
+| Templar | 0/11 | none | none | Astra, Warcry, Rasp, Cheer, Silence, Soul Sphere, Haste, Lifebreak, Bonecrusher, Weapon Atk+, Sacred Combo |
+
+**Within reach (69):** Powerbreak (Warrior) from Samson Sword; Mindbreak (Warrior) from Buster Sword; Magicbreak (Warrior) from Falchion; Speedbreak (Warrior) from Silver Sword; Body Slam (Warrior) from Striborg; Greased Bolt (Warrior) from Gale Sword; Downsize (Warrior) from Restorer; Shieldbearer (Warrior) from Bronze Shield, Opal Shield; Combat Combo (Warrior) from Mythril Sword; Jump (Dragoon) from Javelin; Lancet (Dragoon) from Restorer; Wyrmtamer (Dragoon) from Buster Sword; Fire Breath (Dragoon) from Lava Spear; Bolt Breath (Dragoon) from Gae Bolg; Ice Breath (Dragoon) from Ice Lance; Wyrmkiller (Dragoon) from Blood Sword; Bangaa Cry (Dragoon) from Dragon Whisker; Dragonheart (Dragoon) from Vitanova; Dragon Combo (Dragoon) from Mythril Spear; Tremor (Defender) from El Cid Sword; Meltdown (Defender) from Vajra; Defense (Defender) from Lionheart; Drop Weapon (Defender) from Ragnarok; Hibernate (Defender) from Defender; Mow Down (Defender) from Striborg; Aura (Defender) from Lohengrin; Expert Guard (Defender) from SaveTheQueen; Last Berserk (Defender) from Predator; Weapon Def+ (Defender) from Diamond Armor; Defend Combo (Defender) from Mythril Brand; Rush (Gladiator) from Sweep Blade; Wild Swing (Gladiator) from Ogun Blade; Beatdown (Gladiator) from Shadow Blade; Blitz (Gladiator) from Sun Blade; Fire Sword (Gladiator) from Flametongue; Bolt Sword (Gladiator) from Air Blade; Ice Sword (Gladiator) from Icebrand; Strikeback (Gladiator) from Wygar; Doublehand (Gladiator) from Venus Blade; Whirlwind (White Monk) from Hard Knuckles; Air Render (White Monk) from Kaiser Knuckles; Earth Render (White Monk) from Tiger Fangs; Far Fist (White Monk) from Godhand; Chakra (White Monk) from Cat Claws; Revive (White Monk) from Survivor; Exorcise (White Monk) from Rising Sun; Holy Sign (White Monk) from White Fangs; Reflex (White Monk) from Mirage Vest; Counter (White Monk) from Brigandine; Cura (Bishop) from Cure Staff; Dispel (Bishop) from Bless Staff; Holy (Bishop) from Nirvana Staff; Barrier (Bishop) from Garnet Staff; Judge (Bishop) from Cheer Staff; Water (Bishop) from Spring Staff; Aero (Bishop) from Judge Staff; Break (Bishop) from Snake Staff; Return Magic (Bishop) from Black Robe; Half MP (Bishop) from Light Robe; Astra (Templar) from SaveTheQueen; Warcry (Templar) from Javelin; Rasp (Templar) from Apocalypse; Cheer (Templar) from Partisan; Silence (Templar) from Ragnarok; Soul Sphere (Templar) from Arch Sword; Haste (Templar) from Lohengrin; Lifebreak (Templar) from Kain's Lance; Weapon Atk+ (Templar) from Trident; Sacred Combo (Templar) from Mythril Brand
+
+### Janeth · level 42 Viera Fencer
+
+Max HP 353 · Max MP 54 · W.Atk 438 · W.Def 420 · M.Pow 394 · M.Res 369 · Speed 180 · EXP 0 · JP 0
+
+Commands: Fencer. Reaction: -. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Estoc | Rapier | attack +32, speed +2 |
+| Thief Hat | Hat | defense +8, resistance +6, evade +7 |
+| Brigandine | Clothing | defense +37, resistance +6 |
+| Ice Shield | Shield | resistance +6, evade +9 |
+| Bracers | Armlets | attack +5, defense +12 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Fencer | 1/11 | Featherblow | none | Swarmstrike, Shadowstick, Checkmate, Swallowtail, Manastrike, Piercethrough, Nighthawk, Reflex, Shieldbearer, Lunge Combo |
+| Elementalist | 0/10 | none | none | Fire Whip, Earth Heal, White Flame, Shining Air, Evil Gaze, Heavy Dust, Sliprain, Elementalshift, Absorb MP, Spirit Combo |
+| Red Mage | 0/11 | none | none | Barrier, Fire, Thunder, Blizzard, Cure, Sleep, Poison, Doublecast, Catch, Magic Pow+, Red Combo |
+| White Mage | 0/11 | none | none | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Summoner | 0/10 | none | none | Unicorn, Ifrit, Ramuh, Shiva, Kirin, Carbuncle, Phoenix, Madeen, Half MP, Summon Combo |
+| Archer | 0/11 | none | none | Boost, Aim: Legs, Aim: Arm, Cupid, Burial, Take Aim, Faster, Blackout, Block Arrows, Concentrate, Bow Combo |
+| Assassin | 0/10 | none | none | Shadowbind, Last Breath, Aphonia, Nightmare, Ague, Rockseal, Oblivion, Ultima Masher, Return Fire, Killer Combo |
+| Sniper | 0/10 | none | none | Doubleshot, Beso Toxico, Death Sickle, Conceal, Doom Archer, Aim: Armor, Aim: Weapon, Aim: Wallet, Auto-Regen, Sniper Combo |
+
+**Within reach (71):** Swarmstrike (Fencer) from Stinger; Checkmate (Fencer) from Gupti Aga; Swallowtail (Fencer) from Djinn Flyssa; Manastrike (Fencer) from Mage Masher; Piercethrough (Fencer) from Flamberge; Nighthawk (Fencer) from Joyeuse; Reflex (Fencer) from Mirage Vest; Shieldbearer (Fencer) from Bronze Shield, Round Shield; Fire Whip (Elementalist) from Scarlette; Earth Heal (Elementalist) from Fleuret; White Flame (Elementalist) from Flamberge; Shining Air (Elementalist) from Djinn Flyssa; Evil Gaze (Elementalist) from Joyeuse; Heavy Dust (Elementalist) from Estoc; Elementalshift (Elementalist) from Epeprism; Absorb MP (Elementalist) from Lordly Robe; Barrier (Red Mage) from Mage Masher; Fire (Red Mage) from Scarlette; Thunder (Red Mage) from Stinger; Blizzard (Red Mage) from Flamberge; Cure (Red Mage) from Fleuret; Sleep (Red Mage) from Estoc; Doublecast (Red Mage) from Madu; Catch (Red Mage) from Chain Plate; Magic Pow+ (Red Mage) from Colichemarde; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Unicorn (Summoner) from Pure Staff; Ifrit (Summoner) from Guard Staff; Ramuh (Summoner) from Judge Staff; Shiva (Summoner) from Snake Staff; Kirin (Summoner) from Cure Staff; Carbuncle (Summoner) from Garnet Staff; Phoenix (Summoner) from Nirvana Staff; Madeen (Summoner) from Cheer Staff; Half MP (Summoner) from Light Robe; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Concentrate (Archer) from Target Bow; Shadowbind (Assassin) from Fey Bow; Last Breath (Assassin) from Petalchaser; Aphonia (Assassin) from Murasame; Nightmare (Assassin) from Kikuichimonji; Ague (Assassin) from Ranger Bow; Rockseal (Assassin) from Kotetsu; Oblivion (Assassin) from Masamune; Ultima Masher (Assassin) from Zanmato; Return Fire (Assassin) from Power Sash; Doubleshot (Sniper) from Twin Bow; Beso Toxico (Sniper) from Cranequin; Death Sickle (Sniper) from Hades Bow; Conceal (Sniper) from Windslash Bow; Doom Archer (Sniper) from Max's Oathbow; Aim: Armor (Sniper) from Fey Bow; Aim: Weapon (Sniper) from Master Bow; Auto-Regen (Sniper) from Gaia Gear
+
+### Augusto · level 42 Bangaa White Monk
+
+Max HP 295 · Max MP 55 · W.Atk 415 · W.Def 389 · M.Pow 427 · M.Res 346 · Speed 172 · EXP 0 · JP 0
+
+Commands: White Monk. Reaction: Counter. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Brigandine | Clothing | defense +37, resistance +6 |
+| Hard Knuckles | Knuckles | attack +29, evade +1 |
+| Ruby Earring | Accessory | defense +3, resistance +6 |
+| Fortune Ring | Accessory | defense +3, resistance +5 |
+| Scarab | Accessory | defense +2, resistance +8 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Warrior | 0/11 | none | none | First Aid, Powerbreak, Mindbreak, Magicbreak, Speedbreak, Body Slam, Greased Bolt, Downsize, Monkey Grip, Shieldbearer, Combat Combo |
+| Dragoon | 0/10 | none | none | Jump, Lancet, Wyrmtamer, Fire Breath, Bolt Breath, Ice Breath, Wyrmkiller, Bangaa Cry, Dragonheart, Dragon Combo |
+| Defender | 0/11 | none | none | Tremor, Meltdown, Defense, Drop Weapon, Hibernate, Mow Down, Aura, Expert Guard, Last Berserk, Weapon Def+, Defend Combo |
+| Gladiator | 0/11 | none | none | Rush, Wild Swing, Beatdown, Blitz, Fire Sword, Bolt Sword, Ice Sword, Ultima Sword, Strikeback, Doublehand, Sword Combo |
+| White Monk | 3/11 | Whirlwind, Chakra, Counter | none | Air Render, Earth Render, Far Fist, Revive, Exorcise, Holy Sign, Reflex, Monk Combo |
+| Bishop | 0/11 | none | none | Cura, Dispel, Holy, Barrier, Judge, Water, Aero, Break, Return Magic, Half MP, Pray Combo |
+| Templar | 0/11 | none | none | Astra, Warcry, Rasp, Cheer, Silence, Soul Sphere, Haste, Lifebreak, Bonecrusher, Weapon Atk+, Sacred Combo |
+
+**Within reach (67):** First Aid (Warrior) from Shortsword; Powerbreak (Warrior) from Samson Sword; Mindbreak (Warrior) from Buster Sword; Magicbreak (Warrior) from Falchion; Speedbreak (Warrior) from Silver Sword; Body Slam (Warrior) from Striborg; Greased Bolt (Warrior) from Gale Sword; Downsize (Warrior) from Restorer; Shieldbearer (Warrior) from Bronze Shield, Opal Shield; Combat Combo (Warrior) from Mythril Sword; Jump (Dragoon) from Javelin; Lancet (Dragoon) from Restorer; Wyrmtamer (Dragoon) from Buster Sword; Fire Breath (Dragoon) from Lava Spear; Bolt Breath (Dragoon) from Gae Bolg; Ice Breath (Dragoon) from Ice Lance; Wyrmkiller (Dragoon) from Blood Sword; Bangaa Cry (Dragoon) from Dragon Whisker; Dragonheart (Dragoon) from Vitanova; Dragon Combo (Dragoon) from Mythril Spear; Tremor (Defender) from El Cid Sword; Meltdown (Defender) from Vajra; Defense (Defender) from Lionheart; Drop Weapon (Defender) from Ragnarok; Hibernate (Defender) from Defender; Mow Down (Defender) from Striborg; Aura (Defender) from Lohengrin; Expert Guard (Defender) from SaveTheQueen; Last Berserk (Defender) from Predator; Weapon Def+ (Defender) from Diamond Armor; Defend Combo (Defender) from Mythril Brand; Rush (Gladiator) from Sweep Blade; Wild Swing (Gladiator) from Ogun Blade; Beatdown (Gladiator) from Shadow Blade; Blitz (Gladiator) from Sun Blade; Fire Sword (Gladiator) from Flametongue; Bolt Sword (Gladiator) from Air Blade; Ice Sword (Gladiator) from Icebrand; Strikeback (Gladiator) from Wygar; Doublehand (Gladiator) from Venus Blade; Air Render (White Monk) from Kaiser Knuckles; Earth Render (White Monk) from Tiger Fangs; Far Fist (White Monk) from Godhand; Revive (White Monk) from Survivor; Exorcise (White Monk) from Rising Sun; Holy Sign (White Monk) from White Fangs; Reflex (White Monk) from Mirage Vest; Cura (Bishop) from Cure Staff; Dispel (Bishop) from Bless Staff; Holy (Bishop) from Nirvana Staff; Barrier (Bishop) from Garnet Staff; Judge (Bishop) from Cheer Staff; Water (Bishop) from Spring Staff; Aero (Bishop) from Judge Staff; Break (Bishop) from Snake Staff; Return Magic (Bishop) from Black Robe; Half MP (Bishop) from Light Robe; Astra (Templar) from SaveTheQueen; Warcry (Templar) from Javelin; Rasp (Templar) from Apocalypse; Cheer (Templar) from Partisan; Silence (Templar) from Ragnarok; Soul Sphere (Templar) from Arch Sword; Haste (Templar) from Lohengrin; Lifebreak (Templar) from Kain's Lance; Weapon Atk+ (Templar) from Trident; Sacred Combo (Templar) from Mythril Brand
+
+### Jareth · level 42 Moogle Mog Knight
+
+Max HP 336 · Max MP 121 · W.Atk 387 · W.Def 452 · M.Pow 372 · M.Res 459 · Speed 156 · EXP 0 · JP 0
+
+Commands: Mog Knight. Reaction: -. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Opal Helm | Helmet | defense +7, resistance +3 |
+| Gold Armor | Armor | defense +42, resistance +6 |
+| Shadow Blade | Blade | attack +32, evade +2 |
+| Flame Shield | Shield | resistance +6, evade +9 |
+| Gauntlets | Armlets | attack +5, defense +5 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Animist | 2/10 | Sheep Count, Catnip | 100% Wool (50/200) | Cuisine, Tail Wag, Chocobo Rush, Frogsong, Friend, Block Arrows, Animal Combo |
+| Mog Knight | 2/11 | Mog Rush, Last Haste | none | Mog Attack, Mog Guard, Mog Lance, Mog Shield, Mog Peek, Mog Aid, Ultima Charge, Shieldbearer, Charge Combo |
+| Gunner | 0/10 | none | none | Fireshot, Boltshot, Iceshot, Confushot, Charmshot, Blindshot, Silenshot, Stopshot, Concentrate, Gun Combo |
+| Thief | 0/12 | none | none | Steal: Armor, Steal: Shield, Steal: Access., Steal: Helm, Steal: Weapon, Steal: Gil, Steal: EXP, Steal: JP, Steal: Ability, Counter, Maintenance, Thief Combo |
+| Juggler | 0/10 | none | none | Hurl, Ring, Firebomb, Ball, Dagger, Smile, Gil Toss, Catch, Return Fire, Juggle Combo |
+| Gadgeteer | 0/11 | none | none | Red Spring, Blue Screw, Green Gear, Silver Disc, Gold Battery, Black Ingot, Chroma Gem, Yellow Spring, Auto-Regen, Damage > MP, Gadget Combo |
+| Black Mage | 0/12 | none | none | Fire, Fira, Firaga, Thunder, Thundara, Thundaga, Blizzard, Blizzara, Blizzaga, Return Magic, Geomancy, Black Combo |
+| Time Mage | 0/10 | none | none | Haste, Quicken, Slow, Reflect, Stop, Silence, Quarter, Demi, Last Quicken, Time Combo |
+
+**Within reach (71):** 100% Wool (Animist) from Earth Bell; Cuisine (Animist) from Heal Chime; Tail Wag (Animist) from Fairy Harp; Chocobo Rush (Animist) from Satyr Flute; Frogsong (Animist) from Aona Flute; Friend (Animist) from Blood Strings; Block Arrows (Animist) from Green Beret; Mog Attack (Mog Knight) from Flametongue; Mog Guard (Mog Knight) from Kwigon Blade; Mog Lance (Mog Knight) from Atmos Blade; Mog Shield (Mog Knight) from Pearl Blade; Mog Peek (Mog Knight) from Paraiba Blade; Mog Aid (Mog Knight) from Icebrand; Shieldbearer (Mog Knight) from Round Shield, Opal Shield; Fireshot (Gunner) from Aiot Gun; Boltshot (Gunner) from Riot Gun; Iceshot (Gunner) from Giot Gun; Confushot (Gunner) from Chaos Rifle; Blindshot (Gunner) from Silver Cannon; Silenshot (Gunner) from Lost Gun; Stopshot (Gunner) from Outsider; Concentrate (Gunner) from Longbarrel; Gun Combo (Gunner) from Mythril Gun; Steal: Armor (Thief) from Rondell Dagger; Steal: Shield (Thief) from Scramasax; Steal: Access. (Thief) from Jambiya; Steal: Helm (Thief) from Kard; Steal: Weapon (Thief) from Sword Breaker; Steal: Gil (Thief) from Jack Knife; Steal: EXP (Thief) from Khukuri; Steal: JP (Thief) from Orichalcum; Steal: Ability (Thief) from Cinquedea; Counter (Thief) from Brigandine; Maintenance (Thief) from Adaman Vest; Hurl (Juggler) from Kris Knife; Ring (Juggler) from Rondell Dagger; Firebomb (Juggler) from Khukuri; Ball (Juggler) from Scramasax; Dagger (Juggler) from Jambiya; Smile (Juggler) from Orichalcum; Gil Toss (Juggler) from Jack Knife; Catch (Juggler) from Chain Plate; Return Fire (Juggler) from Power Sash; Red Spring (Gadgeteer) from Rising Sun; Blue Screw (Gadgeteer) from White Fangs; Green Gear (Gadgeteer) from Sick Knuckles; Silver Disc (Gadgeteer) from Hard Knuckles; Gold Battery (Gadgeteer) from Cat Claws; Black Ingot (Gadgeteer) from Death Claws; Chroma Gem (Gadgeteer) from Dream Claws; Yellow Spring (Gadgeteer) from Survivor; Auto-Regen (Gadgeteer) from Gaia Gear; Damage > MP (Gadgeteer) from Judo Uniform; Fire (Black Mage) from Rod; Fira (Black Mage) from Firewheel Rod; Firaga (Black Mage) from Flame Rod; Thunder (Black Mage) from Rod; Thundara (Black Mage) from Thunder Rod; Thundaga (Black Mage) from Thor Rod; Blizzard (Black Mage) from Rod; Blizzara (Black Mage) from Sleet Rod; Return Magic (Black Mage) from Black Robe; Geomancy (Black Mage) from Sage Robe; Haste (Time Mage) from Firewheel Rod; Quicken (Time Mage) from Thor Rod; Slow (Time Mage) from Terre Rod; Reflect (Time Mage) from Thunder Rod; Silence (Time Mage) from Sleet Rod; Quarter (Time Mage) from Force Rod; Demi (Time Mage) from Stardust Rod; Last Quicken (Time Mage) from Lordly Robe
+
+### Nina · level 42 Viera White Mage
+
+Max HP 281 · Max MP 231 · W.Atk 323 · W.Def 369 · M.Pow 458 · M.Res 389 · Speed 168 · EXP 0 · JP 0
+
+Commands: White Mage. Reaction: -. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Green Beret | Hat | defense +2, resistance +2, evade +2 |
+| Survival Vest | Clothing | defense +34, resistance +6 |
+| Judge Staff | Staff | attack +21, power +3, resistance +5 |
+| Fairy Shoes | Shoes | defense +3, resistance +2 |
+| Magic Ring | Accessory | power +3, resistance +10 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Fencer | 0/11 | none | none | Swarmstrike, Shadowstick, Checkmate, Featherblow, Swallowtail, Manastrike, Piercethrough, Nighthawk, Reflex, Shieldbearer, Lunge Combo |
+| Elementalist | 0/10 | none | none | Fire Whip, Earth Heal, White Flame, Shining Air, Evil Gaze, Heavy Dust, Sliprain, Elementalshift, Absorb MP, Spirit Combo |
+| Red Mage | 1/11 | Cure | none | Barrier, Fire, Thunder, Blizzard, Sleep, Poison, Doublecast, Catch, Magic Pow+, Red Combo |
+| White Mage | 3/11 | Cure, Shell, Protect | none | Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Turbo MP, White Combo |
+| Summoner | 0/10 | none | none | Unicorn, Ifrit, Ramuh, Shiva, Kirin, Carbuncle, Phoenix, Madeen, Half MP, Summon Combo |
+| Archer | 0/11 | none | none | Boost, Aim: Legs, Aim: Arm, Cupid, Burial, Take Aim, Faster, Blackout, Block Arrows, Concentrate, Bow Combo |
+| Assassin | 0/10 | none | none | Shadowbind, Last Breath, Aphonia, Nightmare, Ague, Rockseal, Oblivion, Ultima Masher, Return Fire, Killer Combo |
+| Sniper | 0/10 | none | none | Doubleshot, Beso Toxico, Death Sickle, Conceal, Doom Archer, Aim: Armor, Aim: Weapon, Aim: Wallet, Auto-Regen, Sniper Combo |
+
+**Within reach (68):** Swarmstrike (Fencer) from Stinger; Checkmate (Fencer) from Gupti Aga; Featherblow (Fencer) from Estoc; Swallowtail (Fencer) from Djinn Flyssa; Manastrike (Fencer) from Mage Masher; Piercethrough (Fencer) from Flamberge; Nighthawk (Fencer) from Joyeuse; Reflex (Fencer) from Mirage Vest; Shieldbearer (Fencer) from Bronze Shield, Round Shield; Fire Whip (Elementalist) from Scarlette; Earth Heal (Elementalist) from Fleuret; White Flame (Elementalist) from Flamberge; Shining Air (Elementalist) from Djinn Flyssa; Evil Gaze (Elementalist) from Joyeuse; Heavy Dust (Elementalist) from Estoc; Elementalshift (Elementalist) from Epeprism; Absorb MP (Elementalist) from Lordly Robe; Barrier (Red Mage) from Mage Masher; Fire (Red Mage) from Scarlette; Thunder (Red Mage) from Stinger; Blizzard (Red Mage) from Flamberge; Sleep (Red Mage) from Estoc; Doublecast (Red Mage) from Madu; Catch (Red Mage) from Chain Plate; Magic Pow+ (Red Mage) from Colichemarde; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Turbo MP (White Mage) from White Robe; Unicorn (Summoner) from Pure Staff; Ifrit (Summoner) from Guard Staff; Ramuh (Summoner) from Judge Staff; Shiva (Summoner) from Snake Staff; Kirin (Summoner) from Cure Staff; Carbuncle (Summoner) from Garnet Staff; Phoenix (Summoner) from Nirvana Staff; Madeen (Summoner) from Cheer Staff; Half MP (Summoner) from Light Robe; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Concentrate (Archer) from Target Bow; Shadowbind (Assassin) from Fey Bow; Last Breath (Assassin) from Petalchaser; Aphonia (Assassin) from Murasame; Nightmare (Assassin) from Kikuichimonji; Ague (Assassin) from Ranger Bow; Rockseal (Assassin) from Kotetsu; Oblivion (Assassin) from Masamune; Ultima Masher (Assassin) from Zanmato; Return Fire (Assassin) from Power Sash; Doubleshot (Sniper) from Twin Bow; Beso Toxico (Sniper) from Cranequin; Death Sickle (Sniper) from Hades Bow; Conceal (Sniper) from Windslash Bow; Doom Archer (Sniper) from Max's Oathbow; Aim: Armor (Sniper) from Fey Bow; Aim: Weapon (Sniper) from Master Bow; Auto-Regen (Sniper) from Gaia Gear
+
+### Elmon · level 42 Nu Mou Black Mage
+
+Max HP 250 · Max MP 261 · W.Atk 320 · W.Def 345 · M.Pow 472 · M.Res 525 · Speed 135 · EXP 0 · JP 0
+
+Commands: Black Mage. Reaction: -. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Wizard Hat | Hat | defense +3, power +1, resistance +10 |
+| Survival Vest | Clothing | defense +34, resistance +6 |
+| Firewheel Rod | Rod | attack +21, power +2 |
+| Magic Ring | Accessory | power +3, resistance +10 |
+| Scarab | Accessory | defense +2, resistance +8 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| White Mage | 0/11 | none | none | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Black Mage | 4/12 | Fire, Fira, Thunder, Blizzard | none | Firaga, Thundara, Thundaga, Blizzara, Blizzaga, Return Magic, Geomancy, Black Combo |
+| Time Mage | 0/10 | none | none | Haste, Quicken, Slow, Reflect, Stop, Silence, Quarter, Demi, Last Quicken, Time Combo |
+| Illusionist | 0/11 | none | none | Prominence, Tempest, Freezeblink, Star Cross, Stardust, Deluge, Soil Evidence, Wild Tornado, Absorb MP, Half MP, Spell Combo |
+| Alchemist | 0/10 | none | none | Astra, Death, Meteor, Rasp, Flare, Poison, Toad, Magic Pow+, Maintenance, Gold Combo |
+| Beastmaster | 0/16 | none | none | Goblin, Flan, Bomb, Dragon, Lamia, Bug, Tonberry, Panther, Malboro, Floateye, Undead, Fairy, Rockbeast, Last Haste, Immunity, Beast Combo |
+| Morpher | 0/11 | none | none | Goblin, Flan, Bomb, Dragon, Lamia, Bug, Panther, Malboro, Floateye, Damage > MP, Morph Combo |
+| Sage | 0/12 | none | none | Drain, Blind, Water, Aero, Raise, Giga Flare, Bio, Ultima Blow, Reflex, Weapon Def+, Shieldbearer, Wise Combo |
+
+**Within reach (72):** Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Firaga (Black Mage) from Flame Rod; Thundara (Black Mage) from Thunder Rod; Thundaga (Black Mage) from Thor Rod; Blizzara (Black Mage) from Sleet Rod; Return Magic (Black Mage) from Black Robe; Geomancy (Black Mage) from Sage Robe; Haste (Time Mage) from Firewheel Rod; Quicken (Time Mage) from Thor Rod; Slow (Time Mage) from Terre Rod; Reflect (Time Mage) from Thunder Rod; Silence (Time Mage) from Sleet Rod; Quarter (Time Mage) from Force Rod; Demi (Time Mage) from Stardust Rod; Last Quicken (Time Mage) from Lordly Robe; Prominence (Illusionist) from Firewheel Rod; Tempest (Illusionist) from Thunder Rod; Freezeblink (Illusionist) from Sleet Rod; Stardust (Illusionist) from Stardust Rod; Soil Evidence (Illusionist) from Terre Rod; Wild Tornado (Illusionist) from Thor Rod; Absorb MP (Illusionist) from Lordly Robe; Half MP (Illusionist) from Light Robe; Astra (Alchemist) from Sage Crosier; Death (Alchemist) from Life Crosier; Meteor (Alchemist) from Scorpion Tail; Rasp (Alchemist) from Energy Mace; Flare (Alchemist) from Lotus Mace; Poison (Alchemist) from Druid Mace; Toad (Alchemist) from Mandragora; Magic Pow+ (Alchemist) from Morning Star; Maintenance (Alchemist) from Adaman Vest; Gold Combo (Alchemist) from Mythril Mace; Goblin (Beastmaster) from Demon Bell, War Trumpet; Flan (Beastmaster) from Demon Bell, Glass Bell; Bomb (Beastmaster) from Demon Bell, Aona Flute; Dragon (Beastmaster) from Earth Bell; Lamia (Beastmaster) from Glass Bell; Bug (Beastmaster) from Fairy Harp; Tonberry (Beastmaster) from Blood Strings; Panther (Beastmaster) from War Trumpet; Malboro (Beastmaster) from Aona Flute; Floateye (Beastmaster) from Black Quena; Undead (Beastmaster) from Black Quena; Fairy (Beastmaster) from Fairy Harp; Rockbeast (Beastmaster) from Conch Shell; Last Haste (Beastmaster) from Ninja Gear; Immunity (Beastmaster) from Survival Vest; Flan (Morpher) from Flan Soul; Bug (Morpher) from Bug Soul; Damage > MP (Morpher) from Judo Uniform; Morph Combo (Morpher) from Mythril Soul; Drain (Sage) from Energy Mace; Blind (Sage) from Druid Mace; Water (Sage) from Battle Mace; Aero (Sage) from Battle Mace; Raise (Sage) from Life Crosier; Giga Flare (Sage) from Lotus Mace; Bio (Sage) from Mandragora; Reflex (Sage) from Mirage Vest; Weapon Def+ (Sage) from Dark Gear; Shieldbearer (Sage) from Round Shield; Wise Combo (Sage) from Mythril Mace
+
+### Ritz (inferred) · level 46 Viera Fencer
+
+Max HP 387 · Max MP 57 · W.Atk 468 · W.Def 448 · M.Pow 414 · M.Res 396 · Speed 186 · EXP 0 · JP 0
+
+Commands: Fencer. Reaction: Block Arrows. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Joyeuse | Rapier | attack +37, resistance +5, speed +2 |
+| Brint Set | Clothing | defense +28, resistance +16 |
+| Ribbon | Ribbon | defense +2, resistance +5 |
+| Aegis Shield | Shield | defense +5, resistance +5, evade +10 |
+| Bracers | Armlets | attack +5, defense +12 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Fencer | 6/11 | Swarmstrike, Shadowstick, Featherblow, Manastrike, Piercethrough, Nighthawk | none | Checkmate, Swallowtail, Reflex, Shieldbearer, Lunge Combo |
+| Elementalist | 0/10 | none | none | Fire Whip, Earth Heal, White Flame, Shining Air, Evil Gaze, Heavy Dust, Sliprain, Elementalshift, Absorb MP, Spirit Combo |
+| Red Mage | 0/11 | none | none | Barrier, Fire, Thunder, Blizzard, Cure, Sleep, Poison, Doublecast, Catch, Magic Pow+, Red Combo |
+| White Mage | 0/11 | none | none | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Summoner | 0/10 | none | none | Unicorn, Ifrit, Ramuh, Shiva, Kirin, Carbuncle, Phoenix, Madeen, Half MP, Summon Combo |
+| Archer | 1/11 | Block Arrows | none | Boost, Aim: Legs, Aim: Arm, Cupid, Burial, Take Aim, Faster, Blackout, Concentrate, Bow Combo |
+| Assassin | 0/10 | none | none | Shadowbind, Last Breath, Aphonia, Nightmare, Ague, Rockseal, Oblivion, Ultima Masher, Return Fire, Killer Combo |
+| Sniper | 0/10 | none | none | Doubleshot, Beso Toxico, Death Sickle, Conceal, Doom Archer, Aim: Armor, Aim: Weapon, Aim: Wallet, Auto-Regen, Sniper Combo |
+
+**Within reach (66):** Checkmate (Fencer) from Gupti Aga; Swallowtail (Fencer) from Djinn Flyssa; Reflex (Fencer) from Mirage Vest; Shieldbearer (Fencer) from Bronze Shield, Round Shield; Fire Whip (Elementalist) from Scarlette; Earth Heal (Elementalist) from Fleuret; White Flame (Elementalist) from Flamberge; Shining Air (Elementalist) from Djinn Flyssa; Evil Gaze (Elementalist) from Joyeuse; Heavy Dust (Elementalist) from Estoc; Elementalshift (Elementalist) from Epeprism; Absorb MP (Elementalist) from Lordly Robe; Barrier (Red Mage) from Mage Masher; Fire (Red Mage) from Scarlette; Thunder (Red Mage) from Stinger; Blizzard (Red Mage) from Flamberge; Cure (Red Mage) from Fleuret; Sleep (Red Mage) from Estoc; Doublecast (Red Mage) from Madu; Catch (Red Mage) from Chain Plate; Magic Pow+ (Red Mage) from Colichemarde; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Unicorn (Summoner) from Pure Staff; Ifrit (Summoner) from Guard Staff; Ramuh (Summoner) from Judge Staff; Shiva (Summoner) from Snake Staff; Kirin (Summoner) from Cure Staff; Carbuncle (Summoner) from Garnet Staff; Phoenix (Summoner) from Nirvana Staff; Madeen (Summoner) from Cheer Staff; Half MP (Summoner) from Light Robe; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Concentrate (Archer) from Target Bow; Shadowbind (Assassin) from Fey Bow; Last Breath (Assassin) from Petalchaser; Aphonia (Assassin) from Murasame; Nightmare (Assassin) from Kikuichimonji; Ague (Assassin) from Ranger Bow; Rockseal (Assassin) from Kotetsu; Oblivion (Assassin) from Masamune; Ultima Masher (Assassin) from Zanmato; Return Fire (Assassin) from Power Sash; Doubleshot (Sniper) from Twin Bow; Beso Toxico (Sniper) from Cranequin; Death Sickle (Sniper) from Hades Bow; Conceal (Sniper) from Windslash Bow; Doom Archer (Sniper) from Max's Oathbow; Aim: Armor (Sniper) from Fey Bow; Aim: Weapon (Sniper) from Master Bow; Auto-Regen (Sniper) from Gaia Gear
+
+### Darios · level 43 Hume Soldier
+
+Max HP 398 · Max MP 61 · W.Atk 464 · W.Def 457 · M.Pow 318 · M.Res 377 · Speed 156 · EXP 0 · JP 0
+
+Commands: Soldier. Reaction: -. Support: -. Combo: -.
+
+| Equipped | Type | Stat values |
+|---|---|---|
+| Diamond Helm | Helmet | defense +11, resistance +5 |
+| Opal Armor | Armor | defense +42, resistance +3 |
+| Silver Sword | Sword | attack +30, speed +2, evade +2 |
+| Ice Shield | Shield | resistance +6, evade +9 |
+| Gauntlets | Armlets | attack +5, defense +5 |
+
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Soldier | 1/11 | Speedbreak | none | First Aid, Powerbreak, Mindbreak, Magicbreak, Mug, Provoke, Sensor, Monkey Grip, Shieldbearer, Combat Combo |
+| Paladin | 0/11 | none | none | Nurse, Defense, Cover, Subdue, Drop Weapon, Parley, Saint Cross, Holy Blade, Reflex, Weapon Def+, Knight Combo |
+| Fighter | 0/12 | none | none | Rush, Wild Swing, Beatdown, Blitz, Air Render, Far Fist, Air Blast, Backdraft, Bonecrusher, Strikeback, Doublehand, Fight Combo |
+| Thief | 0/12 | none | none | Steal: Armor, Steal: Shield, Steal: Access., Steal: Helm, Steal: Weapon, Steal: Gil, Steal: EXP, Steal: JP, Steal: Ability, Counter, Maintenance, Thief Combo |
+| Ninja | 0/11 | none | none | Throw, Wood Veil, Fire Veil, Earth Veil, Metal Veil, Water Veil, Unspell, Oblivion, Last Haste, Double Sword, Ninja Combo |
+| White Mage | 0/11 | none | none | Cure, Cura, Curaga, Esuna, Life, Full-Life, Auto-Life, Shell, Protect, Turbo MP, White Combo |
+| Black Mage | 0/12 | none | none | Fire, Fira, Firaga, Thunder, Thundara, Thundaga, Blizzard, Blizzara, Blizzaga, Return Magic, Geomancy, Black Combo |
+| Illusionist | 0/11 | none | none | Prominence, Tempest, Freezeblink, Star Cross, Stardust, Deluge, Soil Evidence, Wild Tornado, Absorb MP, Half MP, Spell Combo |
+| Blue Mage | 0/24 | none | none | Goblin Punch, Magic Hammer, Acid, Blowup, Mighty Guard, Guard-Off, Dragon Force, Night, Twister, LV3 Def-less, Matra Magic, Poison Claw, Hastebreak, Bad Breath, Stare, Roulette, Drain Touch, LV? S-Flare, White Wind, Angel Whisper, Damage > MP, Immunity, Learning, Blue Combo |
+| Archer | 0/11 | none | none | Boost, Aim: Legs, Aim: Arm, Cupid, Burial, Take Aim, Faster, Blackout, Block Arrows, Concentrate, Bow Combo |
+| Hunter | 0/12 | none | none | Sonic Boom, Oust, Advice, Aim: Vitals, Hunting, Addle, Ultima Shot, Sidewinder, Capture, Auto-Regen, Weapon Atk+, Hunt Combo |
+
+**Within reach (103):** First Aid (Soldier) from Shortsword; Powerbreak (Soldier) from Barong; Mindbreak (Soldier) from Buster Sword; Magicbreak (Soldier) from Ancient Sword; Mug (Soldier) from Diamond Sword; Provoke (Soldier) from Blood Sword; Sensor (Soldier) from Burglar Sword; Monkey Grip (Soldier) from Vigilante; Shieldbearer (Soldier) from Bronze Shield, Opal Shield; Combat Combo (Soldier) from Mythril Sword; Nurse (Paladin) from Defender; Defense (Paladin) from Lionheart; Cover (Paladin) from SaveTheQueen; Subdue (Paladin) from Ancient Sword; Drop Weapon (Paladin) from Ragnarok; Parley (Paladin) from Barong; Saint Cross (Paladin) from Arch Sword; Holy Blade (Paladin) from Excalibur; Weapon Def+ (Paladin) from Diamond Armor; Knight Combo (Paladin) from Mythril Brand; Rush (Fighter) from Sweep Blade; Wild Swing (Fighter) from Ogun Blade; Beatdown (Fighter) from Shadow Blade; Blitz (Fighter) from Sun Blade; Air Render (Fighter) from Atmos Blade; Far Fist (Fighter) from Kwigon Blade; Air Blast (Fighter) from Air Blade; Backdraft (Fighter) from Flametongue; Bonecrusher (Fighter) from Ninja Gear; Strikeback (Fighter) from Wygar; Doublehand (Fighter) from Venus Blade; Steal: Armor (Thief) from Rondell Dagger; Steal: Shield (Thief) from Scramasax; Steal: Access. (Thief) from Jambiya; Steal: Helm (Thief) from Kard; Steal: Weapon (Thief) from Sword Breaker; Steal: Gil (Thief) from Jack Knife; Steal: EXP (Thief) from Khukuri; Steal: JP (Thief) from Orichalcum; Steal: Ability (Thief) from Cinquedea; Counter (Thief) from Brigandine; Maintenance (Thief) from Adaman Vest; Throw (Ninja) from Ninja Knife; Wood Veil (Ninja) from Kotetsu; Fire Veil (Ninja) from Ashura; Earth Veil (Ninja) from Osafune; Metal Veil (Ninja) from Kikuichimonji; Water Veil (Ninja) from Murasame; Unspell (Ninja) from Heaven's Cloud; Oblivion (Ninja) from Masamune; Last Haste (Ninja) from Ninja Gear; Double Sword (Ninja) from Nosada; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Fire (Black Mage) from Rod; Fira (Black Mage) from Firewheel Rod; Firaga (Black Mage) from Flame Rod; Thunder (Black Mage) from Rod; Thundara (Black Mage) from Thunder Rod; Thundaga (Black Mage) from Thor Rod; Blizzard (Black Mage) from Rod; Blizzara (Black Mage) from Sleet Rod; Return Magic (Black Mage) from Black Robe; Geomancy (Black Mage) from Sage Robe; Prominence (Illusionist) from Firewheel Rod; Tempest (Illusionist) from Thunder Rod; Freezeblink (Illusionist) from Sleet Rod; Stardust (Illusionist) from Stardust Rod; Soil Evidence (Illusionist) from Terre Rod; Wild Tornado (Illusionist) from Thor Rod; Absorb MP (Illusionist) from Lordly Robe; Half MP (Illusionist) from Light Robe; Damage > MP (Blue Mage) from Judo Uniform; Immunity (Blue Mage) from Survival Vest; Learning (Blue Mage) from Blue Saber; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Concentrate (Archer) from Target Bow; Sonic Boom (Hunter) from Cranequin; Oust (Hunter) from Windslash Bow; Advice (Hunter) from Twin Bow; Aim: Vitals (Hunter) from Fey Bow; Addle (Hunter) from Master Bow; Ultima Shot (Hunter) from Seventh Heaven; Sidewinder (Hunter) from Hades Bow; Capture (Hunter) from Ranger Bow; Auto-Regen (Hunter) from Gaia Gear; Weapon Atk+ (Hunter) from Nike Bow
+
+## World map
+
+Where each area symbol sits. Positions come from the save; the layout of the 30 positions follows a community diagram, and roads between them are not drawn.
+
+The flag column is the raw first byte of each record. Its meaning is not established (filled circles on the map are flag 3).
+
+| Position | Area | Flag |
+|---|---|---|
+| 1 | Jagd Helje | 1 |
+| 2 | Ozmonfield | 3 |
+| 3 | Deti Plains | 1 |
+| 4 | Siena Gorge | 1 |
+| 5 | Jagd Ahli | 1 |
+| 6 | Uladon Bog | 1 |
+| 7 | Delia Dunes | 1 |
+| 8 | Muscadet | 1 |
+| 9 | Ambervale | 3 |
+| 10 | Jeraw Sands | 1 |
+| 11 | Kudik Peaks | 1 |
+| 12 | Jagd Dorsa | 1 |
+| 13 | Baguba Port | 1 |
+| 14 | Nargai Cave | 3 |
+| 15 | Roda Volcano | 1 |
+| 16 | Aisenfield | 1 |
+| 17 | Koringwood | 1 |
+| 18 | Cyril | 1 |
+| 19 | Ulei River | 1 |
+| 20 | Giza Plains | 1 |
+| 21 | Lutia Pass | 1 |
+| 22 | Cadoan | 1 |
+| 23 | Sprohm | 1 |
+| 24 | Eluut Sands | 1 |
+| 25 | Nubswood | 1 |
+| 26 | Salikawood | 3 |
+| 27 | Materiwood | 1 |
+| 28 | Bervenia Palace | 1 |
+| 29 | Gotor Sands | 1 |
+| 30 | Tubola Cave | 1 |
+
+## Quest list
+
+The 63 entries in the clan's quest list at the time of saving, with their item rewards and days left before they expire. Law card rewards are shown as ID numbers.
+
+| Quest | Days left | Item rewards | Law card IDs |
+|---|---|---|---|
+| Mythril Rush | 25 | Silvril | 155 |
+| Demon Redux | no limit | none | none |
+| Coo's Break | 26 | Bent Sword, Ninja Gear | 72, 43 |
+| Mirage Town | 40 | Magic Fruit, Lotus Mace | 171, 50 |
+| Earthy Colors | 10 | Ancient Text, Shamshir | 3, 22 |
+| Alba Cave | 20 | Beastsword, Flurry Robe | 11, 148 |
+| The Performer | 20 | Tonberrian, Flame Shield | 126, 2 |
+| Novel Ascent | 12 | Runba's Tale, Master Bow | 124, 157 |
+| Alchemist Boy | 14 | Insignia, Aegis Shield | 107, 19 |
+| Crusite Alloy | 35 | Crusite Alloy, Lohengrin | 99, 24 |
+| Newbie Hunt | no limit | none | none |
+| Seven Nights | 6 | Goldcap, Scarab | 67, 161 |
+| On The Waves | 38 | Skull, Death Claws | 167, 159 |
+| Ezel's Letter | no limit | none | none |
+| Bread Woes | 13 | Kiddy Bread, Pearl Blade | 152, 121 |
+| Dig Dig Dig | 19 | Zodiac Ore, SaveTheQueen | 153 |
+| Falcon Flown | 8 | Dame's Blush, Kain's Lance | 42, 155 |
+| Swap Meet | 40 | Ancient Bills, Excalibur | 129, 12 |
+| Expert Hunt | no limit | none | none |
+| Powder Worries | 8 | Gun Gear, Lost Gun | 39, 13 |
+| Dark Wanderer | no limit | none | none |
+| Real Hunt | no limit | none | none |
+| Water City | 19 | Water Sigil, Heal Chime | 38 |
+| Swords In Cyril | 19 | Victor Sword, Char Bow | none |
+| Jagd Ahli | 4 | Chill Rod | 68 |
+| For A Flower | 14 | Telaq Flower, El Cid Sword | none |
+| You, Immortal | 7 | Stradivari, Magic Ring | 161, 129 |
+| Conundrum | 40 | Crusite Alloy, Venus Blade | 92, 174 |
+| Sprohm Meet | 4 | Fight Trophy, Blood Sword | 40 |
+| One More Tail | 19 | Rabbit Tail, Heal Chime | 76 |
+| Battle Tourney | 4 | Sequence, Perseus Bow | 149 |
+| A Worthy Eye | 36 | Insignia, Red Boots | 88, 89 |
+| Darn Kids | 37 | Ally Finder2, Force Rod | 99, 126 |
+| Mama's Taste | 10 | Choco Gratin, Target Bow | 44, 107 |
+| Clocktower | 9 | Clock Post, Petalchaser | 66, 18 |
+| Metal Hunt | 18 | Adamantite, Terre Rod | 147 |
+| Jagd Helje | no limit | Vigilante | 89 |
+| Pam Le Fey | no limit | none | none |
+| New Fields | 19 | Gysahl Greens | 6 |
+| Run For Fun | 25 | Sport Trophy, Defender | 14, 24 |
+| Soldier's Wish | 8 | Power Fruit, Feather Boots | 43, 21 |
+| Prison Break | 4 | Helje Key, Nike Bow | 94 |
+| Yellow Powerz | 4 | Outsider | 78 |
+| The Well Maze | 10 | Grownup Bread, Kain's Lance | 46, 70 |
+| Siena Gorge | 4 | Aegis Shield | 107 |
+| Deti Plains | 4 | Scorpion Tail | 35 |
+| Tubola Cave | 4 | Fairy Shoes | 66 |
+| Bugbusters | 4 | Perseus Bow | 38 |
+| Delia Dunes | 4 | Harpe | 33 |
+| Giza Plains | 4 | Wizard Hat | none |
+| Lutia Pass | 4 | Ice Shield | 50 |
+| Eluut Sands | 4 | Shamshir | 73 |
+| Ritz's Letter | no limit | none | none |
+| Ulei River | 4 | Survivor | 22 |
+| Aisenfield | 4 | Cure Staff | 176 |
+| Roda Volcano | 4 | Cure Staff | 16 |
+| Travel Aid | 4 | Diamond Helm | 127 |
+| Cid's Letter | no limit | none | none |
+| Kudik Peaks | 4 | Mirror Mail | 3 |
+| Jeraw Sands | 4 | Zorlin Shape | 15 |
+| Uladon Bog | 4 | Giot Gun | 101 |
+| Gotor Sands | 4 | Fey Bow | 12 |
+| Food For Truth | 14 | Rhomphaia, Artemis Bow | 71, 101 |
+
+## Armory and supplies
+
+546 pieces across 282 distinct items. At the ROM's listed sell prices the lot is worth 1,381,050 gil.
+
+### Sword (12)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Speed | Evade | Jump | Teaches |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Shortsword | 1 | 1 | 150 | 25 | 0 | 0 | 0 | 0 | 0 | 0 | First Aid (Hume Soldier); First Aid (Bangaa Warrior) |
+| Silver Sword | 1 | 1 | 450 | 30 | 0 | 0 | 0 | 2 | 2 | 0 | Speedbreak (Hume Soldier); Speedbreak (Bangaa Warrior) |
+| Buster Sword | 1 | 0 | 800 | 35 | 5 | 0 | 0 | 0 | 0 | 0 | Mindbreak (Hume Soldier); Mindbreak (Bangaa Warrior); Wyrmtamer (Bangaa Dragoon) |
+| Burglar Sword | 1 | 0 | 1500 | 39 | 0 | 0 | 0 | 0 | 0 | 0 | Sensor (Hume Soldier) |
+| Gale Sword | 1 | 0 | 500 | 36 | 0 | 0 | 0 | 1 | 0 | 0 | Greased Bolt (Bangaa Warrior) |
+| Blood Sword | 1 | 0 | 1000 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | Provoke (Hume Soldier); Wyrmkiller (Bangaa Dragoon) |
+| Restorer | 2 | 0 | 2000 | 40 | 0 | 5 | 5 | 0 | 0 | 0 | Downsize (Bangaa Warrior); Lancet (Bangaa Dragoon) |
+| Vitanova | 1 | 0 | 4000 | 38 | 0 | 2 | 0 | 0 | 2 | 0 | Dragonheart (Bangaa Dragoon) |
+| Mythril Sword | 1 | 0 | 2000 | 33 | 0 | 0 | 0 | 0 | 0 | 1 | Combat Combo (Hume Soldier); Combat Combo (Bangaa Warrior) |
+| Victor Sword | 1 | 0 | 500 | 33 | 10 | 0 | 10 | 0 | 0 | 0 | none |
+| Chirijiraden | 1 | 0 | 500 | 65 | 0 | 0 | 0 | 0 | 0 | 0 | none |
+| Laglace Sword | 1 | 0 | 500 | 41 | 0 | 5 | 0 | 0 | 0 | 0 | none |
+
+### Blade (12)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Speed | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sweep Blade | 2 | 0 | 750 | 28 | 0 | 0 | 0 | 0 | 0 | Rush (Hume Fighter); Rush (Bangaa Gladiator) |
+| Shadow Blade | 1 | 1 | 1250 | 32 | 0 | 0 | 0 | 0 | 2 | Beatdown (Hume Fighter); Beatdown (Bangaa Gladiator); Mog Rush (Moogle Mog Knight) |
+| Sun Blade | 2 | 0 | 1500 | 37 | 0 | 0 | 0 | 2 | 0 | Blitz (Hume Fighter); Blitz (Bangaa Gladiator) |
+| Atmos Blade | 2 | 0 | 2000 | 36 | 0 | 0 | 0 | 0 | 0 | Air Render (Hume Fighter); Mog Lance (Moogle Mog Knight) |
+| Flametongue | 1 | 0 | 2500 | 38 | 0 | 0 | 0 | 0 | 0 | Backdraft (Hume Fighter); Fire Sword (Bangaa Gladiator); Mog Attack (Moogle Mog Knight) |
+| Air Blade | 2 | 0 | 3500 | 40 | 0 | 0 | 0 | 0 | 0 | Air Blast (Hume Fighter); Bolt Sword (Bangaa Gladiator) |
+| Icebrand | 1 | 0 | 4000 | 42 | 0 | 0 | 0 | 0 | 0 | Ice Sword (Bangaa Gladiator); Mog Aid (Moogle Mog Knight) |
+| Kwigon Blade | 1 | 0 | 5000 | 40 | 3 | 0 | 3 | 0 | 0 | Far Fist (Hume Fighter); Mog Guard (Moogle Mog Knight) |
+| Ogun Blade | 1 | 0 | 7500 | 42 | 0 | 2 | 0 | 0 | 0 | Wild Swing (Hume Fighter); Wild Swing (Bangaa Gladiator) |
+| Pearl Blade | 1 | 0 | 2000 | 46 | 0 | 0 | 0 | 0 | 0 | Mog Shield (Moogle Mog Knight) |
+| Paraiba Blade | 1 | 0 | 11000 | 33 | 0 | 10 | 0 | 0 | 2 | Mog Peek (Moogle Mog Knight) |
+| Venus Blade | 1 | 0 | 3000 | 45 | 0 | 2 | 0 | 2 | 0 | Doublehand (Hume Fighter); Doublehand (Bangaa Gladiator) |
+
+### Saber (6)
+
+| Item | Own | Worn | Sell | Attack | Power | Resistance | Speed | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| Blue Saber | 1 | 0 | 500 | 25 | 0 | 0 | 2 | 0 | Learning (Hume Blue Mage) |
+| Shamshir | 2 | 0 | 1100 | 31 | 0 | 0 | 0 | 2 | none |
+| Aqua Saber | 1 | 0 | 1850 | 36 | 0 | 0 | 0 | 6 | none |
+| Harpe | 4 | 0 | 1000 | 42 | 5 | 0 | 0 | 0 | none |
+| Manganese | 2 | 0 | 500 | 47 | 10 | 0 | 0 | 3 | none |
+| Soulsaber | 1 | 0 | 500 | 39 | 0 | 10 | 0 | 5 | none |
+
+### Knight Sword (11)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Speed | Evade | Move | Jump | Teaches |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Defender | 1 | 0 | 2500 | 37 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Nurse (Hume Paladin); Hibernate (Bangaa Defender) |
+| Apocalypse | 1 | 0 | 1500 | 32 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Rasp (Bangaa Templar) |
+| Lionheart | 2 | 0 | 2000 | 34 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | Defense (Hume Paladin); Defense (Bangaa Defender) |
+| Ragnarok | 1 | 0 | 3500 | 36 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | Drop Weapon (Hume Paladin); Drop Weapon (Bangaa Defender); Silence (Bangaa Templar) |
+| Lohengrin | 6 | 0 | 6000 | 46 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Aura (Bangaa Defender); Haste (Bangaa Templar) |
+| SaveTheQueen | 1 | 0 | 2000 | 45 | 3 | 0 | 3 | 0 | 5 | 0 | 0 | Cover (Hume Paladin); Expert Guard (Bangaa Defender); Astra (Bangaa Templar) |
+| Arch Sword | 2 | 0 | 4000 | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Saint Cross (Hume Paladin); Soul Sphere (Bangaa Templar) |
+| Excalibur | 3 | 0 | 7000 | 47 | 0 | 2 | 0 | 1 | 5 | 0 | 0 | Holy Blade (Hume Paladin) |
+| Mythril Brand | 1 | 0 | 2000 | 32 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | Knight Combo (Hume Paladin); Defend Combo (Bangaa Defender); Sacred Combo (Bangaa Templar) |
+| Excalibur2 | 1 | 1 | 500 | 87 | 0 | 3 | 0 | 4 | 5 | 0 | 0 | none |
+| Sequence | 1 | 1 | 500 | 32 | 2 | 5 | 2 | 2 | 2 | 1 | 1 | none |
+
+### Great Sword (6)
+
+| Item | Own | Worn | Sell | Attack | Teaches |
+|---|---|---|---|---|---|
+| Barong | 2 | 0 | 450 | 30 | Powerbreak (Hume Soldier); Parley (Hume Paladin) |
+| Ancient Sword | 1 | 0 | 1000 | 32 | Magicbreak (Hume Soldier); Subdue (Hume Paladin) |
+| Diamond Sword | 1 | 0 | 600 | 32 | Mug (Hume Soldier) |
+| Hardedge | 1 | 0 | 1200 | 42 | none |
+| Vigilante | 1 | 0 | 2000 | 37 | Monkey Grip (Hume Soldier) |
+| Oblige | 1 | 0 | 500 | 48 | none |
+
+### Broad Sword (7)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Teaches |
+|---|---|---|---|---|---|---|---|---|
+| Samson Sword | 1 | 0 | 1250 | 32 | 5 | 0 | 0 | Powerbreak (Bangaa Warrior) |
+| Falchion | 1 | 0 | 600 | 27 | 5 | 0 | 0 | Magicbreak (Bangaa Warrior) |
+| Predator | 3 | 0 | 2000 | 37 | 5 | 0 | 0 | Last Berserk (Bangaa Defender) |
+| Striborg | 1 | 0 | 2500 | 33 | 5 | 0 | 0 | Body Slam (Bangaa Warrior); Mow Down (Bangaa Defender) |
+| El Cid Sword | 1 | 0 | 800 | 47 | 10 | 0 | 0 | Tremor (Bangaa Defender) |
+| Vajra | 2 | 0 | 500 | 45 | 5 | 0 | 5 | Meltdown (Bangaa Defender) |
+| Eclipse | 1 | 0 | 500 | 76 | 5 | 5 | 0 | none |
+
+### Knife (12)
+
+| Item | Own | Worn | Sell | Attack | Power | Resistance | Speed | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| Jack Knife | 1 | 1 | 100 | 22 | 0 | 0 | 0 | 1 | Steal: Gil (Hume Thief); Steal: Gil (Moogle Thief); Gil Toss (Moogle Juggler) |
+| Kris Knife | 1 | 0 | 1500 | 30 | 0 | 5 | 0 | 1 | Hurl (Moogle Juggler) |
+| Khukuri | 2 | 0 | 2500 | 37 | 0 | 0 | 2 | 1 | Steal: EXP (Hume Thief); Steal: EXP (Moogle Thief); Firebomb (Moogle Juggler) |
+| Kard | 1 | 0 | 3500 | 35 | 0 | 0 | 0 | 2 | Steal: Helm (Hume Thief); Steal: Helm (Moogle Thief) |
+| Scramasax | 1 | 0 | 450 | 29 | 0 | 0 | 0 | 1 | Steal: Shield (Hume Thief); Steal: Shield (Moogle Thief); Ball (Moogle Juggler) |
+| Rondell Dagger | 2 | 0 | 5000 | 33 | 0 | 0 | 0 | 1 | Steal: Armor (Hume Thief); Steal: Armor (Moogle Thief); Ring (Moogle Juggler) |
+| Jambiya | 1 | 0 | 850 | 31 | 2 | 0 | 0 | 1 | Steal: Access. (Hume Thief); Steal: Access. (Moogle Thief); Dagger (Moogle Juggler) |
+| Zorlin Shape | 5 | 0 | 1000 | 38 | 0 | 0 | 1 | 1 | none |
+| Sword Breaker | 2 | 0 | 2000 | 39 | 0 | 0 | 0 | 2 | Steal: Weapon (Hume Thief); Steal: Weapon (Moogle Thief) |
+| Orichalcum | 2 | 0 | 4000 | 60 | 2 | 0 | 0 | 1 | Steal: JP (Hume Thief); Steal: JP (Moogle Thief); Smile (Moogle Juggler) |
+| Cinquedea | 1 | 0 | 500 | 57 | 0 | 0 | 5 | 2 | Steal: Ability (Hume Thief); Steal: Ability (Moogle Thief) |
+| Tonberrian | 1 | 0 | 500 | 37 | 0 | 0 | 10 | 0 | none |
+
+### Rapier (15)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Speed | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stinger | 1 | 1 | 200 | 25 | 0 | 0 | 0 | 2 | 0 | Swarmstrike (Viera Fencer); Thunder (Viera Red Mage) |
+| Estoc | 1 | 1 | 1500 | 32 | 0 | 0 | 0 | 2 | 0 | Featherblow (Viera Fencer); Sleep (Viera Red Mage); Heavy Dust (Viera Elementalist) |
+| Fleuret | 1 | 0 | 400 | 27 | 0 | 0 | 0 | 2 | 0 | Cure (Viera Red Mage); Earth Heal (Viera Elementalist) |
+| Scarlette | 1 | 0 | 750 | 27 | 0 | 2 | 0 | 2 | 0 | Fire (Viera Red Mage); Fire Whip (Viera Elementalist) |
+| Flamberge | 1 | 0 | 2500 | 35 | 5 | 0 | 0 | 2 | 0 | Piercethrough (Viera Fencer); Blizzard (Viera Red Mage); White Flame (Viera Elementalist) |
+| Djinn Flyssa | 1 | 0 | 1000 | 34 | 0 | 2 | 0 | 2 | 2 | Swallowtail (Viera Fencer); Shining Air (Viera Elementalist) |
+| Joyeuse | 1 | 1 | 2000 | 37 | 0 | 0 | 5 | 2 | 0 | Nighthawk (Viera Fencer); Evil Gaze (Viera Elementalist) |
+| Mage Masher | 1 | 0 | 4000 | 34 | 0 | 5 | 10 | 2 | 0 | Manastrike (Viera Fencer); Barrier (Viera Red Mage) |
+| Colichemarde | 2 | 0 | 3000 | 36 | 0 | 0 | 0 | 2 | 0 | Magic Pow+ (Viera Red Mage) |
+| Gupti Aga | 1 | 0 | 5000 | 38 | 0 | 0 | 0 | 2 | 0 | Checkmate (Viera Fencer) |
+| Madu | 1 | 0 | 500 | 33 | 0 | 0 | 0 | 2 | 0 | Doublecast (Viera Red Mage) |
+| Epeprism | 2 | 0 | 7000 | 37 | 0 | 0 | 0 | 2 | 0 | Elementalshift (Viera Elementalist) |
+| Last Letter | 1 | 0 | 500 | 45 | 0 | 0 | 0 | 2 | 3 | none |
+| Femme Fatale | 1 | 0 | 500 | 49 | 0 | 0 | 0 | 2 | 0 | none |
+| Aerial Hole | 1 | 0 | 500 | 43 | 0 | 8 | 0 | 2 | 0 | none |
+
+### Katana (12)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Speed | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| Ninja Knife | 2 | 0 | 1000 | 31 | 0 | 0 | 0 | 0 | Throw (Hume Ninja) |
+| Murasame | 1 | 0 | 2500 | 31 | 0 | 0 | 0 | 0 | Water Veil (Hume Ninja); Aphonia (Viera Assassin) |
+| Ashura | 2 | 2 | 3500 | 33 | 0 | 0 | 0 | 0 | Fire Veil (Hume Ninja) |
+| Osafune | 2 | 0 | 4000 | 35 | 5 | 0 | 0 | 0 | Earth Veil (Hume Ninja) |
+| Petalchaser | 3 | 0 | 3000 | 34 | 0 | 0 | 0 | 0 | Last Breath (Viera Assassin) |
+| Kotetsu | 2 | 0 | 5000 | 37 | 0 | 0 | 0 | 0 | Wood Veil (Hume Ninja); Rockseal (Viera Assassin) |
+| Kikuichimonji | 1 | 0 | 6000 | 40 | 0 | 0 | 5 | 0 | Metal Veil (Hume Ninja); Nightmare (Viera Assassin) |
+| Heaven's Cloud | 2 | 0 | 7500 | 39 | 0 | 0 | 5 | 0 | Unspell (Hume Ninja) |
+| Nosada | 3 | 0 | 8000 | 42 | 0 | 0 | 0 | 0 | Double Sword (Hume Ninja) |
+| Masamune | 1 | 0 | 500 | 65 | 0 | 0 | 0 | 0 | Oblivion (Hume Ninja); Oblivion (Viera Assassin) |
+| Zanmato | 2 | 1 | 500 | 22 | 0 | 2 | 0 | 0 | Ultima Masher (Viera Assassin) |
+| Charfire | 1 | 0 | 500 | 47 | 0 | 0 | 0 | 2 | none |
+
+### Staff (12)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| White Staff | 2 | 0 | 250 | 19 | 0 | 0 | 5 | 0 | Cure (Hume White Mage); Cure (Nu Mou White Mage); Cure (Viera White Mage) |
+| Guard Staff | 1 | 0 | 400 | 21 | 5 | 0 | 5 | 0 | Protect (Hume White Mage); Protect (Nu Mou White Mage); Protect (Viera White Mage); Ifrit (Viera Summoner) |
+| Judge Staff | 1 | 1 | 750 | 21 | 0 | 3 | 5 | 0 | Shell (Hume White Mage); Shell (Nu Mou White Mage); Shell (Viera White Mage); Aero (Bangaa Bishop); Ramuh (Viera Summoner) |
+| Cure Staff | 2 | 0 | 3500 | 29 | 0 | 0 | 5 | 0 | Cura (Hume White Mage); Cura (Nu Mou White Mage); Cura (Viera White Mage); Cura (Bangaa Bishop); Kirin (Viera Summoner) |
+| Pure Staff | 2 | 0 | 1500 | 23 | 0 | 0 | 5 | 0 | Esuna (Hume White Mage); Esuna (Nu Mou White Mage); Esuna (Viera White Mage); Unicorn (Viera Summoner) |
+| Bless Staff | 2 | 0 | 2000 | 23 | 0 | 0 | 5 | 0 | Life (Hume White Mage); Life (Nu Mou White Mage); Life (Viera White Mage); Dispel (Bangaa Bishop) |
+| Snake Staff | 1 | 0 | 600 | 29 | 0 | 0 | 5 | 0 | Break (Bangaa Bishop); Shiva (Viera Summoner) |
+| Spring Staff | 2 | 1 | 1000 | 28 | 0 | 0 | 5 | 0 | Curaga (Hume White Mage); Curaga (Nu Mou White Mage); Curaga (Viera White Mage); Water (Bangaa Bishop) |
+| Garnet Staff | 1 | 0 | 4500 | 31 | 5 | 0 | 5 | 0 | Barrier (Bangaa Bishop); Carbuncle (Viera Summoner) |
+| Cheer Staff | 2 | 0 | 4000 | 32 | 0 | 0 | 5 | 2 | Auto-Life (Hume White Mage); Auto-Life (Nu Mou White Mage); Auto-Life (Viera White Mage); Judge (Bangaa Bishop); Madeen (Viera Summoner) |
+| Nirvana Staff | 1 | 0 | 6000 | 34 | 0 | 0 | 10 | 0 | Full-Life (Hume White Mage); Full-Life (Nu Mou White Mage); Full-Life (Viera White Mage); Holy (Bangaa Bishop); Phoenix (Viera Summoner) |
+| Dream Watcher | 1 | 0 | 500 | 43 | 0 | 10 | 15 | 0 | none |
+
+### Rod (11)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Speed | Evade | Move | Jump | Teaches |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Rod | 1 | 0 | 300 | 18 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | Fire (Hume Black Mage); Fire (Nu Mou Black Mage); Fire (Moogle Black Mage); Thunder (Hume Black Mage); Thunder (Nu Mou Black Mage); Thunder (Moogle Black Mage); Blizzard (Hume Black Mage); Blizzard (Nu Mou Black Mage); Blizzard (Moogle Black Mage) |
+| Firewheel Rod | 3 | 2 | 750 | 21 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | Fira (Hume Black Mage); Fira (Nu Mou Black Mage); Fira (Moogle Black Mage); Haste (Nu Mou Time Mage); Haste (Moogle Time Mage); Prominence (Hume Illusionist); Prominence (Nu Mou Illusionist) |
+| Thunder Rod | 1 | 0 | 750 | 21 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | Thundara (Hume Black Mage); Thundara (Nu Mou Black Mage); Thundara (Moogle Black Mage); Reflect (Nu Mou Time Mage); Reflect (Moogle Time Mage); Tempest (Hume Illusionist); Tempest (Nu Mou Illusionist) |
+| Sleet Rod | 2 | 0 | 750 | 21 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | Blizzara (Hume Black Mage); Blizzara (Nu Mou Black Mage); Blizzara (Moogle Black Mage); Silence (Nu Mou Time Mage); Silence (Moogle Time Mage); Freezeblink (Hume Illusionist); Freezeblink (Nu Mou Illusionist) |
+| Terre Rod | 1 | 0 | 1350 | 23 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | Slow (Nu Mou Time Mage); Slow (Moogle Time Mage); Soil Evidence (Hume Illusionist); Soil Evidence (Nu Mou Illusionist) |
+| Force Rod | 2 | 0 | 2500 | 25 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | Quarter (Nu Mou Time Mage); Quarter (Moogle Time Mage) |
+| Flame Rod | 1 | 0 | 1000 | 27 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | Firaga (Hume Black Mage); Firaga (Nu Mou Black Mage); Firaga (Moogle Black Mage) |
+| Thor Rod | 4 | 1 | 2000 | 27 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | Thundaga (Hume Black Mage); Thundaga (Nu Mou Black Mage); Thundaga (Moogle Black Mage); Quicken (Nu Mou Time Mage); Quicken (Moogle Time Mage); Wild Tornado (Hume Illusionist); Wild Tornado (Nu Mou Illusionist) |
+| Stardust Rod | 4 | 0 | 7000 | 29 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | Demi (Nu Mou Time Mage); Demi (Moogle Time Mage); Stardust (Hume Illusionist); Stardust (Nu Mou Illusionist) |
+| Heretic Rod | 1 | 0 | 500 | 31 | 0 | 20 | 0 | 0 | 0 | 0 | 0 | none |
+| Sapere Aude | 1 | 0 | 500 | 18 | 2 | 5 | 2 | 2 | 2 | 1 | 1 | none |
+
+### Mace (12)
+
+| Item | Own | Worn | Sell | Attack | Power | Resistance | Jump | Teaches |
+|---|---|---|---|---|---|---|---|---|
+| Battle Mace | 1 | 0 | 1000 | 31 | 0 | 0 | 0 | Water (Nu Mou Sage); Aero (Nu Mou Sage) |
+| Energy Mace | 1 | 0 | 1750 | 29 | 2 | 5 | 0 | Drain (Nu Mou Sage); Rasp (Nu Mou Alchemist) |
+| Druid Mace | 1 | 0 | 3000 | 33 | 3 | 5 | 0 | Blind (Nu Mou Sage); Poison (Nu Mou Alchemist) |
+| Sage Crosier | 2 | 0 | 4500 | 31 | 8 | 8 | 0 | Astra (Nu Mou Alchemist) |
+| Morning Star | 1 | 0 | 1300 | 33 | 2 | 5 | 0 | Magic Pow+ (Nu Mou Alchemist) |
+| Mandragora | 3 | 0 | 2000 | 37 | 2 | 5 | 0 | Bio (Nu Mou Sage); Toad (Nu Mou Alchemist) |
+| Life Crosier | 2 | 0 | 6000 | 35 | 2 | 10 | 0 | Raise (Nu Mou Sage); Death (Nu Mou Alchemist) |
+| Lotus Mace | 1 | 0 | 8000 | 37 | 2 | 5 | 0 | Giga Flare (Nu Mou Sage); Flare (Nu Mou Alchemist) |
+| Scorpion Tail | 1 | 0 | 10000 | 38 | 2 | 5 | 0 | Meteor (Nu Mou Alchemist) |
+| Mythril Mace | 1 | 1 | 2000 | 32 | 2 | 5 | 1 | Gold Combo (Nu Mou Alchemist); Wise Combo (Nu Mou Sage) |
+| Cactus Stick | 1 | 0 | 500 | 62 | 2 | 5 | 0 | none |
+| Vesper | 1 | 0 | 500 | 39 | 2 | 5 | 0 | none |
+
+### Bow (11)
+
+| Item | Own | Worn | Sell | Attack | Evade | Teaches |
+|---|---|---|---|---|---|---|
+| Longbow | 1 | 0 | 150 | 19 | 0 | Boost (Hume Archer); Boost (Viera Archer) |
+| Char Bow | 1 | 0 | 350 | 21 | 0 | Blackout (Hume Archer); Blackout (Viera Archer) |
+| Thorn Bow | 2 | 0 | 750 | 25 | 0 | Aim: Legs (Hume Archer); Aim: Legs (Viera Archer) |
+| Nail Bow | 1 | 0 | 2000 | 29 | 0 | Aim: Arm (Hume Archer); Aim: Arm (Viera Archer) |
+| Silver Bow | 1 | 0 | 1250 | 23 | 0 | Burial (Hume Archer); Burial (Viera Archer) |
+| Artemis Bow | 1 | 0 | 500 | 27 | 0 | Cupid (Hume Archer); Cupid (Viera Archer) |
+| Yoichi Bow | 2 | 0 | 1500 | 33 | 0 | Take Aim (Hume Archer); Take Aim (Viera Archer) |
+| Target Bow | 3 | 0 | 3000 | 35 | 5 | Concentrate (Hume Archer); Concentrate (Viera Archer) |
+| Perseus Bow | 2 | 0 | 5000 | 42 | 2 | Faster (Hume Archer); Faster (Viera Archer) |
+| Crescent Bow | 1 | 0 | 500 | 45 | 0 | none |
+| Malbow | 1 | 0 | 500 | 55 | 0 | none |
+
+### Great Bow (11)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|
+| Windslash Bow | 1 | 0 | 1500 | 25 | 0 | 0 | 2 | Oust (Hume Hunter); Conceal (Viera Sniper) |
+| Ranger Bow | 1 | 0 | 1000 | 23 | 0 | 0 | 0 | Capture (Hume Hunter); Ague (Viera Assassin) |
+| Cranequin | 1 | 0 | 2500 | 29 | 0 | 0 | 0 | Sonic Boom (Hume Hunter); Beso Toxico (Viera Sniper) |
+| Twin Bow | 1 | 1 | 4000 | 31 | 0 | 0 | 0 | Advice (Hume Hunter); Doubleshot (Viera Sniper) |
+| Fey Bow | 2 | 1 | 2000 | 31 | 0 | 0 | 2 | Aim: Vitals (Hume Hunter); Aim: Armor (Viera Sniper); Shadowbind (Viera Assassin) |
+| Hades Bow | 4 | 0 | 5000 | 33 | 0 | 0 | 0 | Sidewinder (Hume Hunter); Death Sickle (Viera Sniper) |
+| Nike Bow | 2 | 0 | 7000 | 37 | 5 | 0 | 0 | Weapon Atk+ (Hume Hunter) |
+| Master Bow | 2 | 0 | 10000 | 41 | 0 | 0 | 2 | Addle (Hume Hunter); Aim: Weapon (Viera Sniper) |
+| Max's Oathbow | 1 | 0 | 500 | 61 | 0 | 2 | 0 | Doom Archer (Viera Sniper) |
+| Seventh Heaven | 1 | 0 | 500 | 15 | 0 | 0 | 5 | Ultima Shot (Hume Hunter) |
+| Marduk Bow | 1 | 0 | 500 | 39 | 0 | 0 | 0 | none |
+
+### Spear (11)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Jump | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| Javelin | 1 | 0 | 1500 | 31 | 0 | 0 | 0 | 0 | Warcry (Bangaa Templar); Jump (Bangaa Dragoon) |
+| Lava Spear | 1 | 0 | 2500 | 33 | 0 | 0 | 0 | 0 | Fire Breath (Bangaa Dragoon) |
+| Gae Bolg | 1 | 0 | 7000 | 39 | 0 | 0 | 0 | 0 | Bolt Breath (Bangaa Dragoon) |
+| Ice Lance | 2 | 0 | 4000 | 35 | 0 | 0 | 0 | 0 | Ice Breath (Bangaa Dragoon) |
+| Partisan | 1 | 0 | 5000 | 42 | 0 | 0 | 0 | 1 | Cheer (Bangaa Templar) |
+| Kain's Lance | 2 | 0 | 3000 | 47 | 0 | 0 | 0 | 1 | Lifebreak (Bangaa Templar) |
+| Trident | 3 | 0 | 6000 | 50 | 0 | 2 | 0 | 1 | Weapon Atk+ (Bangaa Templar) |
+| Dragon Whisker | 1 | 0 | 9000 | 45 | 0 | 0 | 0 | 1 | Bangaa Cry (Bangaa Dragoon) |
+| Mythril Spear | 1 | 0 | 2000 | 32 | 0 | 0 | 0 | 2 | Dragon Combo (Bangaa Dragoon) |
+| Beastspear | 1 | 0 | 500 | 51 | 10 | 0 | 0 | 0 | none |
+| Bangaa Spike | 1 | 0 | 500 | 53 | 5 | 2 | 5 | 0 | none |
+
+### Instrument (11)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| Demon Bell | 1 | 0 | 200 | 22 | 0 | 0 | 0 | 0 | Goblin (Nu Mou Beastmaster); Flan (Nu Mou Beastmaster); Bomb (Nu Mou Beastmaster) |
+| Glass Bell | 1 | 0 | 500 | 25 | 0 | 0 | 1 | 0 | Lamia (Nu Mou Beastmaster); Flan (Nu Mou Beastmaster); Sheep Count (Moogle Animist) |
+| War Trumpet | 1 | 0 | 850 | 25 | 0 | 0 | 0 | 1 | Panther (Nu Mou Beastmaster); Goblin (Nu Mou Beastmaster); Catnip (Moogle Animist) |
+| Conch Shell | 2 | 0 | 1500 | 31 | 2 | 0 | 0 | 0 | Rockbeast (Nu Mou Beastmaster) |
+| Earth Bell | 1 | 0 | 2500 | 31 | 3 | 0 | 0 | 0 | Dragon (Nu Mou Beastmaster); 100% Wool (Moogle Animist) |
+| Black Quena | 2 | 0 | 3500 | 33 | 0 | 0 | 2 | 0 | Floateye (Nu Mou Beastmaster); Undead (Nu Mou Beastmaster) |
+| Satyr Flute | 2 | 0 | 5000 | 35 | 0 | 0 | 0 | 1 | Chocobo Rush (Moogle Animist) |
+| Fairy Harp | 2 | 0 | 1000 | 29 | 0 | 2 | 0 | 0 | Fairy (Nu Mou Beastmaster); Bug (Nu Mou Beastmaster); Tail Wag (Moogle Animist) |
+| Aona Flute | 1 | 0 | 4000 | 32 | 0 | 0 | 2 | 0 | Malboro (Nu Mou Beastmaster); Bomb (Nu Mou Beastmaster); Frogsong (Moogle Animist) |
+| Heal Chime | 3 | 0 | 8000 | 39 | 0 | 0 | 0 | 1 | Cuisine (Moogle Animist) |
+| Blood Strings | 2 | 0 | 10000 | 22 | 0 | 0 | 0 | 1 | Tonberry (Nu Mou Beastmaster); Friend (Moogle Animist) |
+
+### Knuckles (12)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Speed | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| Hard Knuckles | 1 | 1 | 250 | 29 | 0 | 0 | 0 | 1 | Whirlwind (Bangaa White Monk); Silver Disc (Moogle Gadgeteer) |
+| Rising Sun | 1 | 0 | 500 | 31 | 0 | 0 | 0 | 1 | Exorcise (Bangaa White Monk); Red Spring (Moogle Gadgeteer) |
+| Sick Knuckles | 1 | 0 | 1000 | 35 | 0 | 0 | 0 | 1 | Green Gear (Moogle Gadgeteer) |
+| Dream Claws | 2 | 0 | 1600 | 39 | 0 | 0 | 0 | 1 | Chroma Gem (Moogle Gadgeteer) |
+| Kaiser Knuckles | 1 | 0 | 2850 | 42 | 0 | 0 | 0 | 1 | Air Render (Bangaa White Monk) |
+| Cat Claws | 1 | 0 | 1500 | 35 | 0 | 0 | 2 | 1 | Chakra (Bangaa White Monk); Gold Battery (Moogle Gadgeteer) |
+| Survivor | 1 | 0 | 2000 | 37 | 2 | 0 | 0 | 2 | Revive (Bangaa White Monk); Yellow Spring (Moogle Gadgeteer) |
+| White Fangs | 2 | 0 | 4000 | 39 | 0 | 0 | 0 | 1 | Holy Sign (Bangaa White Monk); Blue Screw (Moogle Gadgeteer) |
+| Godhand | 1 | 0 | 6000 | 39 | 0 | 3 | 1 | 5 | Far Fist (Bangaa White Monk) |
+| Tiger Fangs | 1 | 0 | 8000 | 41 | 0 | 0 | 0 | 2 | Earth Render (Bangaa White Monk) |
+| Death Claws | 2 | 0 | 10000 | 43 | 0 | 0 | 0 | 1 | Black Ingot (Moogle Gadgeteer) |
+| Greaseburst | 1 | 0 | 500 | 59 | 0 | 0 | 0 | 1 | none |
+
+### Soul (3)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Jump | Teaches |
+|---|---|---|---|---|---|---|---|---|
+| Flan Soul | 1 | 0 | 1000 | 34 | 10 | 2 | 0 | Flan (Nu Mou Morpher) |
+| Bug Soul | 1 | 0 | 1300 | 39 | 2 | 2 | 0 | Bug (Nu Mou Morpher) |
+| Mythril Soul | 1 | 0 | 2000 | 32 | 0 | 2 | 1 | Morph Combo (Nu Mou Morpher) |
+
+### Gun (9)
+
+| Item | Own | Worn | Sell | Attack | Jump | Teaches |
+|---|---|---|---|---|---|---|
+| Aiot Gun | 2 | 0 | 1000 | 27 | 0 | Fireshot (Moogle Gunner) |
+| Silver Cannon | 2 | 0 | 1500 | 31 | 0 | Blindshot (Moogle Gunner) |
+| Riot Gun | 1 | 0 | 2500 | 31 | 0 | Boltshot (Moogle Gunner) |
+| Chaos Rifle | 2 | 0 | 4000 | 33 | 0 | Confushot (Moogle Gunner) |
+| Lost Gun | 2 | 0 | 1200 | 31 | 0 | Silenshot (Moogle Gunner) |
+| Giot Gun | 2 | 0 | 3000 | 37 | 0 | Iceshot (Moogle Gunner) |
+| Longbarrel | 2 | 0 | 6000 | 39 | 0 | Concentrate (Moogle Gunner) |
+| Outsider | 4 | 0 | 8000 | 41 | 0 | Stopshot (Moogle Gunner) |
+| Mythril Gun | 1 | 0 | 2000 | 32 | 1 | Gun Combo (Moogle Gunner) |
+
+### Shield (9)
+
+| Item | Own | Worn | Sell | Defense | Resistance | Evade | Teaches |
+|---|---|---|---|---|---|---|---|
+| Bronze Shield | 3 | 0 | 200 | 0 | 2 | 4 | Shieldbearer (Hume Soldier); Shieldbearer (Bangaa Warrior); Shieldbearer (Viera Fencer) |
+| Round Shield | 4 | 0 | 500 | 0 | 4 | 5 | Shieldbearer (Nu Mou Sage); Shieldbearer (Viera Fencer); Shieldbearer (Moogle Mog Knight) |
+| Opal Shield | 4 | 0 | 1000 | 2 | 6 | 7 | Shieldbearer (Hume Soldier); Shieldbearer (Bangaa Warrior); Shieldbearer (Moogle Mog Knight) |
+| Ice Shield | 5 | 2 | 1500 | 0 | 6 | 9 | none |
+| Flame Shield | 1 | 1 | 1500 | 0 | 6 | 9 | none |
+| Aegis Shield | 4 | 3 | 3000 | 5 | 5 | 10 | none |
+| Sacri Shield | 1 | 1 | 6000 | 5 | 5 | 10 | none |
+| La Seraphica | 1 | 1 | 500 | 0 | 5 | 15 | none |
+| Reverie Shield | 1 | 0 | 500 | 5 | 10 | 10 | none |
+
+### Helmet (5)
+
+| Item | Own | Worn | Sell | Defense | Resistance | Teaches |
+|---|---|---|---|---|---|---|
+| Opal Helm | 2 | 1 | 1250 | 7 | 3 | none |
+| Cross Helm | 2 | 0 | 2000 | 9 | 4 | none |
+| Diamond Helm | 3 | 1 | 5000 | 11 | 5 | none |
+| Parade Helm | 1 | 0 | 500 | 13 | 4 | none |
+| Bangaa Helm | 1 | 1 | 500 | 16 | 6 | none |
+
+### Ribbon (3)
+
+| Item | Own | Worn | Sell | Defense | Resistance | Teaches |
+|---|---|---|---|---|---|---|
+| Cachusha | 1 | 0 | 1000 | 2 | 5 | none |
+| Barette | 1 | 0 | 2000 | 2 | 5 | none |
+| Ribbon | 3 | 3 | 20000 | 2 | 5 | none |
+
+### Hat (8)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Speed | Evade | Move | Jump | Teaches |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Feather Cap | 4 | 0 | 175 | 0 | 2 | 0 | 4 | 0 | 0 | 0 | 0 | none |
+| Green Beret | 3 | 1 | 400 | 0 | 2 | 0 | 2 | 0 | 2 | 0 | 0 | Block Arrows (Hume Archer); Block Arrows (Viera Archer); Block Arrows (Moogle Animist) |
+| Headband | 6 | 5 | 1500 | 5 | 6 | 0 | 2 | 0 | 0 | 0 | 0 | none |
+| Wizard Hat | 3 | 3 | 1000 | 0 | 3 | 1 | 10 | 0 | 0 | 0 | 0 | none |
+| Gold Hairpin | 2 | 0 | 2000 | 0 | 4 | 2 | 12 | 0 | 0 | 0 | 0 | none |
+| Thief Hat | 3 | 1 | 3000 | 0 | 8 | 0 | 6 | 0 | 7 | 0 | 0 | none |
+| Acacia Hat | 1 | 1 | 500 | 0 | 2 | 5 | 2 | 2 | 5 | 1 | 1 | none |
+| Tiara | 1 | 1 | 500 | 0 | 8 | 0 | 20 | 0 | 0 | 0 | 0 | none |
+
+### Armor (10)
+
+| Item | Own | Worn | Sell | Attack | Defense | Resistance | Teaches |
+|---|---|---|---|---|---|---|---|
+| Cuirass | 6 | 0 | 200 | 0 | 28 | 2 | none |
+| Bronze Armor | 2 | 0 | 500 | 0 | 30 | 6 | none |
+| Iron Armor | 2 | 0 | 750 | 0 | 34 | 3 | none |
+| Platemail | 4 | 0 | 1500 | 0 | 38 | 3 | none |
+| Gold Armor | 4 | 1 | 3000 | 0 | 42 | 6 | Last Haste (Moogle Mog Knight) |
+| Diamond Armor | 2 | 0 | 2000 | 0 | 40 | 3 | Weapon Def+ (Hume Paladin); Weapon Def+ (Bangaa Defender) |
+| Opal Armor | 4 | 1 | 3000 | 0 | 42 | 3 | none |
+| Mirror Mail | 1 | 0 | 6000 | 0 | 36 | 8 | none |
+| Dragon Mail | 3 | 0 | 8000 | 0 | 40 | 8 | none |
+| Maximillian | 1 | 0 | 10000 | 3 | 46 | 10 | none |
+
+### Clothing (15)
+
+| Item | Own | Worn | Sell | Attack | Defense | Resistance | Speed | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| Chain Plate | 3 | 1 | 450 | 0 | 28 | 4 | 0 | 0 | Catch (Viera Red Mage); Catch (Moogle Juggler) |
+| Adaman Vest | 6 | 0 | 700 | 0 | 30 | 3 | 0 | 0 | Maintenance (Hume Thief); Maintenance (Moogle Thief); Maintenance (Nu Mou Alchemist) |
+| Survival Vest | 2 | 2 | 1250 | 0 | 34 | 6 | 0 | 0 | Immunity (Hume Blue Mage); Immunity (Nu Mou Beastmaster) |
+| Brigandine | 6 | 3 | 1850 | 0 | 37 | 6 | 0 | 0 | Counter (Hume Thief); Counter (Moogle Thief); Counter (Bangaa White Monk) |
+| Judo Uniform | 3 | 0 | 3000 | 0 | 34 | 8 | 0 | 0 | Damage > MP (Hume Blue Mage); Damage > MP (Nu Mou Morpher); Damage > MP (Moogle Gadgeteer) |
+| Power Sash | 3 | 1 | 3500 | 2 | 34 | 10 | 0 | 0 | Return Fire (Viera Assassin); Return Fire (Moogle Juggler) |
+| Gaia Gear | 5 | 0 | 500 | 0 | 24 | 12 | 0 | 0 | Auto-Regen (Hume Hunter); Auto-Regen (Viera Sniper); Auto-Regen (Moogle Gadgeteer) |
+| Ninja Gear | 3 | 2 | 2500 | 0 | 30 | 6 | 1 | 2 | Last Haste (Hume Ninja); Last Haste (Nu Mou Beastmaster); Bonecrusher (Hume Fighter) |
+| Dark Gear | 2 | 1 | 3000 | 0 | 32 | 3 | 2 | 1 | Weapon Def+ (Nu Mou Sage) |
+| Wygar | 3 | 0 | 4000 | 0 | 35 | 10 | 0 | 0 | Strikeback (Hume Fighter); Strikeback (Bangaa Gladiator) |
+| Mirage Vest | 1 | 0 | 5000 | 0 | 32 | 16 | 0 | 0 | Reflex (Bangaa White Monk); Reflex (Nu Mou Sage); Reflex (Viera Fencer) |
+| Rubber Suit | 1 | 0 | 7000 | 0 | 28 | 16 | 0 | 0 | none |
+| Bone Plate | 3 | 0 | 10000 | 0 | 42 | 8 | 0 | 0 | none |
+| Brint Set | 2 | 1 | 500 | 0 | 28 | 16 | 0 | 0 | none |
+| Galmia Set | 2 | 0 | 500 | 0 | 26 | 18 | 0 | 0 | none |
+
+### Robe (11)
+
+| Item | Own | Worn | Sell | Defense | Power | Resistance | Teaches |
+|---|---|---|---|---|---|---|---|
+| Hempen Robe | 1 | 0 | 200 | 15 | 0 | 22 | none |
+| Silken Robe | 1 | 0 | 500 | 15 | 0 | 28 | none |
+| Magus Robe | 1 | 0 | 1500 | 15 | 0 | 30 | none |
+| Mistle Robe | 4 | 1 | 2500 | 19 | 0 | 30 | none |
+| Blaze Robe | 4 | 0 | 1000 | 19 | 0 | 30 | none |
+| Flurry Robe | 2 | 0 | 1000 | 19 | 0 | 30 | none |
+| White Robe | 3 | 0 | 3000 | 21 | 0 | 38 | Turbo MP (Hume White Mage); Turbo MP (Nu Mou White Mage); Turbo MP (Viera White Mage) |
+| Black Robe | 2 | 0 | 3000 | 21 | 2 | 36 | Return Magic (Hume Black Mage); Return Magic (Nu Mou Black Mage); Return Magic (Moogle Black Mage); Return Magic (Bangaa Bishop) |
+| Light Robe | 2 | 1 | 4000 | 25 | 0 | 40 | Half MP (Bangaa Bishop); Half MP (Viera Summoner); Half MP (Hume Illusionist); Half MP (Nu Mou Illusionist) |
+| Lordly Robe | 1 | 1 | 7000 | 28 | 0 | 42 | Absorb MP (Viera Elementalist); Absorb MP (Hume Illusionist); Absorb MP (Nu Mou Illusionist); Last Quicken (Nu Mou Time Mage); Last Quicken (Moogle Time Mage) |
+| Sage Robe | 1 | 1 | 500 | 24 | 0 | 52 | Geomancy (Hume Black Mage); Geomancy (Nu Mou Black Mage); Geomancy (Moogle Black Mage) |
+
+### Shoes (8)
+
+| Item | Own | Worn | Sell | Defense | Resistance | Evade | Move | Jump | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| Battle Boots | 2 | 0 | 500 | 7 | 0 | 0 | 0 | 0 | none |
+| Spiked Boots | 5 | 0 | 750 | 4 | 0 | 0 | 0 | 1 | none |
+| Dash Boots | 6 | 6 | 1000 | 2 | 0 | 0 | 1 | 0 | none |
+| Red Boots | 1 | 1 | 2000 | 3 | 5 | 2 | 0 | 0 | none |
+| Feather Boots | 4 | 2 | 3000 | 3 | 0 | 0 | 0 | 0 | none |
+| Germinas | 3 | 0 | 4000 | 3 | 0 | 0 | 0 | 2 | none |
+| Fairy Shoes | 2 | 1 | 6000 | 3 | 2 | 0 | 0 | 0 | none |
+| Ninja Tabi | 1 | 0 | 500 | 3 | 0 | 0 | 2 | 0 | none |
+
+### Armlets (5)
+
+| Item | Own | Worn | Sell | Attack | Defense | Power | Resistance | Evade | Teaches |
+|---|---|---|---|---|---|---|---|---|---|
+| Gauntlets | 7 | 3 | 1000 | 5 | 5 | 0 | 0 | 0 | none |
+| Thief Armlets | 5 | 1 | 1500 | 3 | 3 | 0 | 0 | 0 | none |
+| Bracers | 6 | 3 | 500 | 5 | 12 | 0 | 0 | 0 | none |
+| Genji Armlets | 1 | 1 | 500 | 5 | 10 | 2 | 5 | 0 | none |
+| Bone Armlets | 1 | 1 | 500 | 3 | 6 | 0 | 8 | 5 | none |
+
+### Accessory (5)
+
+| Item | Own | Worn | Sell | Defense | Power | Resistance | Teaches |
+|---|---|---|---|---|---|---|---|
+| Fortune Ring | 7 | 1 | 5000 | 3 | 0 | 5 | none |
+| Magic Ring | 4 | 4 | 1200 | 0 | 3 | 10 | none |
+| Angel Ring | 1 | 1 | 1700 | 0 | 0 | 0 | none |
+| Scarab | 6 | 4 | 5000 | 2 | 0 | 8 | none |
+| Ruby Earring | 1 | 1 | 3000 | 3 | 0 | 6 | none |
+
+### Consumable (7)
+
+| Item | Own | Worn | Sell | Teaches |
+|---|---|---|---|---|
+| Hi-Potion | 2 | 0 | 100 | none |
+| X-Potion | 10 | 0 | 350 | none |
+| Elixir | 1 | 0 | 500 | none |
+| Holy Water | 4 | 0 | 1000 | none |
+| Bandage | 1 | 0 | 100 | none |
+| Cureall | 6 | 0 | 175 | none |
+| Phoenix Down | 9 | 0 | 150 | none |
+
+## Not in the armory (86)
+
+Equipment in the ROM that is not in the inventory now. This does not show whether you ever owned it.
+
+| Type | Items |
+|---|---|
+| Sword | Onion Sword |
+| Blade | Materia Blade, Mythril Blade, Ebon Blade, Adaman Blade, Ayvuir Red, Ayvuir Blue |
+| Saber | Mythril Saber, Tulwar |
+| Knight Sword | Nagrarok |
+| Great Sword | Zankplus, Master Sword, Iceprism, Lurebreaker |
+| Broad Sword | Claymore, Tabarise, Rhomphaia, Beastsword, Estreledge |
+| Knife | Mythril Knife, Tiptaptwo |
+| Rapier | Silver Rapier, Mythril Rapier, Diabolique |
+| Katana | Mythril Epee, Masamune 100, Silkmoon |
+| Staff | Mythril Staff, Power Staff |
+| Rod | Chill Rod, Princess Rod, Mythril Rod |
+| Mace | Zeus Mace |
+| Bow | Mythril Bow |
+| Great Bow | Hunt Bow, Mythril Shot, Gastra Bow, Arbalest |
+| Spear | Odin Lance |
+| Instrument | Mythril Bell, Dark Fiddle, Fell Castanets |
+| Knuckles | Mythril Claws, Magic Hands |
+| Soul | Goblin Soul, Bomb Soul, Dragon Soul, Lamia Soul, Panther Soul, Malboro Soul, Eye Soul, Dread Soul, Rukavi Soul |
+| Gun | Peacemaker, Bindsnipe, Calling Gun |
+| Shield | Genji Shield, Shijin Shield, Choco Shield |
+| Helmet | Bronze Helm, Iron Helm, Genji Helm, Hanya Helm |
+| Hat | Circlet, Black Hat, White Hat |
+| Armor | Carabini Mail, Genji Armor, Adaman Armor, Materia Armor, Peytral |
+| Clothing | Leather Garb, Minerva Plate, Onlyone, Judge Coat, Temple Cloth |
+| Robe | Thunder Robe, Silver Coat, Red Robe, Magic Robe, Reaper Cloak |
+| Shoes | Galmia Shoes, Caligula |
+| Armlets | Fire Mitts |
+| Accessory | Star Armlet, Mindu Gem |
+
+## Mission items
+
+64 of 64 slots filled.
+
+| Item | Count |
+|---|---|
+| Adaman Alloy | 1 |
+| Adamantite | 3 |
+| Ahriman Eye | 1 |
+| Ally Finder | 1 |
+| Ally Finder2 | 1 |
+| Badge | 1 |
+| Bent Sword | 1 |
+| Blood Apple | 2 |
+| Blood Shawl | 1 |
+| Blue Rose | 1 |
+| Broken Sword | 1 |
+| Choco Bread | 2 |
+| Chocobo Egg | 1 |
+| Clock Gear | 1 |
+| Coast Medal | 1 |
+| Crystal | 1 |
+| Earplugs | 1 |
+| Earth Sigil | 2 |
+| Edaroya Tome | 1 |
+| Encyclopedia | 1 |
+| Esteroth | 1 |
+| Feather Badge | 1 |
+| Fire Sigil | 1 |
+| Fountain Pen | 1 |
+| Friend Badge | 1 |
+| Guard Medal | 1 |
+| Gysahl Greens | 2 |
+| Jerky | 1 |
+| Justice Badge | 1 |
+| Life Water | 1 |
+| Love Potion | 1 |
+| Magic Cloth | 1 |
+| Magic Cotton | 1 |
+| Master Brave | 1 |
+| Materite | 1 |
+| Moon Bloom | 1 |
+| Ogma's Seal | 1 |
+| Rainbowite | 1 |
+| Rusty Spear | 1 |
+| Rusty Sword | 1 |
+| Silk Bloom | 1 |
+| Silvril | 1 |
+| Sketchbook | 1 |
+| Snake Shield | 1 |
+| Stasis Rope | 1 |
+| Stormstone | 1 |
+| Stuffed Bear | 1 |
+| Telaq Flower | 1 |
+| The Hero Gaol | 1 |
+| Thunderstone | 1 |
+| Tiger Hide | 1 |
+| Tonberry Lamp | 1 |
+| Topaz Armring | 1 |
+| Trichord | 1 |
+| Water Sigil | 1 |
+| White Flowers | 1 |
+| Wind Sigil | 1 |
+| Wyrmstone | 1 |
+
+## Monster bank
+
+2 of 20 pens have data. A record with level 0 and zero stats has only its active marker set.
+
+| Pen | Species | Level | Affection | HP | MP | W.Atk | W.Def | M.Pow | M.Res |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | Ice Flan | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 13 | Antlion | 7 | 49 | 82 | 70 | 167 | 330 | 396 | 736 |
+
+## Inside the save file
+
+| Header sector | Sector chain | Slot byte | Write counter | Checksum |
+|---|---|---|---|---|
+| 9 | 9, 8, 7, 6 | 0 | 307 | ok |
+| 15 | 15, 14, 13, 12 | 2 | 308 | does not match |
+
+The copy with write counter 307 differs from the one reported here in: date, play_time, units, quests, undecoded. It shows play time 95:07:34 and date Madmoon 15. Differences under units and quests are in raw bytes unless the decoded values above say otherwise.
+
+### Not yet decoded
+
+Raw bytes from persistent regions whose meaning is unknown, kept so later work has a starting point.
+
+```
+0x1F3C (15 sorted 16-bit values)
+  09 00 16 00 18 00 24 00 58 00 5b 00 6d 00 7a 00 7d 00 7e 00 87 00 9d 00 a0 00 ab 00 ae 00 00 00
+0x1F68 (8 bytes after gil)
+  00 05 06 10 d5 00 00 00
+0x1F70 (bit flags)
+  e2 ef ff df f7 7f 48 10 28 08 00 00 00 00 00 00
+0x1FB0 (bit flags)
+  ff ff ff 0f 00 f8 ef ef 0f 40 02 6e 01 03 00 00
+0x1FD0 (bit flags, probably mission related)
+  ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e
+0x2000 (mixed)
+  00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 18 03 00 01 18 00 00 01 00 00 00 00 2d 00 07 00 00 00 00 00 00 00 00 00 00 00
+```
+
+## Appendix: files and methodology
+
+### Supporting files
+
+All paths are relative to `tools/ffta-save/`.
+
+| File | What it is |
+|---|---|
+| `report.html` | This report, styled and self-contained. Open it in a browser. |
+| `report.md` | The same content as Markdown. |
+| `input/ffta.sav` | The cartridge save the report was built from, unmodified (64 KiB). |
+| `data/save.json` | Every decoded value, including each unit's raw 264-byte record and the raw bytes of each quest, map and monster record. |
+| `decode.py` | Reads the save and the ROM, writes `data/save.json`. |
+| `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
+| `verify.py` | Re-runs the consistency checks listed below. |
+| `METHODOLOGY.md` | The source of this appendix. |
+| `README.md` | How to rebuild. |
+
+The game ROM is **not** in the repository. It supplies all names, item statistics and ability tables.
+
+- ROM used: Final Fantasy Tactics Advance (USA, Australia), SHA-256 `43fc8204c6dceee58828aebc7af0c72eb807e99f35ad641c8bb0a4fa8b6edc19`
+- Save: SHA-256 `fbebe187aa9a568626ee9266c0ecd840e4890006814a621e6256abb0ea54419f`
+
+### Rebuilding
+
+```
+uv run decode.py input/ffta.sav --rom /path/to/ffta.gba
+uv run render.py
+uv run verify.py --rom /path/to/ffta.gba
+```
+
+### Sources
+
+| Source | Version | Used for |
+|---|---|---|
+| [izaac/ffta-tool](https://github.com/izaac/ffta-tool) | `1f44973` | Sector layout, checksum, unit record, monster bank |
+| [johnnieb333/FFTA-Clan-Desk](https://github.com/johnnieb333/FFTA-Clan-Desk) | `ac2dd2d` | Gil, clan name, inventory, per-ability AP, text encoding |
+| [TojiKitten/FFTA-randomizer](https://github.com/TojiKitten/FFTA-randomizer) | `9b4bacb` | US ROM table offsets, item record fields, gear teaching table |
+| [Data Crystal RAM map](https://datacrystal.tcrf.net/wiki/Final_Fantasy_Tactics_Advance/RAM_map) | read 2026-12-23 | Date, play time, mission item list |
+| [Japanese address list](http://arc.syoutikubai.com/code/code-gba01/gba-final_fantasy_tactics_advance02.html) | read 2026-12-23 | Map record layout and position diagram, quest record layout |
+
+### How the save was read
+
+1. The file is 16 sectors of 4 KiB. A header starting `FFTEX000` names the four sectors that make up one 16 KiB save copy. There are two copies.
+2. The copy with the higher write counter is reported.
+3. Offsets within a copy match the game's working memory from address `0x02000000`, so published memory addresses can be used directly as file offsets.
+4. IDs are turned into names through the ROM's pointer tables and custom character encoding.
+
+| Offset | Content |
+|---|---|
+| `0x0074`, `0x0076` | Clan level, missions cleared |
+| `0x0080` | 24 unit records of `0x108` bytes |
+| `0x1940` | Inventory: item ID, quantity, equipped count |
+| `0x1F1C`, `0x1F64` | Player name, gil |
+| `0x21A0`, `0x21B4` | Clan name, clan values |
+| `0x21C8` | Quest list, 16 bytes per entry |
+| `0x2B08` | Mission items, 64 slots |
+| `0x2CC1` | World map, 30 records of 12 bytes |
+| `0x2E78` | Monster bank, 20 pens of 16 bytes |
+| `0x2FBA` | Month, day, play time |
+
+### Checks
+
+| Check | Result |
+|---|---|
+| Inventory "equipped" counts against the gear on all 19 units | Exact match |
+| Map positions across the 30 areas | Each of 1 to 30 exactly once |
+| Quest days-left between the two copies | 26 timers fall by exactly 2, the number of in-game days between them. 24 are higher, which fits quests being posted again. None falls by any other amount. |
+| Quest item rewards | The Crusite Alloy quest rewards Crusite Alloy |
+| Gear teaching table | Shortsword teaches Soldier and Warrior First Aid |
+| Marche's Paladin abilities and recruit names from the ROM | Read as sensible, matching names |
+| Save checksum | The older copy passes. The newer one does not under ffta-tool's method, for an unknown reason. |
+
+The newer copy is reported even though its checksum does not match. It may be a quicksave with a different rule; that is a guess. Its play time and date are about two minutes and two in-game days ahead of the older copy.
+
+### Confidence
+
+- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions. Either cross-checked above or read straight from documented fields.
+- **Reasonable:** quest list and monster bank. The layouts are documented and the values make sense, but they have not been compared with the game screen.
+- **Inferred:** the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
+- **Not established:** which clan value is which skill, the map record flag, law card names and holdings, and the regions listed under "Not yet decoded".
+
+Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.
+
+### Dead ends and corrections
+
+- **No list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, and which positions are empty differs between the two copies (42 and 77, then 77 and 87) while the counter stays at 191. `verify.py` prints this. The bit field at `0x1FD0` is stable between copies and may hold mission status, but no way of indexing it satisfied both the count and the mission prerequisites.
+- **A unit misidentified as Cid.** An earlier pass guessed from the job number. The ROM shows the job is Runeseeker, which makes the unit Babus.
+- **Abilities mastered without the AP.** 16 mastered flags have less stored AP than the ability costs, mostly on recruited units. The flag is treated as authoritative, on the assumption that they joined with the ability.
