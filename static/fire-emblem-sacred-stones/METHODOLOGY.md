@@ -68,6 +68,17 @@ Offsets inside a file:
 - **Difficulty:** Easy, Normal and Hard come from the hard-mode bit and a second option bit.
 - **Ranking tables:** they are ordered by route, then again for Hard.
 
+## Growth against average
+
+A unit's average is its base stats (character plus starting class), plus its growth rates times its number
+of level-ups, plus the promotion bonuses, limited by the class caps.
+
+- **Not promoted:** level-ups are the level less the joining level, and the experience on record must agree.
+- **Promoted:** the experience on record, less what the current level accounts for, gives the level it
+  promoted at. Where that is not between 10 and 20 the unit is left out.
+- **Limits:** joining levels come from the character data, and stat items are not recorded in the save.
+- **Check:** units with no level-ups must show their base stats.
+
 ## Checks against the game
 
 `verify.py` confirms the checksums, that no item has more uses than its maximum, that nobody has defeated

@@ -182,6 +182,31 @@ def settings_section(doc, slots):
               [[name] + [s["settings"][name] for s in slots] for name in slots[0]["settings"]])
 
 
+GROWTH = (("HP", "hp"), ("Str/Mag", "pow"), ("Skl", "skl"), ("Spd", "spd"), ("Lck", "lck"), ("Def", "def"), ("Res", "res"))
+
+
+def against(u, key):
+    """A stat beside the average for the same level-ups."""
+    gap = u[key] - u["growth"]["average"][key]
+    return f"{u[key]} ({round(gap):+d})" if round(gap) else f"{u[key]} (0)"
+
+
+def growth_section(doc, slot):
+    units = [u for u in slot["units"] if u["growth"] and u["growth"]["level_ups"] > 0]
+    if not units:
+        return
+    total = lambda u: sum(u[k] - u["growth"]["average"][k] for _, k in GROWTH)
+    units.sort(key=total, reverse=True)
+    doc.heading(3, "Growth against average")
+    doc.para("Each stat, with in brackets how far it is above or below what the unit's base stats and growth "
+             "rates give on average over the same number of level-ups. A stat-boosting item counts as above average, "
+             "as the save does not record its use. Units with no level-ups, or whose level-ups cannot be worked "
+             "out, are left out.")
+    doc.table(["Unit", "Level-ups"] + [label for label, _ in GROWTH] + ["All"],
+              [[u["name"], u["growth"]["level_ups"]] + [against(u, k) for _, k in GROWTH] + [f"{total(u):+.0f}"]
+               for u in units])
+
+
 def file_section(doc, tables, slot):
     doc.heading(2, f"File {slot['slot']}", f"file-{slot['slot']}")
     facts = [["Route", slot["route"]], ["Difficulty", slot["difficulty"]], ["Where it stands", where(slot)],
@@ -198,6 +223,7 @@ def file_section(doc, tables, slot):
         facts.insert(0, ["Tactician", who])
     doc.table(["", ""], facts)
     army(doc, slot)
+    growth_section(doc, slot)
     records(doc, tables, slot)
     doc.heading(3, f"Supply convoy: {len(slot['convoy'])} items")
     if slot["convoy"]:

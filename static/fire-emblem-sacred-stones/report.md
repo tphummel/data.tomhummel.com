@@ -114,6 +114,23 @@ An asterisk marks a stat at its class limit. Stats are the unit's own, without w
 
 Weapon ranks start at E 1, D 31, C 71, B 121, A 181 and S 251 points. A support reaches C above 80, B above 160 and A above 240; a figure with no letter is one still building.
 
+### Growth against average
+
+Each stat, with in brackets how far it is above or below what the unit's base stats and growth rates give on average over the same number of level-ups. A stat-boosting item counts as above average, as the save does not record its use. Units with no level-ups, or whose level-ups cannot be worked out, are left out.
+
+| Unit | Level-ups | HP | Str/Mag | Skl | Spd | Lck | Def | Res | All |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Franz | 13 | 31 (+1) | 13 (+1) | 11 (+1) | 17 (+4) | 9 (+2) | 9 (0) | 2 (-2) | +6 |
+| Joshua | 11 | 32 (-1) | 15 (+3) | 17 (-2) | 20 (0) | 10 (0) | 11 (+4) | 6 (+2) | +6 |
+| Artur | 13 | 26 (0) | 11 (-2) | 14 (+2) | 12 (-1) | 9 (+4) | 5 (+1) | 15 (+2) | +5 |
+| Seth | 3 | 32 (-1) | 16 (0) | 15 (+1) | 14 (+1) | 14 (0) | 13 (+1) | 10 (+1) | +3 |
+| Vanessa | 12 | 28 (+5) | 7 (-2) | 11 (-3) | 20 (+2) | 11 (+1) | 9 (+1) | 7 (-2) | +2 |
+| Ephraim | 9 | 29 (-1) | 13 (0) | 13 (-1) | 17 (+2) | 12 (0) | 11 (+1) | 6 (+2) | +2 |
+| Moulder | 6 | 24 (0) | 7 (+1) | 8 (-1) | 11 (0) | 4 (+2) | 3 (0) | 7 (0) | +1 |
+| Lute | 12 | 22 (0) | 13 (-1) | 12 (+2) | 12 (0) | 14 (+1) | 5 (0) | 8 (-2) | -0 |
+| Gilliam | 1 | 25 (-1) | 10 (+1) | 7 (+1) | 3 (0) | 3 (0) | 9 (-1) | 3 (0) | -1 |
+| Colm | 10 | 23 (-2) | 8 (0) | 13 (+5) | 14 (-2) | 12 (0) | 5 (0) | 2 (-1) | -2 |
+
 ### Service records
 
 Across 17 units: 514 battles, 304 enemies defeated, 10,803 experience gained, 4,463 squares moved, 8 falls. The game stops some of these counters at a maximum.
@@ -271,6 +288,23 @@ An asterisk marks a stat at its class limit. Stats are the unit's own, without w
 | Amelia | nothing | Lance E (1) | Neimi (15), Duessel (10), Ewan (5), Ross (5), Franz (5) |
 
 Weapon ranks start at E 1, D 31, C 71, B 121, A 181 and S 251 points. A support reaches C above 80, B above 160 and A above 240; a figure with no letter is one still building.
+
+### Growth against average
+
+Each stat, with in brackets how far it is above or below what the unit's base stats and growth rates give on average over the same number of level-ups. A stat-boosting item counts as above average, as the save does not record its use. Units with no level-ups, or whose level-ups cannot be worked out, are left out.
+
+| Unit | Level-ups | HP | Str/Mag | Skl | Spd | Lck | Def | Res | All |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Franz | 13 | 31 (+1) | 13 (+1) | 11 (+1) | 17 (+4) | 9 (+2) | 9 (0) | 2 (-2) | +6 |
+| Joshua | 11 | 32 (-1) | 15 (+3) | 17 (-2) | 20 (0) | 10 (0) | 11 (+4) | 6 (+2) | +6 |
+| Artur | 13 | 26 (0) | 11 (-2) | 14 (+2) | 12 (-1) | 9 (+4) | 5 (+1) | 15 (+2) | +5 |
+| Seth | 3 | 32 (-1) | 16 (0) | 15 (+1) | 14 (+1) | 14 (0) | 13 (+1) | 10 (+1) | +3 |
+| Vanessa | 12 | 28 (+5) | 7 (-2) | 11 (-3) | 20 (+2) | 11 (+1) | 9 (+1) | 7 (-2) | +2 |
+| Ephraim | 9 | 29 (-1) | 13 (0) | 13 (-1) | 17 (+2) | 12 (0) | 11 (+1) | 6 (+2) | +2 |
+| Moulder | 6 | 24 (0) | 7 (+1) | 8 (-1) | 11 (0) | 4 (+2) | 3 (0) | 7 (0) | +1 |
+| Lute | 12 | 22 (0) | 13 (-1) | 12 (+2) | 12 (0) | 14 (+1) | 5 (0) | 8 (-2) | -0 |
+| Gilliam | 1 | 25 (-1) | 10 (+1) | 7 (+1) | 3 (0) | 3 (0) | 9 (-1) | 3 (0) | -1 |
+| Colm | 10 | 23 (-2) | 8 (0) | 13 (+5) | 14 (-2) | 12 (0) | 5 (0) | 2 (-1) | -2 |
 
 ### Service records
 
@@ -460,6 +494,30 @@ An asterisk marks a stat at its class limit. Stats are the unit's own, without w
 | Syrene | nothing | Sword C (71), Lance A (183) | Kyle (5), Vanessa (20), Moulder (10), Gilliam (20), Tana (20) |
 
 Weapon ranks start at E 1, D 31, C 71, B 121, A 181 and S 251 points. A support reaches C above 80, B above 160 and A above 240; a figure with no letter is one still building.
+
+### Growth against average
+
+Each stat, with in brackets how far it is above or below what the unit's base stats and growth rates give on average over the same number of level-ups. A stat-boosting item counts as above average, as the save does not record its use. Units with no level-ups, or whose level-ups cannot be worked out, are left out.
+
+| Unit | Level-ups | HP | Str/Mag | Skl | Spd | Lck | Def | Res | All |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Eirika | 26 | 41 (+3) | 23 (+7) | 27 (+1) | 30 (+4) | 27 (+6) | 9 (-5) | 17 (+3) | +20 |
+| Neimi | 29 | 39 (+2) | 19 (-1) | 18 (-2) | 22 (-2) | 23 (+4) | 9 (0) | 23 (+9) | +9 |
+| Artur | 29 | 37 (-2) | 24 (+2) | 21 (0) | 25 (+5) | 7 (-2) | 13 (+4) | 25 (0) | +8 |
+| Lute | 32 | 35 (+1) | 27 (-1) | 18 (+1) | 24 (+3) | 25 (+3) | 13 (+2) | 17 (-4) | +5 |
+| Myrrh | 14 | 34 (+1) | 17 (+1) | 15 (+2) | 16 (+2) | 4 (-3) | 20 (0) | 12 (+1) | +4 |
+| Duessel | 2 | 42 (-1) | 19 (+1) | 13 (0) | 13 (0) | 8 (0) | 19 (+1) | 11 (+1) | +3 |
+| Colm | 35 | 43 (-4) | 20 (+1) | 18 (0) | 30 (0) | 28 (+4) | 15 (+1) | 9 (-1) | +1 |
+| Ross | 2 | 17 (+1) | 6 (0) | 2 (-1) | 3 (-1) | 9 (0) | 3 (0) | 0 (0) | -1 |
+| Seth | 14 | 44 (+1) | 20 (-1) | 20 (+1) | 18 (0) | 14 (-2) | 17 (0) | 12 (0) | -2 |
+| Garcia | 21 | 48 (0) | 19 (-4) | 22 (+5) | 8 (-3) | 12 (+1) | 12 (-1) | 8 (+1) | -2 |
+| Franz | 31 | 44 (-4) | 22 (+1) | 20 (+2) | 21 (-3) | 14 (0) | 18 (+2) | 9 (+1) | -2 |
+| L'Arachel | 8 | 22 (0) | 9 (-1) | 10 (0) | 14 (0) | 17 (0) | 5 (-1) | 11 (-1) | -2 |
+| Gilliam | 4 | 27 (-2) | 11 (0) | 6 (-1) | 4 (0) | 3 (-1) | 12 (+1) | 5 (+1) | -2 |
+| Dozla | 4 | 45 (-1) | 16 (-2) | 12 (0) | 12 (+1) | 6 (+1) | 12 (0) | 6 (-1) | -3 |
+| Moulder | 34 | 45 (-2) | 23 (+3) | 21 (-3) | 24 (+1) | 5 (-3) | 13 (0) | 15 (0) | -4 |
+| Tana | 32 | 43 (-3) | 23 (0) | 20 (-2) | 28 (0) | 27 (0) | 13 (-1) | 15 (-2) | -8 |
+| Ephraim | 27 | 47 (-2) | 24 (-1) | 25 (-1) | 23 (-1) | 17 (-4) | 19 (+1) | 14 (0) | -8 |
 
 ### Service records
 
@@ -902,6 +960,17 @@ Offsets inside a file:
 - **Settings:** a word at `0x40` of the play state holds the Options screen as bit fields.
 - **Difficulty:** Easy, Normal and Hard come from the hard-mode bit and a second option bit.
 - **Ranking tables:** they are ordered by route, then again for Hard.
+
+### Growth against average
+
+A unit's average is its base stats (character plus starting class), plus its growth rates times its number
+of level-ups, plus the promotion bonuses, limited by the class caps.
+
+- **Not promoted:** level-ups are the level less the joining level, and the experience on record must agree.
+- **Promoted:** the experience on record, less what the current level accounts for, gives the level it
+  promoted at. Where that is not between 10 and 20 the unit is left out.
+- **Limits:** joining levels come from the character data, and stat items are not recorded in the save.
+- **Check:** units with no level-ups must show their base stats.
 
 ### Checks against the game
 

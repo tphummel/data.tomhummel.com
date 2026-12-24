@@ -348,6 +348,26 @@
  ],
  "characters": {
   "1": {
+   "level": 1,
+   "first_class": 2,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ],
+   "growth": [
+    70,
+    40,
+    60,
+    60,
+    30,
+    30,
+    60
+   ],
    "name": "Eirika",
    "con": 0,
    "affinity": 6,
@@ -362,6 +382,26 @@
    ]
   },
   "2": {
+   "level": 1,
+   "first_class": 7,
+   "base": [
+    7,
+    7,
+    9,
+    5,
+    3,
+    5,
+    13
+   ],
+   "growth": [
+    90,
+    50,
+    45,
+    45,
+    40,
+    30,
+    25
+   ],
    "name": "Seth",
    "con": 0,
    "affinity": 7,
@@ -374,6 +414,26 @@
    ]
   },
   "3": {
+   "level": 4,
+   "first_class": 9,
+   "base": [
+    8,
+    4,
+    4,
+    3,
+    0,
+    3,
+    3
+   ],
+   "growth": [
+    90,
+    45,
+    35,
+    30,
+    55,
+    20,
+    30
+   ],
    "name": "Gilliam",
    "con": 1,
    "affinity": 2,
@@ -386,6 +446,26 @@
    ]
   },
   "4": {
+   "level": 1,
+   "first_class": 5,
+   "base": [
+    0,
+    2,
+    3,
+    2,
+    0,
+    1,
+    2
+   ],
+   "growth": [
+    80,
+    40,
+    40,
+    50,
+    25,
+    20,
+    40
+   ],
    "name": "Franz",
    "con": 0,
    "affinity": 6,
@@ -398,6 +478,26 @@
    ]
   },
   "5": {
+   "level": 3,
+   "first_class": 69,
+   "base": [
+    2,
+    3,
+    5,
+    7,
+    1,
+    0,
+    1
+   ],
+   "growth": [
+    70,
+    40,
+    50,
+    40,
+    25,
+    25,
+    20
+   ],
    "name": "Moulder",
    "con": 4,
    "affinity": 7,
@@ -409,6 +509,26 @@
    ]
   },
   "6": {
+   "level": 1,
+   "first_class": 72,
+   "base": [
+    3,
+    1,
+    2,
+    6,
+    3,
+    3,
+    4
+   ],
+   "growth": [
+    50,
+    35,
+    55,
+    60,
+    20,
+    30,
+    50
+   ],
    "name": "Vanessa",
    "con": 0,
    "affinity": 7,
@@ -421,6 +541,26 @@
    ]
   },
   "7": {
+   "level": 1,
+   "first_class": 61,
+   "base": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    0,
+    8
+   ],
+   "growth": [
+    70,
+    50,
+    35,
+    30,
+    25,
+    20,
+    40
+   ],
    "name": "Ross",
    "con": 0,
    "affinity": 1,
@@ -433,6 +573,26 @@
    ]
   },
   "8": {
+   "level": 1,
+   "first_class": 26,
+   "base": [
+    0,
+    1,
+    2,
+    2,
+    0,
+    2,
+    4
+   ],
+   "growth": [
+    55,
+    45,
+    50,
+    60,
+    15,
+    35,
+    50
+   ],
    "name": "Neimi",
    "con": 0,
    "affinity": 1,
@@ -445,6 +605,26 @@
    ]
   },
   "9": {
+   "level": 2,
+   "first_class": 13,
+   "base": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    1,
+    8
+   ],
+   "growth": [
+    75,
+    40,
+    40,
+    65,
+    25,
+    20,
+    45
+   ],
    "name": "Colm",
    "con": 0,
    "affinity": 6,
@@ -457,6 +637,26 @@
    ]
   },
   "10": {
+   "level": 4,
+   "first_class": 63,
+   "base": [
+    8,
+    3,
+    5,
+    3,
+    3,
+    1,
+    3
+   ],
+   "growth": [
+    80,
+    65,
+    40,
+    20,
+    25,
+    15,
+    40
+   ],
    "name": "Garcia",
    "con": 3,
    "affinity": 1,
@@ -469,6 +669,26 @@
    ]
   },
   "11": {
+   "level": 1,
+   "first_class": 27,
+   "base": [
+    10,
+    7,
+    7,
+    10,
+    5,
+    7,
+    14
+   ],
+   "growth": [
+    75,
+    40,
+    40,
+    45,
+    20,
+    25,
+    45
+   ],
    "name": "Innes",
    "con": 1,
    "affinity": 4,
@@ -482,6 +702,26 @@
    ]
   },
   "12": {
+   "level": 1,
+   "first_class": 38,
+   "base": [
+    1,
+    5,
+    3,
+    5,
+    1,
+    1,
+    8
+   ],
+   "growth": [
+    45,
+    65,
+    30,
+    45,
+    15,
+    40,
+    45
+   ],
    "name": "Lute",
    "con": 0,
    "affinity": 7,
@@ -494,6 +734,26 @@
    ]
   },
   "13": {
+   "level": 1,
+   "first_class": 74,
+   "base": [
+    2,
+    1,
+    2,
+    6,
+    2,
+    0,
+    6
+   ],
+   "growth": [
+    50,
+    60,
+    25,
+    40,
+    15,
+    55,
+    60
+   ],
    "name": "Natasha",
    "con": 0,
    "affinity": 4,
@@ -506,6 +766,26 @@
    ]
   },
   "14": {
+   "level": 9,
+   "first_class": 31,
+   "base": [
+    10,
+    7,
+    6,
+    5,
+    4,
+    2,
+    4
+   ],
+   "growth": [
+    85,
+    55,
+    40,
+    45,
+    25,
+    15,
+    35
+   ],
    "name": "Cormag",
    "con": 1,
    "affinity": 1,
@@ -518,6 +798,26 @@
    ]
   },
   "15": {
+   "level": 4,
+   "first_class": 1,
+   "base": [
+    5,
+    2,
+    3,
+    4,
+    1,
+    2,
+    8
+   ],
+   "growth": [
+    80,
+    55,
+    55,
+    45,
+    35,
+    25,
+    50
+   ],
    "name": "Ephraim",
    "con": 0,
    "affinity": 1,
@@ -532,6 +832,26 @@
    ]
   },
   "16": {
+   "level": 5,
+   "first_class": 5,
+   "base": [
+    4,
+    2,
+    6,
+    3,
+    2,
+    2,
+    7
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    20,
+    25,
+    35
+   ],
    "name": "Forde",
    "con": 0,
    "affinity": 3,
@@ -544,6 +864,26 @@
    ]
   },
   "17": {
+   "level": 6,
+   "first_class": 5,
+   "base": [
+    5,
+    4,
+    4,
+    2,
+    3,
+    1,
+    6
+   ],
+   "growth": [
+    90,
+    50,
+    40,
+    40,
+    25,
+    20,
+    20
+   ],
    "name": "Kyle",
    "con": 1,
    "affinity": 4,
@@ -556,6 +896,26 @@
    ]
   },
   "18": {
+   "level": 1,
+   "first_class": 71,
+   "base": [
+    3,
+    1,
+    3,
+    3,
+    2,
+    2,
+    6
+   ],
+   "growth": [
+    60,
+    35,
+    40,
+    40,
+    30,
+    15,
+    50
+   ],
    "name": "Amelia",
    "con": 0,
    "affinity": 2,
@@ -568,6 +928,26 @@
    ]
   },
   "19": {
+   "level": 2,
+   "first_class": 68,
+   "base": [
+    1,
+    5,
+    5,
+    6,
+    1,
+    1,
+    2
+   ],
+   "growth": [
+    55,
+    50,
+    50,
+    40,
+    15,
+    55,
+    25
+   ],
    "name": "Artur",
    "con": 0,
    "affinity": 4,
@@ -580,6 +960,26 @@
    ]
   },
   "20": {
+   "level": 10,
+   "first_class": 15,
+   "base": [
+    14,
+    10,
+    5,
+    5,
+    6,
+    4,
+    8
+   ],
+   "growth": [
+    90,
+    45,
+    40,
+    30,
+    35,
+    25,
+    30
+   ],
    "name": "Gerik",
    "con": 4,
    "affinity": 2,
@@ -593,6 +993,26 @@
    ]
   },
   "21": {
+   "level": 1,
+   "first_class": 77,
+   "base": [
+    4,
+    0,
+    0,
+    5,
+    5,
+    3,
+    10
+   ],
+   "growth": [
+    85,
+    5,
+    10,
+    70,
+    30,
+    75,
+    80
+   ],
    "name": "Tethys",
    "con": 1,
    "affinity": 1,
@@ -605,6 +1025,26 @@
    ]
   },
   "22": {
+   "level": 5,
+   "first_class": 20,
+   "base": [
+    8,
+    4,
+    3,
+    3,
+    3,
+    2,
+    9
+   ],
+   "growth": [
+    75,
+    30,
+    55,
+    60,
+    15,
+    25,
+    50
+   ],
    "name": "Marisa",
    "con": 0,
    "affinity": 4,
@@ -617,6 +1057,26 @@
    ]
   },
   "23": {
+   "level": 2,
+   "first_class": 39,
+   "base": [
+    10,
+    11,
+    14,
+    10,
+    3,
+    8,
+    11
+   ],
+   "growth": [
+    50,
+    30,
+    25,
+    40,
+    30,
+    35,
+    40
+   ],
    "name": "Saleh",
    "con": 1,
    "affinity": 3,
@@ -628,6 +1088,26 @@
    ]
   },
   "24": {
+   "level": 2,
+   "first_class": 62,
+   "base": [
+    2,
+    2,
+    2,
+    4,
+    0,
+    0,
+    5
+   ],
+   "growth": [
+    50,
+    45,
+    40,
+    35,
+    15,
+    40,
+    50
+   ],
    "name": "Ewan",
    "con": 0,
    "affinity": 6,
@@ -640,6 +1120,26 @@
    ]
   },
   "25": {
+   "level": 3,
+   "first_class": 75,
+   "base": [
+    3,
+    5,
+    5,
+    7,
+    3,
+    3,
+    12
+   ],
+   "growth": [
+    45,
+    50,
+    45,
+    45,
+    15,
+    50,
+    65
+   ],
    "name": "L'Arachel",
    "con": 0,
    "affinity": 6,
@@ -653,6 +1153,26 @@
    ]
   },
   "26": {
+   "level": 1,
+   "first_class": 67,
+   "base": [
+    19,
+    9,
+    5,
+    2,
+    5,
+    6,
+    4
+   ],
+   "growth": [
+    85,
+    50,
+    35,
+    40,
+    30,
+    25,
+    30
+   ],
    "name": "Dozla",
    "con": 3,
    "affinity": 2,
@@ -665,12 +1185,52 @@
    ]
   },
   "27": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "28": {
+   "level": 1,
+   "first_class": 51,
+   "base": [
+    12,
+    7,
+    15,
+    8,
+    7,
+    11,
+    5
+   ],
+   "growth": [
+    65,
+    25,
+    45,
+    60,
+    25,
+    30,
+    25
+   ],
    "name": "Rennac",
    "con": 0,
    "affinity": 5,
@@ -682,6 +1242,26 @@
    ]
   },
   "29": {
+   "level": 8,
+   "first_class": 53,
+   "base": [
+    20,
+    9,
+    8,
+    6,
+    6,
+    6,
+    8
+   ],
+   "growth": [
+    85,
+    55,
+    40,
+    30,
+    45,
+    30,
+    20
+   ],
    "name": "Duessel",
    "con": 2,
    "affinity": 7,
@@ -693,6 +1273,26 @@
    ]
   },
   "30": {
+   "level": 1,
+   "first_class": 60,
+   "base": [
+    3,
+    3,
+    1,
+    3,
+    0,
+    5,
+    3
+   ],
+   "growth": [
+    130,
+    90,
+    85,
+    65,
+    150,
+    30,
+    30
+   ],
    "name": "Myrrh",
    "con": 0,
    "affinity": 3,
@@ -703,6 +1303,26 @@
    ]
   },
   "31": {
+   "level": 9,
+   "first_class": 45,
+   "base": [
+    5,
+    10,
+    8,
+    6,
+    0,
+    6,
+    0
+   ],
+   "growth": [
+    70,
+    50,
+    40,
+    35,
+    10,
+    45,
+    20
+   ],
    "name": "Knoll",
    "con": 0,
    "affinity": 5,
@@ -713,6 +1333,26 @@
    ]
   },
   "32": {
+   "level": 5,
+   "first_class": 19,
+   "base": [
+    8,
+    4,
+    4,
+    5,
+    3,
+    2,
+    7
+   ],
+   "growth": [
+    80,
+    35,
+    55,
+    55,
+    20,
+    20,
+    30
+   ],
    "name": "Joshua",
    "con": 0,
    "affinity": 3,
@@ -726,6 +1366,26 @@
    ]
   },
   "33": {
+   "level": 1,
+   "first_class": 73,
+   "base": [
+    7,
+    6,
+    6,
+    8,
+    5,
+    8,
+    12
+   ],
+   "growth": [
+    70,
+    40,
+    50,
+    60,
+    20,
+    50,
+    30
+   ],
    "name": "Syrene",
    "con": 1,
    "affinity": 2,
@@ -738,6 +1398,26 @@
    ]
   },
   "34": {
+   "level": 4,
+   "first_class": 72,
+   "base": [
+    6,
+    3,
+    4,
+    8,
+    3,
+    5,
+    8
+   ],
+   "growth": [
+    65,
+    45,
+    40,
+    65,
+    20,
+    25,
+    60
+   ],
    "name": "Tana",
    "con": 0,
    "affinity": 3,
@@ -751,1326 +1431,5746 @@
    ]
   },
   "35": {
+   "level": 14,
+   "first_class": 79,
+   "base": [
+    26,
+    13,
+    9,
+    6,
+    14,
+    11,
+    4
+   ],
+   "growth": [
+    85,
+    50,
+    55,
+    55,
+    45,
+    55,
+    30
+   ],
    "name": "Lyon",
    "con": 0,
    "affinity": 4,
    "supports": []
   },
   "36": {
+   "level": 13,
+   "first_class": 7,
+   "base": [
+    25,
+    11,
+    11,
+    7,
+    6,
+    8,
+    6
+   ],
+   "growth": [
+    80,
+    55,
+    45,
+    40,
+    45,
+    30,
+    25
+   ],
    "name": "Orson",
    "con": 1,
    "affinity": 5,
    "supports": []
   },
   "37": {
+   "level": 12,
+   "first_class": 33,
+   "base": [
+    21,
+    11,
+    12,
+    6,
+    8,
+    4,
+    7
+   ],
+   "growth": [
+    85,
+    45,
+    50,
+    45,
+    35,
+    40,
+    20
+   ],
    "name": "Glen",
    "con": 1,
    "affinity": 3,
    "supports": []
   },
   "38": {
+   "level": 11,
+   "first_class": 42,
+   "base": [
+    19,
+    10,
+    8,
+    10,
+    8,
+    11,
+    10
+   ],
+   "growth": [
+    85,
+    40,
+    55,
+    40,
+    20,
+    30,
+    25
+   ],
    "name": "Selena",
    "con": 0,
    "affinity": 2,
    "supports": []
   },
   "39": {
+   "level": 13,
+   "first_class": 35,
+   "base": [
+    25,
+    12,
+    10,
+    9,
+    6,
+    11,
+    3
+   ],
+   "growth": [
+    80,
+    40,
+    55,
+    50,
+    20,
+    20,
+    15
+   ],
    "name": "Valter",
    "con": 1,
    "affinity": 4,
    "supports": []
   },
   "40": {
+   "level": 16,
+   "first_class": 43,
+   "base": [
+    28,
+    10,
+    17,
+    15,
+    13,
+    10,
+    9
+   ],
+   "growth": [
+    75,
+    45,
+    50,
+    40,
+    20,
+    45,
+    15
+   ],
    "name": "Riev",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "41": {
+   "level": 12,
+   "first_class": 17,
+   "base": [
+    25,
+    13,
+    5,
+    3,
+    7,
+    11,
+    14
+   ],
+   "growth": [
+    85,
+    50,
+    45,
+    45,
+    30,
+    20,
+    20
+   ],
    "name": "Caellach",
    "con": 2,
    "affinity": 2,
    "supports": []
   },
   "42": {
+   "level": 11,
+   "first_class": 11,
+   "base": [
+    25,
+    12,
+    10,
+    9,
+    5,
+    8,
+    5
+   ],
+   "growth": [
+    85,
+    55,
+    40,
+    30,
+    45,
+    25,
+    25
+   ],
    "name": "Fado",
    "con": 3,
    "affinity": 1,
    "supports": []
   },
   "43": {
+   "level": 9,
+   "first_class": 22,
+   "base": [
+    14,
+    10,
+    9,
+    11,
+    4,
+    12,
+    12
+   ],
+   "growth": [
+    75,
+    30,
+    60,
+    55,
+    20,
+    25,
+    30
+   ],
    "name": "Ismaire",
    "con": 0,
    "affinity": 3,
    "supports": []
   },
   "44": {
+   "level": 10,
+   "first_class": 29,
+   "base": [
+    16,
+    10,
+    8,
+    8,
+    6,
+    9,
+    17
+   ],
+   "growth": [
+    70,
+    40,
+    45,
+    45,
+    25,
+    25,
+    40
+   ],
    "name": "Hayden",
    "con": 1,
    "affinity": 7,
    "supports": []
   },
   "45": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "46": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "47": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "48": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "49": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "50": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "51": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "52": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "53": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "54": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "55": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "56": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "57": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "58": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "59": {
+   "level": 1,
+   "first_class": 7,
+   "base": [
+    0,
+    3,
+    2,
+    3,
+    0,
+    0,
+    20
+   ],
+   "growth": [
+    0,
+    60,
+    45,
+    30,
+    0,
+    0,
+    60
+   ],
    "name": "Phantom",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "60": {
+   "level": 18,
+   "first_class": 49,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    50,
+    30,
+    35,
+    32,
+    8,
+    40,
+    45
+   ],
    "name": "Summon",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "61": {
+   "level": 9,
+   "first_class": 49,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    50,
+    30,
+    35,
+    32,
+    8,
+    40,
+    45
+   ],
    "name": "Summonern",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "62": {
+   "level": 1,
+   "first_class": 7,
+   "base": [
+    0,
+    2,
+    1,
+    2,
+    0,
+    0,
+    10
+   ],
+   "growth": [
+    0,
+    50,
+    50,
+    40,
+    0,
+    0,
+    55
+   ],
    "name": "Phantom",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "63": {
+   "level": 1,
+   "first_class": 7,
+   "base": [
+    0,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    70,
+    40,
+    20,
+    0,
+    0,
+    40
+   ],
    "name": "Phantom",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "64": {
+   "level": 14,
+   "first_class": 79,
+   "base": [
+    26,
+    13,
+    9,
+    6,
+    14,
+    11,
+    4
+   ],
+   "growth": [
+    85,
+    50,
+    55,
+    55,
+    45,
+    55,
+    30
+   ],
    "name": "Lyon",
    "con": 0,
    "affinity": 4,
    "supports": []
   },
   "65": {
+   "level": 18,
+   "first_class": 59,
+   "base": [
+    42,
+    16,
+    10,
+    11,
+    3,
+    7,
+    7
+   ],
+   "growth": [
+    150,
+    100,
+    90,
+    70,
+    160,
+    80,
+    30
+   ],
    "name": "Morva",
    "con": 0,
    "affinity": 3,
    "supports": []
   },
   "66": {
+   "level": 3,
+   "first_class": 7,
+   "base": [
+    11,
+    8,
+    9,
+    4,
+    5,
+    4,
+    4
+   ],
+   "growth": [
+    80,
+    55,
+    45,
+    40,
+    45,
+    30,
+    25
+   ],
    "name": "Orson",
    "con": 1,
    "affinity": 5,
    "supports": []
   },
   "67": {
+   "level": 13,
+   "first_class": 35,
+   "base": [
+    25,
+    12,
+    10,
+    9,
+    6,
+    11,
+    3
+   ],
+   "growth": [
+    80,
+    40,
+    55,
+    50,
+    20,
+    20,
+    15
+   ],
    "name": "Valter",
    "con": 1,
    "affinity": 4,
    "supports": []
   },
   "68": {
+   "level": 11,
+   "first_class": 42,
+   "base": [
+    19,
+    10,
+    8,
+    10,
+    8,
+    11,
+    10
+   ],
+   "growth": [
+    85,
+    40,
+    55,
+    40,
+    20,
+    30,
+    25
+   ],
    "name": "Selena",
    "con": 0,
    "affinity": 2,
    "supports": []
   },
   "69": {
+   "level": 5,
+   "first_class": 35,
+   "base": [
+    14,
+    6,
+    7,
+    6,
+    3,
+    5,
+    2
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Valter",
    "con": 1,
    "affinity": 4,
    "supports": []
   },
   "70": {
+   "level": 4,
+   "first_class": 9,
+   "base": [
+    3,
+    3,
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Breguet",
    "con": 0,
    "affinity": 2,
    "supports": []
   },
   "71": {
+   "level": 4,
+   "first_class": 65,
+   "base": [
+    3,
+    1,
+    3,
+    0,
+    1,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Bone",
    "con": 0,
    "affinity": 4,
    "supports": []
   },
   "72": {
+   "level": 6,
+   "first_class": 65,
+   "base": [
+    5,
+    3,
+    4,
+    2,
+    2,
+    2,
+    1
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Bazba",
    "con": 0,
    "affinity": 1,
    "supports": []
   },
   "73": {
+   "level": 6,
+   "first_class": 83,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "74": {
+   "level": 8,
+   "first_class": 9,
+   "base": [
+    13,
+    6,
+    5,
+    3,
+    2,
+    3,
+    4
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Saar",
    "con": 0,
    "affinity": 7,
    "supports": []
   },
   "75": {
+   "level": 10,
+   "first_class": 45,
+   "base": [
+    12,
+    8,
+    7,
+    4,
+    3,
+    5,
+    7
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Novala",
    "con": 0,
    "affinity": 1,
    "supports": []
   },
   "76": {
+   "level": 12,
+   "first_class": 5,
+   "base": [
+    12,
+    3,
+    7,
+    5,
+    1,
+    6,
+    7
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Murray",
    "con": 0,
    "affinity": 6,
    "supports": []
   },
   "77": {
+   "level": 1,
+   "first_class": 11,
+   "base": [
+    19,
+    5,
+    4,
+    2,
+    1,
+    5,
+    2
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Tirado",
    "con": 0,
    "affinity": 7,
    "supports": []
   },
   "78": {
+   "level": 5,
+   "first_class": 64,
+   "base": [
+    14,
+    8,
+    5,
+    2,
+    7,
+    8,
+    3
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Binks",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "79": {
+   "level": 7,
+   "first_class": 39,
+   "base": [
+    16,
+    8,
+    5,
+    8,
+    2,
+    12,
+    9
+   ],
+   "growth": [
+    85,
+    50,
+    25,
+    35,
+    15,
+    15,
+    30
+   ],
    "name": "Pablo",
    "con": 0,
    "affinity": 4,
    "supports": []
   },
   "80": {
+   "level": 9,
+   "first_class": 94,
+   "base": [
+    15,
+    6,
+    6,
+    2,
+    4,
+    8,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "81": {
+   "level": 10,
+   "first_class": 53,
+   "base": [
+    25,
+    10,
+    7,
+    4,
+    8,
+    9,
+    11
+   ],
+   "growth": [
+    85,
+    50,
+    35,
+    35,
+    25,
+    15,
+    30
+   ],
    "name": "Aias",
    "con": 1,
    "affinity": 7,
    "supports": []
   },
   "82": {
+   "level": 11,
+   "first_class": 21,
+   "base": [
+    20,
+    6,
+    6,
+    8,
+    4,
+    8,
+    8
+   ],
+   "growth": [
+    85,
+    65,
+    10,
+    10,
+    20,
+    20,
+    30
+   ],
    "name": "Carlyle",
    "con": 0,
    "affinity": 1,
    "supports": []
   },
   "83": {
+   "level": 12,
+   "first_class": 17,
+   "base": [
+    25,
+    13,
+    5,
+    3,
+    7,
+    11,
+    14
+   ],
+   "growth": [
+    85,
+    50,
+    45,
+    45,
+    30,
+    20,
+    20
+   ],
    "name": "Caellach",
    "con": 2,
    "affinity": 2,
    "supports": []
   },
   "84": {
+   "level": 7,
+   "first_class": 39,
+   "base": [
+    14,
+    8,
+    5,
+    8,
+    2,
+    12,
+    9
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Pablo",
    "con": 0,
    "affinity": 4,
    "supports": []
   },
   "85": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "86": {
+   "level": 15,
+   "first_class": 97,
+   "base": [
+    25,
+    10,
+    11,
+    7,
+    5,
+    12,
+    3
+   ],
+   "growth": [
+    85,
+    65,
+    20,
+    40,
+    15,
+    40,
+    30
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "87": {
+   "level": 16,
+   "first_class": 43,
+   "base": [
+    28,
+    10,
+    17,
+    15,
+    13,
+    10,
+    9
+   ],
+   "growth": [
+    75,
+    45,
+    50,
+    40,
+    20,
+    45,
+    15
+   ],
    "name": "Riev",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "88": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "89": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "90": {
+   "level": 5,
+   "first_class": 64,
+   "base": [
+    17,
+    10,
+    3,
+    0,
+    8,
+    5,
+    1
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Gheb",
    "con": 3,
    "affinity": 2,
    "supports": []
   },
   "91": {
+   "level": 7,
+   "first_class": 29,
+   "base": [
+    22,
+    8,
+    7,
+    7,
+    8,
+    9,
+    6
+   ],
+   "growth": [
+    85,
+    50,
+    35,
+    35,
+    25,
+    15,
+    30
+   ],
    "name": "Beran",
    "con": 0,
    "affinity": 4,
    "supports": []
   },
   "92": {
+   "level": 9,
+   "first_class": 90,
+   "base": [
+    18,
+    7,
+    3,
+    3,
+    2,
+    10,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    35,
+    35,
+    25,
+    15,
+    30
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "93": {
+   "level": 8,
+   "first_class": 86,
+   "base": [
+    15,
+    5,
+    10,
+    7,
+    4,
+    7,
+    1
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "94": {
+   "level": 8,
+   "first_class": 100,
+   "base": [
+    14,
+    5,
+    9,
+    6,
+    4,
+    4,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "95": {
+   "level": 1,
+   "first_class": 83,
+   "base": [
+    7,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "growth": [
+    85,
+    50,
+    35,
+    35,
+    15,
+    15,
+    30
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "96": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "97": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "98": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "99": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "100": {
+   "level": 1,
+   "first_class": 13,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Hunter",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "101": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Bandit",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "102": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Bandit",
    "con": 0,
    "affinity": 2,
    "supports": []
   },
   "103": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Bandit",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "104": {
+   "level": 4,
+   "first_class": 63,
+   "base": [
+    3,
+    1,
+    2,
+    3,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "O'Neill",
    "con": 0,
    "affinity": 1,
    "supports": []
   },
   "105": {
+   "level": 12,
+   "first_class": 33,
+   "base": [
+    21,
+    11,
+    12,
+    6,
+    8,
+    4,
+    7
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Glen",
    "con": 1,
    "affinity": 3,
    "supports": []
   },
   "106": {
+   "level": 8,
+   "first_class": 15,
+   "base": [
+    7,
+    5,
+    0,
+    1,
+    2,
+    6,
+    4
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Zonta",
    "con": 0,
    "affinity": 6,
    "supports": []
   },
   "107": {
+   "level": 13,
+   "first_class": 11,
+   "base": [
+    31,
+    13,
+    10,
+    8,
+    7,
+    9,
+    9
+   ],
+   "growth": [
+    85,
+    50,
+    10,
+    10,
+    10,
+    15,
+    30
+   ],
    "name": "Vigarde",
    "con": 2,
    "affinity": 7,
    "supports": []
   },
   "108": {
+   "level": 18,
+   "first_class": 79,
+   "base": [
+    55,
+    20,
+    15,
+    10,
+    23,
+    21,
+    9
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Lyon",
    "con": 0,
    "affinity": 4,
    "supports": []
   },
   "109": {
+   "level": 13,
+   "first_class": 7,
+   "base": [
+    25,
+    11,
+    11,
+    7,
+    6,
+    8,
+    6
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Orson",
    "con": 1,
    "affinity": 5,
    "supports": []
   },
   "110": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "111": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "112": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "113": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "114": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "115": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "116": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "117": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "118": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "119": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "120": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "121": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "122": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "123": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "124": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "125": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "126": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "127": {
+   "level": 1,
+   "first_class": 5,
+   "base": [
+    3,
+    2,
+    1,
+    2,
+    2,
+    0,
+    1
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "128": {
+   "level": 1,
+   "first_class": 63,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "129": {
+   "level": 1,
+   "first_class": 25,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "130": {
+   "level": 1,
+   "first_class": 63,
+   "base": [
+    2,
+    0,
+    -1,
+    -3,
+    3,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "131": {
+   "level": 1,
+   "first_class": 78,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "132": {
+   "level": 1,
+   "first_class": 9,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "133": {
+   "level": 1,
+   "first_class": 5,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "134": {
+   "level": 1,
+   "first_class": 19,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "135": {
+   "level": 1,
+   "first_class": 15,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "136": {
+   "level": 1,
+   "first_class": 13,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "137": {
+   "level": 1,
+   "first_class": 37,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "138": {
+   "level": 1,
+   "first_class": 68,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "139": {
+   "level": 1,
+   "first_class": 45,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "140": {
+   "level": 1,
+   "first_class": 75,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Soldier",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "141": {
+   "level": 1,
+   "first_class": 9,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Remnant",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "142": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Cutthroat",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "143": {
+   "level": 1,
+   "first_class": 5,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Remnant",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "144": {
+   "level": 1,
+   "first_class": 45,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Remnant",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "145": {
+   "level": 1,
+   "first_class": 37,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Remnant",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "146": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "147": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "148": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "149": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "150": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "151": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "152": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "153": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "154": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "155": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "156": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "157": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "158": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "159": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "160": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "161": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "162": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "163": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "164": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "165": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "166": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "167": {
+   "level": 1,
+   "first_class": 15,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Mercenary",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "168": {
+   "level": 1,
+   "first_class": 15,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Sellsword",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "169": {
+   "level": 1,
+   "first_class": 15,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Remnant",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "170": {
+   "level": 1,
+   "first_class": 82,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "171": {
+   "level": 1,
+   "first_class": 83,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "172": {
+   "level": 1,
+   "first_class": 84,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "173": {
+   "level": 1,
+   "first_class": 85,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "174": {
+   "level": 1,
+   "first_class": 86,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "175": {
+   "level": 1,
+   "first_class": 87,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "176": {
+   "level": 1,
+   "first_class": 88,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "177": {
+   "level": 1,
+   "first_class": 89,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "178": {
+   "level": 1,
+   "first_class": 90,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "179": {
+   "level": 1,
+   "first_class": 91,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "180": {
+   "level": 1,
+   "first_class": 92,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "181": {
+   "level": 1,
+   "first_class": 93,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "182": {
+   "level": 1,
+   "first_class": 94,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "183": {
+   "level": 1,
+   "first_class": 95,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "184": {
+   "level": 1,
+   "first_class": 96,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "185": {
+   "level": 1,
+   "first_class": 97,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "186": {
+   "level": 1,
+   "first_class": 98,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "187": {
+   "level": 1,
+   "first_class": 99,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "188": {
+   "level": 1,
+   "first_class": 100,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "189": {
+   "level": 1,
+   "first_class": 101,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Monster",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "190": {
+   "level": 20,
+   "first_class": 102,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   "growth": [
+    60,
+    20,
+    30,
+    35,
+    15,
+    15,
+    25
+   ],
    "name": "Fomortiis",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "191": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "192": {
+   "level": 1,
+   "first_class": 19,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Frelian",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "193": {
+   "level": 1,
+   "first_class": 5,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Frelian",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "194": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "195": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "196": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "197": {
+   "level": 5,
+   "first_class": 39,
+   "base": [
+    13,
+    8,
+    6,
+    8,
+    2,
+    12,
+    10
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Fado",
    "con": 3,
    "affinity": 1,
    "supports": []
   },
   "198": {
+   "level": 1,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "199": {
+   "level": 1,
+   "first_class": 115,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Hayden",
    "con": 1,
    "affinity": 7,
    "supports": []
   },
   "200": {
+   "level": 17,
+   "first_class": 122,
+   "base": [
+    11,
+    11,
+    3,
+    2,
+    5,
+    8,
+    17
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Mansel",
    "con": 0,
    "affinity": 6,
    "supports": []
   },
   "201": {
+   "level": 1,
+   "first_class": 43,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Klimt",
    "con": 0,
    "affinity": 7,
    "supports": []
   },
   "202": {
+   "level": 1,
+   "first_class": 47,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Dara",
    "con": 0,
    "affinity": 5,
    "supports": []
   },
   "203": {
+   "level": 4,
+   "first_class": 116,
+   "base": [
+    14,
+    10,
+    9,
+    11,
+    4,
+    12,
+    12
+   ],
+   "growth": [
+    75,
+    30,
+    60,
+    55,
+    20,
+    25,
+    30
+   ],
    "name": "Ismaire",
    "con": 0,
    "affinity": 3,
    "supports": []
   },
   "204": {
+   "level": 1,
+   "first_class": 72,
+   "base": [
+    3,
+    2,
+    2,
+    5,
+    0,
+    2,
+    7
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Messenger",
    "con": 0,
    "affinity": 3,
    "supports": []
   },
   "205": {
+   "level": 1,
+   "first_class": 9,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Rausten",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "206": {
+   "level": 1,
+   "first_class": 9,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    40,
+    50,
+    45,
+    25,
+    25,
+    20
+   ],
    "name": "Rausten",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "207": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "208": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "209": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "210": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "211": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "212": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "213": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "214": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "215": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "216": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "217": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "218": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "219": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "220": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "221": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "222": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "223": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "224": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "225": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "226": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "227": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "228": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "229": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "230": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "231": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "232": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "233": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "234": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "235": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "236": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "237": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "238": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "239": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "240": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "241": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "242": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "243": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "244": {
+   "level": 1,
+   "first_class": 109,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    25,
+    60,
+    10,
+    15,
+    15,
+    25
+   ],
    "name": "River Folk",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "245": {
+   "level": 1,
+   "first_class": 110,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    25,
+    60,
+    10,
+    15,
+    15,
+    25
+   ],
    "name": "River Folk",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "246": {
+   "level": 1,
+   "first_class": 111,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    25,
+    60,
+    10,
+    15,
+    15,
+    25
+   ],
    "name": "River Folk",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "247": {
+   "level": 1,
+   "first_class": 112,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    25,
+    60,
+    10,
+    15,
+    15,
+    25
+   ],
    "name": "River Folk",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "248": {
+   "level": 1,
+   "first_class": 109,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    25,
+    60,
+    10,
+    15,
+    15,
+    25
+   ],
    "name": "River Folk",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "249": {
+   "level": 1,
+   "first_class": 110,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    25,
+    60,
+    10,
+    15,
+    15,
+    25
+   ],
    "name": "Renais Cit.",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "250": {
+   "level": 1,
+   "first_class": 113,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    25,
+    60,
+    10,
+    15,
+    15,
+    25
+   ],
    "name": "Renais Cit.",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "251": {
+   "level": 1,
+   "first_class": 114,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    25,
+    60,
+    10,
+    15,
+    15,
+    25
+   ],
    "name": "Renais Cit.",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "252": {
+   "level": 1,
+   "first_class": 113,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "growth": [
+    85,
+    25,
+    60,
+    10,
+    15,
+    15,
+    25
+   ],
    "name": "Citizen",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "253": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Enemy",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "254": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Wall",
    "con": 0,
    "affinity": 0,
    "supports": []
   },
   "255": {
+   "level": 0,
+   "first_class": 65,
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "growth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Snag",
    "con": 0,
    "affinity": 0,
@@ -2079,6 +7179,22 @@
  },
  "classes": {
   "1": {
+   "base": [
+    18,
+    6,
+    6,
+    7,
+    6,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Lord",
    "con": 8,
    "mov": 5,
@@ -2093,6 +7209,22 @@
    }
   },
   "2": {
+   "base": [
+    16,
+    4,
+    8,
+    9,
+    3,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Lord",
    "con": 5,
    "mov": 5,
@@ -2107,6 +7239,22 @@
    }
   },
   "3": {
+   "base": [
+    18,
+    3,
+    3,
+    4,
+    5,
+    0
+   ],
+   "promotion": [
+    4,
+    2,
+    3,
+    2,
+    2,
+    5
+   ],
    "name": "Great Lord",
    "con": 10,
    "mov": 7,
@@ -2121,6 +7269,22 @@
    }
   },
   "4": {
+   "base": [
+    18,
+    3,
+    3,
+    4,
+    5,
+    0
+   ],
+   "promotion": [
+    4,
+    2,
+    2,
+    1,
+    3,
+    5
+   ],
    "name": "Great Lord",
    "con": 7,
    "mov": 7,
@@ -2135,6 +7299,22 @@
    }
   },
   "5": {
+   "base": [
+    20,
+    5,
+    2,
+    5,
+    6,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Cavalier",
    "con": 9,
    "mov": 7,
@@ -2149,6 +7329,22 @@
    }
   },
   "6": {
+   "base": [
+    18,
+    5,
+    3,
+    3,
+    6,
+    0
+   ],
+   "promotion": [
+    1,
+    0,
+    2,
+    2,
+    0,
+    2
+   ],
    "name": "Cavalier",
    "con": 9,
    "mov": 7,
@@ -2163,6 +7359,22 @@
    }
   },
   "7": {
+   "base": [
+    23,
+    7,
+    4,
+    7,
+    8,
+    3
+   ],
+   "promotion": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    1
+   ],
    "name": "Paladin",
    "con": 11,
    "mov": 8,
@@ -2177,6 +7389,22 @@
    }
   },
   "8": {
+   "base": [
+    23,
+    6,
+    6,
+    11,
+    7,
+    6
+   ],
+   "promotion": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    2
+   ],
    "name": "Paladin",
    "con": 9,
    "mov": 8,
@@ -2191,6 +7419,22 @@
    }
   },
   "9": {
+   "base": [
+    17,
+    5,
+    2,
+    0,
+    9,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Knight",
    "con": 13,
    "mov": 4,
@@ -2205,6 +7449,22 @@
    }
   },
   "10": {
+   "base": [
+    16,
+    4,
+    3,
+    1,
+    8,
+    1
+   ],
+   "promotion": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    0
+   ],
    "name": "Knight",
    "con": 10,
    "mov": 4,
@@ -2219,6 +7479,22 @@
    }
   },
   "11": {
+   "base": [
+    21,
+    8,
+    4,
+    3,
+    13,
+    3
+   ],
+   "promotion": [
+    4,
+    2,
+    2,
+    3,
+    2,
+    3
+   ],
    "name": "General",
    "con": 15,
    "mov": 5,
@@ -2233,6 +7509,22 @@
    }
   },
   "12": {
+   "base": [
+    20,
+    8,
+    5,
+    5,
+    11,
+    4
+   ],
+   "promotion": [
+    3,
+    2,
+    3,
+    2,
+    3,
+    3
+   ],
    "name": "General",
    "con": 11,
    "mov": 5,
@@ -2247,6 +7539,22 @@
    }
   },
   "13": {
+   "base": [
+    16,
+    3,
+    1,
+    9,
+    2,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Thief",
    "con": 6,
    "mov": 6,
@@ -2261,6 +7569,22 @@
    }
   },
   "14": {
+   "base": [
+    12,
+    0,
+    0,
+    2,
+    2,
+    2
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Manakete",
    "con": 5,
    "mov": 8,
@@ -2275,6 +7599,22 @@
    }
   },
   "15": {
+   "base": [
+    18,
+    4,
+    8,
+    8,
+    4,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Mercenary",
    "con": 9,
    "mov": 5,
@@ -2289,6 +7629,22 @@
    }
   },
   "16": {
+   "base": [
+    16,
+    3,
+    5,
+    6,
+    2,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Mercenary",
    "con": 8,
    "mov": 5,
@@ -2303,6 +7659,22 @@
    }
   },
   "17": {
+   "base": [
+    22,
+    6,
+    9,
+    10,
+    8,
+    2
+   ],
+   "promotion": [
+    4,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
    "name": "Hero",
    "con": 11,
    "mov": 6,
@@ -2317,6 +7689,22 @@
    }
   },
   "18": {
+   "base": [
+    22,
+    6,
+    10,
+    11,
+    6,
+    3
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Hero",
    "con": 9,
    "mov": 6,
@@ -2331,6 +7719,22 @@
    }
   },
   "19": {
+   "base": [
+    16,
+    4,
+    9,
+    9,
+    2,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Myrmidon",
    "con": 8,
    "mov": 5,
@@ -2345,6 +7749,22 @@
    }
   },
   "20": {
+   "base": [
+    15,
+    3,
+    9,
+    10,
+    1,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Myrmidon",
    "con": 5,
    "mov": 5,
@@ -2359,6 +7779,22 @@
    }
   },
   "21": {
+   "base": [
+    21,
+    6,
+    11,
+    10,
+    5,
+    2
+   ],
+   "promotion": [
+    5,
+    2,
+    0,
+    0,
+    2,
+    1
+   ],
    "name": "Swordmaster",
    "con": 9,
    "mov": 6,
@@ -2373,6 +7809,22 @@
    }
   },
   "22": {
+   "base": [
+    19,
+    6,
+    11,
+    12,
+    4,
+    3
+   ],
+   "promotion": [
+    4,
+    2,
+    1,
+    0,
+    2,
+    1
+   ],
    "name": "Swordmaster",
    "con": 7,
    "mov": 6,
@@ -2387,6 +7839,22 @@
    }
   },
   "23": {
+   "base": [
+    16,
+    3,
+    1,
+    9,
+    2,
+    0
+   ],
+   "promotion": [
+    3,
+    1,
+    0,
+    0,
+    2,
+    2
+   ],
    "name": "Assassin",
    "con": 8,
    "mov": 6,
@@ -2401,6 +7869,22 @@
    }
   },
   "24": {
+   "base": [
+    16,
+    3,
+    1,
+    9,
+    2,
+    0
+   ],
+   "promotion": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    1
+   ],
    "name": "Assassin",
    "con": 6,
    "mov": 6,
@@ -2415,6 +7899,22 @@
    }
   },
   "25": {
+   "base": [
+    18,
+    4,
+    3,
+    3,
+    3,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Archer",
    "con": 7,
    "mov": 5,
@@ -2429,6 +7929,22 @@
    }
   },
   "26": {
+   "base": [
+    17,
+    3,
+    3,
+    4,
+    3,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Archer",
    "con": 5,
    "mov": 5,
@@ -2443,6 +7959,22 @@
    }
   },
   "27": {
+   "base": [
+    21,
+    7,
+    6,
+    5,
+    5,
+    2
+   ],
+   "promotion": [
+    3,
+    1,
+    2,
+    2,
+    2,
+    3
+   ],
    "name": "Sniper",
    "con": 8,
    "mov": 6,
@@ -2457,6 +7989,22 @@
    }
   },
   "28": {
+   "base": [
+    19,
+    6,
+    6,
+    7,
+    5,
+    3
+   ],
+   "promotion": [
+    4,
+    3,
+    1,
+    1,
+    2,
+    2
+   ],
    "name": "Sniper",
    "con": 6,
    "mov": 6,
@@ -2471,6 +8019,22 @@
    }
   },
   "29": {
+   "base": [
+    21,
+    7,
+    6,
+    7,
+    6,
+    3
+   ],
+   "promotion": [
+    3,
+    2,
+    1,
+    1,
+    3,
+    3
+   ],
    "name": "Ranger",
    "con": 9,
    "mov": 7,
@@ -2485,6 +8049,22 @@
    }
   },
   "30": {
+   "base": [
+    21,
+    6,
+    6,
+    7,
+    5,
+    4
+   ],
+   "promotion": [
+    2,
+    2,
+    2,
+    1,
+    3,
+    3
+   ],
    "name": "Ranger",
    "con": 8,
    "mov": 7,
@@ -2499,6 +8079,22 @@
    }
   },
   "31": {
+   "base": [
+    20,
+    7,
+    3,
+    5,
+    8,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Wyvern Rider",
    "con": 10,
    "mov": 7,
@@ -2513,6 +8109,22 @@
    }
   },
   "32": {
+   "base": [
+    19,
+    6,
+    5,
+    5,
+    7,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Wyvern Rider",
    "con": 9,
    "mov": 7,
@@ -2527,6 +8139,22 @@
    }
   },
   "33": {
+   "base": [
+    25,
+    9,
+    5,
+    7,
+    10,
+    1
+   ],
+   "promotion": [
+    4,
+    2,
+    2,
+    0,
+    2,
+    0
+   ],
    "name": "Wyvern Lord",
    "con": 11,
    "mov": 8,
@@ -2541,6 +8169,22 @@
    }
   },
   "34": {
+   "base": [
+    24,
+    8,
+    7,
+    7,
+    9,
+    2
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Wyvern Lord",
    "con": 10,
    "mov": 8,
@@ -2555,6 +8199,22 @@
    }
   },
   "35": {
+   "base": [
+    20,
+    7,
+    7,
+    8,
+    7,
+    1
+   ],
+   "promotion": [
+    3,
+    1,
+    2,
+    3,
+    0,
+    1
+   ],
    "name": "Wyvern Kn.",
    "con": 10,
    "mov": 8,
@@ -2569,6 +8229,22 @@
    }
   },
   "36": {
+   "base": [
+    19,
+    6,
+    8,
+    9,
+    6,
+    2
+   ],
+   "promotion": [
+    3,
+    2,
+    1,
+    2,
+    1,
+    1
+   ],
    "name": "Wyvern Kn.",
    "con": 9,
    "mov": 8,
@@ -2583,6 +8259,22 @@
    }
   },
   "37": {
+   "base": [
+    16,
+    1,
+    2,
+    3,
+    3,
+    3
+   ],
+   "promotion": [
+    1,
+    0,
+    1,
+    2,
+    1,
+    2
+   ],
    "name": "Mage",
    "con": 6,
    "mov": 5,
@@ -2597,6 +8289,22 @@
    }
   },
   "38": {
+   "base": [
+    16,
+    1,
+    3,
+    2,
+    2,
+    4
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Mage",
    "con": 3,
    "mov": 5,
@@ -2611,6 +8319,22 @@
    }
   },
   "39": {
+   "base": [
+    20,
+    5,
+    4,
+    4,
+    5,
+    5
+   ],
+   "promotion": [
+    4,
+    1,
+    0,
+    0,
+    3,
+    3
+   ],
    "name": "Sage",
    "con": 7,
    "mov": 6,
@@ -2625,6 +8349,22 @@
    }
   },
   "40": {
+   "base": [
+    19,
+    4,
+    6,
+    5,
+    3,
+    6
+   ],
+   "promotion": [
+    3,
+    1,
+    1,
+    0,
+    3,
+    3
+   ],
    "name": "Sage",
    "con": 4,
    "mov": 6,
@@ -2639,6 +8379,22 @@
    }
   },
   "41": {
+   "base": [
+    20,
+    4,
+    3,
+    5,
+    5,
+    5
+   ],
+   "promotion": [
+    4,
+    2,
+    0,
+    0,
+    2,
+    2
+   ],
    "name": "Mage Knight",
    "con": 8,
    "mov": 7,
@@ -2653,6 +8409,22 @@
    }
   },
   "42": {
+   "base": [
+    19,
+    3,
+    5,
+    6,
+    3,
+    6
+   ],
+   "promotion": [
+    3,
+    2,
+    1,
+    0,
+    2,
+    2
+   ],
    "name": "Mage Knight",
    "con": 6,
    "mov": 7,
@@ -2667,6 +8439,22 @@
    }
   },
   "43": {
+   "base": [
+    21,
+    4,
+    4,
+    4,
+    3,
+    8
+   ],
+   "promotion": [
+    3,
+    2,
+    1,
+    0,
+    3,
+    2
+   ],
    "name": "Bishop",
    "con": 7,
    "mov": 6,
@@ -2681,6 +8469,22 @@
    }
   },
   "44": {
+   "base": [
+    19,
+    4,
+    5,
+    4,
+    2,
+    9
+   ],
+   "promotion": [
+    3,
+    1,
+    2,
+    1,
+    2,
+    2
+   ],
    "name": "Bishop",
    "con": 5,
    "mov": 6,
@@ -2695,6 +8499,22 @@
    }
   },
   "45": {
+   "base": [
+    16,
+    2,
+    1,
+    2,
+    2,
+    4
+   ],
+   "promotion": [
+    1,
+    2,
+    0,
+    1,
+    1,
+    2
+   ],
    "name": "Shaman",
    "con": 7,
    "mov": 5,
@@ -2709,6 +8529,22 @@
    }
   },
   "46": {
+   "base": [
+    15,
+    3,
+    1,
+    1,
+    1,
+    5
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Shaman",
    "con": 3,
    "mov": 5,
@@ -2723,6 +8559,22 @@
    }
   },
   "47": {
+   "base": [
+    19,
+    6,
+    3,
+    4,
+    4,
+    6
+   ],
+   "promotion": [
+    4,
+    0,
+    0,
+    3,
+    2,
+    2
+   ],
    "name": "Druid",
    "con": 8,
    "mov": 6,
@@ -2737,6 +8589,22 @@
    }
   },
   "48": {
+   "base": [
+    17,
+    7,
+    3,
+    4,
+    3,
+    7
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Druid",
    "con": 4,
    "mov": 6,
@@ -2751,6 +8619,22 @@
    }
   },
   "49": {
+   "base": [
+    18,
+    5,
+    3,
+    4,
+    3,
+    5
+   ],
+   "promotion": [
+    3,
+    0,
+    1,
+    3,
+    1,
+    3
+   ],
    "name": "Summoner",
    "con": 8,
    "mov": 6,
@@ -2765,6 +8649,22 @@
    }
   },
   "50": {
+   "base": [
+    18,
+    5,
+    3,
+    4,
+    3,
+    5
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Summoner",
    "con": 4,
    "mov": 6,
@@ -2779,6 +8679,22 @@
    }
   },
   "51": {
+   "base": [
+    16,
+    3,
+    1,
+    9,
+    2,
+    0
+   ],
+   "promotion": [
+    2,
+    1,
+    1,
+    0,
+    2,
+    2
+   ],
    "name": "Rogue",
    "con": 7,
    "mov": 6,
@@ -2793,6 +8709,22 @@
    }
   },
   "52": {
+   "base": [
+    50,
+    0,
+    0,
+    0,
+    10,
+    10
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Gorgon Egg",
    "con": 6,
    "mov": 0,
@@ -2807,6 +8739,22 @@
    }
   },
   "53": {
+   "base": [
+    21,
+    8,
+    4,
+    6,
+    11,
+    3
+   ],
+   "promotion": [
+    3,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
    "name": "Great Knight",
    "con": 13,
    "mov": 6,
@@ -2821,6 +8769,22 @@
    }
   },
   "54": {
+   "base": [
+    20,
+    6,
+    6,
+    7,
+    9,
+    3
+   ],
+   "promotion": [
+    3,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
    "name": "Great Knight",
    "con": 10,
    "mov": 6,
@@ -2835,6 +8799,22 @@
    }
   },
   "55": {
+   "base": [
+    18,
+    5,
+    3,
+    3,
+    6,
+    0
+   ],
+   "promotion": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    1
+   ],
    "name": "Recruit",
    "con": 6,
    "mov": 5,
@@ -2849,6 +8829,22 @@
    }
   },
   "56": {
+   "base": [
+    28,
+    8,
+    5,
+    6,
+    5,
+    0
+   ],
+   "promotion": [
+    4,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
    "name": "Journeyman",
    "con": 8,
    "mov": 6,
@@ -2863,6 +8859,22 @@
    }
   },
   "57": {
+   "base": [
+    20,
+    5,
+    4,
+    4,
+    5,
+    5
+   ],
+   "promotion": [
+    4,
+    2,
+    0,
+    1,
+    3,
+    3
+   ],
    "name": "Pupil",
    "con": 5,
    "mov": 6,
@@ -2877,6 +8889,22 @@
    }
   },
   "58": {
+   "base": [
+    23,
+    6,
+    6,
+    11,
+    7,
+    6
+   ],
+   "promotion": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
    "name": "Recruit",
    "con": 6,
    "mov": 6,
@@ -2891,6 +8919,22 @@
    }
   },
   "59": {
+   "base": [
+    20,
+    0,
+    0,
+    2,
+    1,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Manakete",
    "con": 25,
    "mov": 3,
@@ -2905,6 +8949,22 @@
    }
   },
   "60": {
+   "base": [
+    12,
+    0,
+    0,
+    2,
+    2,
+    2
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Manakete",
    "con": 5,
    "mov": 6,
@@ -2919,6 +8979,22 @@
    }
   },
   "61": {
+   "base": [
+    14,
+    3,
+    0,
+    1,
+    1,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Journeyman",
    "con": 8,
    "mov": 4,
@@ -2933,6 +9009,22 @@
    }
   },
   "62": {
+   "base": [
+    13,
+    1,
+    0,
+    1,
+    0,
+    3
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Pupil",
    "con": 5,
    "mov": 4,
@@ -2947,6 +9039,22 @@
    }
   },
   "63": {
+   "base": [
+    20,
+    5,
+    2,
+    4,
+    2,
+    0
+   ],
+   "promotion": [
+    2,
+    2,
+    1,
+    0,
+    0,
+    1
+   ],
    "name": "Fighter",
    "con": 11,
    "mov": 5,
@@ -2961,6 +9069,22 @@
    }
   },
   "64": {
+   "base": [
+    28,
+    8,
+    5,
+    6,
+    5,
+    0
+   ],
+   "promotion": [
+    3,
+    1,
+    2,
+    0,
+    3,
+    3
+   ],
    "name": "Warrior",
    "con": 13,
    "mov": 6,
@@ -2975,6 +9099,22 @@
    }
   },
   "65": {
+   "base": [
+    20,
+    5,
+    1,
+    5,
+    3,
+    0
+   ],
+   "promotion": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
    "name": "Brigand",
    "con": 12,
    "mov": 5,
@@ -2989,6 +9129,22 @@
    }
   },
   "66": {
+   "base": [
+    19,
+    4,
+    2,
+    6,
+    3,
+    0
+   ],
+   "promotion": [
+    2,
+    2,
+    0,
+    1,
+    1,
+    0
+   ],
    "name": "Pirate",
    "con": 10,
    "mov": 5,
@@ -3003,6 +9159,22 @@
    }
   },
   "67": {
+   "base": [
+    24,
+    7,
+    6,
+    7,
+    6,
+    0
+   ],
+   "promotion": [
+    4,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
    "name": "Berserker",
    "con": 13,
    "mov": 6,
@@ -3017,6 +9189,22 @@
    }
   },
   "68": {
+   "base": [
+    18,
+    1,
+    1,
+    2,
+    1,
+    5
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Monk",
    "con": 6,
    "mov": 5,
@@ -3031,6 +9219,22 @@
    }
   },
   "69": {
+   "base": [
+    18,
+    1,
+    1,
+    2,
+    1,
+    5
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Priest",
    "con": 5,
    "mov": 5,
@@ -3045,6 +9249,22 @@
    }
   },
   "70": {
+   "base": [
+    14,
+    1,
+    2,
+    7,
+    1,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Bard",
    "con": 6,
    "mov": 5,
@@ -3059,6 +9279,22 @@
    }
   },
   "71": {
+   "base": [
+    13,
+    3,
+    0,
+    1,
+    0,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Recruit",
    "con": 6,
    "mov": 4,
@@ -3073,6 +9309,22 @@
    }
   },
   "72": {
+   "base": [
+    14,
+    4,
+    5,
+    5,
+    3,
+    2
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Pegasus Kn.",
    "con": 5,
    "mov": 7,
@@ -3087,6 +9339,22 @@
    }
   },
   "73": {
+   "base": [
+    20,
+    6,
+    7,
+    7,
+    5,
+    4
+   ],
+   "promotion": [
+    5,
+    2,
+    0,
+    2,
+    2,
+    2
+   ],
    "name": "Falcoknight",
    "con": 6,
    "mov": 8,
@@ -3101,6 +9369,22 @@
    }
   },
   "74": {
+   "base": [
+    16,
+    1,
+    2,
+    2,
+    0,
+    6
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Cleric",
    "con": 4,
    "mov": 5,
@@ -3115,6 +9399,22 @@
    }
   },
   "75": {
+   "base": [
+    15,
+    1,
+    1,
+    3,
+    2,
+    5
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Troubadour",
    "con": 5,
    "mov": 6,
@@ -3129,6 +9429,22 @@
    }
   },
   "76": {
+   "base": [
+    19,
+    4,
+    3,
+    5,
+    4,
+    8
+   ],
+   "promotion": [
+    3,
+    2,
+    1,
+    0,
+    2,
+    3
+   ],
    "name": "Valkyrie",
    "con": 6,
    "mov": 7,
@@ -3143,6 +9459,22 @@
    }
   },
   "77": {
+   "base": [
+    14,
+    1,
+    2,
+    7,
+    0,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Dancer",
    "con": 4,
    "mov": 5,
@@ -3157,6 +9489,22 @@
    }
   },
   "78": {
+   "base": [
+    20,
+    3,
+    0,
+    1,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Soldier",
    "con": 6,
    "mov": 5,
@@ -3171,6 +9519,22 @@
    }
   },
   "79": {
+   "base": [
+    18,
+    9,
+    4,
+    5,
+    3,
+    8
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Necromancer",
    "con": 7,
    "mov": 6,
@@ -3185,6 +9549,22 @@
    }
   },
   "80": {
+   "base": [
+    19,
+    1,
+    1,
+    2,
+    5,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Fleet",
    "con": 25,
    "mov": 3,
@@ -3199,6 +9579,22 @@
    }
   },
   "81": {
+   "base": [
+    1,
+    5,
+    2,
+    4,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Phantom",
    "con": 11,
    "mov": 5,
@@ -3213,6 +9609,22 @@
    }
   },
   "82": {
+   "base": [
+    25,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Revenant",
    "con": 6,
    "mov": 4,
@@ -3227,6 +9639,22 @@
    }
   },
   "83": {
+   "base": [
+    35,
+    3,
+    0,
+    1,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Entombed",
    "con": 6,
    "mov": 5,
@@ -3241,6 +9669,22 @@
    }
   },
   "84": {
+   "base": [
+    20,
+    4,
+    2,
+    3,
+    3,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Bonewalker",
    "con": 7,
    "mov": 5,
@@ -3255,6 +9699,22 @@
    }
   },
   "85": {
+   "base": [
+    18,
+    4,
+    3,
+    2,
+    3,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Bonewalker",
    "con": 6,
    "mov": 5,
@@ -3269,6 +9729,22 @@
    }
   },
   "86": {
+   "base": [
+    21,
+    7,
+    5,
+    6,
+    5,
+    2
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Wight",
    "con": 9,
    "mov": 6,
@@ -3283,6 +9759,22 @@
    }
   },
   "87": {
+   "base": [
+    21,
+    6,
+    6,
+    5,
+    5,
+    2
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Wight",
    "con": 8,
    "mov": 6,
@@ -3297,6 +9789,22 @@
    }
   },
   "88": {
+   "base": [
+    25,
+    6,
+    3,
+    3,
+    6,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Bael",
    "con": 12,
    "mov": 5,
@@ -3311,6 +9819,22 @@
    }
   },
   "89": {
+   "base": [
+    36,
+    8,
+    5,
+    5,
+    9,
+    4
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Elder Bael",
    "con": 15,
    "mov": 6,
@@ -3325,6 +9849,22 @@
    }
   },
   "90": {
+   "base": [
+    40,
+    8,
+    5,
+    6,
+    13,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Cyclops",
    "con": 16,
    "mov": 5,
@@ -3339,6 +9879,22 @@
    }
   },
   "91": {
+   "base": [
+    16,
+    4,
+    10,
+    10,
+    2,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Mauthe Doog",
    "con": 6,
    "mov": 7,
@@ -3353,6 +9909,22 @@
    }
   },
   "92": {
+   "base": [
+    21,
+    6,
+    12,
+    12,
+    5,
+    2
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Gwyllgi",
    "con": 8,
    "mov": 8,
@@ -3367,6 +9939,22 @@
    }
   },
   "93": {
+   "base": [
+    21,
+    6,
+    2,
+    5,
+    7,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Tarvos",
    "con": 10,
    "mov": 7,
@@ -3381,6 +9969,22 @@
    }
   },
   "94": {
+   "base": [
+    25,
+    8,
+    4,
+    7,
+    9,
+    3
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Maelduin",
    "con": 12,
    "mov": 8,
@@ -3395,6 +9999,22 @@
    }
   },
   "95": {
+   "base": [
+    15,
+    2,
+    1,
+    2,
+    2,
+    4
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Mogall",
    "con": 4,
    "mov": 5,
@@ -3409,6 +10029,22 @@
    }
   },
   "96": {
+   "base": [
+    17,
+    6,
+    3,
+    3,
+    3,
+    7
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Arch Mogall",
    "con": 5,
    "mov": 6,
@@ -3423,6 +10059,22 @@
    }
   },
   "97": {
+   "base": [
+    19,
+    8,
+    3,
+    4,
+    5,
+    7
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Gorgon",
    "con": 11,
    "mov": 6,
@@ -3437,6 +10089,22 @@
    }
   },
   "98": {
+   "base": [
+    50,
+    0,
+    0,
+    0,
+    10,
+    10
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Gorgon Egg",
    "con": 6,
    "mov": 0,
@@ -3451,6 +10119,22 @@
    }
   },
   "99": {
+   "base": [
+    19,
+    6,
+    3,
+    6,
+    6,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Gargoyle",
    "con": 8,
    "mov": 6,
@@ -3465,6 +10149,22 @@
    }
   },
   "100": {
+   "base": [
+    23,
+    8,
+    5,
+    8,
+    9,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Deathgoyle",
    "con": 11,
    "mov": 7,
@@ -3479,6 +10179,22 @@
    }
   },
   "101": {
+   "base": [
+    53,
+    1,
+    0,
+    1,
+    0,
+    3
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Draco Zombie",
    "con": 25,
    "mov": 5,
@@ -3493,6 +10209,22 @@
    }
   },
   "102": {
+   "base": [
+    120,
+    23,
+    20,
+    18,
+    25,
+    25
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Demon King",
    "con": 25,
    "mov": 2,
@@ -3507,6 +10239,22 @@
    }
   },
   "103": {
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 0,
    "mov": 0,
@@ -3521,6 +10269,22 @@
    }
   },
   "104": {
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 0,
    "mov": 0,
@@ -3535,6 +10299,22 @@
    }
   },
   "105": {
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 0,
    "mov": 0,
@@ -3549,6 +10329,22 @@
    }
   },
   "106": {
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 0,
    "mov": 0,
@@ -3563,6 +10359,22 @@
    }
   },
   "107": {
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 0,
    "mov": 0,
@@ -3577,6 +10389,22 @@
    }
   },
   "108": {
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 0,
    "mov": 0,
@@ -3591,6 +10419,22 @@
    }
   },
   "109": {
+   "base": [
+    8,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Civilian",
    "con": 4,
    "mov": 5,
@@ -3605,6 +10449,22 @@
    }
   },
   "110": {
+   "base": [
+    7,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Civilian",
    "con": 3,
    "mov": 5,
@@ -3619,6 +10479,22 @@
    }
   },
   "111": {
+   "base": [
+    10,
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Civilian",
    "con": 6,
    "mov": 5,
@@ -3633,6 +10509,22 @@
    }
   },
   "112": {
+   "base": [
+    9,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Civilian",
    "con": 4,
    "mov": 5,
@@ -3647,6 +10539,22 @@
    }
   },
   "113": {
+   "base": [
+    12,
+    3,
+    0,
+    0,
+    2,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Civilian",
    "con": 7,
    "mov": 5,
@@ -3661,6 +10569,22 @@
    }
   },
   "114": {
+   "base": [
+    10,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Civilian",
    "con": 5,
    "mov": 5,
@@ -3675,6 +10599,22 @@
    }
   },
   "115": {
+   "base": [
+    10,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 8,
    "mov": 5,
@@ -3689,6 +10629,22 @@
    }
   },
   "116": {
+   "base": [
+    10,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Queen",
    "con": 5,
    "mov": 5,
@@ -3703,6 +10659,22 @@
    }
   },
   "117": {
+   "base": [
+    10,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 7,
    "mov": 5,
@@ -3717,6 +10689,22 @@
    }
   },
   "118": {
+   "base": [
+    10,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Queen",
    "con": 6,
    "mov": 5,
@@ -3731,6 +10719,22 @@
    }
   },
   "119": {
+   "base": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 0,
    "mov": 0,
@@ -3745,6 +10749,22 @@
    }
   },
   "120": {
+   "base": [
+    10,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 25,
    "mov": 5,
@@ -3759,6 +10779,22 @@
    }
   },
   "121": {
+   "base": [
+    15,
+    0,
+    3,
+    3,
+    3,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 25,
    "mov": 0,
@@ -3773,6 +10809,22 @@
    }
   },
   "122": {
+   "base": [
+    10,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Pontifex",
    "con": 8,
    "mov": 5,
@@ -3787,6 +10839,22 @@
    }
   },
   "123": {
+   "base": [
+    10,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "",
    "con": 25,
    "mov": 5,
@@ -3801,6 +10869,22 @@
    }
   },
   "124": {
+   "base": [
+    40,
+    8,
+    5,
+    6,
+    13,
+    0
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Cyclops",
    "con": 16,
    "mov": 5,
@@ -3815,6 +10899,22 @@
    }
   },
   "125": {
+   "base": [
+    36,
+    8,
+    5,
+    5,
+    9,
+    4
+   ],
+   "promotion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "name": "Elder Bael",
    "con": 15,
    "mov": 6,
@@ -3829,6 +10929,22 @@
    }
   },
   "126": {
+   "base": [
+    20,
+    5,
+    3,
+    4,
+    2,
+    1
+   ],
+   "promotion": [
+    2,
+    0,
+    2,
+    0,
+    2,
+    2
+   ],
    "name": "Journeyman",
    "con": 8,
    "mov": 5,
@@ -3843,6 +10959,22 @@
    }
   },
   "127": {
+   "base": [
+    17,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "promotion": [
+    2,
+    1,
+    1,
+    0,
+    2,
+    2
+   ],
    "name": "Pupil",
    "con": 5,
    "mov": 5,
