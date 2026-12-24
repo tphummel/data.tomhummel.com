@@ -96,7 +96,7 @@ The best time each file holds on each course, and the best single lap on the car
 | Tenth Zone East, Plummet | 2'42"79 The Stingray |  | 30"83 The Stingray (BIGTOM) |
 | Empyrean Colony, Twist | 1'58"87 The Stingray |  | 22"21 The Stingray (BIGTOM) |
 | Fire Field, Land Mine | 2'28"83 The Stingray |  | 27"57 The Stingray (BIGTOM) |
-| Fire Field, Warrior | 2'18"03 Sly Joker |  | 24"63 The Stingray (GUEST 1) |
+| Fire Field, Warrior | 2'18"03 Sly Joker |  | 24"63 The Stingray (RYAN) |
 
 ### Championship
 
@@ -158,7 +158,7 @@ Each ranking entry records its machine and race mode. Only the best ten per cour
 
 ## Every ranking
 
-All the tables: each file's own, then the Mixed Rankings, which the files and three guests share. G marks a Grand Prix or Championship time, T Training, L link.
+All the tables: each file's own, then the Mixed Rankings, which also hold other players' times. G marks a Grand Prix or Championship time, T Training, L link.
 
 ### Bianca City, Stretch (Pawn 1)
 
@@ -232,7 +232,7 @@ All the tables: each file's own, then the Mixed Rankings, which the files and th
 | 6 | 2'26"75 Wind Walker T |  | 2'24"22 Wind Walker T, BIGTOM |
 | 7 | 2'31"90 Wind Walker T |  | 2'24"55 J.B. Crystal T, TOM2010 |
 | 8 | 2'32"68 The Stingray T |  | 2'26"75 Wind Walker T, BIGTOM |
-| 9 | 2'35"52 The Stingray T |  | 2'29"84 Wind Walker L, GUEST 2 |
+| 9 | 2'35"52 The Stingray T |  | 2'29"84 Wind Walker L, BEN |
 | 10 | 2'36"12 The Stingray T |  | 2'30"00 J.B. Crystal G, TOM2010 |
 
 ### Tenth Zone East, Snake (Knight 1)
@@ -286,14 +286,14 @@ All the tables: each file's own, then the Mixed Rankings, which the files and th
 |---|---|---|---|
 | 1 | 2'28"79 The Stingray T | 2'38"10 J.B. Crystal G | 2'28"79 The Stingray T, BIGTOM |
 | 2 | 2'32"86 The Stingray G |  | 2'32"86 The Stingray G, BIGTOM |
-| 3 | 2'39"94 J.B. Crystal G |  | 2'32"90 Sly Joker G, GUEST 1 |
-| 4 | 2'43"48 J.B. Crystal G |  | 2'35"91 The Stingray L, GUEST 1 |
+| 3 | 2'39"94 J.B. Crystal G |  | 2'32"90 Sly Joker G, RYAN |
+| 4 | 2'43"48 J.B. Crystal G |  | 2'35"91 The Stingray L, RYAN |
 | 5 | 2'44"62 Sly Joker L |  | 2'38"10 J.B. Crystal G, TOM2010 |
 | 6 | 2'48"89 Fire Ball G |  | 2'39"94 J.B. Crystal G, BIGTOM |
 | 7 |  |  | 2'43"48 J.B. Crystal G, BIGTOM |
-| 8 |  |  | 2'44"02 Wind Walker G, GUEST 1 |
+| 8 |  |  | 2'44"02 Wind Walker G, RYAN |
 | 9 |  |  | 2'44"62 Sly Joker L, BIGTOM |
-| 10 |  |  | 2'46"11 Wind Walker G, GUEST 1 |
+| 10 |  |  | 2'46"11 Wind Walker G, RYAN |
 
 ### Stark Farm, Third (Knight 5)
 
@@ -323,7 +323,7 @@ All the tables: each file's own, then the Mixed Rankings, which the files and th
 | 7 | 1'59"59 The Stingray T |  | 1'59"59 The Stingray T, BIGTOM |
 | 8 | 1'59"67 The Stingray T |  | 1'59"67 The Stingray T, BIGTOM |
 | 9 | 1'59"97 The Stingray T |  | 1'59"97 The Stingray T, BIGTOM |
-| 10 | 2'00"37 The Stingray T |  | 2'00"19 The Stingray G, GUEST 1 |
+| 10 | 2'00"37 The Stingray T |  | 2'00"19 The Stingray G, RYAN |
 
 ### Ancient Mesa, Skating (Bishop 2)
 
@@ -350,9 +350,9 @@ All the tables: each file's own, then the Mixed Rankings, which the files and th
 | 4 | 1'52"81 The Stingray T |  | 1'52"81 The Stingray T, BIGTOM |
 | 5 | 1'52"86 The Stingray T |  | 1'52"86 The Stingray T, BIGTOM |
 | 6 | 1'55"09 The Stingray T |  | 1'55"09 The Stingray T, BIGTOM |
-| 7 | 2'00"51 Sly Joker L |  | 1'56"50 The Stingray L, GUEST 1 |
-| 8 | 2'01"49 The Stingray T |  | 1'57"19 The Stingray L, GUEST 1 |
-| 9 | 2'05"31 Sly Joker L |  | 1'58"06 Sly Joker G, GUEST 1 |
+| 7 | 2'00"51 Sly Joker L |  | 1'56"50 The Stingray L, RYAN |
+| 8 | 2'01"49 The Stingray T |  | 1'57"19 The Stingray L, RYAN |
+| 9 | 2'05"31 Sly Joker L |  | 1'58"06 Sly Joker G, RYAN |
 | 10 | 2'06"88 The Stingray G |  | 2'00"51 Sly Joker L, BIGTOM |
 
 ### Cloud Carpet, Icarus (Bishop 4)
@@ -367,16 +367,16 @@ All the tables: each file's own, then the Mixed Rankings, which the files and th
 
 | Place | BIGTOM | TOM2010 | Mixed |
 |---|---|---|---|
-| 1 | 2'09"29 The Stingray T |  | 2'07"08 Wind Walker G, GUEST 2 |
+| 1 | 2'09"29 The Stingray T |  | 2'07"08 Wind Walker G, BEN |
 | 2 | 2'13"82 The Stingray T |  | 2'09"29 The Stingray T, BIGTOM |
-| 3 | 2'16"76 The Stingray T |  | 2'11"05 Wind Walker G, GUEST 1 |
-| 4 | 2'18"89 Sly Joker L |  | 2'11"18 Wind Walker L, GUEST 1 |
-| 5 | 2'19"12 J.B. Crystal T |  | 2'11"33 Wind Walker L, GUEST 2 |
-| 6 | 2'20"02 The Stingray G |  | 2'11"56 Wind Walker G, GUEST 3 |
-| 7 | 2'20"23 Sly Joker T |  | 2'12"11 Wind Walker L, GUEST 3 |
-| 8 | 2'22"37 J.B. Crystal G |  | 2'13"59 Wind Walker L, GUEST 1 |
+| 3 | 2'16"76 The Stingray T |  | 2'11"05 Wind Walker G, RYAN |
+| 4 | 2'18"89 Sly Joker L |  | 2'11"18 Wind Walker L, RYAN |
+| 5 | 2'19"12 J.B. Crystal T |  | 2'11"33 Wind Walker L, BEN |
+| 6 | 2'20"02 The Stingray G |  | 2'11"56 Wind Walker G, BARLOW |
+| 7 | 2'20"23 Sly Joker T |  | 2'12"11 Wind Walker L, BARLOW |
+| 8 | 2'22"37 J.B. Crystal G |  | 2'13"59 Wind Walker L, RYAN |
 | 9 | 2'25"06 J.B. Crystal G |  | 2'13"82 The Stingray T, BIGTOM |
-| 10 |  |  | 2'16"05 Sly Joker G, GUEST 1 |
+| 10 |  |  | 2'16"05 Sly Joker G, RYAN |
 
 ### Crater Land, Loop (Queen 1)
 
@@ -399,11 +399,11 @@ All the tables: each file's own, then the Mixed Rankings, which the files and th
 |---|---|---|---|
 | 1 | 2'42"79 The Stingray T |  | 2'42"79 The Stingray T, BIGTOM |
 | 2 | 2'43"88 The Stingray T |  | 2'43"88 The Stingray T, BIGTOM |
-| 3 | 2'44"34 The Stingray T |  | 2'44"19 The Stingray G, GUEST 1 |
+| 3 | 2'44"34 The Stingray T |  | 2'44"19 The Stingray G, RYAN |
 | 4 | 2'45"08 The Stingray T |  | 2'44"34 The Stingray T, BIGTOM |
 | 5 | 2'46"56 The Stingray T |  | 2'45"08 The Stingray T, BIGTOM |
 | 6 | 2'49"81 The Stingray G |  | 2'46"56 The Stingray T, BIGTOM |
-| 7 | 2'50"49 The Stingray L |  | 2'48"96 The Stingray G, GUEST 1 |
+| 7 | 2'50"49 The Stingray L |  | 2'48"96 The Stingray G, RYAN |
 | 8 | 2'51"61 The Stingray G |  | 2'49"81 The Stingray G, BIGTOM |
 | 9 | 3'05"56 Sly Joker L |  | 2'50"49 The Stingray L, BIGTOM |
 | 10 |  |  | 2'51"61 The Stingray G, BIGTOM |
@@ -429,24 +429,24 @@ All the tables: each file's own, then the Mixed Rankings, which the files and th
 |---|---|---|---|
 | 1 | 2'28"83 The Stingray T |  | 2'28"83 The Stingray T, BIGTOM |
 | 2 | 2'30"76 The Stingray T |  | 2'30"76 The Stingray T, BIGTOM |
-| 3 | 2'34"39 The Stingray T |  | 2'32"68 The Stingray G, GUEST 1 |
-| 4 | 2'36"85 The Stingray G |  | 2'33"61 The Stingray L, GUEST 1 |
+| 3 | 2'34"39 The Stingray T |  | 2'32"68 The Stingray G, RYAN |
+| 4 | 2'36"85 The Stingray G |  | 2'33"61 The Stingray L, RYAN |
 | 5 | 2'45"52 Sly Joker L |  | 2'34"39 The Stingray T, BIGTOM |
-| 6 |  |  | 2'36"29 The Stingray G, GUEST 1 |
-| 7 |  |  | 2'36"44 The Stingray G, GUEST 1 |
+| 6 |  |  | 2'36"29 The Stingray G, RYAN |
+| 7 |  |  | 2'36"44 The Stingray G, RYAN |
 | 8 |  |  | 2'36"85 The Stingray G, BIGTOM |
-| 9 |  |  | 2'43"29 Wind Walker L, GUEST 2 |
+| 9 |  |  | 2'43"29 Wind Walker L, BEN |
 | 10 |  |  | 2'45"52 Sly Joker L, BIGTOM |
 
 ### Fire Field, Warrior (Queen 5)
 
 | Place | BIGTOM | TOM2010 | Mixed |
 |---|---|---|---|
-| 1 | 2'18"03 Sly Joker L |  | 2'12"96 The Stingray L, GUEST 1 |
-| 2 | 2'19"09 The Stingray G |  | 2'14"56 The Stingray G, GUEST 1 |
-| 3 |  |  | 2'16"32 The Stingray G, GUEST 1 |
+| 1 | 2'18"03 Sly Joker L |  | 2'12"96 The Stingray L, RYAN |
+| 2 | 2'19"09 The Stingray G |  | 2'14"56 The Stingray G, RYAN |
+| 3 |  |  | 2'16"32 The Stingray G, RYAN |
 | 4 |  |  | 2'18"03 Sly Joker L, BIGTOM |
-| 5 |  |  | 2'18"70 The Stingray G, GUEST 1 |
+| 5 |  |  | 2'18"70 The Stingray G, RYAN |
 | 6 |  |  | 2'19"09 The Stingray G, BIGTOM |
 
 ### Synobazz, Championship (Championship 1)
@@ -493,7 +493,7 @@ All paths are relative to `static/fzero/`.
 |---|---|
 | `index.html` | This report, styled and self-contained. |
 | `report.md` | The same content as Markdown. |
-| `input/fzero.sav` | The cartridge save (32 KiB), with other people's names replaced. |
+| `input/fzero.sav` | The cartridge save (32 KiB), unmodified. |
 | `data/save.json` | Every decoded value. |
 | `data/replay.json` | Lap totals, car position and button agreement from replaying the ghost. |
 | `savefile.py` | The save layout: offsets, name encoding, checksums. |
@@ -501,13 +501,11 @@ All paths are relative to `static/fzero/`.
 | `emulate.py` | Takes the screenshots in `screens/` and watches the replay. Needs the ROM and `../ffta/emu.c`. |
 | `render.py` | Writes `index.html` and `report.md`. |
 | `verify.py` | Re-runs the checks listed below. |
-| `sanitize.py` | Made `input/fzero.sav` from the original dump. |
 
 The game ROM is not in the repository.
 
 - ROM used: F-Zero: Maximum Velocity (USA, Europe), SHA-256 `50c211f4299818f7c61f5e7ad521e1e086d039452773835c8584be7c65c29560`
-- Original save: SHA-256 `356425ccdd274089556f7e39174d29ae75973886d6d2fdaac23e43deb5ebae6c`
-- Committed save: SHA-256 `103a5470837a88ae234abfddd1ee8002f283ca35a64b0ac58b8fc5ff732517f7`
+- Save: SHA-256 `356425ccdd274089556f7e39174d29ae75973886d6d2fdaac23e43deb5ebae6c`
 
 ### How the work went
 
@@ -577,10 +575,6 @@ Addresses are file offsets; `uv run ../ffta/disasm.py GAME.gba START END` prints
 Championship, Time Attack offers to race the Champion Ghost, and Champion Replay shows it. `emulate.py` runs the replay, which draws the pressed buttons on screen, and reads the car's position and lap totals from memory (`0x02012D60`, offsets `0x00`, `0x04` and `0x58`). The buttons on screen match the stored bytes, at one fixed alignment, in every sampled frame.
 
 The racing line plots those positions. Its units are the game's own, and no track outline is drawn.
-
-### Privacy
-
-The Mixed Rankings held the names of three people who do not have a file on the cartridge. Each was replaced with `GUEST 1` to `GUEST 3` and the checksums recomputed. Their times are unchanged.
 
 ### Checks
 

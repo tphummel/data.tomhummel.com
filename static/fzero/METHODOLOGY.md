@@ -6,7 +6,7 @@ All paths are relative to `static/fzero/`.
 |---|---|
 | `index.html` | This report, styled and self-contained. |
 | `report.md` | The same content as Markdown. |
-| `input/fzero.sav` | The cartridge save (32 KiB), with other people's names replaced. |
+| `input/fzero.sav` | The cartridge save (32 KiB), unmodified. |
 | `data/save.json` | Every decoded value. |
 | `data/replay.json` | Lap totals, car position and button agreement from replaying the ghost. |
 | `savefile.py` | The save layout: offsets, name encoding, checksums. |
@@ -14,13 +14,11 @@ All paths are relative to `static/fzero/`.
 | `emulate.py` | Takes the screenshots in `screens/` and watches the replay. Needs the ROM and `../ffta/emu.c`. |
 | `render.py` | Writes `index.html` and `report.md`. |
 | `verify.py` | Re-runs the checks listed below. |
-| `sanitize.py` | Made `input/fzero.sav` from the original dump. |
 
 The game ROM is not in the repository.
 
 - ROM used: F-Zero: Maximum Velocity (USA, Europe), SHA-256 `50c211f4299818f7c61f5e7ad521e1e086d039452773835c8584be7c65c29560`
-- Original save: SHA-256 `356425ccdd274089556f7e39174d29ae75973886d6d2fdaac23e43deb5ebae6c`
-- Committed save: SHA-256 `103a5470837a88ae234abfddd1ee8002f283ca35a64b0ac58b8fc5ff732517f7`
+- Save: SHA-256 `356425ccdd274089556f7e39174d29ae75973886d6d2fdaac23e43deb5ebae6c`
 
 ### How the work went
 
@@ -90,10 +88,6 @@ Addresses are file offsets; `uv run ../ffta/disasm.py GAME.gba START END` prints
 Championship, Time Attack offers to race the Champion Ghost, and Champion Replay shows it. `emulate.py` runs the replay, which draws the pressed buttons on screen, and reads the car's position and lap totals from memory (`0x02012D60`, offsets `0x00`, `0x04` and `0x58`). The buttons on screen match the stored bytes, at one fixed alignment, in every sampled frame.
 
 The racing line plots those positions. Its units are the game's own, and no track outline is drawn.
-
-### Privacy
-
-The Mixed Rankings held the names of three people who do not have a file on the cartridge. Each was replaced with `GUEST 1` to `GUEST 3` and the checksums recomputed. Their times are unchanged.
 
 ### Checks
 

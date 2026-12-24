@@ -156,7 +156,7 @@ def habits(doc, d):
 
 def rankings(doc, d):
     doc.heading(2, "Every ranking", "rankings")
-    doc.para("All the tables: each file's own, then the Mixed Rankings, which the files and three guests share. "
+    doc.para("All the tables: each file's own, then the Mixed Rankings, which also hold other players' times. "
              "G marks a Grand Prix or Championship time, T Training, L link.")
     short = lambda e: f"{clock(e['time'])} {e['machine']} {e['mode'][0]}" if e else ""
     for i, course in enumerate(d["mixed"]):

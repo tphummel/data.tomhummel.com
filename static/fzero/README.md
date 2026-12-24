@@ -17,7 +17,6 @@ cc -O2 ../ffta/emu.c -o emu -lmgba
 uv run emulate.py --rom /path/to/fzero.gba --emu ./emu
 ```
 
-`input/fzero.sav` is the dump with other people's names replaced:
-`uv run sanitize.py ORIGINAL.sav input/fzero.sav`.
+`input/fzero.sav` is the cartridge dump, unmodified.
 
 `report.md` and `index.html` are generated: edit `render.py` or `METHODOLOGY.md`.
