@@ -27,6 +27,13 @@ def main():
              [("Play time", f["play_time"]), ("Level", f["level"]), ("Completion", f"{f['completion']}%"),
               ("Gold", f"{f['gold']:,}"), ("Bosses", f"{have(f['bosses'])}/{len(f['bosses'])}"),
               ("Bestiary", f"{have(f['defeated'])}/{len(f['defeated'])}")])
+    doc.screens(HERE, [
+        ("title", "Title screen"),
+        ("action", "Juste fighting a Peeping Eye in the Clock Tower"),
+        ("status", "TOM's status screen"),
+        ("map", "The in-game map of Castle B"),
+    ])
+
     for f in files:
         doc.heading(2, f"File {f['file']}: {f['name']}")
         doc.table(["Stat", "Value"], [["Level", f["level"]], ["EXP", f"{f['exp']:,}"], ["HP", f["hp"]],

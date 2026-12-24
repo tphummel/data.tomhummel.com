@@ -34,6 +34,13 @@ def main():
     head = [f"File {f['file']}: {f['name']}" for f in files]
     num = range(1, len(files) + 1)
 
+    doc.screens(HERE, [
+        ("title", "Title screen"),
+        ("action", "Soma swinging Claimh Solais (staged: see the appendix)"),
+        ("status", "TOM's status screen"),
+        ("map", "The in-game map, 100.0% (staged: see the appendix)"),
+    ])
+
     doc.heading(2, "The files")
     rows = [["Character", *[f["character"] for f in files]],
             ["Mode", *["Hard" if f["hard_mode"] else "Normal" for f in files]],

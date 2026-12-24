@@ -15,3 +15,10 @@ to `decode.py` (US release, SHA-1 in `decode.py`; the ROM is not committed).
 Shared page code is in `../report.py`.
 `report.md` and `index.html` are generated: edit `render.py`
 or `METHODOLOGY.md`, not the outputs.
+
+The screenshots in `screens/` come from `../screens.py`, which needs the ROM and the
+driver built from `../../ffta/emu.c`:
+
+```
+cd .. && uv run screens.py --emu ./emu cotm=/path/to/cotm.gba
+```

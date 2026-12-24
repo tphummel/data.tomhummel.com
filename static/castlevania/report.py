@@ -1,5 +1,6 @@
 """Page writer and small helpers shared by the three Castlevania reports."""
 import re
+import base64
 from html import escape
 from pathlib import Path
 
@@ -36,6 +37,10 @@ svg .w{fill:#d4a017}
 svg line{stroke:var(--ink);stroke-width:1.5}
 svg line.d{stroke:var(--gold);stroke-width:1.5;stroke-dasharray:2 2}
 svg circle{fill:var(--gold);stroke:var(--ink);stroke-width:1}
+.screens{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.screens figure{margin:0;width:min(480px,100%)}
+.screens img{display:block;width:100%;height:auto;image-rendering:pixelated;border-radius:6px}
+.screens figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
 """
 
 
@@ -139,6 +144,17 @@ class Doc:
                 for x, y, tip in markers]
         self.md.append(f"*({label}: the map is drawn in index.html)*\n")
         self.html.append("".join(out) + "</svg>")
+
+    def screens(self, here, captions):
+        """"From the game": screens/NAME.png, embedded in index.html, linked from report.md."""
+        self.heading(2, "From the game")
+        figures = []
+        for name, caption in captions:
+            data = base64.b64encode((here / f"screens/{name}.png").read_bytes()).decode()
+            self.md.append(f"![{caption}](screens/{name}.png)\n\n*{caption}*\n")
+            figures.append(f'<figure><img src="data:image/png;base64,{data}" width="480" height="320" '
+                           f'alt="{escape(caption)}"><figcaption>{escape(caption)}</figcaption></figure>')
+        self.html.append('<div class="screens">' + "".join(figures) + "</div>")
 
     def write(self, here: Path, title):
         appendix = (here / "METHODOLOGY.md").read_text()

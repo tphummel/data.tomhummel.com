@@ -11,6 +11,24 @@
 | Bosses | 18/18 |
 | Bestiary | 99/100 |
 
+## From the game
+
+![Title screen](screens/title.png)
+
+*Title screen*
+
+![Juste fighting a Peeping Eye in the Clock Tower](screens/action.png)
+
+*Juste fighting a Peeping Eye in the Clock Tower*
+
+![TOM's status screen](screens/status.png)
+
+*TOM's status screen*
+
+![The in-game map of Castle B](screens/map.png)
+
+*The in-game map of Castle B*
+
 ## File 1: TOM
 
 | Stat | Value |
@@ -391,6 +409,7 @@ All paths are relative to `static/castlevania/harmony-of-dissonance/`.
 | `data/save.json` | Every decoded value. |
 | `locations.json` | One-off pickups: collected-flag number, item and place. |
 | `names.json` | Cached from the ROM: names, enemy figures, map layout and walls. |
+| `screens/`, `../screens.py` | Screenshots, and the script that captures them by playing the save in mGBA. |
 | `render.py` | Writes `index.html` and `report.md`. |
 | `verify.py` | Checks that independent values in the save agree. |
 
@@ -409,6 +428,11 @@ Item and enemy names, enemy figures, the two castles' layout and their walls
 come from the ROM. The map bits start 0x128 into the slot, as two 32-column
 halves of 40 rows, each row holding a Castle A word and a Castle B word.
 `verify.py` recomputes the 200.0% completion from them.
+
+### Screenshots
+
+Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
+artwork belongs to Konami.
 
 ### Limits
 

@@ -9,6 +9,7 @@ All paths are relative to `static/castlevania/circle-of-the-moon/`.
 | `data/save.json` | Every decoded value. |
 | `names.json` | Item names, pickup types and equipment bonuses, cached from the ROM (upgrade flag numbers come from the sources below). |
 | `locations.json` | Where each placed pickup is, and where the ROM defines it. |
+| `screens/`, `../screens.py` | Screenshots, and the script that captures them by playing the save in mGBA. |
 | `render.py` | Writes `index.html` and `report.md`. |
 | `verify.py` | Checks that independent values in the save agree. |
 
@@ -30,6 +31,11 @@ kind of item each uncollected pickup is.
 No ROM table of the castle layout was found. The map drawn is the union of the
 files' visited squares, which is the whole castle because one file has all 980,
 the number the game divides by for its percentage.
+
+### Screenshots
+
+Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
+artwork belongs to Konami.
 
 ### Limits
 

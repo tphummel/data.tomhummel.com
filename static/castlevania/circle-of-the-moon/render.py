@@ -33,6 +33,13 @@ def main():
               ("DSS cards", f"{len(top['attribute_cards']) + len(top['action_cards'])}/20"),
               ("Bosses", f"{have(top['bosses'])}/{len(top['bosses'])}")])
 
+    doc.screens(HERE, [
+        ("title", "Title screen"),
+        ("action", "Nathan's whip landing on a poltergeist, just outside the save room"),
+        ("status", "TOM's status screen"),
+        ("map", "The in-game map, 100.0%"),
+    ])
+
     doc.heading(2, "The files")
     doc.table(["", *[f"File {f['file']}: {f['name']}" for f in files]], [
         ["Class", *[f["class"] for f in files]],

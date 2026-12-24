@@ -12,6 +12,24 @@
 | Gold | 257,341 |
 | Mode | Hard |
 
+## From the game
+
+![Title screen](screens/title.png)
+
+*Title screen*
+
+![Soma swinging Claimh Solais (staged: see the appendix)](screens/action.png)
+
+*Soma swinging Claimh Solais (staged: see the appendix)*
+
+![TOM's status screen](screens/status.png)
+
+*TOM's status screen*
+
+![The in-game map, 100.0% (staged: see the appendix)](screens/map.png)
+
+*The in-game map, 100.0% (staged: see the appendix)*
+
 ## The files
 
 |  | File 1: TOM |
@@ -463,6 +481,7 @@ All paths are relative to `static/castlevania/aria-of-sorrow/`.
 | `decode.py` | Reads the save, writes `data/save.json`. |
 | `data/save.json` | Every decoded value. |
 | `names.json` | Cached from the ROM: names, enemy figures, map layout, walls and pickups. |
+| `screens/`, `../screens.py` | Screenshots, and the script that captures them by playing the save in mGBA. |
 | `render.py` | Writes `index.html` and `report.md`. |
 | `verify.py` | Checks that independent values in the save agree. |
 
@@ -479,6 +498,15 @@ read from the ROM, using the table addresses in the decompilation. `verify.py`
 confirms that everything equipped is held, that the map bits give the stored
 percentage (848 squares are 100.0%), that obtained drops come from defeated
 enemies, and that an ability not held is still lying in a room.
+
+### Screenshots
+
+Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
+artwork belongs to Konami.
+
+Aria's save sits in the Chaotic Realm, where the game's map screen is blank. For the map and action pictures,
+`../screens.py` moves a temporary copy of the save to the first save room in the Castle Corridor.
+Nothing decoded in this report comes from that copy.
 
 ### Limits
 
