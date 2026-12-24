@@ -1,0 +1,286 @@
+{
+ "kinds": {
+  "progress": "Progress, decoded in this report",
+  "check": "Text markers, block table and checksums",
+  "suspend": "Suspended battle: only its chapter, turn and clock are read",
+  "state": "Named, but not progress (options, cursor, link play)",
+  "leftover": "Left over: the game no longer treats it as valid",
+  "unknown": "Not identified"
+ },
+ "totals": {
+  "progress": 2930,
+  "check": 73,
+  "suspend": 0,
+  "state": 71,
+  "leftover": 5788,
+  "unknown": 0
+ },
+ "unknown_offsets": [],
+ "regions": [
+  {
+   "name": "File 3: units",
+   "kind": "progress",
+   "bytes": 659
+  },
+  {
+   "name": "File 1: units",
+   "kind": "progress",
+   "bytes": 414
+  },
+  {
+   "name": "File 2: units",
+   "kind": "progress",
+   "bytes": 396
+  },
+  {
+   "name": "File 3: battle records",
+   "kind": "progress",
+   "bytes": 393
+  },
+  {
+   "name": "File 1: battle records",
+   "kind": "progress",
+   "bytes": 235
+  },
+  {
+   "name": "File 2: battle records",
+   "kind": "progress",
+   "bytes": 234
+  },
+  {
+   "name": "File 3: convoy",
+   "kind": "progress",
+   "bytes": 167
+  },
+  {
+   "name": "File 3: chapter log",
+   "kind": "progress",
+   "bytes": 93
+  },
+  {
+   "name": "File 1: chapter log",
+   "kind": "progress",
+   "bytes": 43
+  },
+  {
+   "name": "File 2: chapter log",
+   "kind": "progress",
+   "bytes": 43
+  },
+  {
+   "name": "File 2: convoy",
+   "kind": "progress",
+   "bytes": 35
+  },
+  {
+   "name": "File 1: convoy",
+   "kind": "progress",
+   "bytes": 27
+  },
+  {
+   "name": "File 3: world map",
+   "kind": "progress",
+   "bytes": 26
+  },
+  {
+   "name": "File 2: clock, gold, chapter, route",
+   "kind": "progress",
+   "bytes": 19
+  },
+  {
+   "name": "File 3: clock, gold, chapter, route",
+   "kind": "progress",
+   "bytes": 19
+  },
+  {
+   "name": "File 1: clock, gold, chapter, route",
+   "kind": "progress",
+   "bytes": 17
+  },
+  {
+   "name": "File 1: world map",
+   "kind": "progress",
+   "bytes": 17
+  },
+  {
+   "name": "File 2: world map",
+   "kind": "progress",
+   "bytes": 17
+  },
+  {
+   "name": "File 3: story and chest flags",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "Ranking tables",
+   "kind": "progress",
+   "bytes": 12
+  },
+  {
+   "name": "File 3: tower and ruins records",
+   "kind": "progress",
+   "bytes": 11
+  },
+  {
+   "name": "Sound room tracks",
+   "kind": "progress",
+   "bytes": 7
+  },
+  {
+   "name": "File 1: story and chest flags",
+   "kind": "progress",
+   "bytes": 5
+  },
+  {
+   "name": "File 2: story and chest flags",
+   "kind": "progress",
+   "bytes": 5
+  },
+  {
+   "name": "Header: support conversations seen",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "Header: characters met",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 1: funds total",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 2: funds total",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 3: funds total",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 1: tower and ruins records",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File 2: tower and ruins records",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Header: games cleared",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Header: finished playthroughs",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Block table",
+   "kind": "check",
+   "bytes": 51
+  },
+  {
+   "name": "Header: name and magic numbers",
+   "kind": "check",
+   "bytes": 12
+  },
+  {
+   "name": "Memory test text",
+   "kind": "check",
+   "bytes": 4
+  },
+  {
+   "name": "Header: checksum",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Ranking tables: marker",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Sound room: marker",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "File 3: running ranks and options",
+   "kind": "state",
+   "bytes": 13
+  },
+  {
+   "name": "File 2: running ranks and options",
+   "kind": "state",
+   "bytes": 11
+  },
+  {
+   "name": "File 1: running ranks and options",
+   "kind": "state",
+   "bytes": 10
+  },
+  {
+   "name": "File 1: world map monster seed",
+   "kind": "state",
+   "bytes": 8
+  },
+  {
+   "name": "File 2: world map monster seed",
+   "kind": "state",
+   "bytes": 8
+  },
+  {
+   "name": "File 3: world map monster seed",
+   "kind": "state",
+   "bytes": 8
+  },
+  {
+   "name": "File 1: profile and menu state",
+   "kind": "state",
+   "bytes": 3
+  },
+  {
+   "name": "File 2: profile and menu state",
+   "kind": "state",
+   "bytes": 3
+  },
+  {
+   "name": "File 3: profile and menu state",
+   "kind": "state",
+   "bytes": 3
+  },
+  {
+   "name": "Link arena settings",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "Header: link and ending flags",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Header: last file and suspend used",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Suspended battle, copy 2",
+   "kind": "leftover",
+   "bytes": 2905
+  },
+  {
+   "name": "Suspended battle, copy 1",
+   "kind": "leftover",
+   "bytes": 2883
+  }
+ ]
+}
