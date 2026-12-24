@@ -9,6 +9,8 @@ Everything for this report is in one folder. The game ROM is not included.
 | `input/screen.json` | Values read from the game's own screens, compared with the decoding by `verify.py`. |
 | `data/save.json` | Everything decoded from the save, including every collected item's room and position. |
 | `data/tables.json` | Area names, tank totals and story flag names. |
+| `data/maps.json` | The game's area maps, map tile graphics, colours and room positions, read from the ROM. |
+| `maps.py`, `mapview.py` | Rebuild `data/maps.json` from your own ROM, and draw the maps. |
 | `decode.py` | Save to `data/save.json`. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
@@ -54,6 +56,15 @@ were calibrated against the text markers inside each file.
 
 The item percentage is the number of abilities (14 at most) plus the number of tanks (86 at most).
 
+## Maps
+
+Each area's map is a 32 by 32 grid of tiles, stored compressed in the ROM. `maps.py` finds it using
+the addresses in the decompilation's `database.json`. Visited squares come from the save and are
+coloured as the game colours them. Rooms the map station does not reveal are drawn faintly until
+visited. Each collected item is placed using its room's position on the map, and turns that square's
+dot into a ring, as the game does. The explored percentage is visited squares over all non-empty
+squares, secret rooms included. The game itself shows no such figure.
+
 ## Checks
 
 `verify.py` confirms that every file passes its checksum in both copies, that the collected item
@@ -68,8 +79,7 @@ were read by eye.
   that play resumes mid-motion.
 - The time attack records and password data, the demo recording and the debug block outside the
   three files.
-- Map squares are drawn from the visited bits alone. The game's full map for each area is in the ROM
-  and is not reproduced, so there is no percentage of the map explored.
+- The maps do not show the changes the game makes to them as the story goes on, such as boss markers.
 - The boss times are the clock values the game stores for its time attack password. Mecha Ridley's is
   absent from file A, which was saved before that fight.
 
@@ -77,6 +87,7 @@ were read by eye.
 
 ```sh
 uv run tables.py /path/to/mzm
+uv run maps.py --rom /path/to/zero-mission.gba --decomp /path/to/mzm
 uv run decode.py
 uv run render.py
 uv run verify.py

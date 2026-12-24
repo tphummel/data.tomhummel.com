@@ -36,7 +36,7 @@ let build, urls = [];
 async function start() {
   const python = await loadPyodide();
   python.FS.mkdirTree("/app/data");
-  for (const file of ["decode.py", "render.py", "data/tables.json"]) {
+  for (const file of ["decode.py", "render.py", "mapview.py", "data/tables.json", "data/maps.json"]) {
     const reply = await fetch("../" + file);
     if (!reply.ok) throw new Error(`could not load ${file}`);
     python.FS.writeFile("/app/" + file, await reply.text());

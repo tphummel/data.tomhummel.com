@@ -6,6 +6,7 @@ Usage: uv run verify.py
 import json
 from pathlib import Path
 
+import mapview
 from decode import decode
 
 HERE = Path(__file__).parent
@@ -30,6 +31,11 @@ def main():
         for kind, total in s["tanks"].items():
             check(f"file {letter}: {kind} tank records match the equipment total ({total})",
                   sum(a["tanks"][kind] for a in s["areas"]) == total)
+        check(f"file {letter}: every visited square is a room on the game's map",
+              all(mapview.explored(i, a["map_rows"])[0] == a["map_tiles"] for i, a in enumerate(s["areas"])))
+        check(f"file {letter}: every collected item falls on a room on the game's map",
+              all(mapview.AREAS[i]["tiles"][y * 32 + x] & 0x3FF != mapview.BLANK
+                  for i, a in enumerate(s["areas"]) for x, y in mapview.item_squares(i, a["items"])))
         records = sum(len(a["items"]) for a in s["areas"])
         check(f"file {letter}: {records} item records match the {s['percentage']}% formula", records == s["percentage"])
 

@@ -31,7 +31,7 @@ Have a save of your own? [Build a report from it](tool/index.html).
 | Missiles | 130 / 130 | 99 / 155 | 1 / 5 |
 | Super Missiles | 12 / 12 | 1 / 10 | 0 / 0 |
 | Power Bombs | 4 / 4 | 0 / 0 | 0 / 0 |
-| Map squares visited | 956 | 844 | 51 |
+| Map explored | 956 / 1180 squares (81%) | 844 / 1180 squares (71%) | 51 / 1180 squares (4%) |
 | Hatches opened | 385 | 358 | 23 |
 
 ## File A
@@ -55,20 +55,22 @@ Have a save of your own? [Build a report from it](tool/index.html).
 
 ### Tanks and items by area
 
-| Area | Energy | Missile | Super | Power Bomb | Map squares | Hatches | Map downloaded |
+| Area | Energy | Missile | Super | Power Bomb | Explored | Hatches | Map downloaded |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Brinstar | 2 / 3 | 7 / 10 | 0 / 1 | 0 / 0 | 156 | 71 | yes |
-| Kraid | 1 / 2 | 4 / 9 | 0 / 0 | 0 / 0 | 126 | 74 | yes |
-| Norfair | 0 / 1 | 9 / 13 | 1 / 2 | 0 / 1 | 193 | 89 | yes |
-| Ridley | 2 / 3 | 4 / 13 | 2 / 3 | 0 / 0 | 99 | 49 | yes |
-| Tourian | 0 / 0 | 0 / 1 | 0 / 0 | 0 / 1 | 62 | 25 | no |
-| Crateria | 0 / 0 | 2 / 3 | 0 / 1 | 0 / 1 | 76 | 12 | no |
-| Chozodia | 0 / 3 | 0 / 1 | 3 / 8 | 2 / 6 | 244 | 65 | yes |
-| Total | 5 / 12 | 26 / 50 | 6 / 15 | 2 / 9 | 956 | 385 |  |
+| Brinstar | 2 / 3 | 7 / 10 | 0 / 1 | 0 / 0 | 156 / 168 (92%) | 71 | yes |
+| Kraid | 1 / 2 | 4 / 9 | 0 / 0 | 0 / 0 | 126 / 136 (92%) | 74 | yes |
+| Norfair | 0 / 1 | 9 / 13 | 1 / 2 | 0 / 1 | 193 / 218 (88%) | 89 | yes |
+| Ridley | 2 / 3 | 4 / 13 | 2 / 3 | 0 / 0 | 99 / 125 (79%) | 49 | yes |
+| Tourian | 0 / 0 | 0 / 1 | 0 / 0 | 0 / 1 | 62 / 67 (92%) | 25 | no |
+| Crateria | 0 / 0 | 2 / 3 | 0 / 1 | 0 / 1 | 76 / 130 (58%) | 12 | no |
+| Chozodia | 0 / 3 | 0 / 1 | 3 / 8 | 2 / 6 | 244 / 336 (72%) | 65 | yes |
+| Total | 5 / 12 | 26 / 50 | 6 / 15 | 2 / 9 | 956 / 1180 (81%) | 385 |  |
 
-### Where you have been
+### Maps
 
-The visited map of each area is drawn in the web version.
+The game's full map of each area, coloured by where this file has been.
+
+The maps are in the web version.
 
 ### Time at each recorded boss
 
@@ -113,20 +115,22 @@ Struck-through equipment is owned but switched off.
 
 ### Tanks and items by area
 
-| Area | Energy | Missile | Super | Power Bomb | Map squares | Hatches | Map downloaded |
+| Area | Energy | Missile | Super | Power Bomb | Explored | Hatches | Map downloaded |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Brinstar | 3 / 3 | 7 / 10 | 0 / 1 | 0 / 0 | 157 | 73 | yes |
-| Kraid | 2 / 2 | 5 / 9 | 0 / 0 | 0 / 0 | 127 | 76 | yes |
-| Norfair | 1 / 1 | 12 / 13 | 2 / 2 | 0 / 1 | 194 | 93 | yes |
-| Ridley | 3 / 3 | 6 / 13 | 3 / 3 | 0 / 0 | 107 | 48 | yes |
-| Tourian | 0 / 0 | 0 / 1 | 0 / 0 | 0 / 1 | 62 | 24 | no |
-| Crateria | 0 / 0 | 1 / 3 | 0 / 1 | 0 / 1 | 66 | 12 | no |
-| Chozodia | 0 / 3 | 0 / 1 | 0 / 8 | 0 / 6 | 131 | 32 | yes |
-| Total | 9 / 12 | 31 / 50 | 5 / 15 | 0 / 9 | 844 | 358 |  |
+| Brinstar | 3 / 3 | 7 / 10 | 0 / 1 | 0 / 0 | 157 / 168 (93%) | 73 | yes |
+| Kraid | 2 / 2 | 5 / 9 | 0 / 0 | 0 / 0 | 127 / 136 (93%) | 76 | yes |
+| Norfair | 1 / 1 | 12 / 13 | 2 / 2 | 0 / 1 | 194 / 218 (88%) | 93 | yes |
+| Ridley | 3 / 3 | 6 / 13 | 3 / 3 | 0 / 0 | 107 / 125 (85%) | 48 | yes |
+| Tourian | 0 / 0 | 0 / 1 | 0 / 0 | 0 / 1 | 62 / 67 (92%) | 24 | no |
+| Crateria | 0 / 0 | 1 / 3 | 0 / 1 | 0 / 1 | 66 / 130 (50%) | 12 | no |
+| Chozodia | 0 / 3 | 0 / 1 | 0 / 8 | 0 / 6 | 131 / 336 (38%) | 32 | yes |
+| Total | 9 / 12 | 31 / 50 | 5 / 15 | 0 / 9 | 844 / 1180 (71%) | 358 |  |
 
-### Where you have been
+### Maps
 
-The visited map of each area is drawn in the web version.
+The game's full map of each area, coloured by where this file has been.
+
+The maps are in the web version.
 
 ### Time at each recorded boss
 
@@ -150,20 +154,22 @@ The visited map of each area is drawn in the web version.
 
 ### Tanks and items by area
 
-| Area | Energy | Missile | Super | Power Bomb | Map squares | Hatches | Map downloaded |
+| Area | Energy | Missile | Super | Power Bomb | Explored | Hatches | Map downloaded |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Brinstar | 0 / 3 | 1 / 10 | 0 / 1 | 0 / 0 | 51 | 23 | no |
-| Kraid | 0 / 2 | 0 / 9 | 0 / 0 | 0 / 0 | 0 | 0 | no |
-| Norfair | 0 / 1 | 0 / 13 | 0 / 2 | 0 / 1 | 0 | 0 | no |
-| Ridley | 0 / 3 | 0 / 13 | 0 / 3 | 0 / 0 | 0 | 0 | no |
-| Tourian | 0 / 0 | 0 / 1 | 0 / 0 | 0 / 1 | 0 | 0 | no |
-| Crateria | 0 / 0 | 0 / 3 | 0 / 1 | 0 / 1 | 0 | 0 | no |
-| Chozodia | 0 / 3 | 0 / 1 | 0 / 8 | 0 / 6 | 0 | 0 | no |
-| Total | 0 / 12 | 1 / 50 | 0 / 15 | 0 / 9 | 51 | 23 |  |
+| Brinstar | 0 / 3 | 1 / 10 | 0 / 1 | 0 / 0 | 51 / 168 (30%) | 23 | no |
+| Kraid | 0 / 2 | 0 / 9 | 0 / 0 | 0 / 0 | 0 / 136 (0%) | 0 | no |
+| Norfair | 0 / 1 | 0 / 13 | 0 / 2 | 0 / 1 | 0 / 218 (0%) | 0 | no |
+| Ridley | 0 / 3 | 0 / 13 | 0 / 3 | 0 / 0 | 0 / 125 (0%) | 0 | no |
+| Tourian | 0 / 0 | 0 / 1 | 0 / 0 | 0 / 1 | 0 / 67 (0%) | 0 | no |
+| Crateria | 0 / 0 | 0 / 3 | 0 / 1 | 0 / 1 | 0 / 130 (0%) | 0 | no |
+| Chozodia | 0 / 3 | 0 / 1 | 0 / 8 | 0 / 6 | 0 / 336 (0%) | 0 | no |
+| Total | 0 / 12 | 1 / 50 | 0 / 15 | 0 / 9 | 51 / 1180 (4%) | 23 |  |
 
-### Where you have been
+### Maps
 
-The visited map of each area is drawn in the web version.
+The game's full map of each area, coloured by where this file has been.
+
+The maps are in the web version.
 
 ### Story flags: 6 of 78 set
 
@@ -178,6 +184,12 @@ The visited map of each area is drawn in the web version.
 | Difficulties cleared | Normal |
 | Ending pictures in the gallery | 1 (numbers: 0) |
 | Pictures from linking with Metroid Fusion | 0 |
+
+## Map reference
+
+Every area in full, secret rooms included, as if all of it had been visited. Items are shown uncollected.
+
+The maps are in the web version.
 
 ## Save file
 
@@ -202,6 +214,8 @@ Everything for this report is in one folder. The game ROM is not included.
 | `input/screen.json` | Values read from the game's own screens, compared with the decoding by `verify.py`. |
 | `data/save.json` | Everything decoded from the save, including every collected item's room and position. |
 | `data/tables.json` | Area names, tank totals and story flag names. |
+| `data/maps.json` | The game's area maps, map tile graphics, colours and room positions, read from the ROM. |
+| `maps.py`, `mapview.py` | Rebuild `data/maps.json` from your own ROM, and draw the maps. |
 | `decode.py` | Save to `data/save.json`. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
@@ -247,6 +261,15 @@ were calibrated against the text markers inside each file.
 
 The item percentage is the number of abilities (14 at most) plus the number of tanks (86 at most).
 
+### Maps
+
+Each area's map is a 32 by 32 grid of tiles, stored compressed in the ROM. `maps.py` finds it using
+the addresses in the decompilation's `database.json`. Visited squares come from the save and are
+coloured as the game colours them. Rooms the map station does not reveal are drawn faintly until
+visited. Each collected item is placed using its room's position on the map, and turns that square's
+dot into a ring, as the game does. The explored percentage is visited squares over all non-empty
+squares, secret rooms included. The game itself shows no such figure.
+
 ### Checks
 
 `verify.py` confirms that every file passes its checksum in both copies, that the collected item
@@ -261,8 +284,7 @@ were read by eye.
   that play resumes mid-motion.
 - The time attack records and password data, the demo recording and the debug block outside the
   three files.
-- Map squares are drawn from the visited bits alone. The game's full map for each area is in the ROM
-  and is not reproduced, so there is no percentage of the map explored.
+- The maps do not show the changes the game makes to them as the story goes on, such as boss markers.
 - The boss times are the clock values the game stores for its time attack password. Mecha Ridley's is
   absent from file A, which was saved before that fight.
 
@@ -270,6 +292,7 @@ were read by eye.
 
 ```sh
 uv run tables.py /path/to/mzm
+uv run maps.py --rom /path/to/zero-mission.gba --decomp /path/to/mzm
 uv run decode.py
 uv run render.py
 uv run verify.py
