@@ -52,7 +52,7 @@ Babus, the Runeseeker, has all six job abilities mastered: Explode, Stillness, Q
 
 ### Picking it back up
 
-All 24 story missions are done. Jagd Helje is in progress, and a battle against the Bloodthirsters is paused in the quicksave. The report explains [how to resume and what is left](/ffta/#resume).
+All 24 story missions are done. Jagd Helje is in progress, 45 quests are on offer and 17 are waiting to return, and a battle against the Bloodthirsters is paused in the quicksave. The report explains [how to resume and what is left](/ffta/#resume).
 
 ### What is decoded
 
@@ -64,18 +64,18 @@ All 24 story missions are done. Jagd Helje is in progress, and a battle against 
 
 ### What is not yet decoded
 
-More than four fifths of the non-zero bytes in the save are decoded. The [report lists every remaining byte](/ffta/#not-decoded) with what is known about it. Of the 596 left:
+More than four fifths of the non-zero bytes in the save are decoded. The [report lists every remaining byte](/ffta/#not-decoded) with what is known about it. Of the 590 left:
 
 | Status | Bytes | What it means |
 |---|---|---|
-| Likely purpose | 232 | The game code or a community source hints at what it is for. |
-| Unresolved | 324 | No confirmed meaning. |
+| Likely purpose | 170 | The game code or a community source hints at what it is for. |
+| Unresolved | 380 | No confirmed meaning. |
 | Working data | 40 | The game's own bookkeeping, not a record of play. |
 
 The largest open items:
 
 - **Unit records:** nine bytes that may mark job mastery, and a few single bytes.
-- **Quest list:** two unknown bytes and a fee status in each entry.
+- **Quest list:** three unknown bytes in each entry.
 - **World map:** a few bytes in each area with no known meaning.
 - **Event flags:** 158 set flags have no names. Some appear to be mission unlock conditions.
 

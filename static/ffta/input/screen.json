@@ -410,5 +410,26 @@
   "item": "Vigilante",
   "law_card": "Chivalry",
   "cancellable": true
+ },
+ "pub_visit": {
+  "town": "Muscadet",
+  "days_to_travel": 2,
+  "date": "Madmoon 17",
+  "missions": [
+   "Yellow Powerz",
+   "You, Immortal",
+   "Mythril Rush",
+   "Clocktower",
+   "Sprohm Meet",
+   "Run For Fun",
+   "Coo's Break",
+   "Crusite Alloy",
+   "A Worthy Eye",
+   "Darn Kids",
+   "On The Waves",
+   "Mirage Town",
+   "Swap Meet",
+   "Conundrum"
+  ]
  }
 }

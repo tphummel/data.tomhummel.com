@@ -219,6 +219,10 @@ def unit(b, index, rom):
     }
 
 
+# Byte 2 of a quest entry, worked out by watching it in the emulator.
+QUEST_STATUS = {0x08: "on offer", 0x04: "on offer, seen", 0x0C: "waiting to return", 0x00: "accepted"}
+
+
 def quests(buf, rom):
     """The clan's quest list: 16-byte records from 0x21C8 up to 0x25C8."""
     out = []
@@ -230,6 +234,7 @@ def quests(buf, rom):
             continue
         out.append({"id": quest, "name": name,
                     "reward_items": [rom.reward(u16(rec, x)) for x in (8, 10) if u16(rec, x)],
+                    "status": QUEST_STATUS.get(rec[2], f"unknown 0x{rec[2]:02X}"),
                     "days_left": None if rec[3] == 0xFF else rec[3],
                     "law_cards": [rom.law_card(u16(rec, x))["name"] for x in (12, 14) if u16(rec, x)],
                     "raw": rec.hex(" ")})
@@ -348,7 +353,7 @@ UNIT_FIELDS = [(0, 2), (4, 11), (0x34, 0x35), (0xF6, 0xFB), (0x101, 0x102), (0x1
                (0xF1, 0xF3), (0x102, 0x104), (0xFE, 0x100), (0x106, 0x107), (0x16, 0x18)]
 RECORDS = [  # label, start, count, size, fields read
     ("Unit records", 0x80, 24, 0x108, UNIT_FIELDS),
-    ("Quest list", 0x21C8, 64, 16, [(0, 2), (3, 4), (8, 16)]),
+    ("Quest list", 0x21C8, 64, 16, [(0, 1), (2, 4), (8, 16)]),
     ("Mission items", 0x2B08, 64, 4, [(0, 1)]),
     ("World map", 0x2CC1, 30, 12, [(0, 1), (2, 3)]),
     ("Monster bank", 0x2E78, 20, 16, [(0, 2), (5, 6), (7, 16)]),
@@ -386,8 +391,8 @@ FIELDS = [  # record, offsets, status, note
     ("Unit records", range(0xFC, 0xFE), PARTIAL, "Movement data read by battle code, next to Jump."),
     ("Unit records", [0x104], PARTIAL, "Unit state. A community tool reads 0xFF as ready."),
     ("Unit records", [0x3D, 0xFB, 0x107], UNKNOWN, "No confirmed meaning. 0xFB counts 0 to 5 across the six main units."),
-    ("Quest list", [2], PARTIAL, "Information fee status, per the Japanese address list."),
-    ("Quest list", [6, 7], UNKNOWN, "The same list also marks these unknown."),
+    ("Quest list", [1], UNKNOWN, "Bit 0 is part of the mission ID. The meaning of the other bits is unknown."),
+    ("Quest list", [6, 7], UNKNOWN, "Rewritten when a quest is accepted, so probably progress from then on. What they hold while on offer is unknown."),
     ("World map", range(3, 12), UNKNOWN, "A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs."),
     ("Monster bank", range(16), UNKNOWN, "One pen byte with no known use."),
 ]
@@ -425,7 +430,8 @@ def undecoded(buf, rom):
     left, other_flags = [], 0
     for o in range(END):
         value = buf[o] & ~masks[o] & 0xFF
-        if known[o] or not value:
+        id_bit_only = o in record_of and record_of[o] == ("Quest list", 1) and value == 1
+        if known[o] or not value or id_bit_only:
             continue
         left.append(o)
         if FLAGS <= o < 0x2030:

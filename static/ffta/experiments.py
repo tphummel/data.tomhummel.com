@@ -12,6 +12,7 @@ import shutil
 import struct
 import subprocess
 import tempfile
+from collections import Counter
 from pathlib import Path
 
 import decode
@@ -132,6 +133,37 @@ def main():
         {"item": n + 1, "removed": e.read(f"item{n}.ram")[at + 0x2A:at + 0x34] != save[at + 0x2A:at + 0x34],
          "bytes_0x0C_to_0x14": e.read(f"item{n}.ram")[at + 0x0C:at + 0x15].hex(" ")} for n in range(5)]
     out["bytes_0x0C_to_0x14_in_save"] = save[at + 0x0C:at + 0x15].hex(" ")
+
+    # Travel to a town, open its pub and accept a mission, watching the quest entries.
+    def entries(name):
+        ram_ = e.read(name)
+        found = {}
+        for at in range(0x21C8, 0x25C8, 16):
+            mission = struct.unpack_from("<H", ram_, at)[0] & 0x1FF
+            if mission:
+                found[mission] = ram_[at:at + 16]
+        return found
+
+    e.run(["restore map.st", "tap RIGHT 50 30", "tap A 6 400", "dump arrive.ram",
+           "tap A 6 200", "tap A 6 200", "run 300", "tap B 6 150", "tap DOWN 6 40",
+           "tap A 6 200", "dump pub.ram", "state pub.st"])
+    e.run(["restore pub.st", "tap DOWN 4 20"] + ["tap A 6 200"] * 8 + ["dump accept.ram"])
+    before, arrive, pub, accept = (entries(n) for n in ("map.ram", "arrive.ram", "pub.ram", "accept.ram"))
+
+    def moves(a, b):
+        return dict(sorted(Counter(f"{a[q][2]:02x}>{b[q][2]:02x}" for q in a if q in b).items()))
+
+    taken = [q for q in pub if q in accept and accept[q][2] == 0 and pub[q][2] != 0]
+    ram_ = e.read("accept.ram")
+    out["quests"] = {
+        "state_changes_on_the_road": moves(before, arrive),
+        "state_changes_on_opening_the_pub_list": moves(arrive, pub),
+        "waiting_entries_dropped_on_the_road": sorted(
+            {before[q][3] for q in before if q not in arrive and before[q][2] == 0x0C}),
+        "accepted": [{"mission": q, "before": pub[q][:8].hex(" "), "after": accept[q][:8].hex(" ")} for q in taken],
+        "units_dispatched_to_it": sum(struct.unpack_from("<H", ram_, 0x80 + i * 0x108 + 0x16)[0] in taken
+                                      for i in range(24)) if taken else 0,
+    }
 
     shutil.rmtree(e.dir)
     (HERE / "data/experiments.json").write_text(json.dumps(out, indent=1) + "\n")

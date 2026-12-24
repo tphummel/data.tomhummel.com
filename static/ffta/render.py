@@ -170,8 +170,11 @@ def resume(doc, d):
     listed = d["missions"]["listed"]
     story = listed[:24]  # the list opens with the story missions, ending at Royal Valley
     todo = {m["id"] for m in listed if not m["cleared"]}
-    offers = sorted((q for q in d["quests"] if q["id"] in todo and q["name"] != now["name"]),
-                    key=lambda q: (q["days_left"] is None, q["days_left"], q["name"]))
+    open_ = [q for q in d["quests"] if q["id"] in todo and q["name"] != now["name"]]
+    by_days = lambda q: (q["days_left"] is None, q["days_left"] or 0, q["name"])
+    offers = sorted((q for q in open_ if q["status"].startswith("on offer")), key=by_days)
+    waiting = sorted((q for q in open_ if q["status"] == "waiting to return"), key=by_days)
+    pub = json.loads((HERE / "input/screen.json").read_text())["pub_visit"]
     skills = {s["name"]: s["level"] for s in d["clan_skills"]}
     missing = "; ".join(
         f"{r['item']} ({', '.join(f'{k} {v}, now {skills[k]}' for k, v in r['needs'].items())})"
@@ -208,17 +211,24 @@ def resume(doc, d):
     doc.bullets([
         "Resume the paused battle, or skip it by loading the regular save.",
         f"Finish {now['name']}.",
-        "Look at the offers about to expire before moving far: moving between areas passes days.",
+        f"Visit a pub. In the emulator, travelling to {pub['town']} took {pub['days_to_travel']} days "
+        f"and its pub listed {len(pub['missions'])} missions. Offers with no more days left than the trip "
+        "takes are gone when you arrive.",
+        "Expect fights on the road. The Bloodthirsters attacked on the way back.",
         f"Longer goals: {len(todo)} missions still uncleared, and {30 - freed} of 30 areas not freed.",
         f"Clan rewards not yet earned: {missing}.",
         *[c + "." for c in close],
     ])
     doc.heading(3, f"Uncleared missions on the quest list ({len(offers)})", "resume-offers")
-    doc.para("Days left as of the regular save. I have not visited a pub to check which of these "
-             "are on offer there.")
+    doc.para("On offer at the time of the regular save, with the days left to take each one. "
+             "Not every pub or area need list all of them.")
     doc.table(["Mission", "Days left", "Item rewards"],
               [[q["name"], q["days_left"] if q["days_left"] is not None else "no limit",
                 ", ".join(q["reward_items"]) or "none"] for q in offers], numeric=(1,))
+    doc.heading(3, f"Uncleared missions waiting to return ({len(waiting)})", "resume-waiting")
+    doc.para("These are on the quest list but cannot be taken yet. The number counts down as days "
+             "pass, and the entry leaves the list when it reaches zero.")
+    doc.table(["Mission", "Days to go"], [[q["name"], q["days_left"]] for q in waiting], numeric=(1,))
 
 
 def career(doc, d):
@@ -355,10 +365,11 @@ def world(doc, d):
 
 def quests(doc, d):
     doc.heading(2, "Quest list", "quests")
-    doc.para(f"The {len(d['quests'])} entries in the clan's quest list at the time of saving, with "
-             "their rewards and days left before they expire.")
-    doc.table(["Quest", "Days left", "Item rewards", "Law card rewards"],
-              [[q["name"], q["days_left"] if q["days_left"] is not None else "no limit",
+    doc.para(f"The {len(d['quests'])} entries in the clan's quest list at the time of saving. "
+             "For a quest on offer, Days is how long it stays. For one waiting to return, it is the "
+             "countdown until the entry is dropped.")
+    doc.table(["Quest", "Status", "Days", "Item rewards", "Law card rewards"],
+              [[q["name"], q["status"], q["days_left"] if q["days_left"] is not None else "no limit",
                 ", ".join(q["reward_items"]) or "none",
                 ", ".join(q["law_cards"]) or "none"] for q in d["quests"]])
 

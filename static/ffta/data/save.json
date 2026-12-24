@@ -26955,6 +26955,7 @@
     "reward_items": [
      "Silvril"
     ],
+    "status": "on offer",
     "days_left": 27,
     "law_cards": [
      "Anti: Addle"
@@ -26965,6 +26966,7 @@
     "id": 367,
     "name": "Demon Redux",
     "reward_items": [],
+    "status": "on offer",
     "days_left": null,
     "law_cards": [],
     "raw": "6f 01 08 ff 00 00 d0 00 00 00 00 00 00 00 00 00"
@@ -26976,6 +26978,7 @@
      "Bent Sword",
      "Ninja Gear"
     ],
+    "status": "on offer",
     "days_left": 28,
     "law_cards": [
      "Stop",
@@ -26990,6 +26993,7 @@
      "Materite",
      "Javelin"
     ],
+    "status": "waiting to return",
     "days_left": 2,
     "law_cards": [
      "Steal"
@@ -27003,6 +27007,7 @@
      "Ancient Text",
      "Shamshir"
     ],
+    "status": "waiting to return",
     "days_left": 12,
     "law_cards": [
      "Color Magic",
@@ -27017,6 +27022,7 @@
      "Beastsword",
      "Flurry Robe"
     ],
+    "status": "on offer",
     "days_left": 2,
     "law_cards": [
      "Aim",
@@ -27031,6 +27037,7 @@
      "Tonberrian",
      "Flame Shield"
     ],
+    "status": "on offer",
     "days_left": 2,
     "law_cards": [
      "Anti: Greatswords",
@@ -27045,6 +27052,7 @@
      "Runba's Tale",
      "Master Bow"
     ],
+    "status": "waiting to return",
     "days_left": 14,
     "law_cards": [
      "Anti: Sabers",
@@ -27059,6 +27067,7 @@
      "Insignia",
      "Aegis Shield"
     ],
+    "status": "waiting to return",
     "days_left": 16,
     "law_cards": [
      "Anti: Ice",
@@ -27073,6 +27082,7 @@
      "Crusite Alloy",
      "Lohengrin"
     ],
+    "status": "on offer",
     "days_left": 37,
     "law_cards": [
      "Anti: Steal",
@@ -27084,6 +27094,7 @@
     "id": 368,
     "name": "Newbie Hunt",
     "reward_items": [],
+    "status": "on offer",
     "days_left": null,
     "law_cards": [],
     "raw": "70 05 08 ff 00 00 0f 00 00 00 00 00 00 00 00 00"
@@ -27095,6 +27106,7 @@
      "Goldcap",
      "Scarab"
     ],
+    "status": "waiting to return",
     "days_left": 8,
     "law_cards": [
      "Silence",
@@ -27109,6 +27121,7 @@
      "Skull",
      "Death Claws"
     ],
+    "status": "on offer",
     "days_left": 40,
     "law_cards": [
      "Anti: Dmg2: Animal",
@@ -27120,6 +27133,7 @@
     "id": 371,
     "name": "Ezel's Letter",
     "reward_items": [],
+    "status": "on offer",
     "days_left": null,
     "law_cards": [],
     "raw": "73 09 08 ff 00 00 ca 00 00 00 00 00 00 00 00 00"
@@ -27131,6 +27145,7 @@
      "Kiddy Bread",
      "Pearl Blade"
     ],
+    "status": "waiting to return",
     "days_left": 15,
     "law_cards": [
      "Anti: Silence",
@@ -27145,6 +27160,7 @@
      "Zodiac Ore",
      "SaveTheQueen"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Anti: Charm"
@@ -27158,6 +27174,7 @@
      "Dame's Blush",
      "Kain's Lance"
     ],
+    "status": "waiting to return",
     "days_left": 10,
     "law_cards": [
      "Broadswords",
@@ -27171,6 +27188,7 @@
     "reward_items": [
      "Jerky"
     ],
+    "status": "waiting to return",
     "days_left": 2,
     "law_cards": [
      "Anti: Rapiers"
@@ -27181,6 +27199,7 @@
     "id": 370,
     "name": "Expert Hunt",
     "reward_items": [],
+    "status": "on offer",
     "days_left": null,
     "law_cards": [],
     "raw": "72 05 08 ff 00 00 b2 00 00 00 00 00 00 00 00 00"
@@ -27192,6 +27211,7 @@
      "Gun Gear",
      "Lost Gun"
     ],
+    "status": "waiting to return",
     "days_left": 10,
     "law_cards": [
      "Sabers",
@@ -27203,6 +27223,7 @@
     "id": 366,
     "name": "Dark Wanderer",
     "reward_items": [],
+    "status": "on offer",
     "days_left": null,
     "law_cards": [],
     "raw": "6e 01 08 ff 00 00 72 00 00 00 00 00 00 00 00 00"
@@ -27211,6 +27232,7 @@
     "id": 369,
     "name": "Real Hunt",
     "reward_items": [],
+    "status": "on offer",
     "days_left": null,
     "law_cards": [],
     "raw": "71 05 08 ff 00 00 51 00 00 00 00 00 00 00 00 00"
@@ -27222,6 +27244,7 @@
      "Water Sigil",
      "Heal Chime"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Blades"
@@ -27235,6 +27258,7 @@
      "Victor Sword",
      "Char Bow"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [],
     "raw": "17 05 08 01 00 00 0d 01 0a 00 a3 00 00 00 00 00"
@@ -27245,6 +27269,7 @@
     "reward_items": [
      "Chill Rod"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Charm"
@@ -27258,6 +27283,7 @@
      "Telaq Flower",
      "El Cid Sword"
     ],
+    "status": "waiting to return",
     "days_left": 16,
     "law_cards": [],
     "raw": "fe 08 0c 10 00 00 46 00 ed 01 42 00 00 00 00 00"
@@ -27269,6 +27295,7 @@
      "Stradivari",
      "Magic Ring"
     ],
+    "status": "on offer",
     "days_left": 9,
     "law_cards": [
      "Anti: Haste",
@@ -27283,6 +27310,7 @@
      "Silvril",
      "Bless Staff"
     ],
+    "status": "waiting to return",
     "days_left": 2,
     "law_cards": [],
     "raw": "db 3c 0c 02 00 00 fc 00 90 01 7e 00 00 00 00 00"
@@ -27294,6 +27322,7 @@
      "Fight Trophy",
      "Blood Sword"
     ],
+    "status": "on offer",
     "days_left": 6,
     "law_cards": [
      "Knightswords"
@@ -27307,6 +27336,7 @@
      "Rabbit Tail",
      "Heal Chime"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Haste"
@@ -27320,6 +27350,7 @@
      "Sequence",
      "Perseus Bow"
     ],
+    "status": "waiting to return",
     "days_left": 6,
     "law_cards": [
      "Anti: Poison"
@@ -27333,6 +27364,7 @@
      "Insignia",
      "Red Boots"
     ],
+    "status": "on offer",
     "days_left": 38,
     "law_cards": [
      "Anti: Color Magic",
@@ -27347,6 +27379,7 @@
      "Ally Finder2",
      "Force Rod"
     ],
+    "status": "on offer",
     "days_left": 39,
     "law_cards": [
      "Anti: Steal",
@@ -27361,6 +27394,7 @@
      "Choco Gratin",
      "Target Bow"
     ],
+    "status": "waiting to return",
     "days_left": 12,
     "law_cards": [
      "Rapiers",
@@ -27375,6 +27409,7 @@
      "Clock Post",
      "Petalchaser"
     ],
+    "status": "on offer",
     "days_left": 11,
     "law_cards": [
      "Berserk",
@@ -27389,6 +27424,7 @@
      "Adamantite",
      "Terre Rod"
     ],
+    "status": "waiting to return",
     "days_left": 20,
     "law_cards": [
      "Anti: Petrify"
@@ -27401,6 +27437,7 @@
     "reward_items": [
      "Vigilante"
     ],
+    "status": "accepted",
     "days_left": null,
     "law_cards": [
      "Anti: Chivalry"
@@ -27411,6 +27448,7 @@
     "id": 365,
     "name": "Pam Le Fey",
     "reward_items": [],
+    "status": "on offer",
     "days_left": null,
     "law_cards": [],
     "raw": "6d 01 08 ff 00 00 2e 01 00 00 00 00 00 00 00 00"
@@ -27421,6 +27459,7 @@
     "reward_items": [
      "Gysahl Greens"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Defend"
@@ -27434,6 +27473,7 @@
      "Sport Trophy",
      "Defender"
     ],
+    "status": "on offer",
     "days_left": 27,
     "law_cards": [
      "Steal",
@@ -27448,6 +27488,7 @@
      "Power Fruit",
      "Feather Boots"
     ],
+    "status": "waiting to return",
     "days_left": 10,
     "law_cards": [
      "Knives",
@@ -27462,6 +27503,7 @@
      "Helje Key",
      "Nike Bow"
     ],
+    "status": "on offer",
     "days_left": 6,
     "law_cards": [
      "Anti: Charge"
@@ -27474,6 +27516,7 @@
     "reward_items": [
      "Outsider"
     ],
+    "status": "on offer",
     "days_left": 6,
     "law_cards": [
      "Dmg2: Bangaa"
@@ -27487,6 +27530,7 @@
      "Grownup Bread",
      "Kain's Lance"
     ],
+    "status": "waiting to return",
     "days_left": 12,
     "law_cards": [
      "Spears",
@@ -27500,6 +27544,7 @@
     "reward_items": [
      "Aegis Shield"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Anti: Ice"
@@ -27512,6 +27557,7 @@
     "reward_items": [
      "Scorpion Tail"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Target Area"
@@ -27524,6 +27570,7 @@
     "reward_items": [
      "Fairy Shoes"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Berserk"
@@ -27536,6 +27583,7 @@
     "reward_items": [
      "Perseus Bow"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Blades"
@@ -27548,6 +27596,7 @@
     "reward_items": [
      "Harpe"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Copycat"
@@ -27560,6 +27609,7 @@
     "reward_items": [
      "Wizard Hat"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [],
     "raw": "ff 0c 08 01 00 00 0f 00 19 01 00 00 00 00 00 00"
@@ -27570,6 +27620,7 @@
     "reward_items": [
      "Ice Shield"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Missile"
@@ -27582,6 +27633,7 @@
     "reward_items": [
      "Shamshir"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Status"
@@ -27592,6 +27644,7 @@
     "id": 372,
     "name": "Ritz's Letter",
     "reward_items": [],
+    "status": "on offer",
     "days_left": null,
     "law_cards": [],
     "raw": "74 09 08 ff 00 00 2b 00 00 00 00 00 00 00 00 00"
@@ -27602,6 +27655,7 @@
     "reward_items": [
      "Survivor"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Ice"
@@ -27614,6 +27668,7 @@
     "reward_items": [
      "Cure Staff"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "R6 Antilaw"
@@ -27626,6 +27681,7 @@
     "reward_items": [
      "Cure Staff"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Control"
@@ -27638,6 +27694,7 @@
     "reward_items": [
      "Diamond Helm"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Anti: Broadswords"
@@ -27648,6 +27705,7 @@
     "id": 373,
     "name": "Cid's Letter",
     "reward_items": [],
+    "status": "on offer",
     "days_left": null,
     "law_cards": [],
     "raw": "75 09 08 ff 00 00 09 01 00 00 00 00 00 00 00 00"
@@ -27658,6 +27716,7 @@
     "reward_items": [
      "Mirror Mail"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Color Magic"
@@ -27670,6 +27729,7 @@
     "reward_items": [
      "Zorlin Shape"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Corner"
@@ -27682,6 +27742,7 @@
     "reward_items": [
      "Giot Gun"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Anti: Control"
@@ -27694,6 +27755,7 @@
     "reward_items": [
      "Fey Bow"
     ],
+    "status": "on offer",
     "days_left": 1,
     "law_cards": [
      "Sharpshoot"
@@ -27707,6 +27769,7 @@
      "Rhomphaia",
      "Artemis Bow"
     ],
+    "status": "waiting to return",
     "days_left": 16,
     "law_cards": [
      "Slow",
@@ -27929,7 +27992,7 @@
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 596,
+   "unexplained_bytes": 590,
    "other_flags_set": 158,
    "entries": [
     {
@@ -28052,16 +28115,16 @@
      "bytes": ""
     },
     {
-     "where": "Quest list: 0x02",
-     "status": "Likely purpose",
-     "note": "Information fee status, per the Japanese address list.",
-     "count": 62,
+     "where": "Quest list: 0x01",
+     "status": "Unresolved",
+     "note": "Bit 0 is part of the mission ID. The meaning of the other bits is unknown.",
+     "count": 56,
      "bytes": ""
     },
     {
      "where": "Quest list: 0x06, 0x07",
      "status": "Unresolved",
-     "note": "The same list also marks these unknown.",
+     "note": "Rewritten when a quest is accepted, so probably progress from then on. What they hold while on offer is unknown.",
      "count": 74,
      "bytes": ""
     },

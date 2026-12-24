@@ -52,6 +52,10 @@ def main():
 
     screen = json.loads((HERE / "input/screen.json").read_text())
     print("\nAgainst what the game showed (input/screen.json):")
+    status = {q["name"]: q["status"] for q in d["quests"]}
+    seen = [n for n in screen["pub_visit"]["missions"] if n in status]
+    check("every saved quest the pub listed was marked as on offer",
+          all(status[n].startswith("on offer") for n in seen), f"{len(seen)} quests")
     check("gil, date and play time", (d["gil"], d["date"]) == (screen["gil"], screen["date"])
           and d["play_time"].startswith(screen["play_time_shown"]))
     clan = screen["clan"]
