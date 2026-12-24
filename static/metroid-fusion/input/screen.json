@@ -1,0 +1,15 @@
+{
+  "file_select": {
+    "A": {"time": "5:05", "area": "Main Deck", "energy_tanks": 11, "cleared": true},
+    "C": {"time": "0:05", "area": "Main Deck", "energy_tanks": 0, "cleared": false}
+  },
+  "file_a_map": {"energy": [11, 20], "missile": [31, 48], "powerBomb": [9, 32], "security_level": 4},
+  "file_a_status": {
+    "energy": [1199, 1199], "missile": [164, 165], "powerBomb": [26, 28],
+    "listed": ["Charge Beam", "Wide Beam", "Plasma Beam", "Wave Beam", "Super Missiles", "Ice Missiles",
+               "Diffusion Missiles", "Power Bombs", "Varia Suit", "Gravity Suit", "Morph Ball", "Hi-Jump",
+               "Speed Booster", "Space Jump", "Screw Attack"],
+    "shown_only_as_counters": ["Missiles"],
+    "not_listed": ["Bombs"]
+  }
+}
