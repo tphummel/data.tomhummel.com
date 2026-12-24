@@ -10,7 +10,7 @@ Data decoded from my Game Boy save files.
 
 ## Fire Emblem
 
-Three save files. The first run at Eliwood's story stuck at the final boss after 31 hours, with an underpowered Eliwood. A restart corrected that and finished it in 18 hours 26 minutes.
+Three save files. The first run at Eliwood's story stuck at the final boss after 31 hours, with an underpowered Eliwood. A restart corrected that and finished it in 18 hours 26 minutes. The save shows the first Eliwood was under-levelled rather than unlucky.
 
 The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, battle records and chapter log, plus the rankings and supports, and [compares the two runs](/fire-emblem/#runs).
 

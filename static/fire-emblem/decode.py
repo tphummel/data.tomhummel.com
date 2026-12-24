@@ -158,6 +158,36 @@ def play_state(tables, raw):
     }
 
 
+def growth(tables, u, record):
+    """What an average unit would have after the same level-ups, or None if the count cannot be recovered.
+
+    Class and level give the level-ups of a unit that has not promoted. For a promoted one, the experience
+    on record also gives the level it promoted at. Stat-boosting items are not recorded anywhere.
+    """
+    who, job = tables["characters"].get(str(u["id"])), tables["classes"].get(str(u["class_id"]))
+    if not who or not job or str(who["first_class"]) not in tables["classes"]:
+        return None
+    first, gained, exp = tables["classes"][str(who["first_class"])], record.get("exp_gained"), u["exp"]
+    promoted = who["first_class"] != u["class_id"]
+    if promoted:
+        if gained is None:
+            return None
+        promoted_at = who["level"] + (gained - (u["level"] - 1) * 100 - (exp or 0)) // 100
+        if not 10 <= promoted_at <= 20:
+            return None
+        ups = promoted_at - who["level"] + u["level"] - 1
+    else:
+        ups = u["level"] - who["level"]
+        if ups < 0 or (exp is not None and gained != ups * 100 + exp):
+            return None
+    average = {}
+    for i, key in enumerate(("hp", "pow", "skl", "spd", "def", "res", "lck")):
+        value = who["base"][i] + (first["base"][i] if i < 6 else 0) + (job["promotion"][i] if promoted and i < 6 else 0)
+        value += ups * (who["growth"][i] + (5 if u["growth_boost"] else 0)) / 100
+        average[key] = round(min(value, job["caps"].get(key, 30)), 1)
+    return {"level_ups": ups, "average": average}
+
+
 def settings(word):
     """The Options screen, from the option bits in a file's play state."""
     pick = lambda shift, names: names[word >> shift & 3] if word >> shift & 3 < len(names) else "?"
@@ -320,10 +350,18 @@ def sound_room(tables, data):
             "locked": [t for t in plain if not t["open"]], "secret_locked": sum(t["secret"] and not t["open"] for t in tracks)}
 
 
+def with_growth(tables, slot):
+    if slot["used"]:
+        by_id = {r["id"]: r for r in slot["records"]}
+        for u in slot["units"]:
+            u["growth"] = growth(tables, u, by_id.get(u["id"], {}))
+    return slot
+
+
 def decode(data, tables, source):
     assert len(data) >= 0x8000 and data[:8] == game.MARKER and u32(data, 8) == game.MAGIC32, "not this game's save"
     return {"game": game.TITLE, "source": source, "sha256": hashlib.sha256(data).hexdigest(),
-            "shared": shared(tables, data), "slots": [game_slot(tables, data, i) for i in range(3)],
+            "shared": shared(tables, data), "slots": [with_growth(tables, game_slot(tables, data, i)) for i in range(3)],
             "suspends": unique(suspend(tables, data, i) for i in range(2)),
             "rankings": rankings(tables, data), "sound_room": sound_room(tables, data),
             "arena_teams": arena_teams(tables, data)}

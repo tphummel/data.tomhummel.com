@@ -224,7 +224,19 @@
      "position": [
       8,
       19
-     ]
+     ],
+     "growth": {
+      "level_ups": 12,
+      "average": {
+       "hp": 31.6,
+       "pow": 12.4,
+       "skl": 11.0,
+       "spd": 12.8,
+       "def": 9.6,
+       "res": 7.2,
+       "lck": 12.4
+      }
+     }
     },
     {
      "id": 38,
@@ -274,7 +286,8 @@
      "position": [
       7,
       20
-     ]
+     ],
+     "growth": null
     },
     {
      "id": 2,
@@ -377,7 +390,19 @@
      "position": [
       9,
       20
-     ]
+     ],
+     "growth": {
+      "level_ups": 15,
+      "average": {
+       "hp": 35.5,
+       "pow": 16.0,
+       "skl": 12.8,
+       "spd": 13.2,
+       "def": 16.5,
+       "res": 8.8,
+       "lck": 7.5
+      }
+     }
     },
     {
      "id": 45,
@@ -480,7 +505,19 @@
      "position": [
       9,
       19
-     ]
+     ],
+     "growth": {
+      "level_ups": 9,
+      "average": {
+       "hp": 27.3,
+       "pow": 10.6,
+       "skl": 17.4,
+       "spd": 16.4,
+       "def": 6.8,
+       "res": 7.7,
+       "lck": 9.9
+      }
+     }
     },
     {
      "id": 39,
@@ -560,7 +597,19 @@
      "position": [
       8,
       20
-     ]
+     ],
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 40.0,
+       "pow": 30.0,
+       "skl": 24.0,
+       "spd": 20.0,
+       "def": 20.0,
+       "res": 28.0,
+       "lck": 25.0
+      }
+     }
     },
     {
      "id": 26,
@@ -658,7 +707,19 @@
      "position": [
       6,
       21
-     ]
+     ],
+     "growth": {
+      "level_ups": 19,
+      "average": {
+       "hp": 43.4,
+       "pow": 20.7,
+       "skl": 24.5,
+       "spd": 15.8,
+       "def": 12.8,
+       "res": 14.7,
+       "lck": 13.7
+      }
+     }
     },
     {
      "id": 34,
@@ -738,7 +799,19 @@
      "position": [
       10,
       21
-     ]
+     ],
+     "growth": {
+      "level_ups": 16,
+      "average": {
+       "hp": 58.0,
+       "pow": 24.4,
+       "skl": 18.8,
+       "spd": 15.0,
+       "def": 17.2,
+       "res": 15.6,
+       "lck": 19.4
+      }
+     }
     },
     {
      "id": 21,
@@ -831,7 +904,19 @@
      "position": [
       7,
       22
-     ]
+     ],
+     "growth": {
+      "level_ups": 11,
+      "average": {
+       "hp": 38.5,
+       "pow": 21.3,
+       "skl": 23.2,
+       "spd": 21.4,
+       "def": 14.3,
+       "res": 19.9,
+       "lck": 18.4
+      }
+     }
     },
     {
      "id": 8,
@@ -924,7 +1009,19 @@
      "position": [
       6,
       23
-     ]
+     ],
+     "growth": {
+      "level_ups": 13,
+      "average": {
+       "hp": 43.4,
+       "pow": 15.8,
+       "skl": 14.2,
+       "spd": 8.6,
+       "def": 9.2,
+       "res": 5.0,
+       "lck": 8.8
+      }
+     }
     },
     {
      "id": 11,
@@ -1011,7 +1108,19 @@
      "position": [
       8,
       21
-     ]
+     ],
+     "growth": {
+      "level_ups": 28,
+      "average": {
+       "hp": 57.2,
+       "pow": 26.2,
+       "skl": 19.4,
+       "spd": 16.4,
+       "def": 30,
+       "res": 14.4,
+       "lck": 12.8
+      }
+     }
     },
     {
      "id": 22,
@@ -1098,7 +1207,19 @@
      "position": [
       9,
       22
-     ]
+     ],
+     "growth": {
+      "level_ups": 9,
+      "average": {
+       "hp": 31.3,
+       "pow": 14.1,
+       "skl": 12.6,
+       "spd": 14.2,
+       "def": 9.2,
+       "res": 14.1,
+       "lck": 9.2
+      }
+     }
     },
     {
      "id": 17,
@@ -1201,7 +1322,8 @@
      "position": [
       8,
       23
-     ]
+     ],
+     "growth": null
     },
     {
      "id": 14,
@@ -1302,7 +1424,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 19,
+      "average": {
+       "hp": 32.4,
+       "pow": 14.6,
+       "skl": 15.5,
+       "spd": 18.4,
+       "def": 7.8,
+       "res": 8.7,
+       "lck": 13.5
+      }
+     }
     },
     {
      "id": 46,
@@ -1392,7 +1526,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 17,
+      "average": {
+       "hp": 36.8,
+       "pow": 15.5,
+       "skl": 15.5,
+       "spd": 14.8,
+       "def": 10.4,
+       "res": 8.2,
+       "lck": 13.8
+      }
+     }
     },
     {
      "id": 52,
@@ -1503,7 +1649,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 7,
+      "average": {
+       "hp": 33.2,
+       "pow": 15.1,
+       "skl": 14.4,
+       "spd": 19.5,
+       "def": 9.4,
+       "res": 7.8,
+       "lck": 13.2
+      }
+     }
     },
     {
      "id": 15,
@@ -1598,7 +1756,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 35,
@@ -1694,7 +1853,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 18.0,
+       "pow": 4.0,
+       "skl": 4.0,
+       "spd": 11.0,
+       "def": 3.0,
+       "res": 0.0,
+       "lck": 2.0
+      }
+     }
     },
     {
      "id": 30,
@@ -1795,7 +1966,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 21.0,
+       "pow": 8.0,
+       "skl": 11.0,
+       "spd": 13.0,
+       "def": 6.0,
+       "res": 7.0,
+       "lck": 6.0
+      }
+     }
     },
     {
      "id": 49,
@@ -1884,7 +2067,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 18.0,
+       "pow": 6.0,
+       "skl": 8.0,
+       "spd": 9.0,
+       "def": 4.0,
+       "res": 5.0,
+       "lck": 8.0
+      }
+     }
     },
     {
      "id": 48,
@@ -1959,7 +2154,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 1,
+      "average": {
+       "hp": 22.8,
+       "pow": 9.6,
+       "skl": 5.3,
+       "spd": 7.4,
+       "def": 7.2,
+       "res": 0.2,
+       "lck": 5.3
+      }
+     }
     },
     {
      "id": 19,
@@ -2032,7 +2239,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 17.0,
+       "pow": 5.0,
+       "skl": 6.0,
+       "spd": 7.0,
+       "def": 2.0,
+       "res": 4.0,
+       "lck": 3.0
+      }
+     }
     },
     {
      "id": 37,
@@ -2083,7 +2302,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 40,
@@ -2129,7 +2349,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 47,
@@ -2229,7 +2450,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 27,
@@ -2312,7 +2534,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 2,
+      "average": {
+       "hp": 16.9,
+       "pow": 6.8,
+       "skl": 7.0,
+       "spd": 8.8,
+       "def": 3.3,
+       "res": 7.0,
+       "lck": 8.3
+      }
+     }
     },
     {
      "id": 25,
@@ -2402,7 +2636,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 2,
+      "average": {
+       "hp": 24.8,
+       "pow": 7.6,
+       "skl": 5.6,
+       "spd": 7.6,
+       "def": 7.8,
+       "res": 0.6,
+       "lck": 4.0
+      }
+     }
     },
     {
      "id": 9,
@@ -2481,7 +2727,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 29.0,
+       "pow": 9.0,
+       "skl": 5.0,
+       "spd": 3.0,
+       "def": 4.0,
+       "res": 0.0,
+       "lck": 4.0
+      }
+     }
     },
     {
      "id": 51,
@@ -2560,7 +2818,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 34.0,
+       "pow": 12.0,
+       "skl": 8.0,
+       "spd": 8.0,
+       "def": 6.0,
+       "res": 1.0,
+       "lck": 3.0
+      }
+     }
     }
    ],
    "convoy": [
@@ -3840,7 +4110,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 35,
+      "average": {
+       "hp": 50.0,
+       "pow": 22.8,
+       "skl": 22.5,
+       "spd": 22.0,
+       "def": 16.5,
+       "res": 15.2,
+       "lck": 22.8
+      }
+     }
     },
     {
      "id": 38,
@@ -3899,7 +4181,8 @@
      ],
      "weapon_ranks": [],
      "supports": [],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 2,
@@ -4005,7 +4288,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 28,
+      "average": {
+       "hp": 47.2,
+       "pow": 23.8,
+       "skl": 18.6,
+       "spd": 17.8,
+       "def": 23.0,
+       "res": 12.0,
+       "lck": 11.4
+      }
+     }
     },
     {
      "id": 45,
@@ -4113,7 +4408,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 39,
@@ -4196,7 +4492,19 @@
       }
      ],
      "supports": [],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 40.0,
+       "pow": 30.0,
+       "skl": 24.0,
+       "spd": 20.0,
+       "def": 20.0,
+       "res": 28.0,
+       "lck": 25.0
+      }
+     }
     },
     {
      "id": 46,
@@ -4286,7 +4594,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 26,
+      "average": {
+       "hp": 43.5,
+       "pow": 20.0,
+       "skl": 20.0,
+       "spd": 18.4,
+       "def": 12.2,
+       "res": 10.5,
+       "lck": 17.4
+      }
+     }
     },
     {
      "id": 22,
@@ -4376,7 +4696,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 20,
+      "average": {
+       "hp": 39.0,
+       "pow": 19.0,
+       "skl": 17.0,
+       "spd": 18.0,
+       "def": 12.0,
+       "res": 19.0,
+       "lck": 12.0
+      }
+     }
     },
     {
      "id": 17,
@@ -4471,7 +4803,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 19,
+      "average": {
+       "hp": 26.5,
+       "pow": 11.5,
+       "skl": 10.7,
+       "spd": 15.6,
+       "def": 4.8,
+       "res": 15.4,
+       "lck": 17.4
+      }
+     }
     },
     {
      "id": 34,
@@ -4546,7 +4890,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 15,
+      "average": {
+       "hp": 57.5,
+       "pow": 24.0,
+       "skl": 18.5,
+       "spd": 14.8,
+       "def": 17.0,
+       "res": 15.2,
+       "lck": 19.0
+      }
+     }
     },
     {
      "id": 15,
@@ -4647,7 +5003,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 21,
@@ -4745,7 +5102,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 14,
+      "average": {
+       "hp": 40.0,
+       "pow": 22.2,
+       "skl": 23.8,
+       "spd": 22.6,
+       "def": 15.2,
+       "res": 20.9,
+       "lck": 19.6
+      }
+     }
     },
     {
      "id": 7,
@@ -4824,7 +5193,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 35,
@@ -4922,7 +5292,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 18,
+      "average": {
+       "hp": 32.4,
+       "pow": 10.3,
+       "skl": 12.1,
+       "spd": 20,
+       "def": 8.4,
+       "res": 4.5,
+       "lck": 11.9
+      }
+     }
     },
     {
      "id": 40,
@@ -4966,7 +5348,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 13,
+      "average": {
+       "hp": 33.6,
+       "pow": 0.0,
+       "skl": 15.7,
+       "spd": 16.7,
+       "def": 8.9,
+       "res": 4.0,
+       "lck": 25.0
+      }
+     }
     },
     {
      "id": 37,
@@ -5017,7 +5411,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 52,
@@ -5122,7 +5517,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 7,
+      "average": {
+       "hp": 33.2,
+       "pow": 15.1,
+       "skl": 14.4,
+       "spd": 19.5,
+       "def": 9.4,
+       "res": 7.8,
+       "lck": 13.2
+      }
+     }
     },
     {
      "id": 9,
@@ -5213,7 +5620,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 4,
+      "average": {
+       "hp": 32.4,
+       "pow": 11.0,
+       "skl": 6.4,
+       "spd": 4.6,
+       "def": 5.2,
+       "res": 1.0,
+       "lck": 5.2
+      }
+     }
     },
     {
      "id": 11,
@@ -5298,7 +5717,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 5,
+      "average": {
+       "hp": 32.5,
+       "pow": 15.0,
+       "skl": 10.5,
+       "spd": 6.5,
+       "def": 15.8,
+       "res": 4.5,
+       "lck": 4.8
+      }
+     }
     },
     {
      "id": 49,
@@ -5387,7 +5818,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 48,
@@ -5487,7 +5919,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 26,
@@ -5582,7 +6015,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 6,
+      "average": {
+       "hp": 34.9,
+       "pow": 16.8,
+       "skl": 18.0,
+       "spd": 12.5,
+       "def": 10.9,
+       "res": 10.1,
+       "lck": 9.8
+      }
+     }
     },
     {
      "id": 25,
@@ -5666,7 +6111,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 4,
+      "average": {
+       "hp": 26.6,
+       "pow": 8.2,
+       "skl": 6.2,
+       "spd": 8.2,
+       "def": 8.6,
+       "res": 1.2,
+       "lck": 5.0
+      }
+     }
     },
     {
      "id": 14,
@@ -5755,7 +6212,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 2,
+      "average": {
+       "hp": 18.2,
+       "pow": 4.8,
+       "skl": 6.0,
+       "spd": 7.2,
+       "def": 3.3,
+       "res": 1.6,
+       "lck": 5.0
+      }
+     }
     },
     {
      "id": 47,
@@ -5838,7 +6307,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 8,
@@ -5905,7 +6375,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 44,
@@ -5970,7 +6441,8 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": null
     },
     {
      "id": 20,
@@ -6053,7 +6525,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 19.0,
+       "pow": 7.0,
+       "skl": 8.0,
+       "spd": 11.0,
+       "def": 4.0,
+       "res": 7.0,
+       "lck": 10.0
+      }
+     }
     }
    ],
    "convoy": [
@@ -7383,7 +7867,19 @@
      "position": [
       12,
       12
-     ]
+     ],
+     "growth": {
+      "level_ups": 1,
+      "average": {
+       "hp": 18.8,
+       "pow": 5.5,
+       "skl": 5.5,
+       "spd": 7.4,
+       "def": 5.3,
+       "res": 0.3,
+       "lck": 7.5
+      }
+     }
     },
     {
      "id": 26,
@@ -7475,7 +7971,19 @@
      "position": [
       4,
       7
-     ]
+     ],
+     "growth": {
+      "level_ups": 3,
+      "average": {
+       "hp": 33.0,
+       "pow": 15.9,
+       "skl": 16.5,
+       "spd": 11.8,
+       "def": 10.4,
+       "res": 9.1,
+       "lck": 8.9
+      }
+     }
     },
     {
      "id": 25,
@@ -7556,7 +8064,19 @@
      "position": [
       5,
       8
-     ]
+     ],
+     "growth": {
+      "level_ups": 3,
+      "average": {
+       "hp": 25.7,
+       "pow": 7.9,
+       "skl": 5.9,
+       "spd": 7.9,
+       "def": 8.2,
+       "res": 0.9,
+       "lck": 4.5
+      }
+     }
     },
     {
      "id": 14,
@@ -7642,7 +8162,19 @@
      "position": [
       7,
       9
-     ]
+     ],
+     "growth": {
+      "level_ups": 1,
+      "average": {
+       "hp": 17.6,
+       "pow": 4.4,
+       "skl": 5.5,
+       "spd": 6.6,
+       "def": 3.1,
+       "res": 1.3,
+       "lck": 4.5
+      }
+     }
     },
     {
      "id": 9,
@@ -7718,7 +8250,19 @@
      "position": [
       13,
       13
-     ]
+     ],
+     "growth": {
+      "level_ups": 2,
+      "average": {
+       "hp": 30.7,
+       "pow": 10.0,
+       "skl": 5.7,
+       "spd": 3.8,
+       "def": 4.6,
+       "res": 0.5,
+       "lck": 4.6
+      }
+     }
     },
     {
      "id": 2,
@@ -7804,7 +8348,19 @@
      "position": [
       12,
       14
-     ]
+     ],
+     "growth": {
+      "level_ups": 1,
+      "average": {
+       "hp": 19.9,
+       "pow": 7.6,
+       "skl": 4.5,
+       "spd": 5.3,
+       "def": 8.5,
+       "res": 0.2,
+       "lck": 3.3
+      }
+     }
     },
     {
      "id": 35,
@@ -7885,7 +8441,19 @@
      "position": [
       26,
       3
-     ]
+     ],
+     "growth": {
+      "level_ups": 1,
+      "average": {
+       "hp": 18.8,
+       "pow": 4.3,
+       "skl": 4.4,
+       "spd": 11.7,
+       "def": 3.2,
+       "res": 0.2,
+       "lck": 2.5
+      }
+     }
     },
     {
      "id": 11,
@@ -7961,7 +8529,19 @@
      "position": [
       9,
       10
-     ]
+     ],
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 28.0,
+       "pow": 13.0,
+       "skl": 9.0,
+       "spd": 5.0,
+       "def": 13.0,
+       "res": 3.0,
+       "lck": 3.0
+      }
+     }
     },
     {
      "id": 17,
@@ -8047,7 +8627,19 @@
      "position": [
       9,
       6
-     ]
+     ],
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 17.0,
+       "pow": 2.0,
+       "skl": 5.0,
+       "spd": 8.0,
+       "def": 2.0,
+       "res": 5.0,
+       "lck": 6.0
+      }
+     }
     },
     {
      "id": 8,
@@ -8120,7 +8712,19 @@
        "level": ""
       }
      ],
-     "position": null
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 30.0,
+       "pow": 7.0,
+       "skl": 7.0,
+       "spd": 6.0,
+       "def": 3.0,
+       "res": 0.0,
+       "lck": 3.0
+      }
+     }
     }
    ],
    "convoy": [],

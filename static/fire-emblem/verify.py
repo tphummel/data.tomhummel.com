@@ -41,6 +41,12 @@ def main():
         check(f"file {n}: no unit has defeated more enemies than it fought",
               all(r["kills"] <= r["battles"] for r in s["records"]))
 
+    pairs = [(u[k], v) for s in save["slots"] for u in s["units"] if u["growth"] and u["growth"]["level_ups"] == 0
+             for k, v in u["growth"]["average"].items()]
+    same = sum(a == b for a, b in pairs)
+    check(f"units with no level-ups have their base stats ({same} of {len(pairs)} exact, none below)",
+          same >= len(pairs) * 0.98 and all(a >= b for a, b in pairs))
+
     for n, want in enumerate(screen["files"]):
         got = save["slots"][n]
         for key, value in want.items():

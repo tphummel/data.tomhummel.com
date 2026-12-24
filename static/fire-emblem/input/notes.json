@@ -4,6 +4,14 @@
   "File 1 was the first run. It got stuck: Eliwood was too weak to get through the final boss fight.",
   "File 2 was the restart that corrected the mistake, and it finished the game."
  ],
- "files": [1, 2],
- "units": ["Eliwood", "Hector", "Lyn"]
+ "files": [
+  1,
+  2
+ ],
+ "units": [
+  "Eliwood",
+  "Hector",
+  "Lyn"
+ ],
+ "finding": "The figures below say File 1's Eliwood was under-levelled rather than unlucky: 12 level-ups against 35, and above average for those 12 in most stats, with Res the exception. In brackets is the distance from the average for the same number of level-ups."
 }

@@ -26,14 +26,17 @@ def build(rom):
         c = game.CHARS + 0x34 * (pid - 1)
         if rom[c + 4] != pid:
             continue
-        characters[pid] = {"name": name(c), "con": int.from_bytes(rom[c + 19:c + 20], "little", signed=True), "affinity": rom[c + 9],
+        s8 = lambda at: int.from_bytes(rom[at:at + 1], "little", signed=True)
+        characters[pid] = {"level": s8(c + 11), "first_class": rom[c + 5], "base": [s8(c + 12 + i) for i in range(7)],
+                           "growth": list(rom[c + 28:c + 35]), "name": name(c), "con": int.from_bytes(rom[c + 19:c + 20], "little", signed=True), "affinity": rom[c + 9],
                            "supports": support_data(rom, u32(rom, c + 0x2C))}
     classes = {}
     for jid in range(1, 0x80):
         c = game.CLASSES + 0x54 * jid
         if rom[c + 4] != jid:
             continue
-        classes[jid] = {"name": name(c), "con": rom[c + 17], "mov": rom[c + 18],
+        classes[jid] = {"base": [int.from_bytes(rom[c + 11 + i:c + 12 + i], "little", signed=True) for i in range(6)],
+                        "promotion": list(rom[c + 34:c + 40]), "name": name(c), "con": rom[c + 17], "mov": rom[c + 18],
                         "caps": dict(zip(["hp", "pow", "skl", "spd", "def", "res", "con"], rom[c + 19:c + 26]))}
     items = {}
     for iid in range(1, 0x100):

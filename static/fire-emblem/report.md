@@ -31,18 +31,21 @@ File 2 was the restart that corrected the mistake, and it finished the game.
 | Enemies defeated by the army | 684 | 660 |
 | Funds total | 128,604 | 313,153 |
 
+The figures below say File 1's Eliwood was under-levelled rather than unlucky: 12 level-ups against 35, and above average for those 12 in most stats, with Res the exception. In brackets is the distance from the average for the same number of level-ups.
+
 ### Eliwood
 
 |  | File 1 | File 2 |
 | --- | --- | --- |
 | Class and level | Knight Lord 3 | Knight Lord 17 |
-| HP | 38 | 60 |
-| Str/Mag | 15 | 24 |
-| Skl | 15 | 26 |
-| Spd | 14 | 21 |
-| Lck | 19 | 26 |
-| Def | 12 | 17 |
-| Res | 3 | 20 |
+| Level-ups | 12 | 35 |
+| HP | 38 (+6) | 60 (+10) |
+| Str/Mag | 15 (+3) | 24 (+1) |
+| Skl | 15 (+4) | 26 (+4) |
+| Spd | 14 (+1) | 21 (-1) |
+| Lck | 19 (+7) | 26 (+3) |
+| Def | 12 (+2) | 17 (0) |
+| Res | 3 (-4) | 20 (+5) |
 | Battles | 72 | 178 |
 | Enemies defeated | 33 | 104 |
 | Experience gained | 1,304 | 3,590 |
@@ -52,13 +55,14 @@ File 2 was the restart that corrected the mistake, and it finished the game.
 |  | File 1 | File 2 |
 | --- | --- | --- |
 | Class and level | Great Lord 4 | Great Lord 10 |
-| HP | 35 | 47 |
-| Str/Mag | 15 | 23 |
-| Skl | 11 | 21 |
-| Spd | 15 | 20 |
-| Lck | 6 | 10 |
-| Def | 16 | 19 |
-| Res | 10 | 13 |
+| Level-ups | 15 | 28 |
+| HP | 35 (0) | 47 (0) |
+| Str/Mag | 15 (-1) | 23 (-1) |
+| Skl | 11 (-2) | 21 (+2) |
+| Spd | 15 (+2) | 20 (+2) |
+| Lck | 6 (-2) | 10 (-1) |
+| Def | 16 (0) | 19 (-4) |
+| Res | 10 (+1) | 13 (+1) |
 | Battles | 96 | 123 |
 | Enemies defeated | 40 | 68 |
 | Experience gained | 1,606 | 2,855 |
@@ -68,13 +72,14 @@ File 2 was the restart that corrected the mistake, and it finished the game.
 |  | File 1 | File 2 |
 | --- | --- | --- |
 | Class and level | Blade Lord 2 | Blade Lord 14 |
-| HP | 26 | 51 |
-| Str/Mag | 14 | 18 |
-| Skl | 21 | 26 |
-| Spd | 21 | 30 |
-| Lck | 13 | 16 |
-| Def | 10 | 9 |
-| Res | 11 | 13 |
+| Level-ups | 9 | not known |
+| HP | 26 (-1) | 51 |
+| Str/Mag | 14 (+3) | 18 |
+| Skl | 21 (+4) | 26 |
+| Spd | 21 (+5) | 30 |
+| Lck | 13 (+3) | 16 |
+| Def | 10 (+3) | 9 |
+| Res | 11 (+3) | 13 |
 | Battles | 45 | 122 |
 | Enemies defeated | 29 | 68 |
 | Experience gained | 969 | 1,817 |
@@ -194,6 +199,28 @@ An asterisk marks a stat at its class limit. Stats are the unit's own, without w
 | Dart | Steel axe (29/30), Hand axe (20/20), Torch (3/5) | Axe B (129) | - |
 
 Weapon ranks start at E 1, D 31, C 71, B 121, A 181 and S 251 points. A support reaches C above 80, B above 160 and A above 240; a figure with no letter is one still building.
+
+### Growth against average
+
+Each stat, with in brackets how far it is above or below what the unit's base stats and growth rates give on average over the same number of level-ups. A stat-boosting item counts as above average, as the save does not record its use. Units with no level-ups, or whose level-ups cannot be worked out, are left out.
+
+| Unit | Level-ups | HP | Str/Mag | Skl | Spd | Lck | Def | Res | All |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Lyn | 9 | 26 (-1) | 14 (+3) | 21 (+4) | 21 (+5) | 13 (+3) | 10 (+3) | 11 (+3) | +20 |
+| Eliwood | 12 | 38 (+6) | 15 (+3) | 15 (+4) | 14 (+1) | 19 (+7) | 12 (+2) | 3 (-4) | +19 |
+| Rebecca | 19 | 31 (-1) | 15 (0) | 19 (+4) | 19 (+1) | 14 (0) | 13 (+5) | 10 (+1) | +10 |
+| Wil | 17 | 38 (+1) | 16 (0) | 18 (+2) | 18 (+3) | 13 (-1) | 13 (+3) | 9 (+1) | +10 |
+| Lowen | 2 | 25 (0) | 8 (0) | 6 (0) | 8 (0) | 3 (-1) | 11 (+3) | 2 (+1) | +5 |
+| Priscilla | 2 | 17 (0) | 8 (+1) | 8 (+1) | 10 (+1) | 9 (+1) | 4 (+1) | 6 (-1) | +4 |
+| Pent | 11 | 37 (-2) | 23 (+2) | 24 (+1) | 22 (+1) | 18 (0) | 15 (+1) | 20 (0) | +2 |
+| Hawkeye | 16 | 60 (+2) | 24 (0) | 20 (+1) | 16 (+1) | 19 (0) | 16 (-1) | 15 (-1) | +2 |
+| Marcus | 19 | 44 (+1) | 21 (0) | 23 (-2) | 18 (+2) | 12 (-2) | 12 (-1) | 17 (+2) | +1 |
+| Dorcas | 13 | 44 (+1) | 14 (-2) | 13 (-1) | 10 (+1) | 9 (0) | 12 (+3) | 4 (-1) | +1 |
+| Isadora | 7 | 35 (+2) | 14 (-1) | 12 (-2) | 21 (+2) | 13 (0) | 9 (0) | 9 (+1) | +0 |
+| Canas | 9 | 31 (0) | 14 (0) | 12 (-1) | 15 (+1) | 8 (-1) | 10 (+1) | 15 (+1) | +0 |
+| Sain | 1 | 22 (-1) | 9 (-1) | 5 (0) | 8 (+1) | 5 (0) | 7 (0) | 0 (0) | -2 |
+| Hector | 15 | 35 (0) | 15 (-1) | 11 (-2) | 15 (+2) | 6 (-2) | 16 (0) | 10 (+1) | -2 |
+| Oswin | 28 | 55 (-2) | 27 (+1) | 16 (-3) | 21 (+5) | 12 (-1) | 28 (-2) | 12 (-2) | -5 |
 
 ### Service records
 
@@ -420,6 +447,28 @@ An asterisk marks a stat at its class limit. Stats are the unit's own, without w
 
 Weapon ranks start at E 1, D 31, C 71, B 121, A 181 and S 251 points. A support reaches C above 80, B above 160 and A above 240; a figure with no letter is one still building.
 
+### Growth against average
+
+Each stat, with in brackets how far it is above or below what the unit's base stats and growth rates give on average over the same number of level-ups. A stat-boosting item counts as above average, as the save does not record its use. Units with no level-ups, or whose level-ups cannot be worked out, are left out.
+
+| Unit | Level-ups | HP | Str/Mag | Skl | Spd | Lck | Def | Res | All |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Eliwood | 35 | 60 (+10) | 24 (+1) | 26 (+4) | 21 (-1) | 26 (+3) | 17 (0) | 20 (+5) | +22 |
+| Hawkeye | 15 | 58 (0) | 23 (-1) | 21 (+2) | 17 (+2) | 22 (+3) | 19 (+2) | 15 (0) | +9 |
+| Bartre | 4 | 33 (+1) | 13 (+2) | 7 (+1) | 5 (0) | 7 (+2) | 6 (+1) | 1 (0) | +6 |
+| Wil | 26 | 42 (-2) | 19 (-1) | 24 (+4) | 22 (+4) | 19 (+2) | 14 (+2) | 7 (-4) | +5 |
+| Serra | 19 | 25 (-2) | 12 (0) | 9 (-2) | 14 (-2) | 19 (+2) | 8 (+3) | 18 (+3) | +3 |
+| Marcus | 6 | 37 (+2) | 16 (-1) | 16 (-2) | 13 (0) | 11 (+1) | 12 (+1) | 11 (+1) | +3 |
+| Pent | 14 | 39 (-1) | 23 (+1) | 23 (-1) | 26 (+3) | 18 (-2) | 17 (+2) | 21 (0) | +3 |
+| Rebecca | 2 | 18 (0) | 5 (0) | 5 (-1) | 7 (0) | 6 (+1) | 3 (0) | 2 (0) | -0 |
+| Hector | 28 | 47 (0) | 23 (-1) | 21 (+2) | 20 (+2) | 10 (-1) | 19 (-4) | 13 (+1) | -1 |
+| Merlinus | 13 | 33 (-1) | 0 (0) | 15 (-1) | 16 (-1) | 25 (0) | 9 (0) | 5 (+1) | -1 |
+| Oswin | 5 | 33 (0) | 15 (0) | 11 (0) | 6 (0) | 4 (-1) | 15 (-1) | 3 (-2) | -3 |
+| Isadora | 7 | 34 (+1) | 13 (-2) | 16 (+2) | 20 (0) | 13 (0) | 8 (-1) | 6 (-2) | -3 |
+| Lowen | 4 | 27 (0) | 8 (0) | 6 (0) | 7 (-1) | 4 (-1) | 7 (-2) | 1 (0) | -4 |
+| Canas | 20 | 38 (-1) | 16 (-3) | 15 (-2) | 14 (-4) | 14 (+2) | 13 (+1) | 21 (+2) | -5 |
+| Matthew | 18 | 31 (-1) | 12 (+2) | 9 (-3) | 20 (0) | 10 (-2) | 4 (-4) | 3 (-2) | -11 |
+
 ### Service records
 
 Across 26 units: 1,249 battles, 660 enemies defeated, 25,287 experience gained, 10,022 squares moved, 47 falls. The game stops some of these counters at a maximum.
@@ -619,6 +668,20 @@ An asterisk marks a stat at its class limit. Stats are the unit's own, without w
 | Dorcas | Steel axe (27/30), Energy ring (1/1) | Axe C (85) | - |
 
 Weapon ranks start at E 1, D 31, C 71, B 121, A 181 and S 251 points. A support reaches C above 80, B above 160 and A above 240; a figure with no letter is one still building.
+
+### Growth against average
+
+Each stat, with in brackets how far it is above or below what the unit's base stats and growth rates give on average over the same number of level-ups. A stat-boosting item counts as above average, as the save does not record its use. Units with no level-ups, or whose level-ups cannot be worked out, are left out.
+
+| Unit | Level-ups | HP | Str/Mag | Skl | Spd | Lck | Def | Res | All |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Rebecca | 1 | 17 (-1) | 5 (+1) | 5 (0) | 7 (0) | 5 (0) | 3 (0) | 2 (+1) | +1 |
+| Hector | 1 | 20 (0) | 8 (0) | 5 (0) | 5 (0) | 3 (0) | 9 (0) | 0 (0) | +1 |
+| Eliwood | 1 | 18 (-1) | 5 (0) | 6 (0) | 7 (0) | 8 (0) | 6 (+1) | 1 (+1) | +1 |
+| Lowen | 3 | 25 (-1) | 8 (0) | 6 (0) | 8 (0) | 4 (0) | 8 (0) | 2 (+1) | +0 |
+| Matthew | 1 | 19 (0) | 4 (0) | 5 (+1) | 12 (0) | 2 (0) | 3 (0) | 0 (0) | -0 |
+| Marcus | 3 | 31 (-2) | 17 (+1) | 16 (0) | 12 (0) | 10 (+1) | 11 (+1) | 8 (-1) | -1 |
+| Bartre | 2 | 29 (-2) | 10 (0) | 5 (-1) | 3 (-1) | 5 (0) | 6 (+1) | 0 (0) | -2 |
 
 ### Service records
 
@@ -1011,6 +1074,17 @@ Offsets inside a file:
 - **Ranking grades:** the game shows them as stars, one for E up to five for A.
 - **Tactician:** birth month and blood type are read from the save. The element they produce is shown by the
   game but not by this report, as the table that maps them was not located in the ROM.
+
+### Growth against average
+
+A unit's average is its base stats (character plus starting class), plus its growth rates times its number
+of level-ups, plus the promotion bonuses, limited by the class caps.
+
+- **Not promoted:** level-ups are the level less the joining level, and the experience on record must agree.
+- **Promoted:** the experience on record, less what the current level accounts for, gives the level it
+  promoted at. Where that is not between 10 and 20 the unit is left out.
+- **Limits:** joining levels come from the character data, and stat items are not recorded in the save.
+- **Check:** units with no level-ups must show their base stats.
 
 ### Checks against the game
 
