@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aria of Sorrow save report builder</title>
+<link rel="stylesheet" href="../../tool/tool.css">
+<body data-game="aria-of-sorrow" data-files="names.json flags.json">
+<h1>Aria of Sorrow save report builder</h1>
+<p>Turn a <em>Castlevania: Aria of Sorrow</em> cartridge save into a report: your files, souls, items, the castle map, the bestiary and what is left to collect.
+<a href="../">See an example.</a></p>
+<div class="box">
+  <p><label for="save">Choose a <code>.sav</code> file</label></p>
+  <input type="file" id="save" accept=".sav,.srm" disabled>
+  <p id="status" role="status">Loading Python, which takes a few seconds the first time…</p>
+  <div id="links"></div>
+</div>
+<p class="mute">Your save is read in this browser and is not uploaded. Python itself loads from
+cdn.jsdelivr.net.</p>
+<p class="mute">Experimental: it has been tested on saves from one US cartridge of this game. Saves from
+other regions may give wrong results.</p>
+<script src="https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.js"></script>
+<script type="module" src="../../tool/tool.js"></script>
+</body>
+</html>
