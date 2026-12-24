@@ -4,7 +4,7 @@
 Usage: uv run decode.py SAVE.sav --rom GAME.gba [--out data/save.json]
 
 The ROM (US release) supplies every name, item stat and ability table; it is
-never copied into the output. See README.md for sources and confidence levels.
+never copied into the output. See METHODOLOGY.md for sources and confidence levels.
 """
 import argparse
 import json
@@ -343,7 +343,7 @@ END = 0x2FC4                 # end of an ordinary save
 
 
 WORKING = "Working data"      # identified as the game's own bookkeeping
-PARTIAL = "Purpose known"     # what it is for is known, the values are not decoded
+PARTIAL = "Likely purpose"    # a lead from code or a community source; values not decoded
 UNKNOWN = "Unresolved"
 
 BLOCKS = [  # start, end, status, note
@@ -368,7 +368,7 @@ FIELDS = [  # record, offsets, status, note
     ("Unit records", [0x16, 0x17, 0x3D, 0xFB, 0x106, 0x107], UNKNOWN, "No confirmed meaning. 0xFB counts 0 to 5 across the six main units."),
     ("Quest list", [2], PARTIAL, "Information fee status, per the Japanese address list."),
     ("Quest list", [6, 7], UNKNOWN, "The same list also marks these unknown."),
-    ("World map", range(3, 12), PARTIAL, "Includes the four buried treasure slots named by the Japanese address list. Values not decoded."),
+    ("World map", range(3, 12), PARTIAL, "A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs."),
     ("Monster bank", range(16), UNKNOWN, "One pen byte with no known use."),
 ]
 

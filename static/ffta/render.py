@@ -324,7 +324,7 @@ def save_file(doc, save):
              "listed below with what is known about each. Zero bytes are not counted.")
     doc.table(["Status", "Bytes", "Meaning"], [
         ["Working data", by["Working data"], "The game's own bookkeeping, not a record of play"],
-        ["Purpose known", by["Purpose known"], "What it is for is known; the values are not decoded"],
+        ["Likely purpose", by["Likely purpose"], "A lead from the game code or a community source; values not decoded"],
         ["Unresolved", by["Unresolved"], "No confirmed meaning"],
     ], numeric=(1,))
     doc.table(["Where", "Status", "Bytes", "What is known"],

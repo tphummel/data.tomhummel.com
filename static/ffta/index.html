@@ -260,8 +260,8 @@ svg .num{font-weight:700;font-size:11px}
 <div class="scroll"><table class=""><thead><tr><th class=n>Pen</th><th>Species</th><th class=n>Level</th><th class=n>Affection</th><th class=n>HP</th><th class=n>MP</th><th class=n>W.Atk</th><th class=n>W.Def</th><th class=n>M.Pow</th><th class=n>M.Res</th></tr></thead><tbody><tr><td class=n>4</td><td>Ice Flan</td><td class=n>0</td><td class=n>0</td><td class=n>0</td><td class=n>0</td><td class=n>0</td><td class=n>0</td><td class=n>0</td><td class=n>0</td></tr><tr><td class=n>13</td><td>Antlion</td><td class=n>7</td><td class=n>49</td><td class=n>82</td><td class=n>70</td><td class=n>167</td><td class=n>330</td><td class=n>396</td><td class=n>736</td></tr></tbody></table></div>
 <h2 id="not-decoded">Not yet decoded</h2>
 <p>Of the 3,666 non-zero bytes in the save, 3,022 (82%) are decoded. The other 644 are listed below with what is known about each. Zero bytes are not counted.</p>
-<div class="scroll"><table class=""><thead><tr><th>Status</th><th class=n>Bytes</th><th>Meaning</th></tr></thead><tbody><tr><td>Working data</td><td class=n>25</td><td>The game&#x27;s own bookkeeping, not a record of play</td></tr><tr><td>Purpose known</td><td class=n>498</td><td>What it is for is known; the values are not decoded</td></tr><tr><td>Unresolved</td><td class=n>121</td><td>No confirmed meaning</td></tr></tbody></table></div>
-<div class="scroll"><table class=""><thead><tr><th>Where</th><th>Status</th><th class=n>Bytes</th><th>What is known</th></tr></thead><tbody><tr><td>0x0032 to 0x0035</td><td>Working data</td><td class=n>1</td><td>Save header. The save routine writes a constant here.</td></tr><tr><td>0x0072 to 0x0073</td><td>Purpose known</td><td class=n>1</td><td>Set from the save menu and checked when loading.</td></tr><tr><td>0x1F68 to 0x1F6F</td><td>Purpose known</td><td class=n>3</td><td>Small game-state values: a counter capped at 99, a table index, and a number worked out from the date.</td></tr><tr><td>0x1F70 to 0x202F</td><td>Purpose known</td><td class=n>40</td><td>Event flags. Mission bits are decoded. Flags from 0x200 are referenced by mission records, apparently as unlock conditions; low flags include battle milestones.</td></tr><tr><td>0x2030 to 0x20CF</td><td>Purpose known</td><td class=n>25</td><td>Event variables, one byte each, read and written by number.</td></tr><tr><td>0x20D0 to 0x20E7</td><td>Working data</td><td class=n>14</td><td>A structure the game engine works in.</td></tr><tr><td>0x2155 to 0x219F</td><td>Purpose known</td><td class=n>16</td><td>Working values used by interface code (inferred from which code touches them).</td></tr><tr><td>0x21C6 to 0x21C7</td><td>Purpose known</td><td class=n>1</td><td>A loop position left by code that walks event flags.</td></tr><tr><td>0x2C10 to 0x2C2F</td><td>Unresolved</td><td class=n>15</td><td>Status bits and short values. Code reads them, purpose not traced.</td></tr><tr><td>0x2C74 to 0x2CBB</td><td>Working data</td><td class=n>10</td><td>Memory pointers and engine values.</td></tr><tr><td>0x2E3A to 0x2E3F</td><td>Purpose known</td><td class=n>5</td><td>Bit fields used by quest and rumour code.</td></tr><tr><td>0x2E54 to 0x2E70</td><td>Purpose known</td><td class=n>19</td><td>Judge law selection: some values are picked at random from 1 to 9 and compared with law card records.</td></tr><tr><td>0x2FC0 to 0x2FC3</td><td>Unresolved</td><td class=n>2</td><td>Values read by many routines.</td></tr><tr><td>Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14</td><td>Purpose known</td><td class=n>168</td><td>A community tool calls these job mastery markers. Not checked.</td></tr><tr><td>Unit records: 0xFC, 0xFD, 0xFE, 0xFF</td><td>Purpose known</td><td class=n>76</td><td>Movement data read by battle animation code.</td></tr><tr><td>Unit records: 0x104</td><td>Purpose known</td><td class=n>24</td><td>Unit state. A community tool reads 0xFF as ready.</td></tr><tr><td>Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x106, 0x107</td><td>Unresolved</td><td class=n>27</td><td>No confirmed meaning. 0xFB counts 0 to 5 across the six main units.</td></tr><tr><td>Quest list: 0x02</td><td>Purpose known</td><td class=n>62</td><td>Information fee status, per the Japanese address list.</td></tr><tr><td>Quest list: 0x06, 0x07</td><td>Unresolved</td><td class=n>74</td><td>The same list also marks these unknown.</td></tr><tr><td>World map: 0x07, 0x08, 0x09</td><td>Purpose known</td><td class=n>58</td><td>Includes the four buried treasure slots named by the Japanese address list. Values not decoded.</td></tr><tr><td>Monster bank: 0x04</td><td>Unresolved</td><td class=n>2</td><td>One pen byte with no known use.</td></tr><tr><td>0x0036</td><td>Unresolved</td><td class=n>1</td><td>No lead.</td></tr></tbody></table></div>
+<div class="scroll"><table class=""><thead><tr><th>Status</th><th class=n>Bytes</th><th>Meaning</th></tr></thead><tbody><tr><td>Working data</td><td class=n>25</td><td>The game&#x27;s own bookkeeping, not a record of play</td></tr><tr><td>Likely purpose</td><td class=n>498</td><td>A lead from the game code or a community source; values not decoded</td></tr><tr><td>Unresolved</td><td class=n>121</td><td>No confirmed meaning</td></tr></tbody></table></div>
+<div class="scroll"><table class=""><thead><tr><th>Where</th><th>Status</th><th class=n>Bytes</th><th>What is known</th></tr></thead><tbody><tr><td>0x0032 to 0x0035</td><td>Working data</td><td class=n>1</td><td>Save header. The save routine writes a constant here.</td></tr><tr><td>0x0072 to 0x0073</td><td>Likely purpose</td><td class=n>1</td><td>Set from the save menu and checked when loading.</td></tr><tr><td>0x1F68 to 0x1F6F</td><td>Likely purpose</td><td class=n>3</td><td>Small game-state values: a counter capped at 99, a table index, and a number worked out from the date.</td></tr><tr><td>0x1F70 to 0x202F</td><td>Likely purpose</td><td class=n>40</td><td>Event flags. Mission bits are decoded. Flags from 0x200 are referenced by mission records, apparently as unlock conditions; low flags include battle milestones.</td></tr><tr><td>0x2030 to 0x20CF</td><td>Likely purpose</td><td class=n>25</td><td>Event variables, one byte each, read and written by number.</td></tr><tr><td>0x20D0 to 0x20E7</td><td>Working data</td><td class=n>14</td><td>A structure the game engine works in.</td></tr><tr><td>0x2155 to 0x219F</td><td>Likely purpose</td><td class=n>16</td><td>Working values used by interface code (inferred from which code touches them).</td></tr><tr><td>0x21C6 to 0x21C7</td><td>Likely purpose</td><td class=n>1</td><td>A loop position left by code that walks event flags.</td></tr><tr><td>0x2C10 to 0x2C2F</td><td>Unresolved</td><td class=n>15</td><td>Status bits and short values. Code reads them, purpose not traced.</td></tr><tr><td>0x2C74 to 0x2CBB</td><td>Working data</td><td class=n>10</td><td>Memory pointers and engine values.</td></tr><tr><td>0x2E3A to 0x2E3F</td><td>Likely purpose</td><td class=n>5</td><td>Bit fields used by quest and rumour code.</td></tr><tr><td>0x2E54 to 0x2E70</td><td>Likely purpose</td><td class=n>19</td><td>Judge law selection: some values are picked at random from 1 to 9 and compared with law card records.</td></tr><tr><td>0x2FC0 to 0x2FC3</td><td>Unresolved</td><td class=n>2</td><td>Values read by many routines.</td></tr><tr><td>Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14</td><td>Likely purpose</td><td class=n>168</td><td>A community tool calls these job mastery markers. Not checked.</td></tr><tr><td>Unit records: 0xFC, 0xFD, 0xFE, 0xFF</td><td>Likely purpose</td><td class=n>76</td><td>Movement data read by battle animation code.</td></tr><tr><td>Unit records: 0x104</td><td>Likely purpose</td><td class=n>24</td><td>Unit state. A community tool reads 0xFF as ready.</td></tr><tr><td>Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x106, 0x107</td><td>Unresolved</td><td class=n>27</td><td>No confirmed meaning. 0xFB counts 0 to 5 across the six main units.</td></tr><tr><td>Quest list: 0x02</td><td>Likely purpose</td><td class=n>62</td><td>Information fee status, per the Japanese address list.</td></tr><tr><td>Quest list: 0x06, 0x07</td><td>Unresolved</td><td class=n>74</td><td>The same list also marks these unknown.</td></tr><tr><td>World map: 0x07, 0x08, 0x09</td><td>Likely purpose</td><td class=n>58</td><td>A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs.</td></tr><tr><td>Monster bank: 0x04</td><td>Unresolved</td><td class=n>2</td><td>One pen byte with no known use.</td></tr><tr><td>0x0036</td><td>Unresolved</td><td class=n>1</td><td>No lead.</td></tr></tbody></table></div>
 <p>158 set event flags are still unnamed.</p>
 <details><summary>Raw bytes: 0x0032 to 0x0035</summary><pre>01 00 00 00</pre></details><details><summary>Raw bytes: 0x0072 to 0x0073</summary><pre>01 00</pre></details><details><summary>Raw bytes: 0x1F68 to 0x1F6F</summary><pre>00 05 06 0e d4 00 00 00</pre></details><details><summary>Raw bytes: 0x1F70 to 0x202F</summary><pre>ea ef ff df f7 7f 48 10 08 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e 00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00</pre></details><details><summary>Raw bytes: 0x2030 to 0x20CF</summary><pre>00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 16 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</pre></details><details><summary>Raw bytes: 0x20D0 to 0x20E7</summary><pre>18 24 00 02 80 00 00 02 00 00 00 00 01 00 ee 01 00 04 02 00 01 01 ff ff</pre></details><details><summary>Raw bytes: 0x2155 to 0x219F</summary><pre>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 a9 17 0c 11 26 68 b8 08 e7 00 d6 00 00 00 03 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1e 1e a9 00 00 00 00 00 00 00 00 00 00 00 85 00</pre></details><details><summary>Raw bytes: 0x21C6 to 0x21C7</summary><pre>12 00</pre></details><details><summary>Raw bytes: 0x2C10 to 0x2C2F</summary><pre>00 00 00 f6 00 00 70 00 58 00 70 58 00 00 ff ff ff 00 00 0b 54 00 5a 00 00 00 05 1d 04 18 00 00</pre></details><details><summary>Raw bytes: 0x2C74 to 0x2CBB</summary><pre>0f 02 01 00 18 14 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 00 01 05</pre></details><details><summary>Raw bytes: 0x2E3A to 0x2E3F</summary><pre>4a 80 25 7f 00 0c</pre></details><details><summary>Raw bytes: 0x2E54 to 0x2E70</summary><pre>05 00 00 00 0b 00 00 00 00 00 01 02 06 02 00 00 21 97 58 48 a1 48 7b 76 57 7c 4c 11 66</pre></details><details><summary>Raw bytes: 0x2FC0 to 0x2FC3</summary><pre>88 16 00 00</pre></details><details><summary>Raw bytes: 0x0036</summary><pre>14</pre></details>
 <h2 id="save-file">Inside the save file</h2>
@@ -311,6 +311,10 @@ svg .num{font-weight:700;font-size:11px}
 <td>Disassembles a range of the ROM, to check the code references below.</td>
 </tr>
 <tr>
+<td><code>xref.py</code></td>
+<td>Lists the ROM instructions that touch a given save offset, to find routines worth reading.</td>
+</tr>
+<tr>
 <td><code>METHODOLOGY.md</code></td>
 <td>The source of this appendix.</td>
 </tr>
@@ -329,6 +333,10 @@ svg .num{font-weight:700;font-size:11px}
 <pre><code>uv run decode.py input/ffta.sav --rom /path/to/ffta.gba
 uv run render.py
 uv run verify.py --rom /path/to/ffta.gba
+</code></pre>
+<p>To investigate an undecoded offset, list the code that touches it, then read that code:</p>
+<pre><code>uv run xref.py /path/to/ffta.gba 1f6c 2c08-2c10
+uv run disasm.py /path/to/ffta.gba 124f40 124f60
 </code></pre>
 <h3>Sources</h3>
 <table>
@@ -399,8 +407,16 @@ uv run verify.py --rom /path/to/ffta.gba
 <td>Law cards, 20 two-byte slots</td>
 </tr>
 <tr>
+<td><code>0x1F6C</code></td>
+<td>Battle counter (inferred)</td>
+</tr>
+<tr>
 <td><code>0x1F70</code></td>
 <td>Event flag bits, including cleared missions</td>
+</tr>
+<tr>
+<td><code>0x2030</code></td>
+<td>Event variables, one byte each</td>
 </tr>
 <tr>
 <td><code>0x1F1C</code>, <code>0x1F64</code></td>
@@ -421,6 +437,10 @@ uv run verify.py --rom /path/to/ffta.gba
 <tr>
 <td><code>0x2B08</code></td>
 <td>Mission items, 64 slots</td>
+</tr>
+<tr>
+<td><code>0x2C08</code></td>
+<td>Which clan skill rewards have been given, 64 bits</td>
 </tr>
 <tr>
 <td><code>0x2CC1</code></td>
@@ -541,6 +561,31 @@ uv run verify.py --rom /path/to/ffta.gba
 </table>
 <p>The cleared-mission flags, plus the one special case, give 191, which is the game's own counter.</p>
 <p>The antilaw label (<code>Anti: Swords</code>) is this report's wording for card IDs 86 to 170. The game draws those cards with the law's name.</p>
+<h3>How the undecoded bytes were classified</h3>
+<p>Every non-zero byte that no decoded field accounts for is listed under "Not yet decoded" with one of three statuses. For each, <code>xref.py</code> found the instructions touching the offset, and a sample of those routines was read with <code>disasm.py</code>. Not every reference was followed.</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Standard of evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Working data</td>
+<td>The code uses it as pointers, a header constant or a scratch structure.</td>
+</tr>
+<tr>
+<td>Likely purpose</td>
+<td>One or more routines, or a community source, point to what it is for. This is a lead, not a decoding.</td>
+</tr>
+<tr>
+<td>Unresolved</td>
+<td>No lead, or only reads whose meaning was not traced.</td>
+</tr>
+</tbody>
+</table>
+<p>These statuses are judgements and are weaker than the decoded values. Changing one thing in the running game and comparing saves would be the way to test them.</p>
 <h3>Checks</h3>
 <table>
 <thead>

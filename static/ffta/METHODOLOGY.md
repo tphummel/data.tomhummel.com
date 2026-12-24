@@ -14,6 +14,7 @@ All paths are relative to `static/ffta/`.
 | `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
 | `verify.py` | Re-runs the consistency checks listed below. |
 | `disasm.py` | Disassembles a range of the ROM, to check the code references below. |
+| `xref.py` | Lists the ROM instructions that touch a given save offset, to find routines worth reading. |
 | `METHODOLOGY.md` | The source of this appendix. |
 | `README.md` | How to rebuild. |
 
@@ -28,6 +29,13 @@ The game ROM is **not** in the repository. It supplies all names, item statistic
 uv run decode.py input/ffta.sav --rom /path/to/ffta.gba
 uv run render.py
 uv run verify.py --rom /path/to/ffta.gba
+```
+
+To investigate an undecoded offset, list the code that touches it, then read that code:
+
+```
+uv run xref.py /path/to/ffta.gba 1f6c 2c08-2c10
+uv run disasm.py /path/to/ffta.gba 124f40 124f60
 ```
 
 ### Sources
@@ -53,12 +61,15 @@ uv run verify.py --rom /path/to/ffta.gba
 | `0x0080` | 24 unit records of `0x108` bytes |
 | `0x1940` | Inventory: item ID, quantity, equipped count |
 | `0x1F3C` | Law cards, 20 two-byte slots |
+| `0x1F6C` | Battle counter (inferred) |
 | `0x1F70` | Event flag bits, including cleared missions |
+| `0x2030` | Event variables, one byte each |
 | `0x1F1C`, `0x1F64` | Player name, gil |
 | `0x21A0` | Clan name |
 | `0x21B4` | Clan level and experience, then level and experience for eight skills |
 | `0x21C8` | Quest list, 16 bytes per entry |
 | `0x2B08` | Mission items, 64 slots |
+| `0x2C08` | Which clan skill rewards have been given, 64 bits |
 | `0x2CC1` | World map, 30 records of 12 bytes |
 | `0x2E78` | Monster bank, 20 pens of 16 bytes |
 | `0x2FBA` | Month, day, play time |
@@ -91,6 +102,18 @@ Community notes did not cover missions, law cards or clan skills. These were set
 The cleared-mission flags, plus the one special case, give 191, which is the game's own counter.
 
 The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 170. The game draws those cards with the law's name.
+
+### How the undecoded bytes were classified
+
+Every non-zero byte that no decoded field accounts for is listed under "Not yet decoded" with one of three statuses. For each, `xref.py` found the instructions touching the offset, and a sample of those routines was read with `disasm.py`. Not every reference was followed.
+
+| Status | Standard of evidence |
+|---|---|
+| Working data | The code uses it as pointers, a header constant or a scratch structure. |
+| Likely purpose | One or more routines, or a community source, point to what it is for. This is a lead, not a decoding. |
+| Unresolved | No lead, or only reads whose meaning was not traced. |
+
+These statuses are judgements and are weaker than the decoded values. Changing one thing in the running game and comparing saves would be the way to test them.
 
 ### Checks
 

@@ -1,9 +1,11 @@
 # FFTA
 
-Everything decoded from one Final Fantasy Tactics Advance cartridge save.
+Everything decoded from one Final Fantasy Tactics Advance cartridge save,
+published on the site at `/ffta/` and linked from the Game Boy post
+(`content/report/adhoc/game-boy.md`).
 
 Open `index.html` (or read `report.md`). The appendix at the foot of the report
-lists every file here and explains how the values were obtained.
+lists every file here and explains how the values were obtained and checked.
 
 ```
 uv run decode.py input/ffta.sav --rom /path/to/ffta.gba   # -> data/save.json
@@ -11,4 +13,15 @@ uv run render.py                                          # -> index.html, repor
 uv run verify.py --rom /path/to/ffta.gba                  # consistency checks
 ```
 
-The ROM is required by `decode.py` and `verify.py` and is deliberately not committed.
+Research helpers, for bytes that are not decoded yet:
+
+```
+uv run xref.py /path/to/ffta.gba 2c10-2c30     # code touching save offsets
+uv run disasm.py /path/to/ffta.gba START END   # disassemble a ROM range
+```
+
+The ROM (US release) is required by everything except `render.py`, and is
+deliberately not committed.
+
+`report.md` and `index.html` are generated: edit `render.py` or
+`METHODOLOGY.md`, not the outputs.

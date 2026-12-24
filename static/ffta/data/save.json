@@ -27819,28 +27819,28 @@
     },
     {
      "where": "0x0072 to 0x0073",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Set from the save menu and checked when loading.",
      "count": 1,
      "bytes": "01 00"
     },
     {
      "where": "0x1F68 to 0x1F6F",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Small game-state values: a counter capped at 99, a table index, and a number worked out from the date.",
      "count": 3,
      "bytes": "00 05 06 0e d4 00 00 00"
     },
     {
      "where": "0x1F70 to 0x202F",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Event flags. Mission bits are decoded. Flags from 0x200 are referenced by mission records, apparently as unlock conditions; low flags include battle milestones.",
      "count": 40,
      "bytes": "ea ef ff df f7 7f 48 10 08 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e 00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00"
     },
     {
      "where": "0x2030 to 0x20CF",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Event variables, one byte each, read and written by number.",
      "count": 25,
      "bytes": "00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 16 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
@@ -27854,14 +27854,14 @@
     },
     {
      "where": "0x2155 to 0x219F",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Working values used by interface code (inferred from which code touches them).",
      "count": 16,
      "bytes": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 a9 17 0c 11 26 68 b8 08 e7 00 d6 00 00 00 03 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1e 1e a9 00 00 00 00 00 00 00 00 00 00 00 85 00"
     },
     {
      "where": "0x21C6 to 0x21C7",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "A loop position left by code that walks event flags.",
      "count": 1,
      "bytes": "12 00"
@@ -27882,14 +27882,14 @@
     },
     {
      "where": "0x2E3A to 0x2E3F",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Bit fields used by quest and rumour code.",
      "count": 5,
      "bytes": "4a 80 25 7f 00 0c"
     },
     {
      "where": "0x2E54 to 0x2E70",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Judge law selection: some values are picked at random from 1 to 9 and compared with law card records.",
      "count": 19,
      "bytes": "05 00 00 00 0b 00 00 00 00 00 01 02 06 02 00 00 21 97 58 48 a1 48 7b 76 57 7c 4c 11 66"
@@ -27903,21 +27903,21 @@
     },
     {
      "where": "Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "A community tool calls these job mastery markers. Not checked.",
      "count": 168,
      "bytes": ""
     },
     {
      "where": "Unit records: 0xFC, 0xFD, 0xFE, 0xFF",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Movement data read by battle animation code.",
      "count": 76,
      "bytes": ""
     },
     {
      "where": "Unit records: 0x104",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Unit state. A community tool reads 0xFF as ready.",
      "count": 24,
      "bytes": ""
@@ -27931,7 +27931,7 @@
     },
     {
      "where": "Quest list: 0x02",
-     "status": "Purpose known",
+     "status": "Likely purpose",
      "note": "Information fee status, per the Japanese address list.",
      "count": 62,
      "bytes": ""
@@ -27945,8 +27945,8 @@
     },
     {
      "where": "World map: 0x07, 0x08, 0x09",
-     "status": "Purpose known",
-     "note": "Includes the four buried treasure slots named by the Japanese address list. Values not decoded.",
+     "status": "Likely purpose",
+     "note": "A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs.",
      "count": 58,
      "bytes": ""
     },

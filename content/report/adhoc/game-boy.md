@@ -61,15 +61,15 @@ About four fifths of the non-zero bytes in the save are decoded. The [report lis
 
 | Status | Bytes | What it means |
 |---|---|---|
-| Purpose known | 498 | I know what it is for, but not what each value says. |
+| Likely purpose | 498 | The game code or a community source hints at what it is for. |
 | Unresolved | 121 | No confirmed meaning. |
 | Working data | 25 | The game's own bookkeeping, not a record of play. |
 
 The largest open items:
 
-- **Unit records:** job mastery markers, movement data and a few single bytes.
+- **Unit records:** possible job mastery markers, movement data and a few single bytes.
 - **Quest list:** two unknown bytes and a fee status in each entry.
-- **World map:** the buried treasure slots.
+- **World map:** a few bytes in each area that may relate to buried treasure.
 - **Event flags:** 158 set flags have no names. Some appear to be mission unlock conditions.
 
 The file's quicksave is left out on purpose. The save holds no real-world dates that I've found.
