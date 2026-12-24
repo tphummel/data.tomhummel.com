@@ -32,6 +32,13 @@ def main():
         check(f"{who}: map percentage recomputed from the map bits matches the stored one",
               f["map_tenths_counted"] == round(f["completion"] * 10),
               f"{f['map_tenths_counted']} vs {round(f['completion'] * 10)}")
+        off = [n for n in f["abilities_on"] if not f["ability"][n]]
+        check(f"{who}: switched-on abilities are held", not off, ", ".join(off))
+        lost = [n for k, group in (("Weapons", "weapons"), ("Armor", "armor"), ("Accessories", "armor"),
+                                   ("Bullet souls", "red"), ("Guardian souls", "blue"),
+                                   ("Enchanted souls", "yellow"))
+                for n in f["recent"][k] if not f[group][n]]
+        check(f"{who}: recently equipped things are held", not lost, ", ".join(lost))
         odd = [e["name"] for e in f["bestiary"] if (e["got1"] or e["got2"]) and not e["defeated"]]
         check(f"{who}: every obtained drop is from a defeated enemy", not odd, ", ".join(odd))
         missing = {p["what"] for p in f["pickups_missing"]}

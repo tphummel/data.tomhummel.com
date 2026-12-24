@@ -52,7 +52,10 @@
 | Squares mapped | 980 | 595 |
 | DSS cards | 14/20 | 20/20 |
 | Relics | 8/8 | 5/8 |
-| Warp rooms | 5/5 | 4/5 |
+| Saved in | Underground Warehouse, room 16 | Chapel Tower, room 7 |
+| DSS combinations used | 22/100 | 59/100 |
+| Breakable walls broken | 39/39 | 13/39 |
+| Warp rooms | Audience Room (west), Audience Room (east), Eternal Corridor, Chapel Tower, Observation Tower | Audience Room (west), Audience Room (east), Eternal Corridor, Chapel Tower |
 | Areas visited | 15/15 | 11/15 |
 | Battle Arena cleared | yes | no |
 
@@ -102,6 +105,40 @@
 | Saturn | no | yes |
 | Uranus | no | yes |
 | Pluto | no | yes |
+
+## Card combinations used
+
+The save records each pairing that has been used; the game shows ??? for the others. A tick is used, a dot is both cards held but not yet used, a blank is a card missing.
+
+### TOM: 22 of 100
+
+| Action \ attribute | Salamander | Serpent | Mandragora | Golem | Cockatrice | Manticore | Griffin | Thunderbird | Unicorn | Black Dog |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mercury | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ |  |  |
+| Venus | ✓ | · | · | ✓ | · | · |  | ✓ |  |  |
+| Jupiter | · | · | · | · | · | · |  | · |  |  |
+| Mars | · | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ |  |  |
+| Diana | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | · |  |  |
+| Apollo | · | · | · | · | · | · |  | · |  |  |
+| Neptune | · | · | · | · | · | · |  | · |  |  |
+| Saturn |  |  |  |  |  |  |  |  |  |  |
+| Uranus |  |  |  |  |  |  |  |  |  |  |
+| Pluto |  |  |  |  |  |  |  |  |  |  |
+
+### TOMHUM: 59 of 100
+
+| Action \ attribute | Salamander | Serpent | Mandragora | Golem | Cockatrice | Manticore | Griffin | Thunderbird | Unicorn | Black Dog |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mercury | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Venus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Jupiter | ✓ | ✓ | ✓ | ✓ | · | ✓ | · | ✓ | ✓ | ✓ |
+| Mars | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Diana | ✓ | · | · | · | · | ✓ | · | · | · | ✓ |
+| Apollo | · | · | · | · | · | · | · | · | · | · |
+| Neptune | · | · | · | · | · | · | · | · | · | · |
+| Saturn | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Uranus | · | · | · | · | · | · | · | · | · | · |
+| Pluto | · | ✓ | ✓ | ✓ | ✓ | · | ✓ | ✓ | ✓ | ✓ |
 
 ## Relics
 
@@ -170,13 +207,13 @@ Counts held, including what is worn. A dash means none.
 
 ## Explored maps
 
-Visited squares are filled. The layout is every square any file has visited, so walls and room types are not shown.
+Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges doors. Dots mark where the file was saved and any breakable walls not yet broken. Layout and walls are read from the ROM.
 
-### File 1: TOM, 980 of 980 squares
+### File 1: TOM, 980 squares
 
 *(TOM's map: the map is drawn in index.html)*
 
-### File 3: TOMHUM, 595 of 980 squares
+### File 3: TOMHUM, 595 squares
 
 *(TOMHUM's map: the map is drawn in index.html)*
 
@@ -199,6 +236,7 @@ Cards and equipment come from enemy drops read from the ROM. The save does not r
 | Pickup | Heart Max Up | Chapel Tower: Beastly wall kicks room - Brain side |
 | Pickup | Heart Max Up | Underground Warehouse: Holy fox hideout - Right roc ledge |
 | Pickup | Heart Max Up | Underground Gallery: Conveyor platform ride |
+| DSS | 78 card combinations | see the combinations table |
 
 ### TOM: equipment not held
 
@@ -288,6 +326,8 @@ Cards and equipment come from enemy drops read from the ROM. The save does not r
 | Pickup | Roc Wing | Underground Waterway: Behind Camilla |
 | Pickup | Last Key | Observation Tower: Behind Hugh |
 | Pickup | Shinning Armor (Battle Arena reward) | Battle Arena: End reward |
+| Walls | 26 breakable walls | marked with dots on the map |
+| DSS | 41 card combinations | see the combinations table |
 
 ### TOMHUM: equipment not held
 
@@ -348,9 +388,14 @@ byte 9), that the ROM's equipment bonus table explains the gap between base and
 equipped stats, and that the selected DSS cards are held. The ROM also says what
 kind of item each uncollected pickup is.
 
-No ROM table of the castle layout was found. The map drawn is the union of the
-files' visited squares, which is the whole castle because one file has all 980,
-the number the game divides by for its percentage.
+The castle layout, with its walls, doors, save and warp rooms, is read from the ROM table at `0x0D9B3C`,
+and the breakable walls from the table at `0x0DAB3C`. The game's own drawing and map-marking code gave the
+format. The layout has 980 rooms, the number the game divides by for its percentage. The saved area and room
+numbers are turned into a map square with the table at `0x66EB08`; both files land on a save room.
+
+The 100 bytes at `0x320` record the DSS card pairings used, at `(action card - 1) * 10 + (attribute card - 1)`.
+This was read from the code that writes them and checked in the emulator: clearing one byte turns that
+pairing's description on the DSS screen into `???`.
 
 ### Screenshots
 
@@ -362,11 +407,26 @@ names from the same project.
 
 ### Limits
 
-- The map has no walls, doors, save rooms or warp rooms.
 - The game has no bestiary, and no record of which enemies were defeated is decoded.
 - The inventory counts in the save leave out worn equipment; the counts here add it back.
-- The slot header after the name is not decoded.
 - Play time assumes the stored counter is frames at 60 a second.
+
+### Bytes not reported
+
+Offsets are within a slot. Everything non-zero that the report does not use:
+
+| Offset | What is known |
+|---|---|
+| `0x000` | `FF` in both files. Unknown. |
+| `0x009` | The slot checksum, verified. |
+| `0x00A` | `04` in both files, and the same after the save's header text. Unknown. |
+| `0x00B`-`0x012` | Event flags numbered below the pickups (`0x00`-`0x34`). Not named. |
+| `0x0AA`-`0x0AB` | `01 00` in both files. Unknown. |
+| `0x2C6`, `0x2CE`, `0x2D4` | Current HP, MP and Hearts; the report gives the maximums. |
+| `0x2E0`, `0x2E8`, `0x2F0`, `0x2F8` | Further copies of the four stats. |
+| `0x384` | `04` for TOM, `03` for TOMHUM. Unknown. |
+| `0x3BC`-`0x3C3` | `02 00 01 00 00 01 00 02` in both files. Unknown. |
+| `0x3CF` | `03` for TOM, zero for TOMHUM. Unknown. |
 
 ### Sources
 

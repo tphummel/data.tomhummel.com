@@ -19,10 +19,16 @@ def main():
     rom = decode.load_reference()
     data = decode.decode((decode.HERE / "input/cotm.sav").read_bytes(), rom)
     files = data["files"]
-    check("castle layout has every square the game counts", len(data["castle"]) == decode.MAP_SQUARES,
-          f"{len(data['castle'])} vs {decode.MAP_SQUARES}")
+    rooms = {(x, y) for x, y, v in data["map"]["layout"] if v >> 4}
+    check("the ROM's castle layout has the number of squares the game counts", len(rooms) == decode.MAP_SQUARES,
+          f"{len(rooms)} vs {decode.MAP_SQUARES}")
     for f in files:
         who = f"file {f['file']}"
+        check(f"{who}: every visited square is a room in the ROM layout", {tuple(c) for c in f["visited"]} <= rooms)
+        saved = [v >> 4 for x, y, v in data["map"]["layout"] if [x, y] == f["saved_at"]]
+        check(f"{who}: the stored area and room point at a save room", saved == [2], f["location"])
+        unheld = [c for c in f["combos"] if c[0] not in f["action_cards"] or c[1] not in f["attribute_cards"]]
+        check(f"{who}: every used card combination is of cards held", not unheld, str(unheld or ""))
         ups = f["hp_ups"] + f["mp_ups"] + f["heart_ups"]
         check(f"{who}: max-up counters equal collected pickup flags", ups == f["maxup_flags_set"],
               f"{ups} vs {f['maxup_flags_set']}")

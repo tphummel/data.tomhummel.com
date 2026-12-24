@@ -17,6 +17,7 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
 from report import bit, grid_cells, grid_edges, play_time, visited_cells  # noqa: E402
 
+FLAGS = json.loads((HERE / "flags.json").read_text())  # event flag number -> name
 LOCATIONS = json.loads((HERE / "locations.json").read_text())
 ROM_SHA1 = "b90da0d9be0b3a0893cd9e2c399056bcf9579e21"  # US release
 # ROM addresses (file offsets), most from DSVEdit.
@@ -119,6 +120,12 @@ def decode_slot(s, number, rom):
         "drop1": flags(enemies, 0xF4),
         "drop2": flags(enemies, 0x104),
         "bosses": {n: bool(boss_bits >> (i + 1) & 1) for i, n in enumerate(BOSSES)},
+        "saved_at": {"castle": "AB"[s[0x3A8] & 1], "x": s[0x3A8] >> 1, "y": s[0x3A9] & 63},
+        "whip_tip": rom.names["whip"][s[0x14]] if s[0x14] < len(rom.names["whip"]) else "none",
+        "relics_on": [n for i, n in enumerate(rom.names["relics"]) if bit(s[0xD1:], i)],
+        "walls_flags": bin(u32(0x3AC)).count("1"),
+        "events": {name: bool(bit(s[0x3B0:], int(n))) for n, name in FLAGS.items()},
+        "events_unnamed": [n for n in range(96) if bit(s[0x3B0:], n) and str(n) not in FLAGS],
         "castle_a": sorted(castles[0]),
         "castle_b": sorted(castles[1]),
         "completion_counted": sum(len(c) * 1000 // len(rom.cells) for c in castles) / 10,

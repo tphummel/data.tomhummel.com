@@ -24,6 +24,9 @@ TEXT_CHARS = dict(zip(bytes.fromhex("3e4d44454e564f40436b665f4252674b99464147606
                       "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz "))
 EQUIPMENT_TEXT = "5f28292a31282c273e2c362b2c"  # "Leather Armor", the first of the names
 ENEMY_DROPS = 0x0CB2C4  # ROM: 20 bytes an enemy: item, chance, item, chance
+LAYOUT = 0x0D9B3C  # ROM: 64 bytes a row; high nibble 1 room, 2 save, 3 warp; low: right and bottom walls
+BREAKABLES = 0x0DAB3C  # ROM: the breakable walls, 4 bytes each
+ROOM_CELLS = 0x66EB08  # ROM: a pointer per area to the map square of each room
 MAP_SQUARES = 980  # the game divides by this for its percentage
 FIRST_SLOT, SLOT_SIZE, SLOTS = 0x10, 0x3D0, 8
 # Offsets are within a slot: working-memory address minus 0x02025368.
@@ -45,6 +48,16 @@ def refresh_reference(rom):
                           for part in rom[start:].split(b"\0")[:len(NAMES["equipment"])]]
     NAMES["equipment_bonuses"] = [list(struct.unpack_from("<4h", rom, BONUSES + 8 * i))
                                   for i in range(len(NAMES["equipment"]) + 1)]
+    NAMES["layout"] = [[i % 64, i // 64, v] for i, v in enumerate(rom[LAYOUT:LAYOUT + 4096]) if v]
+    # Map square of each room, by area and room number (32 entries each, more than any area uses).
+    NAMES["room_cells"] = []
+    for area in range(15):
+        at = int.from_bytes(rom[ROOM_CELLS + 4 * area:ROOM_CELLS + 4 * area + 4], "little") - 0x08000000
+        NAMES["room_cells"].append([list(rom[at + 2 * n:at + 2 * n + 2]) for n in range(32)])
+    NAMES["breakables"], at = [], BREAKABLES
+    while rom[at] != 0xFF:  # number, x, y, edge (0 right, 1 bottom)
+        NAMES["breakables"].append(list(rom[at:at + 4]))
+        at += 4
     NAMES["pickups"] = {str(p["flag"]): pickup_name(rom, p["rom"]) for p in LOCATIONS}
     # Drops: 1-54 are equipment and consumables, 55-74 the DSS cards.
     drops = ["", *NAMES["equipment"], *[c + " card" for c in NAMES["attribute_cards"] + NAMES["action_cards"]]]
@@ -72,7 +85,7 @@ def decode_slot(s, number, ref):
     u16 = lambda o: struct.unpack_from("<H", s, o)[0]
     u32 = lambda o: struct.unpack_from("<I", s, o)[0]
     flags = s[0x0C:0x24]
-    explored = s[0xC8:0xC8 + 312]
+    explored = s[0xC0:0xC0 + 320]
     name = "".join(chr(64 + b) for b in s[1:8] if 1 <= b <= 26)
     owned = lambda names, at: [n for i, n in enumerate(names) if s[at + i]]
     item = lambda i: NAMES["equipment"][i - 1] if i else "none"
@@ -107,6 +120,13 @@ def decode_slot(s, number, ref):
         "squares_stored": u16(0xAC),
         "squares_counted": popcount(explored),
         "visited": sorted(squares(explored)),
+        "location": f"{AREAS[s[0x94]]}, room {s[0x95]}",
+        "saved_at": ref["room_cells"][s[0x94]][s[0x95]],
+        "walls_broken": [i for i, *_ in ref["breakables"] if bit(s[0xB0:], i)],
+        "walls_total": len(ref["breakables"]),
+        # [action card, attribute card] pairs that have been used
+        "combos": [[a, t] for i, a in enumerate(NAMES["action_cards"])
+                   for j, t in enumerate(NAMES["attribute_cards"]) if s[0x320 + 10 * i + j]],
         "warps": owned(WARPS, 0x96),
         "areas": owned(AREAS, 0x9B),
         "bosses": {n: bool(bit(flags, f)) for f, n in BOSSES.items()},
@@ -126,10 +146,7 @@ def decode(raw, ref):
         s = raw[FIRST_SLOT + n * SLOT_SIZE:FIRST_SLOT + (n + 1) * SLOT_SIZE]
         if any(s):
             files.append(decode_slot(s, n + 1, ref))
-    # No ROM table of the castle layout is known. A finished map holds every square,
-    # so the layout is the union of the files' maps.
-    castle = sorted({tuple(c) for f in files for c in f["visited"]})
-    return {"files": files, "castle": castle}
+    return {"files": files, "map": {"layout": ref["layout"], "breakables": ref["breakables"]}}
 
 
 def load_reference():

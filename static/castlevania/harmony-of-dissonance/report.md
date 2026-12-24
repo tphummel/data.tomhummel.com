@@ -61,6 +61,10 @@ The records on the game's score screen. They belong to the cartridge, not to a f
 | LCK | 74 |
 | Sub-weapon | Axe |
 | Spell book | Summoning Tome |
+| Whip tip | Platinum Tip |
+| Relics switched on | 12/12 |
+| Saved in | Castle B |
+| Breakable wall flags set | 2 |
 | Armor worn | Kaiser Mail, Viking Helm, Bloody Glove, Leggings |
 
 ## Collections
@@ -281,6 +285,76 @@ Visited squares are filled; red squares are save rooms, yellow squares warp room
 ### Castle B: 674 of 674 squares
 
 *(Castle B map: the map is drawn in index.html)*
+
+## Story and events
+
+53 of 63 named event flags are set.
+
+| Event | Set |
+|---|---|
+| Pressed shrine A button | yes |
+| Pressed clock A button | yes |
+| Pressed top A button | yes |
+| Pressed skeleton A mimic button | yes |
+| Hard mode | no |
+| Defeated dracula wraith 2 | no |
+| Unlocked floodgate | yes |
+| Pressed luminous B crate button | yes |
+| Rode luminous B elevator | yes |
+| Broke luminous A warp room crushing stone wall | yes |
+| Hammered bronze guarder | yes |
+| Lowered clock B crankshaft | yes |
+| Met merchant once | yes |
+| Broke walkway B pre shadow crushing stone wall | yes |
+| Unlocked mk bracelet doors | yes |
+| Broke top A stairs crushing stone wall | yes |
+| Unlocked treasury lower lure door | yes |
+| Unlocked marble top skull doors | yes |
+| Unlocked wailing treasury skull doors | yes |
+| Unlocked treasury upper lure door | yes |
+| Broke entrance A sub shaft upper crushing stone wall | yes |
+| Broke entrance A sub shaft lower crushing stone wall | yes |
+| Broke entrance B sub shaft upper crushing stone wall | yes |
+| Broke entrance B sub shaft lower crushing stone wall | yes |
+| Broke entrance ramp statue | yes |
+| Broke skeleton B lower crushing stone wall | yes |
+| Broke skeleton B crocomire logs | yes |
+| Broke aqueduct lower crushing stone wall | yes |
+| Rolled skeleton B giant skull | yes |
+| Broke skeleton B rock logs | yes |
+| Cutscene evil maxims introduction | yes |
+| Saw entrance drawbridge raise | yes |
+| Cutscene castle arrival | yes |
+| Cutscene maxim feels dazed | yes |
+| Cutscene maxims confession | yes |
+| Cutscene deaths castles explanation | yes |
+| Cutscene evil maxim summons shadow | yes |
+| Cutscene maxim gives bracelet | yes |
+| Cutscene death kidnaps lydie | yes |
+| Cutscene death pre fight | yes |
+| Cutscene center A maxim pre fight | no |
+| Cutscene deaths introduction | yes |
+| Cutscene center B maxim pre fight | no |
+| Cutscene medium ending maxims death | no |
+| Cutscene worst ending maxims death | no |
+| Defeated maxim with bracelets | no |
+| Cutscene ending outside | no |
+| Unlocked entrance lure door | yes |
+| Visited furniture room once | yes |
+| Changed castles once | yes |
+| Broke top A attic crush boots ceiling | yes |
+| Broke top B attic crush boots ceiling | yes |
+| Broke top A stairs crush boots ceiling | yes |
+| Broke top B stairs crush boots ceiling | yes |
+| Broke entrance B gatehouse crush boots ceiling | yes |
+| Opened center A floor gate | yes |
+| Opened center B floor gate | yes |
+| Destroyed gate guarder boulder | yes |
+| Destroyed guardian armor | yes |
+| Changed castles once after death explanation | yes |
+| Defeated maxim | no |
+| Defeated dracula wraith 1 | no |
+| Broke entrance A gatehouse crush boots ceiling | yes |
 
 ## Bestiary
 
@@ -541,6 +615,7 @@ All paths are relative to `static/castlevania/harmony-of-dissonance/`.
 | `decode.py` | Reads the save, writes `data/save.json`. |
 | `data/save.json` | Every decoded value. |
 | `locations.json` | One-off pickups: collected-flag number, item and place. |
+| `flags.json` | Names of the story and event flags. |
 | `names.json` | Cached from the ROM: names, enemy figures, map layout and walls. |
 | `screens/`, `../screens.py` | Screenshots, and the script that captures them by playing the save in mGBA. |
 | `render.py` | Writes `index.html` and `report.md`. |
@@ -570,13 +645,32 @@ artwork belongs to Konami.
 Boss Rush records follow the three slots: boss counts from `0xBF9` (31 means all) and times in
 frames from `0xC08`, five each for Easy, Normal and Hard. They match the game's score screen.
 
+The event flags start `0x3B0` into the slot; their names come from the randomizer. The saved position at
+`0x3A8` holds the castle and map square, and lands on a save room.
+
 ### Limits
 
 - The inventory counts in the save leave out worn equipment; the counts here add it back.
 - Uncollected pickups rest on flag numbers from a randomizer project. Sub-weapons and button events are left out.
-- Warp rooms opened, event flags and the data after the third slot are not decoded.
+- Warp rooms opened are not decoded.
 - No checksum has been identified.
 - The name's letter encoding (A = 2) is inferred from this save.
+
+### Bytes not reported
+
+Offsets are within the slot. Everything non-zero that the report does not use:
+
+| Offset | What is known |
+|---|---|
+| `0x000`-`0x00B` | `FF FF F9 DF FC FF FF FF C7 FF FF FF`, apparently bit flags. Unknown. |
+| `0x024`-`0x027` | The number 315. Unknown. |
+| `0x0DC`-`0x0E3` | `02 00 01 00 00 02 00 01`. Unknown. |
+| `0x0F2`-`0x0F3` | `5C 02`, at the end of the defeated-enemy flags. Unknown. |
+| `0x11C`-`0x121` | Part of the file-select summary; level and gold are repeated here. |
+| `0x3AA`-`0x3AB` | `FF 1F`, between the saved position and the wall flags. Unknown. |
+| `0x3BC`-`0x3BD` | `D0 01`, after the event flags. Unknown. |
+
+After the three slots, the byte at file offset `0xBF8` (`C2`) is also unknown.
 
 ### Sources
 

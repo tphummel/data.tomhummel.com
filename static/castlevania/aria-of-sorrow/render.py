@@ -59,6 +59,17 @@ def main():
         rows.append([f"Equipped: {slot.lower()}", *[f["equipped"][slot] for f in files]])
     doc.table(["", *head], rows, numeric=num)
 
+    rows = [["Abilities switched on", *[", ".join(f["abilities_on"]) for f in files]],
+            ["Buttons", *[", ".join(f"{k} {v}" for k, v in f["buttons"].items()) for f in files]],
+            ["Areas entered", *[f"{len(f['areas_seen'])}/12" for f in files]],
+            ["Breakable walls broken", *[f"{sum(f['walls'].values())}/{len(f['walls'])}" for f in files]],
+            *[[f"Recently equipped: {k.lower()}", *[", ".join(f["recent"][k]) for f in files]] for k in top["recent"]]]
+    doc.table(["Setting", *head], rows)
+
+    doc.heading(2, "Story and walls")
+    doc.table(["Event", *head], [[n, *[yes(f["story"][n]) for f in files]] for n in top["story"]])
+    doc.table(["Breakable wall", *head], [[n, *[yes(f["walls"][n]) for f in files]] for n in top["walls"]])
+
     doc.heading(2, "Bosses")
     doc.para("Defeat flags from the save. No file has the flag for Chaos, the final boss; that may be because the game does not save after that fight.")
     doc.table(["Boss", *head], [[b, *[yes(f["bosses"][b]) for f in files]] for b in top["bosses"]])

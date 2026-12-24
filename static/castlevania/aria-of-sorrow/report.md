@@ -57,6 +57,77 @@
 | Equipped: guardian soul | Giant Bat |
 | Equipped: enchanted soul | Skula |
 
+| Setting | File 1: TOM |
+|---|---|
+| Abilities switched on | Grave Keeper, Skeleton Blaze, Malphas, Kicker Skeleton, Galamoth |
+| Buttons | Attack B, Jump A, Ability L, Guardian soul R |
+| Areas entered | 12/12 |
+| Breakable walls broken | 11/13 |
+| Recently equipped: weapons | Silver Gun, Ronginus' Spear, Joyeuse, Osafune |
+| Recently equipped: armor | Dracula's Tunic, Olrox's Suit, Pitch Black Suit, Elfin Robe |
+| Recently equipped: accessories | Soul Eater Ring, Tear Of Blood, Sherman Ring, Chaos Ring |
+| Recently equipped: bullet souls | Chronomage, Valkyrie, Killer Mantle, Flame Demon |
+| Recently equipped: guardian souls | Alura Une, Curly, Devil, Shadow Knight |
+| Recently equipped: enchanted souls | Headhunter, Basilisk, Flesh Golem |
+
+## Story and walls
+
+| Event | File 1: TOM |
+|---|---|
+| Prologue done | yes |
+| Met graham | yes |
+| Met yoko | yes |
+| Met j | yes |
+| Graham claims dracula | yes |
+| Yoko plans trap | yes |
+| Yoko rescued | yes |
+| J regains memories | yes |
+| Graham battle started | yes |
+| Julius battle started | yes |
+| Julius battle ended | yes |
+| Chaotic realm messages | no |
+| Returned home | no |
+| Ending seen | no |
+| Met hammer | yes |
+| Hammer talk met | yes |
+| Hammer talk trap | no |
+| Hammer talk rescue | yes |
+| Hammer talk awakened | no |
+| Mina talk prologue | no |
+| Mina talk hammer | yes |
+| Mina talk rescue | yes |
+| Mina talk awakened | no |
+| Mina talk graham | no |
+| Unconscious yoko | no |
+| Warp room used | yes |
+| Soma awakened | yes |
+| Mina talk items | yes |
+| Floating garden room1 | yes |
+| Floating garden room5 | yes |
+| Wrecking ball hit arena 09 | yes |
+| Wrecking ball hit top floor 18 | yes |
+| Input challenge solved | yes |
+| Floor switch forbidden 01 | yes |
+| Headhunter room cleared | yes |
+| Julius room cleared | yes |
+| Chaotic realm portal arrived | yes |
+
+| Breakable wall | File 1: TOM |
+|---|---|
+| Top Floor rooms 5 and 6 | no |
+| Top Floor rooms 2 and 3 | yes |
+| Clock Tower rooms 4 and 27 | yes |
+| Dance Hall rooms 1 and 5 | yes |
+| Dance Hall rooms 13 and 16 | yes |
+| Inner Quarters rooms 4 and 5 | yes |
+| Inner Quarters rooms 5 and 9 | yes |
+| Chapel rooms 8 and 9 | no |
+| Castle Corridor rooms 11 and 35 | yes |
+| Study rooms 0 and 1 | yes |
+| Underground Reservoir rooms 30 and 32 | yes |
+| Forbidden Area rooms 4 and 5 | yes |
+| Underground Reservoir rooms 9 and 10 | yes |
+
 ## Bosses
 
 Defeat flags from the save. No file has the flag for Chaos, the final boss; that may be because the game does not save after that fight.
@@ -554,6 +625,7 @@ All paths are relative to `static/castlevania/aria-of-sorrow/`.
 | `input/aos.sav` | The cartridge save with other players' files blanked. SHA-256 `a4c069bc132ae90714f96874f2c9f60c168c6524613aa1905096df03470c5ee9` |
 | `decode.py` | Reads the save, writes `data/save.json`. |
 | `data/save.json` | Every decoded value. |
+| `flags.json` | Names of the story and event flags. |
 | `names.json` | Cached from the ROM: names, enemy figures, map layout, walls and pickups. |
 | `screens/`, `../screens.py` | Screenshots, and the script that captures them by playing the save in mGBA. |
 | `render.py` | Writes `index.html` and `report.md`. |
@@ -573,6 +645,9 @@ confirms that everything equipped is held, that the map bits give the stored
 percentage (848 squares are 100.0%), that obtained drops come from defeated
 enemies, and that an ability not held is still lying in a room.
 
+Ability switches, button settings, recently equipped lists, areas entered, story flags and broken walls are
+read at the places the decompiled code uses, with flag names from the same source.
+
 ### Screenshots
 
 Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
@@ -587,6 +662,20 @@ Nothing decoded in this report comes from that copy.
 - Chaotic Realm is not on the map: the save does not record it.
 - A pickup's square is worked out from its position in the room.
 - The name's letter encoding (A = 2) is inferred from this save.
+
+### Bytes not reported
+
+Offsets are within the slot. Everything non-zero that the report does not use:
+
+| Offset | What is known |
+|---|---|
+| `0x005` | `80`. Unknown. |
+| `0x01E`-`0x021` | Current HP and MP; the report gives the maximums. |
+| `0x18C` | `31`, in what the decompilation treats as padding. Unknown. |
+| `0x190`-`0x1AF` | The file-select summary, repeating values held elsewhere. |
+| `0x1B0`-`0x42F` | The explored map. Half of it marks squares visited in the current playthrough, which the report leaves out in favour of all squares ever visited. |
+| `0x430`-`0x437` | Camera and player position. The report does not use them. |
+| `0x444` | A flag for a broken block. |
 
 ### Sources
 

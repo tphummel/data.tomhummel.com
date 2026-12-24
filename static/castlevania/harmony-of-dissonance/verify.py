@@ -31,6 +31,12 @@ def main():
         missing = {p["what"] for p in f["pickups_missing"]}
         odd = [n for k in ("relics", "furniture_owned") for n, v in f[k].items() if v and n in missing]
         check(f"{who}: owned relics and furniture are not listed as uncollected", not odd, ", ".join(odd))
+    for f in decode.decode((decode.HERE / "input/hod.sav").read_bytes(), rom)["files"]:
+        at = f["saved_at"]
+        check("the stored save position is a save room", rom.cells.get((at["x"], at["y"]), 0) & 0x8000,
+              f"Castle {at['castle']}, square {at['x']}, {at['y']}")
+        check("every event flag that is set has a name", not f["events_unnamed"], str(f["events_unnamed"] or ""))
+        check("the whip tip in use is owned", f["whip_tip"] == "none" or f["whip"][f["whip_tip"]], f["whip_tip"])
     rush = decode.decode((decode.HERE / "input/hod.sav").read_bytes(), rom)["boss_rush"]
     shown = [r["time"] for level in rush.values() for r in level if r["time"]]
     # Read off the game's Boss Rush score screen in mGBA.

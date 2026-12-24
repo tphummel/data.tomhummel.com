@@ -16,6 +16,8 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
 from report import bit, grid_cells, grid_edges, play_time, visited_cells  # noqa: E402
 
+FLAGS = json.loads((HERE / "flags.json").read_text())
+BUTTONS = {1: "A", 2: "B", 0x100: "R", 0x200: "L"}
 ROM_SHA1 = "abd71fe01ebb201bcc133074db1dd8c5253776c7"  # US release
 FIRST_SLOT, SLOT_SIZE = 0x10, 0x47C
 # A slot is three blocks, written in this order by the game's save routine:
@@ -96,6 +98,7 @@ class Rom:
 
     def reference(self):
         return {"consumables": self.consumables, "weapons": self.weapons, "armor": self.armor, "souls": self.souls,
+                "areas": self.areas,
                 "enemies": [self.enemy(i) for i in range(ENEMY_COUNT)], "pickups": self.pickups,
                 "cells": [[x, y, v] for (x, y), v in self.cells.items()], "edges": self.edges}
 
@@ -130,6 +133,10 @@ def decode_slot(s, number, rom):
         bestiary.append(rom.enemies[i] | {"defeated": flags(0x144, i), "got1": flags(0x154, i),
                                         "got2": flags(0x164, i)})
 
+    def recent(at, group, first=0):
+        names = rom.souls[group] if group in rom.souls else getattr(rom, group)
+        return [names[i - first] for i in s[at:at + 4] if i != 0xFF]
+
     boss_bits = u16(STATE + 0x2CA)
     mode = s[SUMMARY + 0x0D]
     return {
@@ -163,6 +170,16 @@ def decode_slot(s, number, rom):
         "pickups_total": len(rom.pickups),
         "warps_open": bin(struct.unpack_from("<I", state(0x378))[0]).count("1"),
         "walls_broken": sum(bit(state(0x33C), i) for i in range(13)),
+        "walls": {name: bool(bit(state(0x33C), int(n))) for n, name in FLAGS["walls"].items()},
+        "story": {name: bool(bit(state(0x33C), int(n))) for n, name in FLAGS["story"].items()},
+        "areas_seen": [a for i, a in enumerate(rom.areas) if bit(state(0x37C), i)],
+        "abilities_on": [n for i, n in enumerate(rom.souls["ability"]) if bit(s[0x13A:], i)],
+        "buttons": {n: BUTTONS.get(u16(0x13C + 2 * i), "?") for i, n in
+                    enumerate(("Attack", "Jump", "Ability", "Guardian soul"))},
+        # The four most recently equipped of each kind (the menu's shortcuts).
+        "recent": {"Weapons": recent(0x174, "weapons"), "Armor": recent(0x178, "armor"),
+                   "Accessories": recent(0x17C, "armor"), "Bullet souls": recent(0x180, "red", 1),
+                   "Guardian souls": recent(0x184, "blue", 1), "Enchanted souls": recent(0x188, "yellow", 1)},
         "boss_rush_frames": struct.unpack_from("<I", s, SUMMARY + 0x1C)[0],
     }
 

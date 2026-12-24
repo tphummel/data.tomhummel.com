@@ -46,6 +46,8 @@ def main():
                   ["MP", f["mp"]], ["Hearts", f["hearts"]], ["STR", f["str"]], ["DEF", f["def"]],
                   ["INT", f["int"]], ["LCK", f["lck"]], ["Sub-weapon", f["subweapon"]],
                   ["Spell book", f["spellbook"]],
+                  ["Whip tip", f["whip_tip"]], ["Relics switched on", f"{len(f['relics_on'])}/{len(f['relics'])}"],
+                  ["Saved in", f"Castle {f['saved_at']['castle']}"], ["Breakable wall flags set", f["walls_flags"]],
                   ["Armor worn", ", ".join(f["equipped"])]], numeric=(1,))
         doc.heading(2, "Collections")
         sets = [("Relics", "relics"), ("Spell books", "spellbooks"), ("Whip attachments", "whip"),
@@ -72,7 +74,12 @@ def main():
             doc.heading(3, f"{name}: {len(seen)} of {len(cells)} squares")
             doc.svg(f"{name} map",
                     {c: ("s" if v & 0x8000 else "w" if v & 0x4000 else "v") if c in seen else "u"
-                     for c, v in cells.items()}, data["map"]["edges"])
+                     for c, v in cells.items()}, data["map"]["edges"],
+                    [(f["saved_at"]["x"], f["saved_at"]["y"], "saved here")]
+                    if name.endswith(f["saved_at"]["castle"]) else [])
+        doc.heading(2, "Story and events")
+        doc.para(f"{sum(f['events'].values())} of {len(f['events'])} named event flags are set.")
+        doc.table(["Event", "Set"], [[n, "yes" if v else "no"] for n, v in f["events"].items()])
         doc.heading(2, "Bestiary")
         doc.para("Enemy figures come from the game; the Defeated and drop columns from the save. A tick marks a "
                  "drop already obtained and a dash means there is none.")

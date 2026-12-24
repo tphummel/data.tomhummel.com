@@ -8,6 +8,7 @@ All paths are relative to `static/castlevania/harmony-of-dissonance/`.
 | `decode.py` | Reads the save, writes `data/save.json`. |
 | `data/save.json` | Every decoded value. |
 | `locations.json` | One-off pickups: collected-flag number, item and place. |
+| `flags.json` | Names of the story and event flags. |
 | `names.json` | Cached from the ROM: names, enemy figures, map layout and walls. |
 | `screens/`, `../screens.py` | Screenshots, and the script that captures them by playing the save in mGBA. |
 | `render.py` | Writes `index.html` and `report.md`. |
@@ -37,13 +38,32 @@ artwork belongs to Konami.
 Boss Rush records follow the three slots: boss counts from `0xBF9` (31 means all) and times in
 frames from `0xC08`, five each for Easy, Normal and Hard. They match the game's score screen.
 
+The event flags start `0x3B0` into the slot; their names come from the randomizer. The saved position at
+`0x3A8` holds the castle and map square, and lands on a save room.
+
 ### Limits
 
 - The inventory counts in the save leave out worn equipment; the counts here add it back.
 - Uncollected pickups rest on flag numbers from a randomizer project. Sub-weapons and button events are left out.
-- Warp rooms opened, event flags and the data after the third slot are not decoded.
+- Warp rooms opened are not decoded.
 - No checksum has been identified.
 - The name's letter encoding (A = 2) is inferred from this save.
+
+### Bytes not reported
+
+Offsets are within the slot. Everything non-zero that the report does not use:
+
+| Offset | What is known |
+|---|---|
+| `0x000`-`0x00B` | `FF FF F9 DF FC FF FF FF C7 FF FF FF`, apparently bit flags. Unknown. |
+| `0x024`-`0x027` | The number 315. Unknown. |
+| `0x0DC`-`0x0E3` | `02 00 01 00 00 02 00 01`. Unknown. |
+| `0x0F2`-`0x0F3` | `5C 02`, at the end of the defeated-enemy flags. Unknown. |
+| `0x11C`-`0x121` | Part of the file-select summary; level and gold are repeated here. |
+| `0x3AA`-`0x3AB` | `FF 1F`, between the saved position and the wall flags. Unknown. |
+| `0x3BC`-`0x3BD` | `D0 01`, after the event flags. Unknown. |
+
+After the three slots, the byte at file offset `0xBF8` (`C2`) is also unknown.
 
 ### Sources
 

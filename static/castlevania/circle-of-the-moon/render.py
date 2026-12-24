@@ -55,7 +55,10 @@ def main():
         ["Squares mapped", *[f["squares_stored"] for f in files]],
         ["DSS cards", *[f"{len(f['attribute_cards']) + len(f['action_cards'])}/20" for f in files]],
         ["Relics", *[f"{len(f['relics'])}/8" for f in files]],
-        ["Warp rooms", *[f"{len(f['warps'])}/5" for f in files]],
+        ["Saved in", *[f["location"] for f in files]],
+        ["DSS combinations used", *[f"{len(f['combos'])}/100" for f in files]],
+        ["Breakable walls broken", *[f"{len(f['walls_broken'])}/{f['walls_total']}" for f in files]],
+        ["Warp rooms", *[", ".join(f["warps"]) for f in files]],
         ["Areas visited", *[f"{len(f['areas'])}/15" for f in files]],
         ["Battle Arena cleared", *[yes(f["arena_cleared"]) for f in files]],
     ], numeric=range(1, len(files) + 1))
@@ -70,6 +73,16 @@ def main():
         doc.table(["Card", *[f["name"] for f in files]],
                   [[c, *[yes(c in f[key]) for f in files]] for c in NAMES[key]])
 
+    doc.heading(2, "Card combinations used")
+    doc.para("The save records each pairing that has been used; the game shows ??? for the others. "
+             "A tick is used, a dot is both cards held but not yet used, a blank is a card missing.")
+    for f in files:
+        doc.heading(3, f"{f['name']}: {len(f['combos'])} of 100")
+        used = {tuple(c) for c in f["combos"]}
+        doc.table(["Action \\ attribute", *NAMES["attribute_cards"]],
+                  [[a, *["✓" if (a, t) in used else "·" if a in f["action_cards"] and t in f["attribute_cards"]
+                         else "" for t in NAMES["attribute_cards"]]] for a in NAMES["action_cards"]])
+
     doc.heading(2, "Relics")
     doc.table(["Relic", *[f["name"] for f in files]],
               [[r, *[yes(r in f["relics"]) for f in files]] for r in NAMES["relics"]])
@@ -81,13 +94,25 @@ def main():
                if any(n in f["inventory"] for f in files)], numeric=range(1, len(files) + 1))
 
     doc.heading(2, "Explored maps")
-    doc.para("Visited squares are filled. The layout is every square any file has visited, so walls and "
-             "room types are not shown.")
-    castle = [tuple(c) for c in data["castle"]]
+    doc.para("Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges "
+             "doors. Dots mark where the file was saved and any breakable walls not yet broken. Layout and walls are read from the ROM.")
     for f in files:
         seen = {tuple(c) for c in f["visited"]}
-        doc.heading(3, f"File {f['file']}: {f['name']}, {len(seen)} of {len(castle)} squares")
-        doc.svg(f"{f['name']}'s map", {c: "v" if c in seen else "u" for c in castle})
+        here = tuple(f["saved_at"])
+        flag = {(x, y, side): i for i, x, y, side in data["map"]["breakables"]}
+        cells, edges, marks = {}, [], []
+        for x, y, v in data["map"]["layout"]:
+            if v >> 4:
+                cells[(x, y)] = {1: "v", 2: "s", 3: "w"}[v >> 4] if (x, y) in seen else "u"
+            for side, code, line in ((0, v >> 2 & 3, (x + 1, y, x + 1, y + 1)), (1, v & 3, (x, y + 1, x + 1, y + 1))):
+                broken = code == 3 and flag.get((x, y, side)) in f["walls_broken"]
+                if code:
+                    edges.append((*line, "d" if code == 2 or broken else "e"))
+                if code == 3 and not broken:
+                    marks.append((x, y, "unbroken wall"))
+        marks.append((*here, "saved here"))
+        doc.heading(3, f"File {f['file']}: {f['name']}, {f['squares_stored']} squares")
+        doc.svg(f"{f['name']}'s map", cells, edges, marks)
 
     doc.heading(2, "What is left for 100%")
     doc.para("Cards and equipment come from enemy drops read from the ROM. The save does not record what has "
@@ -101,6 +126,11 @@ def main():
                  for key in ("attribute_cards", "action_cards") for c in NAMES[key] if c not in f[key]]
         rows += [["Relic", r, "not yet held"] for r in NAMES["relics"] if r not in f["relics"]]
         rows += [["Pickup", p["what"], p["where"]] for p in f["pickups_missing"]]
+        walls = f["walls_total"] - len(f["walls_broken"])
+        if walls:
+            rows.append(["Walls", f"{walls} breakable walls", "marked with dots on the map"])
+        if len(f["combos"]) < 100:
+            rows.append(["DSS", f"{100 - len(f['combos'])} card combinations", "see the combinations table"])
         doc.table(["Kind", "What", "How or where"], rows)
         doc.heading(3, f"{f['name']}: equipment not held")
         doc.table(["Item", "How to get it"], [[n, how_to_get(n, NAMES["enemies"])]
