@@ -69,7 +69,7 @@ Have a save of your own? [Build a report from it](tool/index.html).
 
 ### Maps
 
-The game's full map of each area, coloured by where this file has been.
+The game's full map of each area, coloured by where this file has been. Black dots are blocks broken for good.
 
 6 more visited squares on the Main Deck were in the restricted laboratory, which has since detached. They are not counted here.
 
@@ -212,7 +212,7 @@ Latest step reached: Second conversation.
 
 ### Maps
 
-The game's full map of each area, coloured by where this file has been.
+The game's full map of each area, coloured by where this file has been. Black dots are blocks broken for good.
 
 The maps are in the web version.
 
@@ -248,12 +248,77 @@ Every area in full, secret rooms included, as if all of it had been visited. Ite
 
 The maps are in the web version.
 
+## Every byte
+
+The save has 2,683 bytes that are neither 0x00 nor 0xFF. This is what each of them is.
+
+| Kind | Bytes | Share |
+| --- | --- | --- |
+| Progress, decoded in this report | 1,122 | 41.8% |
+| Text markers and checksums | 147 | 5.5% |
+| Identical second copy of the above | 1,330 | 49.6% |
+| Named, but not progress (camera, pose, animation, sound) | 84 | 3.1% |
+| Not identified | 0 | 0.0% |
+
+| Block | Kind | Bytes |
+| --- | --- | --- |
+| File A: blocks broken for good | Progress, decoded in this report | 633 |
+| File A: collected tanks | Progress, decoded in this report | 203 |
+| File A: visited map squares | Progress, decoded in this report | 200 |
+| File C: visited map squares | Progress, decoded in this report | 17 |
+| File A: block and tank counts | Progress, decoded in this report | 14 |
+| File A: equipment | Progress, decoded in this report | 13 |
+| File C: equipment | Progress, decoded in this report | 8 |
+| File C: collected tanks | Progress, decoded in this report | 8 |
+| File A: station changes | Progress, decoded in this report | 7 |
+| File A: clock | Progress, decoded in this report | 4 |
+| File C: clock | Progress, decoded in this report | 3 |
+| File A: cleared and intro seen | Progress, decoded in this report | 2 |
+| File A: abilities and story step | Progress, decoded in this report | 2 |
+| File C: abilities and story step | Progress, decoded in this report | 2 |
+| File C: station changes | Progress, decoded in this report | 2 |
+| File A: area and room | Progress, decoded in this report | 1 |
+| File C: cleared and intro seen | Progress, decoded in this report | 1 |
+| File C: area and room | Progress, decoded in this report | 1 |
+| File C: block and tank counts | Progress, decoded in this report | 1 |
+| Header: version text | Text markers and checksums | 20 |
+| Last file used: checksum and text | Text markers and checksums | 20 |
+| File A: text marker | Text markers and checksums | 16 |
+| File C: text marker | Text markers and checksums | 16 |
+| Last file used: end text | Text markers and checksums | 16 |
+| Memory test text | Text markers and checksums | 16 |
+| Header: checksum | Text markers and checksums | 8 |
+| File A: checksum | Text markers and checksums | 8 |
+| File A: end marker | Text markers and checksums | 8 |
+| File C: checksum | Text markers and checksums | 8 |
+| File C: end marker | Text markers and checksums | 8 |
+| Header: marker | Text markers and checksums | 2 |
+| Last file used: marker | Text markers and checksums | 1 |
+| Second copies | Identical second copy of the above | 1,330 |
+| File A: Samus pose, graphics and effects | Named, but not progress (camera, pose, animation, sound) | 20 |
+| File C: Samus pose, graphics and effects | Named, but not progress (camera, pose, animation, sound) | 20 |
+| File A: background scroll | Named, but not progress (camera, pose, animation, sound) | 7 |
+| File C: background scroll | Named, but not progress (camera, pose, animation, sound) | 7 |
+| File A: conversations, cutscenes and sounds | Named, but not progress (camera, pose, animation, sound) | 6 |
+| File C: conversations, cutscenes and sounds | Named, but not progress (camera, pose, animation, sound) | 6 |
+| File A: music | Named, but not progress (camera, pose, animation, sound) | 4 |
+| File C: music | Named, but not progress (camera, pose, animation, sound) | 4 |
+| File A: camera | Named, but not progress (camera, pose, animation, sound) | 2 |
+| File C: camera | Named, but not progress (camera, pose, animation, sound) | 2 |
+| Header: settings | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File A: file in use | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File A: last door | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File C: file in use | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File C: last door | Named, but not progress (camera, pose, animation, sound) | 1 |
+| Last file used: write counter | Named, but not progress (camera, pose, animation, sound) | 1 |
+
 ## Save file
 
 | Item | Value |
 | --- | --- |
 | File | fusion.sav |
 | SHA-256 | 3b53299fe4c1c9c6b2b7a275ba54aaacdd0ca408af1e0d00a122cb4db3994952 |
+| Last file played | A |
 | File A | both copies pass their checksums, identical |
 | File B | no save |
 | File C | both copies pass their checksums, identical |
@@ -276,6 +341,7 @@ Everything for this report is in one folder. The game ROM is not included.
 | `decode.py` | Save to `data/save.json`. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
+| `account.py`, `data/coverage.json` | What every non-blank byte of the save is. |
 | `tables.py` | Rebuilds `data/tables.json` from a clone of the decompilation. |
 | `screens/`, `screens.py`, `emu.c` | The screenshots, the script that captures them, and the small mGBA driver it uses. |
 | `tool/` | A browser page that builds this report from any save, running `decode.py` and `render.py` with [Pyodide](https://pyodide.org). The save stays in the browser. |
@@ -308,7 +374,7 @@ words, with the checksum fields taken as 0 and `0xFFFFFFFF`.
 | `0xE4` | In-game clock: hours, minutes, seconds, frames. |
 | `0xF0` | The text `SAVE_END`. |
 | `0x300` | Visited map squares: a 32 by 32 bit grid per area. |
-| `0x680` | Blocks broken for good. |
+| `0x680` | Blocks broken for good: room, x, y, each area padded to four bytes. |
 | `0xF80` | Collected tanks, four bytes each: room, type (1 missile, 2 energy, 3 Power Bomb), x, y. |
 
 The item percentage counts tanks only: 20 energy, 48 missile and 32 Power Bomb tanks.
@@ -333,9 +399,9 @@ ordinary bombs, so that one item rests on the save bit alone.
 
 ### Not decoded
 
-- The shared block at the start of the save (before `0x200`) and the small blocks from `0x7000`.
+- The two setting bytes in the header at the start of the save.
 - Sound, music, navigation conversation and cutscene bookkeeping, at `0x22` to `0x2B`.
-- 20 bytes at `0x2C` and 8 words of Samus's pose, animation and scroll state from `0x40` to `0xC3`,
+- The camera at `0x2C`, and Samus's pose, animation and scroll state from `0x40` to `0xC3`,
   saved so that play resumes where it stopped.
 - The Geron and Gadora flags are counted, but which creature each bit stands for was not worked out,
   nor how many there are.
@@ -349,6 +415,7 @@ ordinary bombs, so that one item rests on the save bit alone.
 uv run tables.py /path/to/mf
 uv run maps.py --rom /path/to/fusion.gba --decomp /path/to/mf
 uv run decode.py
+uv run account.py
 uv run render.py
 uv run verify.py
 cc -O2 emu.c -o emu -lmgba

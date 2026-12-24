@@ -41,6 +41,9 @@ def main():
         check(f"file {letter}: every collected tank falls on a room on the game's map",
               all(mapview.AREAS[mapview.layout(s, i)]["tiles"][y * 32 + x] & 0x3FF != mapview.BLANK
                   for i, a in enumerate(s["areas"]) for x, y in mapview.item_squares(i, a["items"])))
+        check(f"file {letter}: every broken block falls on a room on the game's map",
+              all(mapview.AREAS[i]["tiles"][y * 32 + x] & 0x3FF != mapview.BLANK
+                  for i, a in enumerate(s["areas"]) for (x, y), _ in mapview.block_squares(i, a["blocks"])))
         owned = len(s["beams"] + s["weapons"] + s["suit_items"])
         check(f"file {letter}: ability count matches the equipment ({owned})", owned == s["abilities"])
 

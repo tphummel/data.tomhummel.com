@@ -14,6 +14,7 @@ Everything for this report is in one folder. The game ROM is not included.
 | `decode.py` | Save to `data/save.json`. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
+| `account.py`, `data/coverage.json` | What every non-blank byte of the save is. |
 | `tables.py` | Rebuilds `data/tables.json` from a clone of the decompilation. |
 | `screens/`, `screens.py`, `emu.c` | The screenshots, the script that captures them, and the small mGBA driver it uses. |
 | `tool/` | A browser page that builds this report from any save, running `decode.py` and `render.py` with [Pyodide](https://pyodide.org). The save stays in the browser. |
@@ -46,7 +47,7 @@ words, with the checksum fields taken as 0 and `0xFFFFFFFF`.
 | `0xE4` | In-game clock: hours, minutes, seconds, frames. |
 | `0xF0` | The text `SAVE_END`. |
 | `0x300` | Visited map squares: a 32 by 32 bit grid per area. |
-| `0x680` | Blocks broken for good. |
+| `0x680` | Blocks broken for good: room, x, y, each area padded to four bytes. |
 | `0xF80` | Collected tanks, four bytes each: room, type (1 missile, 2 energy, 3 Power Bomb), x, y. |
 
 The item percentage counts tanks only: 20 energy, 48 missile and 32 Power Bomb tanks.
@@ -71,9 +72,9 @@ ordinary bombs, so that one item rests on the save bit alone.
 
 ## Not decoded
 
-- The shared block at the start of the save (before `0x200`) and the small blocks from `0x7000`.
+- The two setting bytes in the header at the start of the save.
 - Sound, music, navigation conversation and cutscene bookkeeping, at `0x22` to `0x2B`.
-- 20 bytes at `0x2C` and 8 words of Samus's pose, animation and scroll state from `0x40` to `0xC3`,
+- The camera at `0x2C`, and Samus's pose, animation and scroll state from `0x40` to `0xC3`,
   saved so that play resumes where it stopped.
 - The Geron and Gadora flags are counted, but which creature each bit stands for was not worked out,
   nor how many there are.
@@ -87,6 +88,7 @@ ordinary bombs, so that one item rests on the save bit alone.
 uv run tables.py /path/to/mf
 uv run maps.py --rom /path/to/fusion.gba --decomp /path/to/mf
 uv run decode.py
+uv run account.py
 uv run render.py
 uv run verify.py
 cc -O2 emu.c -o emu -lmgba

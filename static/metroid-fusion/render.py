@@ -151,13 +151,14 @@ def build(save, appendix, screens=True):
                                  for k, _ in kinds] + ["{} / {} ({}%)".format(*explored_total(s)), ""])
         doc.table(["Area"] + [n for _, n in kinds] + ["Explored", "Map downloaded"], rows)
         doc.heading(3, "Maps")
-        doc.para("The game's full map of each area, coloured by where this file has been.")
+        doc.para("The game's full map of each area, coloured by where this file has been. "
+                 "Black dots are blocks broken for good.")
         gone = s["areas"][0]["map_tiles"] - mapview.explored(mapview.layout(s, 0), s["areas"][0]["map_rows"])[0]
         if gone:
             doc.para(f"{gone} more visited squares on the Main Deck were in the restricted laboratory, which "
                      "has since detached. They are not counted here.")
         doc.raw('<div class="maps">' + "".join(
-            map_figure(mapview.draw(mapview.layout(s, i), a["map_rows"], a["items"]), f'{a["name"]}: {share(mapview.layout(s, i), a)} squares visited')
+            map_figure(mapview.draw(mapview.layout(s, i), a["map_rows"], a["items"], a["blocks"]), f'{a["name"]}: {share(mapview.layout(s, i), a)} squares visited, {len(a["blocks"])} blocks broken')
             for i, a in enumerate(s["areas"])) + "</div>", "The maps are in the web version.")
         st = s["station"]
         doc.heading(3, "Changes to the station")
@@ -183,8 +184,18 @@ def build(save, appendix, screens=True):
     doc.raw('<div class="maps">' + "".join(
         map_figure(mapview.draw(i), name) for i, name in enumerate(mapview.NAMES)) + "</div>",
         "The maps are in the web version.")
+    if appendix and (HERE / "data/coverage.json").exists():
+        c = json.loads((HERE / "data/coverage.json").read_text())
+        total = sum(c["totals"].values())
+        doc.heading(2, "Every byte", "bytes")
+        doc.para(f"The save has {total:,} bytes that are neither 0x00 nor 0xFF. This is what each of them is.")
+        doc.table(["Kind", "Bytes", "Share"], [[c["kinds"][k], f"{n:,}", f"{n * 100 / total:.1f}%"]
+                                               for k, n in c["totals"].items()])
+        doc.table(["Block", "Kind", "Bytes"], [[r["name"], c["kinds"][r["kind"]], f'{r["bytes"]:,}']
+                                               for r in c["regions"]])
     doc.heading(2, "Save file", "save")
-    doc.table(["Item", "Value"], [["File", save["source"]], ["SHA-256", save["sha256"]]] + [
+    doc.table(["Item", "Value"], [["File", save["source"]], ["SHA-256", save["sha256"]],
+                                  ["Last file played", save["last_file"] or "not recorded"]] + [
         [f"File {s['slot']}", ("both copies pass their checksums, "
                                + ("identical" if s["copies_identical"] else "but differ")) if all(s["copies_ok"].values())
          else "no save" if not any(s["copies_ok"].values()) else "one copy passes its checksum"]

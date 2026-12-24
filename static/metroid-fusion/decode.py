@@ -50,6 +50,7 @@ def slot(f, tables):
     broken = list(f[0x50:0x58])
     at = 0x300 + 0xC80
     areas = []
+    block_at = 0x680
     for i, name in enumerate(tables["areas"]):
         items = []
         for _ in range(counts[i]):
@@ -57,6 +58,10 @@ def slot(f, tables):
             items.append({"room": room, "type": ITEMS[kind], "x": x, "y": y})
             at += 4
         rows = struct.unpack_from("<32I", f, 0x300 + 128 * i)
+        # Broken blocks are room, x, y. Each area's list is padded to a multiple of four bytes.
+        blocks = [{"room": f[o], "x": f[o + 1], "y": f[o + 2]}
+                  for o in range(block_at, block_at + 3 * broken[i], 3)]
+        block_at += (3 * broken[i] + 3) // 4 * 4
         areas.append({
             "name": name,
             "items": items,
@@ -64,7 +69,7 @@ def slot(f, tables):
             "tank_totals": tables["tanks"][i],
             "map_tiles": sum(bits(r) for r in rows),
             "map_rows": [f"{r:08x}" for r in rows],
-            "blocks_broken_for_good": broken[i],
+            "blocks": blocks,
             "map_downloaded": bool(maps >> i & 1),
         })
     reached = f[0x21]
@@ -114,7 +119,9 @@ def decode(data, tables, source="save"):
         if f:
             entry.update(slot(f, tables))
         slots.append(entry)
+    last = data[0x7016]
     return {"game": "Metroid Fusion (USA, Australia)", "source": source,
+            "last_file": "ABC"[last] if last < 3 else None,
             "sha256": hashlib.sha256(data).hexdigest(), "slots": slots}
 
 
