@@ -99,6 +99,10 @@ def build(save, appendix, screens=True):
             "# Metroid Fusion\n\n" + " · ".join(f"**{k}:** {v}" for k, v in stats)
             + f"\n\nFigures above are file {main['slot']}.")
 
+    if appendix:
+        doc.raw('<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>',
+                "Have a save of your own? [Build a report from it](tool/index.html).")
+
     shots = [(n, c) for n, c in CAPTIONS if screens and (HERE / f"screens/{n}.png").exists()]
     if shots:
         doc.heading(2, "From the game")
@@ -152,7 +156,7 @@ def build(save, appendix, screens=True):
         ])
         done = [title(e["name"]) for e in s["story"] if e["reached"]]
         doc.heading(3, f"Story: step {s['story_step']} of {len(s['story'])}")
-        doc.para(f"Latest step reached: {done[-1]}.")
+        doc.para(f"Latest step reached: {done[-1]}." if done else "No story step recorded yet.")
         doc.raw(f"<details><summary>Every step up to here ({len(done)})</summary><ol>"
                 + "".join(f"<li>{html.escape(n)}</li>" for n in done) + "</ol></details>",
                 "\n".join(f"{i}. {n}" for i, n in enumerate(done, 1)))

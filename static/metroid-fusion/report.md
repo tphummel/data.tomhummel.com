@@ -4,6 +4,8 @@
 
 Figures above are file A.
 
+Have a save of your own? [Build a report from it](tool/index.html).
+
 ## From the game
 
 ![Title screen](screens/title.png)
@@ -262,6 +264,7 @@ Everything for this report is in one folder. The game ROM is not included.
 | `verify.py` | Checks on the decoding. |
 | `tables.py` | Rebuilds `data/tables.json` from a clone of the decompilation. |
 | `screens/`, `screens.py`, `emu.c` | The screenshots, the script that captures them, and the small mGBA driver it uses. |
+| `tool/` | A browser page that builds this report from any save, running `decode.py` and `render.py` with [Pyodide](https://pyodide.org). The save stays in the browser. |
 | `README.md` | How to run the scripts. |
 
 ### Sources and how the layout was found
