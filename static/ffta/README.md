@@ -13,6 +13,10 @@ uv run render.py                                          # -> index.html, repor
 uv run verify.py --rom /path/to/ffta.gba                  # consistency checks
 ```
 
+`emu.c` drives the mGBA emulator, for checking values against the running
+game; build and usage notes are at the top of the file. What the game showed is
+in `input/screen.json`.
+
 Research helpers, for bytes that are not decoded yet:
 
 ```

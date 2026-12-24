@@ -183,7 +183,7 @@
     {
      "id": 26,
      "name": "Royal Valley",
-     "cleared": false
+     "cleared": true
     },
     {
      "id": 28,
@@ -1566,7 +1566,6 @@
      "cleared": false
     }
    ],
-   "special_case": 1,
    "uncounted": [
     {
      "id": 1,
@@ -2209,6 +2208,23 @@
    }
   ],
   "battles": 212,
+  "laws_in_force": {
+   "set": 6,
+   "forbidden": [
+    "Berserk",
+    "Target Area",
+    "Stop",
+    "Sabers",
+    "Status",
+    "Healing",
+    "Color Magic"
+   ],
+   "recommended": [
+    "Charm",
+    "Target All",
+    "Silence"
+   ]
+  },
   "law_cards": [
    {
     "id": 9,
@@ -2315,6 +2331,9 @@
      "Sequence",
      "Dash Boots"
     ],
+    "move": 5,
+    "evade": 42,
+    "jump": 3,
     "command_sets": [
      "Paladin",
      "Thief"
@@ -3524,6 +3543,9 @@
      "La Seraphica",
      "Dash Boots"
     ],
+    "move": 6,
+    "evade": 92,
+    "jump": 4,
     "command_sets": [
      "Thief",
      "Time Mage"
@@ -4301,6 +4323,9 @@
      "Sacri Shield",
      "Dash Boots"
     ],
+    "move": 4,
+    "evade": 40,
+    "jump": 2,
     "command_sets": [
      "Bishop",
      "Defender"
@@ -4994,6 +5019,9 @@
      "Angel Ring",
      "Dash Boots"
     ],
+    "move": 4,
+    "evade": 35,
+    "jump": 2,
     "command_sets": [
      "Black Mage",
      "White Mage"
@@ -5828,6 +5856,9 @@
      "Dash Boots",
      "Bone Armlets"
     ],
+    "move": 5,
+    "evade": 65,
+    "jump": 3,
     "command_sets": [
      "Ninja",
      "Thief"
@@ -7037,6 +7068,9 @@
      "Dash Boots",
      "Genji Armlets"
     ],
+    "move": 5,
+    "evade": 65,
+    "jump": 4,
     "command_sets": [
      "Assassin",
      "Sniper"
@@ -7799,6 +7833,9 @@
      "Aegis Shield",
      "Red Boots"
     ],
+    "move": 4,
+    "evade": 62,
+    "jump": 3,
     "command_sets": [
      "Runeseeker"
     ],
@@ -7875,7 +7912,7 @@
    },
    {
     "slot": 8,
-    "name": "Shara (inferred)",
+    "name": "Shara",
     "name_id": 12,
     "identity": 12,
     "race": "Viera",
@@ -7901,6 +7938,9 @@
      "Feather Boots",
      "Bracers"
     ],
+    "move": 4,
+    "evade": 62,
+    "jump": 3,
     "command_sets": [
      "Sniper"
     ],
@@ -8636,7 +8676,7 @@
    },
    {
     "slot": 9,
-    "name": "Elvos",
+    "name": "Littlevili",
     "name_id": 27,
     "identity": 1,
     "race": "Viera",
@@ -8662,6 +8702,9 @@
      "Feather Boots",
      "Thief Armlets"
     ],
+    "move": 4,
+    "evade": 64,
+    "jump": 3,
     "command_sets": [
      "Sniper"
     ],
@@ -9423,6 +9466,9 @@
      "Magic Ring",
      "Scarab"
     ],
+    "move": 3,
+    "evade": 35,
+    "jump": 2,
     "command_sets": [
      "Black Mage"
     ],
@@ -10631,6 +10677,9 @@
      "Scarab",
      "Magic Ring"
     ],
+    "move": 4,
+    "evade": 50,
+    "jump": 2,
     "command_sets": [
      "Red Mage"
     ],
@@ -11392,6 +11441,9 @@
      "Aegis Shield",
      "Gauntlets"
     ],
+    "move": 4,
+    "evade": 60,
+    "jump": 2,
     "command_sets": [
      "Warrior"
     ],
@@ -12084,6 +12136,9 @@
      "Ice Shield",
      "Bracers"
     ],
+    "move": 4,
+    "evade": 76,
+    "jump": 2,
     "command_sets": [
      "Fencer"
     ],
@@ -12845,6 +12900,9 @@
      "Fortune Ring",
      "Scarab"
     ],
+    "move": 4,
+    "evade": 61,
+    "jump": 3,
     "command_sets": [
      "White Monk"
     ],
@@ -13537,6 +13595,9 @@
      "Flame Shield",
      "Gauntlets"
     ],
+    "move": 3,
+    "evade": 56,
+    "jump": 2,
     "command_sets": [
      "Mog Knight"
     ],
@@ -14314,6 +14375,9 @@
      "Fairy Shoes",
      "Magic Ring"
     ],
+    "move": 3,
+    "evade": 42,
+    "jump": 2,
     "command_sets": [
      "White Mage"
     ],
@@ -15075,6 +15139,9 @@
      "Magic Ring",
      "Scarab"
     ],
+    "move": 3,
+    "evade": 35,
+    "jump": 2,
     "command_sets": [
      "Black Mage"
     ],
@@ -15882,7 +15949,7 @@
    },
    {
     "slot": 18,
-    "name": "Ritz (inferred)",
+    "name": "Ritz",
     "name_id": 4,
     "identity": 4,
     "race": "Viera",
@@ -15908,6 +15975,9 @@
      "Aegis Shield",
      "Bracers"
     ],
+    "move": 4,
+    "evade": 70,
+    "jump": 2,
     "command_sets": [
      "Fencer"
     ],
@@ -16669,6 +16739,9 @@
      "Ice Shield",
      "Gauntlets"
     ],
+    "move": 4,
+    "evade": 61,
+    "jump": 2,
     "command_sets": [
      "Soldier"
     ],
@@ -27628,186 +27701,216 @@
     "area": "Bervenia Palace",
     "position": 28,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 1c 00 00 00 00 00 00 ff 00 00"
    },
    {
     "area": "Cyril",
     "position": 18,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 12 00 00 00 00 ff ff ff 00 00"
    },
    {
     "area": "Sprohm",
     "position": 23,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 17 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Muscadet",
     "position": 8,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 08 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Cadoan",
     "position": 22,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 16 00 00 00 00 00 00 ff 00 00"
    },
    {
     "area": "Baguba Port",
     "position": 13,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 0d 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Nubswood",
     "position": 25,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 19 00 00 00 00 ff ff ff 00 00"
    },
    {
     "area": "Giza Plains",
     "position": 20,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 14 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Kudik Peaks",
     "position": 11,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 0b 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Uladon Bog",
     "position": 6,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 06 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Jeraw Sands",
     "position": 10,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 0a 00 00 00 00 ff ff ff 00 00"
    },
    {
     "area": "Lutia Pass",
     "position": 21,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 15 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Koringwood",
     "position": 17,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 11 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Ulei River",
     "position": 19,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 13 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Aisenfield",
     "position": 16,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 10 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Roda Volcano",
     "position": 15,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 0f 00 00 00 00 ff ff ff 00 00"
    },
    {
     "area": "Eluut Sands",
     "position": 24,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 18 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Nargai Cave",
     "position": 14,
     "flag": 3,
+    "freed": true,
     "raw": "03 00 0e 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Salikawood",
     "position": 26,
     "flag": 3,
+    "freed": true,
     "raw": "03 00 1a 00 00 00 00 ff ff ff 00 00"
    },
    {
     "area": "Delia Dunes",
     "position": 7,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 07 00 00 00 00 00 ff 00 00 00"
    },
    {
     "area": "Gotor Sands",
     "position": 29,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 1d 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Ozmonfield",
     "position": 2,
     "flag": 3,
+    "freed": true,
     "raw": "03 00 02 00 00 00 00 00 ff 00 00 00"
    },
    {
     "area": "Deti Plains",
     "position": 3,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 03 00 00 00 00 ff ff ff 00 00"
    },
    {
     "area": "Siena Gorge",
     "position": 4,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 04 00 00 00 00 00 00 ff 00 00"
    },
    {
     "area": "Materiwood",
     "position": 27,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 1b 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Tubola Cave",
     "position": 30,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 1e 00 00 00 00 00 ff ff 00 00"
    },
    {
     "area": "Jagd Dorsa",
     "position": 12,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 0c 00 00 00 00 00 00 ff 00 00"
    },
    {
     "area": "Jagd Helje",
     "position": 1,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 01 00 00 00 00 00 00 ff 00 00"
    },
    {
     "area": "Jagd Ahli",
     "position": 5,
     "flag": 1,
+    "freed": false,
     "raw": "01 00 05 00 00 00 00 ff ff ff 00 00"
    },
    {
     "area": "Ambervale",
     "position": 9,
     "flag": 3,
+    "freed": true,
     "raw": "03 00 09 00 00 00 00 00 00 00 00 00"
    }
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 644,
+   "unexplained_bytes": 598,
    "other_flags_set": 158,
    "entries": [
     {
@@ -27827,8 +27930,8 @@
     {
      "where": "0x1F68 to 0x1F6F",
      "status": "Likely purpose",
-     "note": "Small game-state values: a counter capped at 99, a table index, and a number worked out from the date.",
-     "count": 3,
+     "note": "Small game-state values, including a counter capped at 99.",
+     "count": 1,
      "bytes": "00 05 06 0e d4 00 00 00"
     },
     {
@@ -27868,8 +27971,8 @@
     },
     {
      "where": "0x2C10 to 0x2C2F",
-     "status": "Unresolved",
-     "note": "Status bits and short values. Code reads them, purpose not traced.",
+     "status": "Working data",
+     "note": "Zero or different in the file and filled in when the game loads it.",
      "count": 15,
      "bytes": "00 00 00 f6 00 00 70 00 58 00 70 58 00 00 ff ff ff 00 00 0b 54 00 5a 00 00 00 05 1d 04 18 00 00"
     },
@@ -27890,7 +27993,7 @@
     {
      "where": "0x2E54 to 0x2E70",
      "status": "Likely purpose",
-     "note": "Judge law selection: some values are picked at random from 1 to 9 and compared with law card records.",
+     "note": "Code picks some of these at random from 1 to 9 and compares them with law records. Changing them in the emulator did not alter the Law screen.",
      "count": 19,
      "bytes": "05 00 00 00 0b 00 00 00 00 00 01 02 06 02 00 00 21 97 58 48 a1 48 7b 76 57 7c 4c 11 66"
     },
@@ -27903,16 +28006,16 @@
     },
     {
      "where": "Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14",
-     "status": "Likely purpose",
-     "note": "A community tool calls these job mastery markers. Not checked.",
+     "status": "Unresolved",
+     "note": "A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them.",
      "count": 168,
      "bytes": ""
     },
     {
-     "where": "Unit records: 0xFC, 0xFD, 0xFE, 0xFF",
+     "where": "Unit records: 0xFC, 0xFD",
      "status": "Likely purpose",
-     "note": "Movement data read by battle animation code.",
-     "count": 76,
+     "note": "Movement data read by battle code, next to Jump.",
+     "count": 38,
      "bytes": ""
     },
     {
@@ -27923,10 +28026,10 @@
      "bytes": ""
     },
     {
-     "where": "Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x106, 0x107",
+     "where": "Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x107",
      "status": "Unresolved",
      "note": "No confirmed meaning. 0xFB counts 0 to 5 across the six main units.",
-     "count": 27,
+     "count": 21,
      "bytes": ""
     },
     {
@@ -27945,7 +28048,7 @@
     },
     {
      "where": "World map: 0x07, 0x08, 0x09",
-     "status": "Likely purpose",
+     "status": "Unresolved",
      "note": "A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs.",
      "count": 58,
      "bytes": ""

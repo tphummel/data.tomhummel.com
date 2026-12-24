@@ -3,6 +3,7 @@
 Usage: uv run verify.py --rom GAME.gba [SAVE.sav]
 """
 import argparse
+import json
 from collections import Counter
 from pathlib import Path
 
@@ -47,6 +48,28 @@ def main():
     cards = d["law_cards"] + [rom.law_card(i) for i in range(1, 177)]
     check("every law card id resolves to a name",
           all(c["name"] not in ("", "-") and "?" not in c["name"] and "dummy" not in c["name"] for c in cards))
+
+
+    screen = json.loads((HERE / "input/screen.json").read_text())
+    print("\nAgainst what the game showed (input/screen.json):")
+    check("gil, date and play time", (d["gil"], d["date"]) == (screen["gil"], screen["date"])
+          and d["play_time"].startswith(screen["play_time_shown"]))
+    clan = screen["clan"]
+    check("clan level, points, missions, skills and freed areas",
+          (d["clan_level"], d["clan_exp"], d["missions"]["count"]) == (clan["level"], clan["points"], clan["missions"])
+          and {s["name"]: s["level"] for s in d["clan_skills"]} == clan["skills"]
+          and sum(a["freed"] for a in d["world_map"]) == clan["freed_areas"])
+    check("laws in force", d["laws_in_force"]["forbidden"] == screen["laws_forbidden"]
+          and d["laws_in_force"]["recommended"] == screen["laws_recommended"])
+    check("law cards and mission items held",
+          (len(d["law_cards"]), len(d["mission_items"])) == (screen["law_cards_held"], screen["mission_item_slots"]))
+    cleared = [n for n, m in enumerate(d["missions"]["listed"], 1) if m["cleared"]]
+    check("mission report, all 300 entries", cleared == screen["mission_report_cleared"])
+    keys = ["name", "job", "yellow_cards", "red_cards", "move", "jump", "evade"]
+    mine = sorted(tuple(u[k] for k in keys) for u in d["units"])
+    theirs = sorted(tuple(u[k] for k in keys) for u in screen["units"])
+    check(f"name, job, cards, Move, Jump and Evade of all {len(theirs)} units", mine == theirs,
+          "" if mine == theirs else str(set(mine) ^ set(theirs)))
 
 
 if __name__ == "__main__":

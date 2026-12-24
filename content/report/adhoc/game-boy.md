@@ -29,6 +29,7 @@ Final Fantasy Tactics Advance. [Open the full FFTA report](/ffta/) for every tab
 | Equipment held | 275 of 361 kinds |
 | Mission item slots filled | 64 of 64 |
 | Areas placed on the map | 30 of 30 |
+| Areas freed | 4 |
 
 | Unit | Knockouts | Abilities mastered | Yellow cards | Red cards |
 |---|---|---|---|---|
@@ -45,31 +46,33 @@ The save also keeps traces of a last battle: Marche, Montblanc and Liza had take
 
 The three clan rewards never received are Zanmato, Ribbon and Caligula: they need Smithing or Craft higher than the clan reached.
 
+Running the game in an emulator confirmed the figures its screens show: all 19 units' names, jobs, cards, Move, Jump and Evade, the whole mission report, the clan skills and the laws in force. Knockouts were not among them.
+
 Babus, the Runeseeker, has all six job abilities mastered: Explode, Stillness, Quarter, Demi, Counter and Weapon Def+.
 
 ### What is decoded
 
 - **Clan:** name, level, experience, all eight skill levels and the rewards they earned.
-- **Units:** job, secondary job, turns and grid position from battle, level, experience, judge points, stats, equipment, command sets, ability progress, knockouts and cards.
+- **Units:** job, secondary job, turns and grid position from battle, level, experience, judge points, stats, equipment, command sets, ability progress, knockouts, cards, Move, Jump and Evade.
 - **Missions:** which of the 300 listed missions are cleared, plus 27 outside the count, such as the prologue's Snowball Fight.
 - **Collections:** every inventory item, mission items, law cards and the monster bank.
-- **World:** where each area sits on the map, the quest list, and the date and play time.
+- **World:** where each area sits on the map and which are freed, the laws in force, the quest list, and the date and play time.
 
 ### What is not yet decoded
 
-About four fifths of the non-zero bytes in the save are decoded. The [report lists every remaining byte](/ffta/#not-decoded) with what is known about it. Of the 644 left:
+More than four fifths of the non-zero bytes in the save are decoded. The [report lists every remaining byte](/ffta/#not-decoded) with what is known about it. Of the 598 left:
 
 | Status | Bytes | What it means |
 |---|---|---|
-| Likely purpose | 498 | The game code or a community source hints at what it is for. |
-| Unresolved | 121 | No confirmed meaning. |
-| Working data | 25 | The game's own bookkeeping, not a record of play. |
+| Likely purpose | 232 | The game code or a community source hints at what it is for. |
+| Unresolved | 326 | No confirmed meaning. |
+| Working data | 40 | The game's own bookkeeping, not a record of play. |
 
 The largest open items:
 
-- **Unit records:** possible job mastery markers, movement data and a few single bytes.
+- **Unit records:** nine bytes that may mark job mastery, and a few single bytes.
 - **Quest list:** two unknown bytes and a fee status in each entry.
-- **World map:** a few bytes in each area that may relate to buried treasure.
+- **World map:** a few bytes in each area with no known meaning.
 - **Event flags:** 158 set flags have no names. Some appear to be mission unlock conditions.
 
 The file's quicksave is left out on purpose. The save holds no real-world dates that I've found.

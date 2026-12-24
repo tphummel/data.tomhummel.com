@@ -33,8 +33,10 @@ ITEM_TYPES = ["None", "Sword", "Blade", "Saber", "Knight Sword", "Great Sword", 
               "Knife", "Rapier", "Katana", "Staff", "Rod", "Mace", "Bow", "Great Bow", "Spear",
               "Instrument", "Knuckles", "Soul", "Gun", "Shield", "Helmet", "Ribbon", "Hat", "Armor",
               "Clothing", "Robe", "Shoes", "Armlets", "Accessory", "Consumable"]
-# Babus is identified by the unique Runeseeker job; the other two are inferred.
-STORY = {9: "Babus", 12: "Shara (inferred)", 4: "Ritz (inferred)"}
+STORY_NAMES = 0x5516D0  # pointers; each string is 0x01, then every code plus one
+LAW_SETS = 0x528E1C     # 7 sets of 20 law card ids
+LAW_RECORDS = 0x528F34  # 16 bytes per law; +1 is the law recommended alongside it
+ROYAL_VALLEY = 26       # the mission the game counts by a separate rule
 STATS = ["HP", "Max HP", "MP", "Max MP", "W.Atk", "W.Def", "M.Pow", "M.Res"]
 PENS = ("Goblin|Red Cap|Jelly|Ice Flan|Cream|Bomb|Grenade|Icedrake|Firewyrm|Thundrake|Lamia|"
         "Lilith|Antlion|Jawbreaker|Red Panther|Coeurl|Malboro|Big Malboro|Floateye|Ahriman").split("|")
@@ -146,6 +148,11 @@ class Rom:
                     ["attack", "defense", "power", "resistance", "speed", "evade", "move", "jump"])},
                 "teaches": teaches}
 
+    def story_name(self, index):
+        p = struct.unpack_from("<I", self.b, STORY_NAMES + 4 * index)[0] - 0x08000000
+        raw = self.b[p + 1:p + 24]
+        return text(bytes(c - 1 for c in raw[:raw.index(0)]))
+
     def law_card(self, card):
         """Name of a law card, using the same id arithmetic as the game."""
         name = self.name(NAMES, card + (625 if card <= LAWS else 540))
@@ -170,10 +177,11 @@ def unit(b, index, rom):
     if not u[9]:
         return None
     name_id, identity, race = u16(u, 0), u[4], u[6]
-    name = {2: "Marche", 8: "Montblanc"}.get(identity)
-    if name is None:
-        name = (rom.name(RECRUITS, name_id) if identity == 1
-                else STORY.get(identity, f"Story character #{identity}"))
+    # Byte 0x106 says where the name comes from, as the game's own code does.
+    if u[0x106] == 2:
+        name = text(b[0x1F1C:0x1F30])
+    else:
+        name = rom.story_name(name_id) if u[0x106] == 1 else rom.name(RECRUITS, name_id)
     job = rom.job(u[7])
     jobs, set_names = [], {}
     # Story-only races have a single job, which the unit is already in.
@@ -198,6 +206,10 @@ def unit(b, index, rom):
         "level": u[9], "exp": u[10], "judge_points": u[0xD6],
         "stats": {n: u16(u, 0x18 + 2 * i) for i, n in enumerate(STATS)}, "speed": u16(u, 0xD2),
         "equipment": [rom.item(i)["name"] for i in equipped if i],
+        # Move and Evade are the job's value plus gear; Jump is stored whole.
+        "move": rom.b[JOBS + 52 * u[7] + 40] + sum(rom.item(i)["move"] for i in equipped if i),
+        "evade": rom.b[JOBS + 52 * u[7] + 42] + sum(rom.item(i)["evade"] for i in equipped if i),
+        "jump": u[0xFE],
         "command_sets": [set_names.get(u[o], f"set #{u[o]}") for o in (0x35, 0x36) if u[o] > 1],
         "reaction": slot(0x3A), "support": slot(0x3B), "combo": slot(0x3C),
         # Battle history. Knockouts stop counting at 255.
@@ -228,11 +240,12 @@ def quests(buf, rom):
 
 
 def world_map(buf, rom):
-    """30 records of 12 bytes: flag at +0, map position (1..30) at +2."""
+    """30 records of 12 bytes: flag at +0 (3 = freed), map position (1..30) at +2."""
     out = []
     for i in range(30):
         rec = buf[0x2CC1 + 12 * i:][:12]
         out.append({"area": rom.name(NAMES, AREA_NAMES + i), "position": rec[2], "flag": rec[0],
+                    "freed": rec[0] == 3,
                     "raw": rec.hex(" ")})
     return out
 
@@ -248,17 +261,18 @@ def ordinary_save(data):
 
 def missions(buf, rom):
     """Cleared state of every mission the game counts, plus one it counts separately."""
-    listed = [{"id": m, "name": rom.name(MISSION_NAMES, m), "cleared": flag(buf, m + 0x2FF)}
-              for m in rom.mission_list()]
-    # The game adds one more if flag 0x36 is set or mission 0x17F is on the quest list.
+    # Royal Valley has its own rule: flag 0x36, or mission 0x17F on the quest list.
     extra = flag(buf, 0x36) or any(q["id"] == 0x17F for q in quests(buf, rom))
+    listed = [{"id": m, "name": rom.name(MISSION_NAMES, m),
+               "cleared": flag(buf, m + 0x2FF) or (m == ROYAL_VALLEY and extra)}
+              for m in rom.mission_list()]
     # The same flag rule also covers missions the game leaves out of its count.
     counted = {m["id"] for m in listed}
     others = [{"id": m, "name": rom.name(MISSION_NAMES, m)}
               for m in range(1, 406) if m not in counted and flag(buf, m + 0x2FF)]
-    return {"listed": listed, "special_case": int(extra),
+    return {"listed": listed,
             "uncounted": [m for m in others if m["name"] not in ("", "-", "dummy")],
-            "count": sum(m["cleared"] for m in listed) + extra}
+            "count": sum(m["cleared"] for m in listed)}
 
 
 REWARDS = 0x528256  # 63 entries of 12 bytes: index, item id, type, 8 skill levels needed
@@ -276,6 +290,14 @@ def clan_rewards(buf, rom):
                     "qualified": all(a >= b for a, b in zip(levels, e[4:])),
                     "received": bool(mask >> i & 1)})
     return out
+
+
+def laws_in_force(buf, rom):
+    """Seven laws from the current set, starting at the day; three have a partner."""
+    law_set, day = buf[0x1F6A], buf[0x1F6B]
+    ids = [u16(rom.b, LAW_SETS + 40 * law_set + 2 * ((day + i) % 20)) for i in range(7)]
+    return {"set": law_set, "forbidden": [rom.law_card(i)["name"] for i in ids],
+            "recommended": [rom.law_card(rom.b[LAW_RECORDS + 16 * i + 1])["name"] for i in ids[:3]]}
 
 
 def decode(buf, rom):
@@ -309,6 +331,7 @@ def decode(buf, rom):
         "missions": missions(buf, rom),
         "clan_rewards": clan_rewards(buf, rom),
         "battles": u16(buf, 0x1F6C),
+        "laws_in_force": laws_in_force(buf, rom),
         "law_cards": [rom.law_card(u16(buf, o)) for o in range(0x1F3C, 0x1F64, 2) if u16(buf, o)],
         "units": [x for x in (unit(buf, i, rom) for i in range(24)) if x],
         "inventory": inventory,
@@ -325,7 +348,7 @@ def decode(buf, rom):
 # Byte ranges, within each repeating record, that the decoder reads.
 UNIT_FIELDS = [(0, 2), (4, 11), (0x34, 0x35), (0xF6, 0xFB), (0x101, 0x102), (0x18, 0x34), (0x35, 0x37), (0x3A, 0x3D),
                (0xD2, 0xD4), (0xD6, 0xD7),
-               (0xF1, 0xF3), (0x102, 0x104)]
+               (0xF1, 0xF3), (0x102, 0x104), (0xFE, 0x100), (0x106, 0x107)]
 RECORDS = [  # label, start, count, size, fields read
     ("Unit records", 0x80, 24, 0x108, UNIT_FIELDS),
     ("Quest list", 0x21C8, 64, 16, [(0, 2), (3, 4), (8, 16)]),
@@ -335,7 +358,7 @@ RECORDS = [  # label, start, count, size, fields read
 ]
 SINGLES = [  # other ranges that are understood
     (0x0000, 0x0032), (0x0052, 0x0066), (0x0074, 0x0078), (0x1940, 0x1F30), (0x1F3C, 0x1F68),
-    (0x1F6C, 0x1F6E), (0x2C08, 0x2C10),
+    (0x1F6A, 0x1F6E), (0x2C08, 0x2C10),
     (0x21A0, 0x21C6), (0x2FBA, 0x2FC0),
 ]
 POINTERS = (0x25C8, 0x28CC)  # RAM addresses the game rebuilds: identified, holds no progress
@@ -349,26 +372,26 @@ UNKNOWN = "Unresolved"
 BLOCKS = [  # start, end, status, note
     (0x0032, 0x0036, WORKING, "Save header. The save routine writes a constant here."),
     (0x0072, 0x0074, PARTIAL, "Set from the save menu and checked when loading."),
-    (0x1F68, 0x1F70, PARTIAL, "Small game-state values: a counter capped at 99, a table index, and a number worked out from the date."),
+    (0x1F68, 0x1F70, PARTIAL, "Small game-state values, including a counter capped at 99."),
     (0x1F70, 0x2030, PARTIAL, "Event flags. Mission bits are decoded. Flags from 0x200 are referenced by mission records, apparently as unlock conditions; low flags include battle milestones."),
     (0x2030, 0x20D0, PARTIAL, "Event variables, one byte each, read and written by number."),
     (0x20D0, 0x20E8, WORKING, "A structure the game engine works in."),
     (0x2155, 0x21A0, PARTIAL, "Working values used by interface code (inferred from which code touches them)."),
     (0x21C6, 0x21C8, PARTIAL, "A loop position left by code that walks event flags."),
-    (0x2C10, 0x2C30, UNKNOWN, "Status bits and short values. Code reads them, purpose not traced."),
+    (0x2C10, 0x2C30, WORKING, "Zero or different in the file and filled in when the game loads it."),
     (0x2C74, 0x2CBC, WORKING, "Memory pointers and engine values."),
     (0x2E3A, 0x2E40, PARTIAL, "Bit fields used by quest and rumour code."),
-    (0x2E54, 0x2E71, PARTIAL, "Judge law selection: some values are picked at random from 1 to 9 and compared with law card records."),
+    (0x2E54, 0x2E71, PARTIAL, "Code picks some of these at random from 1 to 9 and compares them with law records. Changing them in the emulator did not alter the Law screen."),
     (0x2FC0, 0x2FC4, UNKNOWN, "Values read by many routines."),
 ]
 FIELDS = [  # record, offsets, status, note
-    ("Unit records", range(0x0C, 0x15), PARTIAL, "A community tool calls these job mastery markers. Not checked."),
-    ("Unit records", range(0xFC, 0x100), PARTIAL, "Movement data read by battle animation code."),
+    ("Unit records", range(0x0C, 0x15), UNKNOWN, "A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them."),
+    ("Unit records", range(0xFC, 0xFE), PARTIAL, "Movement data read by battle code, next to Jump."),
     ("Unit records", [0x104], PARTIAL, "Unit state. A community tool reads 0xFF as ready."),
-    ("Unit records", [0x16, 0x17, 0x3D, 0xFB, 0x106, 0x107], UNKNOWN, "No confirmed meaning. 0xFB counts 0 to 5 across the six main units."),
+    ("Unit records", [0x16, 0x17, 0x3D, 0xFB, 0x107], UNKNOWN, "No confirmed meaning. 0xFB counts 0 to 5 across the six main units."),
     ("Quest list", [2], PARTIAL, "Information fee status, per the Japanese address list."),
     ("Quest list", [6, 7], UNKNOWN, "The same list also marks these unknown."),
-    ("World map", range(3, 12), PARTIAL, "A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs."),
+    ("World map", range(3, 12), UNKNOWN, "A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs."),
     ("Monster bank", range(16), UNKNOWN, "One pen byte with no known use."),
 ]
 

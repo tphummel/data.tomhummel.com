@@ -16,7 +16,7 @@ import markdown
 
 HERE = Path(__file__).parent
 STATS = ["HP", "Max HP", "MP", "Max MP", "W.Atk", "W.Def", "M.Pow", "M.Res"]
-SHOWN = ["Max HP", "Max MP", "W.Atk", "W.Def", "M.Pow", "M.Res", "Speed"]
+SHOWN = ["Max HP", "Max MP", "W.Atk", "W.Def", "M.Pow", "M.Res", "Speed", "Move", "Jump", "Evade"]
 ITEM_STATS = ["attack", "defense", "power", "resistance", "speed", "evade", "move", "jump"]
 # (column, row) for map positions 1..30, laid out after the community diagram
 # cited in METHODOLOGY.md. Adjacency lines are deliberately not drawn.
@@ -96,8 +96,8 @@ def missions(doc, d):
     done = [x for x in m["listed"] if x["cleared"]]
     todo = [x for x in m["listed"] if not x["cleared"]]
     doc.heading(2, "Missions")
-    doc.para(f"{len(done)} of the {len(m['listed'])} missions the game counts are cleared, plus "
-             f"{m['special_case']} it counts by a separate rule, for a total of {m['count']}.")
+    doc.para(f"{len(done)} of the {len(m['listed'])} missions the game counts are cleared. "
+             "This matches the in-game mission report entry for entry.")
     for title, group in (("Cleared", done), ("Not cleared", todo)):
         rows = [[x["id"], x["name"]] for x in group]
         doc.heading(3, f"{title} ({len(group)})", "missions-" + title.lower().replace(" ", "-"))
@@ -126,6 +126,15 @@ def rewards(doc, d):
                 "yes" if r["received"] else "no"] for r in d["clan_rewards"]])
 
 
+def in_force(doc, d):
+    f = d["laws_in_force"]
+    doc.heading(2, "Laws in force", "laws-in-force")
+    doc.para(f"What the Law screen showed on {d['date']}.")
+    doc.table(["Forbidden", "Recommended"],
+              [[name, f["recommended"][i] if i < len(f["recommended"]) else ""]
+               for i, name in enumerate(f["forbidden"])])
+
+
 def laws(doc, d):
     doc.heading(2, f"Law cards ({len(d['law_cards'])} of 20 slots)", "law-cards")
     doc.table(["Card", "Kind"], [[c["name"], c["kind"]] for c in d["law_cards"]])
@@ -138,7 +147,7 @@ def career(doc, d):
     mastered = sum(a["mastered"] for u in units for a in unique_abilities(u))
     listed = d["missions"]["listed"]
     doc.table(["Achievement", "Total"], [
-        ["Missions cleared", f"{d['missions']['count']} ({sum(m['cleared'] for m in listed)} of the {len(listed)} listed, plus {d['missions']['special_case']})"],
+        ["Missions cleared", f"{d['missions']['count']} of {len(listed)}"],
         ["Battles fought (inferred)", d["battles"]],
         ["Clan skill rewards received", f"{sum(r['received'] for r in d['clan_rewards'])} of {len(d['clan_rewards'])}"],
         ["Knockouts dealt by the clan", f"{sum(u['knockouts'] for u in units):,}"],
@@ -177,7 +186,7 @@ def roster(doc, d):
     for u in d["units"]:
         ab = unique_abilities(u)
         rows.append([u["name"], u["race"], u["job"], u["level"], u["exp"], u["judge_points"],
-                     *[u["speed"] if s == "Speed" else u["stats"][s] for s in SHOWN],
+                     *[u["stats"][s] if s in u["stats"] else u[s.lower()] for s in SHOWN],
                      f"{sum(a['mastered'] for a in ab)}/{len(ab)}" if ab else "n/a"])
     doc.table(["Name", "Race", "Job", "Lv", "EXP", "JP", "HP", "MP", *SHOWN[2:], "Mastered"],
               rows, numeric=range(3, 14))
@@ -190,7 +199,7 @@ def units(doc, d):
     items = {i["name"]: i for i in d["inventory"]}
     for u in d["units"]:
         doc.heading(3, f"{u['name']} · level {u['level']} {u['race']} {u['job']}", f"unit-{u['slot']}")
-        stats = " · ".join(f"{s} {u['speed'] if s == 'Speed' else u['stats'][s]}" for s in SHOWN)
+        stats = " · ".join(f"{s} {u['stats'][s] if s in u['stats'] else u[s.lower()]}" for s in SHOWN)
         doc.para(f"{stats} · EXP {u['exp']} · JP {u['judge_points']}")
         doc.para(f"Commands: {', '.join(u['command_sets']) or 'none'}. "
                  f"Reaction: {u['reaction']}. Support: {u['support']}. Combo: {u['combo']}.")
@@ -256,12 +265,11 @@ def world(doc, d):
         nodes.append(f'<circle class="f{a["flag"]}" cx="{x}" cy="{y}" r="15"/>'
                      f'<text class="num" x="{x}" y="{y + 4}">{a["position"]}</text>'
                      f'<text x="{x}" y="{y + 30}">{label}</text>')
-    rows = [[a["position"], a["area"], a["flag"]] for a in sorted(d["world_map"], key=lambda a: a["position"])]
+    rows = [[a["position"], a["area"], "yes" if a["freed"] else "no"] for a in sorted(d["world_map"], key=lambda a: a["position"])]
     doc.html.append('<div class="scroll"><svg viewBox="0 0 1100 690" role="img" '
                     'aria-label="World map placement">' + "".join(nodes) + "</svg></div>")
-    doc.para("The flag column is the raw first byte of each record. Its meaning is not established "
-             "(filled circles on the map are flag 3).")
-    doc.table(["Position", "Area", "Flag"], rows, numeric=(0, 2))
+    doc.para(f"{sum(a['freed'] for a in d['world_map'])} areas are freed (filled circles on the map).")
+    doc.table(["Position", "Area", "Freed"], rows, numeric=(0,))
 
 
 def quests(doc, d):
@@ -387,7 +395,7 @@ def main():
     doc = Doc()
     hero(doc, d)
     nav_at = len(doc.html)
-    for section in (career, clan, rewards, roster, units, world, missions, uncounted, quests, laws, armory, collections):
+    for section in (career, clan, rewards, roster, units, world, missions, uncounted, quests, in_force, laws, armory, collections):
         section(doc, d)
     save_file(doc, save)
 

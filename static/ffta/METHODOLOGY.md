@@ -13,6 +13,8 @@ All paths are relative to `static/ffta/`.
 | `decode.py` | Reads the save and the ROM, writes `data/save.json`. |
 | `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
 | `verify.py` | Re-runs the consistency checks listed below. |
+| `emu.c` | A small driver for the mGBA emulator: presses buttons, takes screenshots, reads and changes memory. |
+| `input/screen.json` | Values read from the game's own screens, which `verify.py` compares with the decoding. |
 | `disasm.py` | Disassembles a range of the ROM, to check the code references below. |
 | `xref.py` | Lists the ROM instructions that touch a given save offset, to find routines worth reading. |
 | `METHODOLOGY.md` | The source of this appendix. |
@@ -61,6 +63,7 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 | `0x0080` | 24 unit records of `0x108` bytes |
 | `0x1940` | Inventory: item ID, quantity, equipped count |
 | `0x1F3C` | Law cards, 20 two-byte slots |
+| `0x1F6A`, `0x1F6B` | Law set in force, and the day counted from zero |
 | `0x1F6C` | Battle counter (inferred) |
 | `0x1F70` | Event flag bits, including cleared missions |
 | `0x2030` | Event variables, one byte each |
@@ -99,9 +102,24 @@ Community notes did not cover missions, law cards or clan skills. These were set
 | `0x134A84` | Judge penalty | Clears judge points, then adds a yellow card (`0x103`) or a red card (`0x102`, which also starts a jail sentence). Each stops at 9. |
 | `0x51BA88` | Ability table pointers | Includes race 20, the Runeseeker, whose abilities name Babus's six mastered skills. |
 
-The cleared-mission flags, plus the one special case, give 191, which is the game's own counter.
+The cleared-mission flags, including the special case, give 191, which is the game's own counter.
 
 The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 170. The game draws those cards with the law's name.
+
+### Running the game
+
+The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. Screenshots are not included, since they are the game's artwork.
+
+| Experiment | Result |
+|---|---|
+| Read the load, map, clan and unit screens | Confirmed gil, date, play time, clan skills, card counts and more; see the checks below |
+| Page through the mission report, 300 entries | 191 shown as done. 190 match their flags; the other is Royal Valley, which is the special case |
+| Compare the Clan screen's "Freed Areas: 4" with the map records | Four records have flag 3, so 3 means freed |
+| Change `0x1F6A` and reopen the Law screen | It selects one of seven law sets at `0x528E1C` |
+| Look for each forbidden law's partner in the law records | Byte 1 of each 16-byte record at `0x528F34` is the recommended law |
+| View every unit's page | Jump is byte `0xFE`; Move and Evade are job bytes 40 and 42 plus equipment |
+| Follow the name pointers in memory | Byte `0x106` picks the name table: recruit, story or player |
+| Remove each of one unit's five items | Bytes `0x0C` to `0x14` did not change |
 
 ### How the undecoded bytes were classified
 
@@ -113,7 +131,7 @@ Every non-zero byte that no decoded field accounts for is listed under "Not yet 
 | Likely purpose | One or more routines, or a community source, point to what it is for. This is a lead, not a decoding. |
 | Unresolved | No lead, or only reads whose meaning was not traced. |
 
-These statuses are judgements and are weaker than the decoded values. Changing one thing in the running game and comparing saves would be the way to test them.
+These statuses are judgements and are weaker than the decoded values. Most have not been tested in the running game.
 
 ### Checks
 
@@ -121,6 +139,9 @@ These statuses are judgements and are weaker than the decoded values. Changing o
 |---|---|
 | Save checksum | Pass |
 | Cleared-mission flags against the game's counter | 191 and 191 |
+| Mission report on screen, all 300 entries | Exact match |
+| Name, job, cards, Move, Jump and Evade on screen, all 19 units | Exact match |
+| Gil, date, clan level, skills, freed areas, laws in force on screen | Exact match |
 | Every law card ID resolves to a name | Pass |
 | Clan rewards marked as given against the skill levels each needs | All 63 agree, which also fixes the order of the skills |
 | Inventory "equipped" counts against the gear on all 19 units | Exact match |
@@ -133,14 +154,15 @@ These statuses are judgements and are weaker than the decoded values. Changing o
 
 - **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards. Cross-checked above, or read from the game's own code.
 - **Reasonable:** quest list, monster bank.
-- **Inferred:** that `0x1F6C` counts battles (it is added to during battle set-up), the missions done outside the counted list (same flag rule, `ID + 0x2FF`), and the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
+- **Inferred:** that `0x1F6C` counts battles (it is added to during battle set-up), and the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
-- **Not established:** what the second knockout counter's targets have in common, the map record flag, most remaining event flags, and everything listed under "Not yet decoded". Each entry there carries a status and what is known.
+- **Not established:** what the second knockout counter's targets have in common, most remaining event flags, and everything listed under "Not yet decoded". Each entry there carries a status and what is known.
 
-Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.
+Some layouts were first worked out on the European release. Values listed under Checks as seen on screen are confirmed against the US game; others, including knockouts, ability points and the armory, were not compared on screen.
 
 ### Dead ends and corrections
 
 - **A false list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, not flags. The real flags were found later, in the game's code.
+- **A wrong unit name.** One recruit was listed as Elvos. The game shows Littlevili: that name comes from the story table, not the recruit table. Running the game caught it.
 - **A unit misidentified as Cid.** An earlier pass guessed from the job number. The ROM shows the job is Runeseeker, which makes the unit Babus.
 - **Abilities mastered without the AP.** 16 mastered flags have less stored AP than the ability costs, mostly on recruited units. The flag is treated as authoritative, on the assumption that they joined with the ability.

@@ -17,7 +17,7 @@
 
 | Achievement | Total |
 |---|---|
-| Missions cleared | 191 (190 of the 300 listed, plus 1) |
+| Missions cleared | 191 of 300 |
 | Battles fought (inferred) | 212 |
 | Clan skill rewards received | 60 of 63 |
 | Knockouts dealt by the clan | 889 |
@@ -141,27 +141,27 @@ Items the clan is given for reaching skill levels.
 
 ## Roster
 
-| Name | Race | Job | Lv | EXP | JP | HP | MP | W.Atk | W.Def | M.Pow | M.Res | Speed | Mastered |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Marche | Hume | Paladin | 50 | 11 | 5 | 395 | 90 | 509 | 496 | 404 | 452 | 167 | 46/138 |
-| Montblanc | Moogle | Thief | 50 | 99 | 0 | 315 | 186 | 397 | 487 | 452 | 528 | 166 | 32/86 |
-| Galor | Bangaa | Bishop | 49 | 36 | 0 | 413 | 93 | 505 | 483 | 407 | 380 | 164 | 44/76 |
-| Benton | Nu Mou | Black Mage | 50 | 10 | 1 | 320 | 356 | 363 | 426 | 533 | 527 | 158 | 46/93 |
-| Gilbert | Hume | Ninja | 49 | 74 | 7 | 349 | 120 | 447 | 416 | 413 | 458 | 183 | 32/138 |
-| Liza | Viera | Assassin | 49 | 18 | 9 | 329 | 213 | 457 | 419 | 486 | 436 | 202 | 33/84 |
-| Babus | Unique | Runeseeker | 33 | 2 | 0 | 269 | 345 | 354 | 216 | 377 | 259 | 146 | 6/6 |
-| Shara (inferred) | Viera | Sniper | 38 | 0 | 0 | 258 | 96 | 439 | 320 | 363 | 356 | 175 | 6/84 |
-| Elvos | Viera | Sniper | 44 | 0 | 0 | 298 | 114 | 500 | 364 | 409 | 401 | 189 | 4/84 |
-| Jon | Hume | Black Mage | 41 | 0 | 0 | 275 | 236 | 312 | 373 | 424 | 414 | 158 | 4/138 |
-| Etoile | Viera | Red Mage | 42 | 0 | 0 | 310 | 130 | 417 | 394 | 429 | 400 | 155 | 2/84 |
-| Lizzo | Bangaa | Warrior | 42 | 0 | 0 | 294 | 58 | 416 | 389 | 428 | 350 | 171 | 1/76 |
-| Janeth | Viera | Fencer | 42 | 0 | 0 | 353 | 54 | 438 | 420 | 394 | 369 | 180 | 1/84 |
-| Augusto | Bangaa | White Monk | 42 | 0 | 0 | 295 | 55 | 415 | 389 | 427 | 346 | 172 | 3/76 |
-| Jareth | Moogle | Mog Knight | 42 | 0 | 0 | 336 | 121 | 387 | 452 | 372 | 459 | 156 | 4/86 |
-| Nina | Viera | White Mage | 42 | 0 | 0 | 281 | 231 | 323 | 369 | 458 | 389 | 168 | 4/84 |
-| Elmon | Nu Mou | Black Mage | 42 | 0 | 0 | 250 | 261 | 320 | 345 | 472 | 525 | 135 | 4/93 |
-| Ritz (inferred) | Viera | Fencer | 46 | 0 | 0 | 387 | 57 | 468 | 448 | 414 | 396 | 186 | 7/84 |
-| Darios | Hume | Soldier | 43 | 0 | 0 | 398 | 61 | 464 | 457 | 318 | 377 | 156 | 1/138 |
+| Name | Race | Job | Lv | EXP | JP | HP | MP | W.Atk | W.Def | M.Pow | M.Res | Speed | Move | Jump | Evade | Mastered |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Marche | Hume | Paladin | 50 | 11 | 5 | 395 | 90 | 509 | 496 | 404 | 452 | 167 | 5 | 3 | 42 | 46/138 |
+| Montblanc | Moogle | Thief | 50 | 99 | 0 | 315 | 186 | 397 | 487 | 452 | 528 | 166 | 6 | 4 | 92 | 32/86 |
+| Galor | Bangaa | Bishop | 49 | 36 | 0 | 413 | 93 | 505 | 483 | 407 | 380 | 164 | 4 | 2 | 40 | 44/76 |
+| Benton | Nu Mou | Black Mage | 50 | 10 | 1 | 320 | 356 | 363 | 426 | 533 | 527 | 158 | 4 | 2 | 35 | 46/93 |
+| Gilbert | Hume | Ninja | 49 | 74 | 7 | 349 | 120 | 447 | 416 | 413 | 458 | 183 | 5 | 3 | 65 | 32/138 |
+| Liza | Viera | Assassin | 49 | 18 | 9 | 329 | 213 | 457 | 419 | 486 | 436 | 202 | 5 | 4 | 65 | 33/84 |
+| Babus | Unique | Runeseeker | 33 | 2 | 0 | 269 | 345 | 354 | 216 | 377 | 259 | 146 | 4 | 3 | 62 | 6/6 |
+| Shara | Viera | Sniper | 38 | 0 | 0 | 258 | 96 | 439 | 320 | 363 | 356 | 175 | 4 | 3 | 62 | 6/84 |
+| Littlevili | Viera | Sniper | 44 | 0 | 0 | 298 | 114 | 500 | 364 | 409 | 401 | 189 | 4 | 3 | 64 | 4/84 |
+| Jon | Hume | Black Mage | 41 | 0 | 0 | 275 | 236 | 312 | 373 | 424 | 414 | 158 | 3 | 2 | 35 | 4/138 |
+| Etoile | Viera | Red Mage | 42 | 0 | 0 | 310 | 130 | 417 | 394 | 429 | 400 | 155 | 4 | 2 | 50 | 2/84 |
+| Lizzo | Bangaa | Warrior | 42 | 0 | 0 | 294 | 58 | 416 | 389 | 428 | 350 | 171 | 4 | 2 | 60 | 1/76 |
+| Janeth | Viera | Fencer | 42 | 0 | 0 | 353 | 54 | 438 | 420 | 394 | 369 | 180 | 4 | 2 | 76 | 1/84 |
+| Augusto | Bangaa | White Monk | 42 | 0 | 0 | 295 | 55 | 415 | 389 | 427 | 346 | 172 | 4 | 3 | 61 | 3/76 |
+| Jareth | Moogle | Mog Knight | 42 | 0 | 0 | 336 | 121 | 387 | 452 | 372 | 459 | 156 | 3 | 2 | 56 | 4/86 |
+| Nina | Viera | White Mage | 42 | 0 | 0 | 281 | 231 | 323 | 369 | 458 | 389 | 168 | 3 | 2 | 42 | 4/84 |
+| Elmon | Nu Mou | Black Mage | 42 | 0 | 0 | 250 | 261 | 320 | 345 | 472 | 525 | 135 | 3 | 2 | 35 | 4/93 |
+| Ritz | Viera | Fencer | 46 | 0 | 0 | 387 | 57 | 468 | 448 | 414 | 396 | 186 | 4 | 2 | 70 | 7/84 |
+| Darios | Hume | Soldier | 43 | 0 | 0 | 398 | 61 | 464 | 457 | 318 | 377 | 156 | 4 | 2 | 61 | 1/138 |
 
 ## Unit dossiers
 
@@ -169,7 +169,7 @@ Each job table lists every ability that job can teach. “Within reach” means 
 
 ### Marche · level 50 Hume Paladin
 
-Max HP 395 · Max MP 90 · W.Atk 509 · W.Def 496 · M.Pow 404 · M.Res 452 · Speed 167 · EXP 11 · JP 5
+Max HP 395 · Max MP 90 · W.Atk 509 · W.Def 496 · M.Pow 404 · M.Res 452 · Speed 167 · Move 5 · Jump 3 · Evade 42 · EXP 11 · JP 5
 
 Commands: Paladin, Thief. Reaction: Bonecrusher. Support: Double Sword. Combo: Knight Combo.
 
@@ -199,7 +199,7 @@ Commands: Paladin, Thief. Reaction: Bonecrusher. Support: Double Sword. Combo: K
 
 ### Montblanc · level 50 Moogle Thief
 
-Max HP 315 · Max MP 186 · W.Atk 397 · W.Def 487 · M.Pow 452 · M.Res 528 · Speed 166 · EXP 99 · JP 0
+Max HP 315 · Max MP 186 · W.Atk 397 · W.Def 487 · M.Pow 452 · M.Res 528 · Speed 166 · Move 6 · Jump 4 · Evade 92 · EXP 99 · JP 0
 
 Commands: Thief, Time Mage. Reaction: Counter. Support: Shieldbearer. Combo: Gun Combo.
 
@@ -226,7 +226,7 @@ Commands: Thief, Time Mage. Reaction: Counter. Support: Shieldbearer. Combo: Gun
 
 ### Galor · level 49 Bangaa Bishop
 
-Max HP 413 · Max MP 93 · W.Atk 505 · W.Def 483 · M.Pow 407 · M.Res 380 · Speed 164 · EXP 36 · JP 0
+Max HP 413 · Max MP 93 · W.Atk 505 · W.Def 483 · M.Pow 407 · M.Res 380 · Speed 164 · Move 4 · Jump 2 · Evade 40 · EXP 36 · JP 0
 
 Commands: Bishop, Defender. Reaction: Strikeback. Support: Shieldbearer. Combo: Defend Combo.
 
@@ -251,7 +251,7 @@ Commands: Bishop, Defender. Reaction: Strikeback. Support: Shieldbearer. Combo: 
 
 ### Benton · level 50 Nu Mou Black Mage
 
-Max HP 320 · Max MP 356 · W.Atk 363 · W.Def 426 · M.Pow 533 · M.Res 527 · Speed 158 · EXP 10 · JP 1
+Max HP 320 · Max MP 356 · W.Atk 363 · W.Def 426 · M.Pow 533 · M.Res 527 · Speed 158 · Move 4 · Jump 2 · Evade 35 · EXP 10 · JP 1
 
 Commands: Black Mage, White Mage. Reaction: Reflex. Support: Half MP. Combo: Wise Combo.
 
@@ -278,7 +278,7 @@ Commands: Black Mage, White Mage. Reaction: Reflex. Support: Half MP. Combo: Wis
 
 ### Gilbert · level 49 Hume Ninja
 
-Max HP 349 · Max MP 120 · W.Atk 447 · W.Def 416 · M.Pow 413 · M.Res 458 · Speed 183 · EXP 74 · JP 7
+Max HP 349 · Max MP 120 · W.Atk 447 · W.Def 416 · M.Pow 413 · M.Res 458 · Speed 183 · Move 5 · Jump 3 · Evade 65 · EXP 74 · JP 7
 
 Commands: Ninja, Thief. Reaction: Counter. Support: Double Sword. Combo: -.
 
@@ -308,7 +308,7 @@ Commands: Ninja, Thief. Reaction: Counter. Support: Double Sword. Combo: -.
 
 ### Liza · level 49 Viera Assassin
 
-Max HP 329 · Max MP 213 · W.Atk 457 · W.Def 419 · M.Pow 486 · M.Res 436 · Speed 202 · EXP 18 · JP 9
+Max HP 329 · Max MP 213 · W.Atk 457 · W.Def 419 · M.Pow 486 · M.Res 436 · Speed 202 · Move 5 · Jump 4 · Evade 65 · EXP 18 · JP 9
 
 Commands: Assassin, Sniper. Reaction: Auto-Regen. Support: Concentrate. Combo: -.
 
@@ -335,7 +335,7 @@ Commands: Assassin, Sniper. Reaction: Auto-Regen. Support: Concentrate. Combo: -
 
 ### Babus · level 33 Unique Runeseeker
 
-Max HP 269 · Max MP 345 · W.Atk 354 · W.Def 216 · M.Pow 377 · M.Res 259 · Speed 146 · EXP 2 · JP 0
+Max HP 269 · Max MP 345 · W.Atk 354 · W.Def 216 · M.Pow 377 · M.Res 259 · Speed 146 · Move 4 · Jump 3 · Evade 62 · EXP 2 · JP 0
 
 Commands: Runeseeker. Reaction: Counter. Support: Weapon Def+. Combo: -.
 
@@ -351,9 +351,9 @@ Commands: Runeseeker. Reaction: Counter. Support: Weapon Def+. Combo: -.
 |---|---|---|---|---|
 | Runeseeker | 6/6 | Explode, Stillness, Quarter, Demi, Counter, Weapon Def+ | none | none |
 
-### Shara (inferred) · level 38 Viera Sniper
+### Shara · level 38 Viera Sniper
 
-Max HP 258 · Max MP 96 · W.Atk 439 · W.Def 320 · M.Pow 363 · M.Res 356 · Speed 175 · EXP 0 · JP 0
+Max HP 258 · Max MP 96 · W.Atk 439 · W.Def 320 · M.Pow 363 · M.Res 356 · Speed 175 · Move 4 · Jump 3 · Evade 62 · EXP 0 · JP 0
 
 Commands: Sniper. Reaction: Auto-Regen. Support: -. Combo: -.
 
@@ -378,9 +378,9 @@ Commands: Sniper. Reaction: Auto-Regen. Support: -. Combo: -.
 
 **Within reach (66):** Swarmstrike (Fencer) from Stinger; Checkmate (Fencer) from Gupti Aga; Featherblow (Fencer) from Estoc; Swallowtail (Fencer) from Djinn Flyssa; Manastrike (Fencer) from Mage Masher; Piercethrough (Fencer) from Flamberge; Nighthawk (Fencer) from Joyeuse; Reflex (Fencer) from Mirage Vest; Shieldbearer (Fencer) from Bronze Shield, Round Shield; Fire Whip (Elementalist) from Scarlette; Earth Heal (Elementalist) from Fleuret; White Flame (Elementalist) from Flamberge; Shining Air (Elementalist) from Djinn Flyssa; Evil Gaze (Elementalist) from Joyeuse; Heavy Dust (Elementalist) from Estoc; Elementalshift (Elementalist) from Epeprism; Absorb MP (Elementalist) from Lordly Robe; Barrier (Red Mage) from Mage Masher; Fire (Red Mage) from Scarlette; Thunder (Red Mage) from Stinger; Blizzard (Red Mage) from Flamberge; Cure (Red Mage) from Fleuret; Sleep (Red Mage) from Estoc; Doublecast (Red Mage) from Madu; Catch (Red Mage) from Chain Plate; Magic Pow+ (Red Mage) from Colichemarde; Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Unicorn (Summoner) from Pure Staff; Ifrit (Summoner) from Guard Staff; Ramuh (Summoner) from Judge Staff; Shiva (Summoner) from Snake Staff; Kirin (Summoner) from Cure Staff; Carbuncle (Summoner) from Garnet Staff; Phoenix (Summoner) from Nirvana Staff; Madeen (Summoner) from Cheer Staff; Half MP (Summoner) from Light Robe; Boost (Archer) from Longbow; Aim: Legs (Archer) from Thorn Bow; Aim: Arm (Archer) from Nail Bow; Cupid (Archer) from Artemis Bow; Burial (Archer) from Silver Bow; Take Aim (Archer) from Yoichi Bow; Faster (Archer) from Perseus Bow; Blackout (Archer) from Char Bow; Block Arrows (Archer) from Green Beret; Concentrate (Archer) from Target Bow; Shadowbind (Assassin) from Fey Bow; Last Breath (Assassin) from Petalchaser; Aphonia (Assassin) from Murasame; Nightmare (Assassin) from Kikuichimonji; Ague (Assassin) from Ranger Bow; Rockseal (Assassin) from Kotetsu; Oblivion (Assassin) from Masamune; Ultima Masher (Assassin) from Zanmato; Return Fire (Assassin) from Power Sash; Beso Toxico (Sniper) from Cranequin; Conceal (Sniper) from Windslash Bow
 
-### Elvos · level 44 Viera Sniper
+### Littlevili · level 44 Viera Sniper
 
-Max HP 298 · Max MP 114 · W.Atk 500 · W.Def 364 · M.Pow 409 · M.Res 401 · Speed 189 · EXP 0 · JP 0
+Max HP 298 · Max MP 114 · W.Atk 500 · W.Def 364 · M.Pow 409 · M.Res 401 · Speed 189 · Move 4 · Jump 3 · Evade 64 · EXP 0 · JP 0
 
 Commands: Sniper. Reaction: -. Support: -. Combo: -.
 
@@ -407,7 +407,7 @@ Commands: Sniper. Reaction: -. Support: -. Combo: -.
 
 ### Jon · level 41 Hume Black Mage
 
-Max HP 275 · Max MP 236 · W.Atk 312 · W.Def 373 · M.Pow 424 · M.Res 414 · Speed 158 · EXP 0 · JP 0
+Max HP 275 · Max MP 236 · W.Atk 312 · W.Def 373 · M.Pow 424 · M.Res 414 · Speed 158 · Move 3 · Jump 2 · Evade 35 · EXP 0 · JP 0
 
 Commands: Black Mage. Reaction: -. Support: -. Combo: -.
 
@@ -437,7 +437,7 @@ Commands: Black Mage. Reaction: -. Support: -. Combo: -.
 
 ### Etoile · level 42 Viera Red Mage
 
-Max HP 310 · Max MP 130 · W.Atk 417 · W.Def 394 · M.Pow 429 · M.Res 400 · Speed 155 · EXP 0 · JP 0
+Max HP 310 · Max MP 130 · W.Atk 417 · W.Def 394 · M.Pow 429 · M.Res 400 · Speed 155 · Move 4 · Jump 2 · Evade 50 · EXP 0 · JP 0
 
 Commands: Red Mage. Reaction: Catch. Support: -. Combo: -.
 
@@ -464,7 +464,7 @@ Commands: Red Mage. Reaction: Catch. Support: -. Combo: -.
 
 ### Lizzo · level 42 Bangaa Warrior
 
-Max HP 294 · Max MP 58 · W.Atk 416 · W.Def 389 · M.Pow 428 · M.Res 350 · Speed 171 · EXP 0 · JP 0
+Max HP 294 · Max MP 58 · W.Atk 416 · W.Def 389 · M.Pow 428 · M.Res 350 · Speed 171 · Move 4 · Jump 2 · Evade 60 · EXP 0 · JP 0
 
 Commands: Warrior. Reaction: -. Support: -. Combo: -.
 
@@ -490,7 +490,7 @@ Commands: Warrior. Reaction: -. Support: -. Combo: -.
 
 ### Janeth · level 42 Viera Fencer
 
-Max HP 353 · Max MP 54 · W.Atk 438 · W.Def 420 · M.Pow 394 · M.Res 369 · Speed 180 · EXP 0 · JP 0
+Max HP 353 · Max MP 54 · W.Atk 438 · W.Def 420 · M.Pow 394 · M.Res 369 · Speed 180 · Move 4 · Jump 2 · Evade 76 · EXP 0 · JP 0
 
 Commands: Fencer. Reaction: -. Support: -. Combo: -.
 
@@ -517,7 +517,7 @@ Commands: Fencer. Reaction: -. Support: -. Combo: -.
 
 ### Augusto · level 42 Bangaa White Monk
 
-Max HP 295 · Max MP 55 · W.Atk 415 · W.Def 389 · M.Pow 427 · M.Res 346 · Speed 172 · EXP 0 · JP 0
+Max HP 295 · Max MP 55 · W.Atk 415 · W.Def 389 · M.Pow 427 · M.Res 346 · Speed 172 · Move 4 · Jump 3 · Evade 61 · EXP 0 · JP 0
 
 Commands: White Monk. Reaction: Counter. Support: -. Combo: -.
 
@@ -543,7 +543,7 @@ Commands: White Monk. Reaction: Counter. Support: -. Combo: -.
 
 ### Jareth · level 42 Moogle Mog Knight
 
-Max HP 336 · Max MP 121 · W.Atk 387 · W.Def 452 · M.Pow 372 · M.Res 459 · Speed 156 · EXP 0 · JP 0
+Max HP 336 · Max MP 121 · W.Atk 387 · W.Def 452 · M.Pow 372 · M.Res 459 · Speed 156 · Move 3 · Jump 2 · Evade 56 · EXP 0 · JP 0
 
 Commands: Mog Knight. Reaction: -. Support: -. Combo: -.
 
@@ -570,7 +570,7 @@ Commands: Mog Knight. Reaction: -. Support: -. Combo: -.
 
 ### Nina · level 42 Viera White Mage
 
-Max HP 281 · Max MP 231 · W.Atk 323 · W.Def 369 · M.Pow 458 · M.Res 389 · Speed 168 · EXP 0 · JP 0
+Max HP 281 · Max MP 231 · W.Atk 323 · W.Def 369 · M.Pow 458 · M.Res 389 · Speed 168 · Move 3 · Jump 2 · Evade 42 · EXP 0 · JP 0
 
 Commands: White Mage. Reaction: -. Support: -. Combo: -.
 
@@ -597,7 +597,7 @@ Commands: White Mage. Reaction: -. Support: -. Combo: -.
 
 ### Elmon · level 42 Nu Mou Black Mage
 
-Max HP 250 · Max MP 261 · W.Atk 320 · W.Def 345 · M.Pow 472 · M.Res 525 · Speed 135 · EXP 0 · JP 0
+Max HP 250 · Max MP 261 · W.Atk 320 · W.Def 345 · M.Pow 472 · M.Res 525 · Speed 135 · Move 3 · Jump 2 · Evade 35 · EXP 0 · JP 0
 
 Commands: Black Mage. Reaction: -. Support: -. Combo: -.
 
@@ -622,9 +622,9 @@ Commands: Black Mage. Reaction: -. Support: -. Combo: -.
 
 **Within reach (72):** Cure (White Mage) from White Staff; Cura (White Mage) from Cure Staff; Curaga (White Mage) from Spring Staff; Esuna (White Mage) from Pure Staff; Life (White Mage) from Bless Staff; Full-Life (White Mage) from Nirvana Staff; Auto-Life (White Mage) from Cheer Staff; Shell (White Mage) from Judge Staff; Protect (White Mage) from Guard Staff; Turbo MP (White Mage) from White Robe; Firaga (Black Mage) from Flame Rod; Thundara (Black Mage) from Thunder Rod; Thundaga (Black Mage) from Thor Rod; Blizzara (Black Mage) from Sleet Rod; Return Magic (Black Mage) from Black Robe; Geomancy (Black Mage) from Sage Robe; Haste (Time Mage) from Firewheel Rod; Quicken (Time Mage) from Thor Rod; Slow (Time Mage) from Terre Rod; Reflect (Time Mage) from Thunder Rod; Silence (Time Mage) from Sleet Rod; Quarter (Time Mage) from Force Rod; Demi (Time Mage) from Stardust Rod; Last Quicken (Time Mage) from Lordly Robe; Prominence (Illusionist) from Firewheel Rod; Tempest (Illusionist) from Thunder Rod; Freezeblink (Illusionist) from Sleet Rod; Stardust (Illusionist) from Stardust Rod; Soil Evidence (Illusionist) from Terre Rod; Wild Tornado (Illusionist) from Thor Rod; Absorb MP (Illusionist) from Lordly Robe; Half MP (Illusionist) from Light Robe; Astra (Alchemist) from Sage Crosier; Death (Alchemist) from Life Crosier; Meteor (Alchemist) from Scorpion Tail; Rasp (Alchemist) from Energy Mace; Flare (Alchemist) from Lotus Mace; Poison (Alchemist) from Druid Mace; Toad (Alchemist) from Mandragora; Magic Pow+ (Alchemist) from Morning Star; Maintenance (Alchemist) from Adaman Vest; Gold Combo (Alchemist) from Mythril Mace; Goblin (Beastmaster) from Demon Bell, War Trumpet; Flan (Beastmaster) from Demon Bell, Glass Bell; Bomb (Beastmaster) from Demon Bell, Aona Flute; Dragon (Beastmaster) from Earth Bell; Lamia (Beastmaster) from Glass Bell; Bug (Beastmaster) from Fairy Harp; Tonberry (Beastmaster) from Blood Strings; Panther (Beastmaster) from War Trumpet; Malboro (Beastmaster) from Aona Flute; Floateye (Beastmaster) from Black Quena; Undead (Beastmaster) from Black Quena; Fairy (Beastmaster) from Fairy Harp; Rockbeast (Beastmaster) from Conch Shell; Last Haste (Beastmaster) from Ninja Gear; Immunity (Beastmaster) from Survival Vest; Flan (Morpher) from Flan Soul; Bug (Morpher) from Bug Soul; Damage > MP (Morpher) from Judo Uniform; Morph Combo (Morpher) from Mythril Soul; Drain (Sage) from Energy Mace; Blind (Sage) from Druid Mace; Water (Sage) from Battle Mace; Aero (Sage) from Battle Mace; Raise (Sage) from Life Crosier; Giga Flare (Sage) from Lotus Mace; Bio (Sage) from Mandragora; Reflex (Sage) from Mirage Vest; Weapon Def+ (Sage) from Dark Gear; Shieldbearer (Sage) from Round Shield; Wise Combo (Sage) from Mythril Mace
 
-### Ritz (inferred) · level 46 Viera Fencer
+### Ritz · level 46 Viera Fencer
 
-Max HP 387 · Max MP 57 · W.Atk 468 · W.Def 448 · M.Pow 414 · M.Res 396 · Speed 186 · EXP 0 · JP 0
+Max HP 387 · Max MP 57 · W.Atk 468 · W.Def 448 · M.Pow 414 · M.Res 396 · Speed 186 · Move 4 · Jump 2 · Evade 70 · EXP 0 · JP 0
 
 Commands: Fencer. Reaction: Block Arrows. Support: -. Combo: -.
 
@@ -651,7 +651,7 @@ Commands: Fencer. Reaction: Block Arrows. Support: -. Combo: -.
 
 ### Darios · level 43 Hume Soldier
 
-Max HP 398 · Max MP 61 · W.Atk 464 · W.Def 457 · M.Pow 318 · M.Res 377 · Speed 156 · EXP 0 · JP 0
+Max HP 398 · Max MP 61 · W.Atk 464 · W.Def 457 · M.Pow 318 · M.Res 377 · Speed 156 · Move 4 · Jump 2 · Evade 61 · EXP 0 · JP 0
 
 Commands: Soldier. Reaction: -. Support: -. Combo: -.
 
@@ -683,46 +683,46 @@ Commands: Soldier. Reaction: -. Support: -. Combo: -.
 
 Where each area symbol sits. Positions come from the save; the layout of the 30 positions follows a community diagram, and roads between them are not drawn.
 
-The flag column is the raw first byte of each record. Its meaning is not established (filled circles on the map are flag 3).
+4 areas are freed (filled circles on the map).
 
-| Position | Area | Flag |
+| Position | Area | Freed |
 |---|---|---|
-| 1 | Jagd Helje | 1 |
-| 2 | Ozmonfield | 3 |
-| 3 | Deti Plains | 1 |
-| 4 | Siena Gorge | 1 |
-| 5 | Jagd Ahli | 1 |
-| 6 | Uladon Bog | 1 |
-| 7 | Delia Dunes | 1 |
-| 8 | Muscadet | 1 |
-| 9 | Ambervale | 3 |
-| 10 | Jeraw Sands | 1 |
-| 11 | Kudik Peaks | 1 |
-| 12 | Jagd Dorsa | 1 |
-| 13 | Baguba Port | 1 |
-| 14 | Nargai Cave | 3 |
-| 15 | Roda Volcano | 1 |
-| 16 | Aisenfield | 1 |
-| 17 | Koringwood | 1 |
-| 18 | Cyril | 1 |
-| 19 | Ulei River | 1 |
-| 20 | Giza Plains | 1 |
-| 21 | Lutia Pass | 1 |
-| 22 | Cadoan | 1 |
-| 23 | Sprohm | 1 |
-| 24 | Eluut Sands | 1 |
-| 25 | Nubswood | 1 |
-| 26 | Salikawood | 3 |
-| 27 | Materiwood | 1 |
-| 28 | Bervenia Palace | 1 |
-| 29 | Gotor Sands | 1 |
-| 30 | Tubola Cave | 1 |
+| 1 | Jagd Helje | no |
+| 2 | Ozmonfield | yes |
+| 3 | Deti Plains | no |
+| 4 | Siena Gorge | no |
+| 5 | Jagd Ahli | no |
+| 6 | Uladon Bog | no |
+| 7 | Delia Dunes | no |
+| 8 | Muscadet | no |
+| 9 | Ambervale | yes |
+| 10 | Jeraw Sands | no |
+| 11 | Kudik Peaks | no |
+| 12 | Jagd Dorsa | no |
+| 13 | Baguba Port | no |
+| 14 | Nargai Cave | yes |
+| 15 | Roda Volcano | no |
+| 16 | Aisenfield | no |
+| 17 | Koringwood | no |
+| 18 | Cyril | no |
+| 19 | Ulei River | no |
+| 20 | Giza Plains | no |
+| 21 | Lutia Pass | no |
+| 22 | Cadoan | no |
+| 23 | Sprohm | no |
+| 24 | Eluut Sands | no |
+| 25 | Nubswood | no |
+| 26 | Salikawood | yes |
+| 27 | Materiwood | no |
+| 28 | Bervenia Palace | no |
+| 29 | Gotor Sands | no |
+| 30 | Tubola Cave | no |
 
 ## Missions
 
-190 of the 300 missions the game counts are cleared, plus 1 it counts by a separate rule, for a total of 191.
+191 of the 300 missions the game counts are cleared. This matches the in-game mission report entry for entry.
 
-### Cleared (190)
+### Cleared (191)
 
 | ID | Mission |
 |---|---|
@@ -749,6 +749,7 @@ The flag column is the raw first byte of each record. Its meaning is not establi
 | 23 | Hidden Vein |
 | 24 | To Ambervale |
 | 25 | Over The Hill |
+| 26 | Royal Valley |
 | 28 | Wanted! |
 | 29 | Wanted! |
 | 30 | Wanted! |
@@ -917,13 +918,12 @@ The flag column is the raw first byte of each record. Its meaning is not establi
 | 295 | Don't Look! |
 | 296 | Janitor Duty |
 
-### Not cleared (110)
+### Not cleared (109)
 
 Some of these may not be obtainable in a normal single-player game. The decoder does not check why a mission is open.
 
 | ID | Mission |
 |---|---|
-| 26 | Royal Valley |
 | 35 | Tower Ruins |
 | 36 | Battle In Aisen |
 | 37 | Magewyrm |
@@ -1137,6 +1137,20 @@ The 63 entries in the clan's quest list at the time of saving, with their reward
 | Uladon Bog | 1 | Giot Gun | Anti: Control |
 | Gotor Sands | 1 | Fey Bow | Sharpshoot |
 | Food For Truth | 16 | Rhomphaia, Artemis Bow | Slow, Anti: Control |
+
+## Laws in force
+
+What the Law screen showed on Madmoon 15.
+
+| Forbidden | Recommended |
+|---|---|
+| Berserk | Charm |
+| Target Area | Target All |
+| Stop | Silence |
+| Sabers |  |
+| Status |  |
+| Healing |  |
+| Color Magic |  |
 
 ## Law cards (15 of 20 slots)
 
@@ -1705,36 +1719,36 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 
 ## Not yet decoded
 
-Of the 3,666 non-zero bytes in the save, 3,022 (82%) are decoded. The other 644 are listed below with what is known about each. Zero bytes are not counted.
+Of the 3,666 non-zero bytes in the save, 3,068 (84%) are decoded. The other 598 are listed below with what is known about each. Zero bytes are not counted.
 
 | Status | Bytes | Meaning |
 |---|---|---|
-| Working data | 25 | The game's own bookkeeping, not a record of play |
-| Likely purpose | 498 | A lead from the game code or a community source; values not decoded |
-| Unresolved | 121 | No confirmed meaning |
+| Working data | 40 | The game's own bookkeeping, not a record of play |
+| Likely purpose | 232 | A lead from the game code or a community source; values not decoded |
+| Unresolved | 326 | No confirmed meaning |
 
 | Where | Status | Bytes | What is known |
 |---|---|---|---|
 | 0x0032 to 0x0035 | Working data | 1 | Save header. The save routine writes a constant here. |
 | 0x0072 to 0x0073 | Likely purpose | 1 | Set from the save menu and checked when loading. |
-| 0x1F68 to 0x1F6F | Likely purpose | 3 | Small game-state values: a counter capped at 99, a table index, and a number worked out from the date. |
+| 0x1F68 to 0x1F6F | Likely purpose | 1 | Small game-state values, including a counter capped at 99. |
 | 0x1F70 to 0x202F | Likely purpose | 40 | Event flags. Mission bits are decoded. Flags from 0x200 are referenced by mission records, apparently as unlock conditions; low flags include battle milestones. |
 | 0x2030 to 0x20CF | Likely purpose | 25 | Event variables, one byte each, read and written by number. |
 | 0x20D0 to 0x20E7 | Working data | 14 | A structure the game engine works in. |
 | 0x2155 to 0x219F | Likely purpose | 16 | Working values used by interface code (inferred from which code touches them). |
 | 0x21C6 to 0x21C7 | Likely purpose | 1 | A loop position left by code that walks event flags. |
-| 0x2C10 to 0x2C2F | Unresolved | 15 | Status bits and short values. Code reads them, purpose not traced. |
+| 0x2C10 to 0x2C2F | Working data | 15 | Zero or different in the file and filled in when the game loads it. |
 | 0x2C74 to 0x2CBB | Working data | 10 | Memory pointers and engine values. |
 | 0x2E3A to 0x2E3F | Likely purpose | 5 | Bit fields used by quest and rumour code. |
-| 0x2E54 to 0x2E70 | Likely purpose | 19 | Judge law selection: some values are picked at random from 1 to 9 and compared with law card records. |
+| 0x2E54 to 0x2E70 | Likely purpose | 19 | Code picks some of these at random from 1 to 9 and compares them with law records. Changing them in the emulator did not alter the Law screen. |
 | 0x2FC0 to 0x2FC3 | Unresolved | 2 | Values read by many routines. |
-| Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14 | Likely purpose | 168 | A community tool calls these job mastery markers. Not checked. |
-| Unit records: 0xFC, 0xFD, 0xFE, 0xFF | Likely purpose | 76 | Movement data read by battle animation code. |
+| Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14 | Unresolved | 168 | A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them. |
+| Unit records: 0xFC, 0xFD | Likely purpose | 38 | Movement data read by battle code, next to Jump. |
 | Unit records: 0x104 | Likely purpose | 24 | Unit state. A community tool reads 0xFF as ready. |
-| Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x106, 0x107 | Unresolved | 27 | No confirmed meaning. 0xFB counts 0 to 5 across the six main units. |
+| Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x107 | Unresolved | 21 | No confirmed meaning. 0xFB counts 0 to 5 across the six main units. |
 | Quest list: 0x02 | Likely purpose | 62 | Information fee status, per the Japanese address list. |
 | Quest list: 0x06, 0x07 | Unresolved | 74 | The same list also marks these unknown. |
-| World map: 0x07, 0x08, 0x09 | Likely purpose | 58 | A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs. |
+| World map: 0x07, 0x08, 0x09 | Unresolved | 58 | A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs. |
 | Monster bank: 0x04 | Unresolved | 2 | One pen byte with no known use. |
 | 0x0036 | Unresolved | 1 | No lead. |
 
@@ -1794,6 +1808,8 @@ All paths are relative to `static/ffta/`.
 | `decode.py` | Reads the save and the ROM, writes `data/save.json`. |
 | `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
 | `verify.py` | Re-runs the consistency checks listed below. |
+| `emu.c` | A small driver for the mGBA emulator: presses buttons, takes screenshots, reads and changes memory. |
+| `input/screen.json` | Values read from the game's own screens, which `verify.py` compares with the decoding. |
 | `disasm.py` | Disassembles a range of the ROM, to check the code references below. |
 | `xref.py` | Lists the ROM instructions that touch a given save offset, to find routines worth reading. |
 | `METHODOLOGY.md` | The source of this appendix. |
@@ -1842,6 +1858,7 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 | `0x0080` | 24 unit records of `0x108` bytes |
 | `0x1940` | Inventory: item ID, quantity, equipped count |
 | `0x1F3C` | Law cards, 20 two-byte slots |
+| `0x1F6A`, `0x1F6B` | Law set in force, and the day counted from zero |
 | `0x1F6C` | Battle counter (inferred) |
 | `0x1F70` | Event flag bits, including cleared missions |
 | `0x2030` | Event variables, one byte each |
@@ -1880,9 +1897,24 @@ Community notes did not cover missions, law cards or clan skills. These were set
 | `0x134A84` | Judge penalty | Clears judge points, then adds a yellow card (`0x103`) or a red card (`0x102`, which also starts a jail sentence). Each stops at 9. |
 | `0x51BA88` | Ability table pointers | Includes race 20, the Runeseeker, whose abilities name Babus's six mastered skills. |
 
-The cleared-mission flags, plus the one special case, give 191, which is the game's own counter.
+The cleared-mission flags, including the special case, give 191, which is the game's own counter.
 
 The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 170. The game draws those cards with the law's name.
+
+### Running the game
+
+The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. Screenshots are not included, since they are the game's artwork.
+
+| Experiment | Result |
+|---|---|
+| Read the load, map, clan and unit screens | Confirmed gil, date, play time, clan skills, card counts and more; see the checks below |
+| Page through the mission report, 300 entries | 191 shown as done. 190 match their flags; the other is Royal Valley, which is the special case |
+| Compare the Clan screen's "Freed Areas: 4" with the map records | Four records have flag 3, so 3 means freed |
+| Change `0x1F6A` and reopen the Law screen | It selects one of seven law sets at `0x528E1C` |
+| Look for each forbidden law's partner in the law records | Byte 1 of each 16-byte record at `0x528F34` is the recommended law |
+| View every unit's page | Jump is byte `0xFE`; Move and Evade are job bytes 40 and 42 plus equipment |
+| Follow the name pointers in memory | Byte `0x106` picks the name table: recruit, story or player |
+| Remove each of one unit's five items | Bytes `0x0C` to `0x14` did not change |
 
 ### How the undecoded bytes were classified
 
@@ -1894,7 +1926,7 @@ Every non-zero byte that no decoded field accounts for is listed under "Not yet 
 | Likely purpose | One or more routines, or a community source, point to what it is for. This is a lead, not a decoding. |
 | Unresolved | No lead, or only reads whose meaning was not traced. |
 
-These statuses are judgements and are weaker than the decoded values. Changing one thing in the running game and comparing saves would be the way to test them.
+These statuses are judgements and are weaker than the decoded values. Most have not been tested in the running game.
 
 ### Checks
 
@@ -1902,6 +1934,9 @@ These statuses are judgements and are weaker than the decoded values. Changing o
 |---|---|
 | Save checksum | Pass |
 | Cleared-mission flags against the game's counter | 191 and 191 |
+| Mission report on screen, all 300 entries | Exact match |
+| Name, job, cards, Move, Jump and Evade on screen, all 19 units | Exact match |
+| Gil, date, clan level, skills, freed areas, laws in force on screen | Exact match |
 | Every law card ID resolves to a name | Pass |
 | Clan rewards marked as given against the skill levels each needs | All 63 agree, which also fixes the order of the skills |
 | Inventory "equipped" counts against the gear on all 19 units | Exact match |
@@ -1914,14 +1949,15 @@ These statuses are judgements and are weaker than the decoded values. Changing o
 
 - **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards. Cross-checked above, or read from the game's own code.
 - **Reasonable:** quest list, monster bank.
-- **Inferred:** that `0x1F6C` counts battles (it is added to during battle set-up), the missions done outside the counted list (same flag rule, `ID + 0x2FF`), and the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
+- **Inferred:** that `0x1F6C` counts battles (it is added to during battle set-up), and the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
-- **Not established:** what the second knockout counter's targets have in common, the map record flag, most remaining event flags, and everything listed under "Not yet decoded". Each entry there carries a status and what is known.
+- **Not established:** what the second knockout counter's targets have in common, most remaining event flags, and everything listed under "Not yet decoded". Each entry there carries a status and what is known.
 
-Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.
+Some layouts were first worked out on the European release. Values listed under Checks as seen on screen are confirmed against the US game; others, including knockouts, ability points and the armory, were not compared on screen.
 
 ### Dead ends and corrections
 
 - **A false list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, not flags. The real flags were found later, in the game's code.
+- **A wrong unit name.** One recruit was listed as Elvos. The game shows Littlevili: that name comes from the story table, not the recruit table. Running the game caught it.
 - **A unit misidentified as Cid.** An earlier pass guessed from the job number. The ROM shows the job is Runeseeker, which makes the unit Babus.
 - **Abilities mastered without the AP.** 16 mastered flags have less stored AP than the ability costs, mostly on recruited units. The flag is treated as authoritative, on the assumption that they joined with the ability.
