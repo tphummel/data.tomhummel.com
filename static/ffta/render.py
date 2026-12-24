@@ -13,7 +13,6 @@ from collections import Counter
 from html import escape
 from pathlib import Path
 
-import markdown
 
 HERE = Path(__file__).parent
 STATS = ["HP", "Max HP", "MP", "Max MP", "W.Atk", "W.Def", "M.Pow", "M.Res"]
@@ -96,13 +95,13 @@ def clan(doc, d):
               numeric=(1, 2))
 
 
-def missions(doc, d):
+def missions(doc, d, own=True):
     m = d["missions"]
     done = [x for x in m["listed"] if x["cleared"]]
     todo = [x for x in m["listed"] if not x["cleared"]]
     doc.heading(2, "Missions")
-    doc.para(f"{len(done)} of the {len(m['listed'])} missions the game counts are cleared. "
-             "This matches the in-game mission report entry for entry.")
+    doc.para(f"{len(done)} of the {len(m['listed'])} missions the game counts are cleared."
+             + (" This matches the in-game mission report entry for entry." if own else ""))
     for title, group in (("Cleared", done), ("Not cleared", todo)):
         rows = [[x["id"], x["name"]] for x in group]
         doc.heading(3, f"{title} ({len(group)})", "missions-" + title.lower().replace(" ", "-"))
@@ -131,10 +130,10 @@ def rewards(doc, d):
                 "yes" if r["received"] else "no"] for r in d["clan_rewards"]])
 
 
-def in_force(doc, d):
+def in_force(doc, d, own=True):
     f = d["laws_in_force"]
     doc.heading(2, "Laws in force", "laws-in-force")
-    doc.para(f"What the Law screen showed on {d['date']}.")
+    doc.para(f"What the Law screen {'showed' if own else 'would show'} on {d['date']}.")
     doc.table(["Forbidden", "Recommended"],
               [[name, f["recommended"][i] if i < len(f["recommended"]) else ""]
                for i, name in enumerate(f["forbidden"])])
@@ -414,7 +413,7 @@ def collections(doc, d):
                for m in d["monster_bank"]], numeric=(0, *range(2, 10)))
 
 
-def save_file(doc, save):
+def save_file(doc, save, own=True):
     d = save["latest"]
     u = d["undecoded"]
     c = save["copy"]
@@ -442,8 +441,11 @@ def save_file(doc, save):
     doc.table(["Header sector", "Sector chain", "Write counter", "Checksum"],
               [[c["sector"], ", ".join(map(str, c["chain"])), c["counter"],
                 "ok" if c["crc_ok"] else "does not match"]], numeric=(0, 2))
-    doc.para("The file also holds a quicksave, a snapshot of a battle in progress. The data "
-             "tables do not use it. The battle screenshot and the notes on resuming play do.")
+    if own:
+        doc.para("The file also holds a quicksave, a snapshot of a battle in progress. The data "
+                 "tables do not use it. The battle screenshot and the notes on resuming play do.")
+    else:
+        doc.para("Quicksaves are not read. This report comes from the newest ordinary save.")
 
 
 CSS = """
@@ -489,29 +491,46 @@ svg .num{font-weight:700;font-size:11px}
 """
 
 
-def main():
-    save = json.loads((HERE / "data/save.json").read_text())
-    d = save["latest"]
+def build(save, appendix=None):
+    """(Markdown, HTML) for a decoded save.
+
+    With an appendix this is the full report on the save in input/, screenshots
+    and notes included. Without one it holds only what decoding the file gives.
+    """
+    d, own = save["latest"], appendix is not None
     doc = Doc()
     hero(doc, d)
     nav_at = len(doc.html)
-    for section in (screens, resume, career, clan, rewards, roster, units, world, missions, uncounted, quests, in_force, laws, armory, collections):
+    for section in ([screens, resume] if own else []) + [career, clan, rewards, roster, units, world]:
         section(doc, d)
-    save_file(doc, save)
+    missions(doc, d, own)
+    uncounted(doc, d)
+    quests(doc, d)
+    in_force(doc, d, own)
+    for section in (laws, armory, collections):
+        section(doc, d)
+    save_file(doc, save, own)
 
-    appendix = (HERE / "METHODOLOGY.md").read_text()
-    doc.toc.append(("appendix", "Appendix"))
-    doc.both(appendix, '<section id="appendix">'
-             + markdown.markdown(appendix, extensions=["tables", "fenced_code"]) + "</section>")
+    if own:
+        import markdown
+        doc.toc.append(("appendix", "Appendix"))
+        doc.both(appendix, '<section id="appendix">'
+                 + markdown.markdown(appendix, extensions=["tables", "fenced_code"]) + "</section>")
 
     nav = "<nav>" + "".join(f'<a href="#{a}">{escape(t)}</a>' for a, t in doc.toc) + "</nav>"
     doc.html.insert(nav_at, nav)
-    (HERE / "report.md").write_text("\n".join(doc.md))
-    (HERE / "index.html").write_text(
-        '<!doctype html><html lang="en"><meta charset="utf-8">'
-        '<meta name="viewport" content="width=device-width,initial-scale=1">'
-        f"<title>FFTA</title><style>{CSS}</style><body>"
-        + "\n".join(doc.html) + "</body></html>\n")
+    page = ('<!doctype html><html lang="en"><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            f"<title>FFTA</title><style>{CSS}</style><body>"
+            + "\n".join(doc.html) + "</body></html>\n")
+    return "\n".join(doc.md), page
+
+
+def main():
+    save = json.loads((HERE / "data/save.json").read_text())
+    md, page = build(save, (HERE / "METHODOLOGY.md").read_text())
+    (HERE / "report.md").write_text(md)
+    (HERE / "index.html").write_text(page)
     print("wrote report.md and index.html")
 
 

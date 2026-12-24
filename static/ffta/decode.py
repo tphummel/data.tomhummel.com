@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Decode a Final Fantasy Tactics Advance .sav into JSON.
 
-Usage: uv run decode.py SAVE.sav --rom GAME.gba [--out data/save.json]
+Usage: uv run decode.py SAVE.sav [--rom GAME.gba] [--out data/save.json]
 
-The ROM (US release) supplies every name, item stat and ability table; it is
-never copied into the output. See METHODOLOGY.md for sources and confidence levels.
+Names, item stats and ability tables come from data/tables.json, or straight from
+the ROM (US release) with --rom. tables.py builds the JSON file from the ROM.
+See METHODOLOGY.md for sources and confidence levels.
 """
 import argparse
 import json
@@ -122,7 +123,33 @@ class Rom:
     def job(self, job):
         rec = self.b[JOBS + 52 * job:][:52]
         return {"name": self.name(NAMES, u16(rec, 0)), "race": rec[4], "set": rec[16],
-                "first": rec[46], "last": rec[47]}
+                "first": rec[46], "last": rec[47], "move": rec[40], "evade": rec[42]}
+
+    def clan_skill_name(self, i):
+        return self.name(ABILITY_NAMES, CLAN_SKILLS + i)
+
+    def area_name(self, i):
+        return self.name(NAMES, AREA_NAMES + i)
+
+    def mission_name(self, mission):
+        return self.name(MISSION_NAMES, mission)
+
+    def recruit_name(self, i):
+        return self.name(RECRUITS, i)
+
+    def story_name(self, i):
+        return self.name(STORY_NAMES, i)
+
+    def clan_reward(self, i):
+        """One of the 63 skill rewards: the item id and the eight levels it needs."""
+        entry = self.b[REWARDS + 12 * i:][:12]
+        return struct.unpack_from("<H", entry, 1)[0], list(entry[4:])
+
+    def law_set(self, n):
+        return [u16(self.b, LAW_SETS + 40 * n + 2 * i) for i in range(20)]
+
+    def law_partner(self, card):
+        return self.b[LAW_RECORDS + 16 * card + 1]
 
     def ability(self, race, index):
         rec = self.b[RACE_ABILITIES[race] + 8 * (index - 1):][:8]
@@ -167,6 +194,52 @@ class Rom:
         return self.item(value)["name"] if value <= 375 else MISSION_ITEMS[value - 376]
 
 
+class Tables(Rom):
+    """The same lookups, read from the JSON file that tables.py writes."""
+
+    def __init__(self, path):
+        self.t = json.loads(Path(path).read_text())
+
+    def job(self, job):
+        return self.t["jobs"][job]
+
+    def ability(self, race, index):
+        return self.t["abilities"][str(race)][index - 1]
+
+    def item(self, item):
+        return self.t["items"][item - 1]
+
+    def law_card(self, card):
+        return self.t["law_cards"][card - 1]
+
+    def mission_list(self):
+        return self.t["mission_list"]
+
+    def clan_skill_name(self, i):
+        return self.t["clan_skills"][i]
+
+    def area_name(self, i):
+        return self.t["areas"][i]
+
+    def mission_name(self, mission):
+        return self.t["missions"][mission]
+
+    def recruit_name(self, i):
+        return self.t["recruits"][i]
+
+    def story_name(self, i):
+        return self.t["story_names"][i]
+
+    def clan_reward(self, i):
+        return self.t["clan_rewards"][i]
+
+    def law_set(self, n):
+        return self.t["law_sets"][n]
+
+    def law_partner(self, card):
+        return self.t["law_partners"][card]
+
+
 def unit(b, index, rom):
     u = b[0x80 + index * 0x108:][:0x108]
     if not u[9]:
@@ -176,7 +249,7 @@ def unit(b, index, rom):
     if u[0x106] == 2:
         name = text(b[0x1F1C:0x1F30])
     else:
-        name = rom.name(STORY_NAMES, name_id) if u[0x106] == 1 else rom.name(RECRUITS, name_id)
+        name = rom.story_name(name_id) if u[0x106] == 1 else rom.recruit_name(name_id)
     job = rom.job(u[7])
     jobs, set_names = [], {}
     # Story-only races have a single job, which the unit is already in.
@@ -202,8 +275,8 @@ def unit(b, index, rom):
         "stats": {n: u16(u, 0x18 + 2 * i) for i, n in enumerate(STATS)}, "speed": u16(u, 0xD2),
         "equipment": [rom.item(i)["name"] for i in equipped if i],
         # Move and Evade are the job's value plus gear; Jump is stored whole.
-        "move": rom.b[JOBS + 52 * u[7] + 40] + sum(rom.item(i)["move"] for i in equipped if i),
-        "evade": rom.b[JOBS + 52 * u[7] + 42] + sum(rom.item(i)["evade"] for i in equipped if i),
+        "move": job["move"] + sum(rom.item(i)["move"] for i in equipped if i),
+        "evade": job["evade"] + sum(rom.item(i)["evade"] for i in equipped if i),
         "jump": u[0xFE],
         "elements": {e: AFFINITY.get(u[0x0D + i], f"value {u[0x0D + i]}") for i, e in enumerate(ELEMENTS)},
         "command_sets": [set_names.get(u[o], f"set #{u[o]}") for o in (0x35, 0x36) if u[o] > 1],
@@ -213,7 +286,7 @@ def unit(b, index, rom):
         "red_cards": u[0x102], "yellow_cards": u[0x103],
         "secondary_job": rom.job(u[8])["name"] if u[8] else None,
         # The mission a unit has been sent away on.
-        "dispatched_on": rom.name(MISSION_NAMES, u16(u, 0x16)) if u16(u, 0x16) else None,
+        "dispatched_on": rom.mission_name(u16(u, 0x16)) if u16(u, 0x16) else None,
         # Left over from battle: turns taken, and the grid tile last recorded.
         "turns": u[0x101], "tile": [u[0xF6], u[0xF7]], "facing": u[0xF8],
         "jobs": jobs, "raw_record": u.hex(),
@@ -235,7 +308,7 @@ def quests(buf, rom):
     for o in range(0x21C8, 0x25C8, 16):
         rec = buf[o:o + 16]
         quest = u16(rec, 0) & 0x1FF
-        name = rom.name(MISSION_NAMES, quest) if 0 < quest < 406 else ""
+        name = rom.mission_name(quest) if 0 < quest < 406 else ""
         if not name or name == "dummy":
             continue
         out.append({"id": quest, "name": name,
@@ -254,7 +327,7 @@ def world_map(buf, rom):
     out = []
     for i in range(30):
         rec = buf[0x2CC1 + 12 * i:][:12]
-        out.append({"area": rom.name(NAMES, AREA_NAMES + i), "position": rec[2], "flag": rec[0],
+        out.append({"area": rom.area_name(i), "position": rec[2], "flag": rec[0],
                     "freed": rec[0] == 3,
                     "raw": rec.hex(" ")})
     return out
@@ -273,12 +346,12 @@ def missions(buf, rom):
     """Cleared state of every mission the game counts, plus one it counts separately."""
     # Royal Valley has its own rule: flag 0x36, or mission 0x17F on the quest list.
     extra = flag(buf, 0x36) or any(q["id"] == 0x17F for q in quests(buf, rom))
-    listed = [{"id": m, "name": rom.name(MISSION_NAMES, m),
+    listed = [{"id": m, "name": rom.mission_name(m),
                "cleared": flag(buf, m + 0x2FF) or (m == ROYAL_VALLEY and extra)}
               for m in rom.mission_list()]
     # The same flag rule also covers missions the game leaves out of its count.
     counted = {m["id"] for m in listed}
-    others = [{"id": m, "name": rom.name(MISSION_NAMES, m)}
+    others = [{"id": m, "name": rom.mission_name(m)}
               for m in range(1, 406) if m not in counted and flag(buf, m + 0x2FF)]
     return {"listed": listed,
             "uncounted": [m for m in others if m["name"] not in ("", "-", "dummy")],
@@ -294,10 +367,10 @@ def clan_rewards(buf, rom):
     levels = [buf[0x21B6 + 2 * i] for i in range(8)]
     out = []
     for i in range(63):
-        e = rom.b[REWARDS + 12 * i:][:12]
-        need = {rom.name(ABILITY_NAMES, CLAN_SKILLS + k): v for k, v in enumerate(e[4:]) if v}
-        out.append({"item": rom.item(struct.unpack_from("<H", e, 1)[0])["name"], "needs": need,
-                    "qualified": all(a >= b for a, b in zip(levels, e[4:])),
+        item, wanted = rom.clan_reward(i)
+        need = {rom.clan_skill_name(k): v for k, v in enumerate(wanted) if v}
+        out.append({"item": rom.item(item)["name"], "needs": need,
+                    "qualified": all(a >= b for a, b in zip(levels, wanted)),
                     "received": bool(mask >> i & 1)})
     return out
 
@@ -305,9 +378,10 @@ def clan_rewards(buf, rom):
 def laws_in_force(buf, rom):
     """Seven laws from the current set, starting at the day; three have a partner."""
     law_set, day = buf[0x1F6A], buf[0x1F6B]
-    ids = [u16(rom.b, LAW_SETS + 40 * law_set + 2 * ((day + i) % 20)) for i in range(7)]
+    cards = rom.law_set(law_set)
+    ids = [cards[(day + i) % 20] for i in range(7)]
     return {"set": law_set, "forbidden": [rom.law_card(i)["name"] for i in ids],
-            "recommended": [rom.law_card(rom.b[LAW_RECORDS + 16 * i + 1])["name"] for i in ids[:3]]}
+            "recommended": [rom.law_card(rom.law_partner(i))["name"] for i in ids[:3]]}
 
 
 def decode(buf, rom):
@@ -336,7 +410,7 @@ def decode(buf, rom):
         "date": f"{MONTHS.get(month, month)} {day}",
         "play_time": f"{hours}:{minutes:02}:{seconds:02}",
         "clan_exp": buf[0x21B5],
-        "clan_skills": [{"name": rom.name(ABILITY_NAMES, CLAN_SKILLS + i),
+        "clan_skills": [{"name": rom.clan_skill_name(i),
                          "level": buf[0x21B6 + 2 * i], "exp": buf[0x21B7 + 2 * i]} for i in range(8)],
         "missions": missions(buf, rom),
         "clan_rewards": clan_rewards(buf, rom),
@@ -470,10 +544,10 @@ def undecoded(buf, rom):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("save")
-    ap.add_argument("--rom", required=True)
+    ap.add_argument("--rom")
     ap.add_argument("--out", default="data/save.json")
     args = ap.parse_args()
-    rom = Rom(args.rom)
+    rom = Rom(args.rom) if args.rom else Tables(Path(__file__).parent / "data/tables.json")
     save = ordinary_save(Path(args.save).read_bytes())
     latest = decode(save["buf"], rom)
     meta = {k: v for k, v in save.items() if k != "buf"}

@@ -43,6 +43,8 @@ def main():
     records = [bytes.fromhex(u["raw_record"]) for u in d["units"]]
     odd = [u["name"] for u, r in zip(d["units"], records) if list(r[0x0D:0x15]) != of_job(r[7])]
     print(f"NOTE  elemental affinities differ from the job's for: {', '.join(odd) or 'no one'}")
+    check("data/tables.json decodes this save exactly as the ROM does",
+          decode.decode(buf, decode.Tables(HERE / "data/tables.json")) == decode.decode(buf, rom))
     skills = [a for u in d["units"] for j in u["jobs"] for a in j["abilities"] if a["mastered"]]
     short = sum(a["ap"] < a["cost"] for a in skills)
     print(f"NOTE  {short} of {len(skills)} mastered flags have less AP than the ability costs")

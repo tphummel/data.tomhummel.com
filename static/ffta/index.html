@@ -350,7 +350,15 @@ svg .num{font-weight:700;font-size:11px}
 </tr>
 <tr>
 <td><code>decode.py</code></td>
-<td>Reads the save and the ROM, writes <code>data/save.json</code>.</td>
+<td>Reads the save and either <code>data/tables.json</code> or the ROM, writes <code>data/save.json</code>.</td>
+</tr>
+<tr>
+<td><code>tables.py</code>, <code>data/tables.json</code></td>
+<td>The names and stats the decoder looks up, and the script that takes them from the ROM.</td>
+</tr>
+<tr>
+<td><code>tool/index.html</code>, <code>tool/builder.py</code></td>
+<td>A page at <code>/ffta/tool/</code> that builds a report from an uploaded save, in the browser.</td>
 </tr>
 <tr>
 <td><code>render.py</code></td>
@@ -398,13 +406,14 @@ svg .num{font-weight:700;font-size:11px}
 </tr>
 </tbody>
 </table>
-<p>The game ROM is <strong>not</strong> in the repository. It supplies all names, item statistics and ability tables.</p>
+<p>The game ROM is <strong>not</strong> in the repository. All names, item statistics and ability tables come from it. <code>data/tables.json</code> keeps the ones the decoder needs, so decoding a save no longer requires the ROM; it holds names and numbers, with no code, art, sound or story text.</p>
 <ul>
 <li>ROM used: Final Fantasy Tactics Advance (USA, Australia), SHA-256 <code>43fc8204c6dceee58828aebc7af0c72eb807e99f35ad641c8bb0a4fa8b6edc19</code></li>
 <li>Save: SHA-256 <code>fbebe187aa9a568626ee9266c0ecd840e4890006814a621e6256abb0ea54419f</code></li>
 </ul>
 <h3>Rebuilding</h3>
-<pre><code>uv run decode.py input/ffta.sav --rom /path/to/ffta.gba
+<pre><code>uv run tables.py --rom /path/to/ffta.gba     # only if the lookups change
+uv run decode.py input/ffta.sav
 uv run render.py
 uv run verify.py --rom /path/to/ffta.gba
 </code></pre>

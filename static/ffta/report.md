@@ -1955,7 +1955,9 @@ All paths are relative to `static/ffta/`.
 | `report.md` | The same content as Markdown. |
 | `input/ffta.sav` | The cartridge save the report was built from, unmodified (64 KiB). |
 | `data/save.json` | Every decoded value, including each unit's raw 264-byte record, the raw bytes of each quest, map and monster record, and everything not yet decoded. |
-| `decode.py` | Reads the save and the ROM, writes `data/save.json`. |
+| `decode.py` | Reads the save and either `data/tables.json` or the ROM, writes `data/save.json`. |
+| `tables.py`, `data/tables.json` | The names and stats the decoder looks up, and the script that takes them from the ROM. |
+| `tool/index.html`, `tool/builder.py` | A page at `/ffta/tool/` that builds a report from an uploaded save, in the browser. |
 | `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
 | `verify.py` | Re-runs the consistency checks listed below. |
 | `emu.c` | A small driver for the mGBA emulator: presses buttons, takes screenshots, reads and changes memory. |
@@ -1968,7 +1970,7 @@ All paths are relative to `static/ffta/`.
 | `METHODOLOGY.md` | The source of this appendix. |
 | `README.md` | How to rebuild. |
 
-The game ROM is **not** in the repository. It supplies all names, item statistics and ability tables.
+The game ROM is **not** in the repository. All names, item statistics and ability tables come from it. `data/tables.json` keeps the ones the decoder needs, so decoding a save no longer requires the ROM; it holds names and numbers, with no code, art, sound or story text.
 
 - ROM used: Final Fantasy Tactics Advance (USA, Australia), SHA-256 `43fc8204c6dceee58828aebc7af0c72eb807e99f35ad641c8bb0a4fa8b6edc19`
 - Save: SHA-256 `fbebe187aa9a568626ee9266c0ecd840e4890006814a621e6256abb0ea54419f`
@@ -1976,7 +1978,8 @@ The game ROM is **not** in the repository. It supplies all names, item statistic
 ### Rebuilding
 
 ```
-uv run decode.py input/ffta.sav --rom /path/to/ffta.gba
+uv run tables.py --rom /path/to/ffta.gba     # only if the lookups change
+uv run decode.py input/ffta.sav
 uv run render.py
 uv run verify.py --rom /path/to/ffta.gba
 ```
