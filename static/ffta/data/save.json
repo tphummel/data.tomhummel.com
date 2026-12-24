@@ -23,7 +23,7 @@
    ],
    "slot_byte": 2,
    "counter": 308,
-   "crc_ok": false
+   "crc_ok": true
   }
  ],
  "latest": {
@@ -34,28 +34,1636 @@
   "missions_cleared": 191,
   "date": "Madmoon 17",
   "play_time": "95:09:28",
-  "clan_skill_names": [
-   "Combat",
-   "Magic",
-   "Smithing",
-   "Craft",
-   "Appraise",
-   "Gather",
-   "Negotiate",
-   "Track"
+  "clan_exp": 50,
+  "clan_skills": [
+   {
+    "name": "Combat",
+    "level": 45,
+    "exp": 40
+   },
+   {
+    "name": "Magic",
+    "level": 50,
+    "exp": 40
+   },
+   {
+    "name": "Smithing",
+    "level": 44,
+    "exp": 30
+   },
+   {
+    "name": "Craft",
+    "level": 39,
+    "exp": 70
+   },
+   {
+    "name": "Appraise",
+    "level": 43,
+    "exp": 0
+   },
+   {
+    "name": "Gather",
+    "level": 40,
+    "exp": 30
+   },
+   {
+    "name": "Negotiate",
+    "level": 46,
+    "exp": 0
+   },
+   {
+    "name": "Track",
+    "level": 46,
+    "exp": 90
+   }
   ],
-  "clan_values_0x21b4": [
-   51,
-   50,
-   45,
-   40,
-   50,
-   40,
-   44,
-   30,
-   39,
-   70,
-   43
+  "missions": {
+   "listed": [
+    {
+     "id": 3,
+     "name": "Herb Picking",
+     "cleared": true
+    },
+    {
+     "id": 4,
+     "name": "Thesis Hunt",
+     "cleared": true
+    },
+    {
+     "id": 5,
+     "name": "The Cheetahs",
+     "cleared": true
+    },
+    {
+     "id": 6,
+     "name": "Desert Peril",
+     "cleared": true
+    },
+    {
+     "id": 7,
+     "name": "Twisted Flow",
+     "cleared": true
+    },
+    {
+     "id": 8,
+     "name": "Antilaws",
+     "cleared": true
+    },
+    {
+     "id": 9,
+     "name": "Diamond Rain",
+     "cleared": true
+    },
+    {
+     "id": 10,
+     "name": "Hot Awakening",
+     "cleared": true
+    },
+    {
+     "id": 11,
+     "name": "Magic Wood",
+     "cleared": true
+    },
+    {
+     "id": 12,
+     "name": "Emerald Keep",
+     "cleared": true
+    },
+    {
+     "id": 13,
+     "name": "Pale Company",
+     "cleared": true
+    },
+    {
+     "id": 14,
+     "name": "Jagd Hunt",
+     "cleared": true
+    },
+    {
+     "id": 15,
+     "name": "The Bounty",
+     "cleared": true
+    },
+    {
+     "id": 16,
+     "name": "Golden Clock",
+     "cleared": true
+    },
+    {
+     "id": 17,
+     "name": "Scouring Time",
+     "cleared": true
+    },
+    {
+     "id": 18,
+     "name": "The Big Find",
+     "cleared": true
+    },
+    {
+     "id": 19,
+     "name": "Desert Patrol",
+     "cleared": true
+    },
+    {
+     "id": 20,
+     "name": "Quiet Sands",
+     "cleared": true
+    },
+    {
+     "id": 21,
+     "name": "Materite Now!",
+     "cleared": true
+    },
+    {
+     "id": 22,
+     "name": "Present Day",
+     "cleared": true
+    },
+    {
+     "id": 23,
+     "name": "Hidden Vein",
+     "cleared": true
+    },
+    {
+     "id": 24,
+     "name": "To Ambervale",
+     "cleared": true
+    },
+    {
+     "id": 25,
+     "name": "Over The Hill",
+     "cleared": true
+    },
+    {
+     "id": 26,
+     "name": "Royal Valley",
+     "cleared": false
+    },
+    {
+     "id": 28,
+     "name": "Wanted!",
+     "cleared": true
+    },
+    {
+     "id": 29,
+     "name": "Wanted!",
+     "cleared": true
+    },
+    {
+     "id": 30,
+     "name": "Wanted!",
+     "cleared": true
+    },
+    {
+     "id": 31,
+     "name": "Wanted!",
+     "cleared": true
+    },
+    {
+     "id": 32,
+     "name": "Wanted!",
+     "cleared": true
+    },
+    {
+     "id": 33,
+     "name": "Wanted!",
+     "cleared": true
+    },
+    {
+     "id": 34,
+     "name": "Ruby Red",
+     "cleared": true
+    },
+    {
+     "id": 35,
+     "name": "Tower Ruins",
+     "cleared": false
+    },
+    {
+     "id": 36,
+     "name": "Battle In Aisen",
+     "cleared": false
+    },
+    {
+     "id": 37,
+     "name": "Magewyrm",
+     "cleared": false
+    },
+    {
+     "id": 38,
+     "name": "Salika Keep",
+     "cleared": false
+    },
+    {
+     "id": 39,
+     "name": "Twin Swords",
+     "cleared": false
+    },
+    {
+     "id": 40,
+     "name": "Village Hunt",
+     "cleared": true
+    },
+    {
+     "id": 41,
+     "name": "Fire! Fire!",
+     "cleared": true
+    },
+    {
+     "id": 42,
+     "name": "The Wanderer",
+     "cleared": true
+    },
+    {
+     "id": 43,
+     "name": "Battle Tourney",
+     "cleared": true
+    },
+    {
+     "id": 44,
+     "name": "Mage Tourney",
+     "cleared": true
+    },
+    {
+     "id": 45,
+     "name": "Swimming Meet",
+     "cleared": true
+    },
+    {
+     "id": 46,
+     "name": "Clan League",
+     "cleared": true
+    },
+    {
+     "id": 47,
+     "name": "Snow In Lutia",
+     "cleared": true
+    },
+    {
+     "id": 48,
+     "name": "Frosty Mage",
+     "cleared": true
+    },
+    {
+     "id": 49,
+     "name": "Prof In Trouble",
+     "cleared": true
+    },
+    {
+     "id": 50,
+     "name": "Hot Recipe",
+     "cleared": true
+    },
+    {
+     "id": 51,
+     "name": "S.O.S.",
+     "cleared": true
+    },
+    {
+     "id": 52,
+     "name": "A Lost Ring",
+     "cleared": true
+    },
+    {
+     "id": 53,
+     "name": "Staring Eyes",
+     "cleared": true
+    },
+    {
+     "id": 54,
+     "name": "Desert Rose",
+     "cleared": true
+    },
+    {
+     "id": 55,
+     "name": "Friend Trouble",
+     "cleared": true
+    },
+    {
+     "id": 56,
+     "name": "Flesh & Bones",
+     "cleared": true
+    },
+    {
+     "id": 57,
+     "name": "For A Song",
+     "cleared": true
+    },
+    {
+     "id": 58,
+     "name": "White Flowers",
+     "cleared": true
+    },
+    {
+     "id": 59,
+     "name": "New Antilaw",
+     "cleared": false
+    },
+    {
+     "id": 60,
+     "name": "Prison Break",
+     "cleared": true
+    },
+    {
+     "id": 61,
+     "name": "Royal Ruins",
+     "cleared": true
+    },
+    {
+     "id": 62,
+     "name": "Sketchy Thief",
+     "cleared": true
+    },
+    {
+     "id": 63,
+     "name": "Showdown!",
+     "cleared": true
+    },
+    {
+     "id": 64,
+     "name": "Hit Again",
+     "cleared": true
+    },
+    {
+     "id": 65,
+     "name": "Oasis Frogs",
+     "cleared": true
+    },
+    {
+     "id": 66,
+     "name": "Missing Prof",
+     "cleared": true
+    },
+    {
+     "id": 67,
+     "name": "Den of Evil",
+     "cleared": true
+    },
+    {
+     "id": 68,
+     "name": "Exploration",
+     "cleared": true
+    },
+    {
+     "id": 69,
+     "name": "A Dragon's Aid",
+     "cleared": true
+    },
+    {
+     "id": 71,
+     "name": "Missing Meow",
+     "cleared": true
+    },
+    {
+     "id": 72,
+     "name": "Fowl Thief",
+     "cleared": true
+    },
+    {
+     "id": 73,
+     "name": "Free Sprohm!",
+     "cleared": false
+    },
+    {
+     "id": 74,
+     "name": "Raven's Oath",
+     "cleared": false
+    },
+    {
+     "id": 75,
+     "name": "Nubswood Base",
+     "cleared": false
+    },
+    {
+     "id": 76,
+     "name": "Lutia Mop-up",
+     "cleared": false
+    },
+    {
+     "id": 77,
+     "name": "Borzoi Falling",
+     "cleared": false
+    },
+    {
+     "id": 78,
+     "name": "Cadoan Watch",
+     "cleared": false
+    },
+    {
+     "id": 79,
+     "name": "Free Cadoan!",
+     "cleared": false
+    },
+    {
+     "id": 80,
+     "name": "Fire Sigil",
+     "cleared": false
+    },
+    {
+     "id": 81,
+     "name": "Free Baguba!",
+     "cleared": false
+    },
+    {
+     "id": 82,
+     "name": "Water Sigil",
+     "cleared": false
+    },
+    {
+     "id": 83,
+     "name": "Wind Sigil",
+     "cleared": false
+    },
+    {
+     "id": 84,
+     "name": "Earth Sigil",
+     "cleared": false
+    },
+    {
+     "id": 85,
+     "name": "The Redwings",
+     "cleared": false
+    },
+    {
+     "id": 86,
+     "name": "Free Muscadet!",
+     "cleared": false
+    },
+    {
+     "id": 87,
+     "name": "Foreign Fiend",
+     "cleared": false
+    },
+    {
+     "id": 88,
+     "name": "Foreign Fiend",
+     "cleared": false
+    },
+    {
+     "id": 89,
+     "name": "Foreign Fiend",
+     "cleared": false
+    },
+    {
+     "id": 90,
+     "name": "Last Stand",
+     "cleared": false
+    },
+    {
+     "id": 91,
+     "name": "Free Bervenia!",
+     "cleared": false
+    },
+    {
+     "id": 92,
+     "name": "The Worldwyrm",
+     "cleared": true
+    },
+    {
+     "id": 93,
+     "name": "Moogle Bride",
+     "cleared": true
+    },
+    {
+     "id": 94,
+     "name": "Clan Law",
+     "cleared": true
+    },
+    {
+     "id": 95,
+     "name": "Challengers?",
+     "cleared": true
+    },
+    {
+     "id": 96,
+     "name": "Cursed Bride",
+     "cleared": true
+    },
+    {
+     "id": 97,
+     "name": "Flan Breakout!",
+     "cleared": true
+    },
+    {
+     "id": 98,
+     "name": "Sorry, Friend",
+     "cleared": true
+    },
+    {
+     "id": 99,
+     "name": "Carrot!",
+     "cleared": true
+    },
+    {
+     "id": 100,
+     "name": "Shadow Clan",
+     "cleared": true
+    },
+    {
+     "id": 101,
+     "name": "The Dark Blade",
+     "cleared": false
+    },
+    {
+     "id": 102,
+     "name": "The Hero Blade",
+     "cleared": true
+    },
+    {
+     "id": 103,
+     "name": "The Fey Blade",
+     "cleared": false
+    },
+    {
+     "id": 104,
+     "name": "Fiend Run",
+     "cleared": false
+    },
+    {
+     "id": 105,
+     "name": "Clan Roundup",
+     "cleared": true
+    },
+    {
+     "id": 106,
+     "name": "Wyrms Awaken",
+     "cleared": true
+    },
+    {
+     "id": 111,
+     "name": "Mythril Rush",
+     "cleared": true
+    },
+    {
+     "id": 112,
+     "name": "Stolen Scoop",
+     "cleared": true
+    },
+    {
+     "id": 113,
+     "name": "Smuggle Bust",
+     "cleared": true
+    },
+    {
+     "id": 114,
+     "name": "Resistance",
+     "cleared": false
+    },
+    {
+     "id": 116,
+     "name": "Old Friends",
+     "cleared": true
+    },
+    {
+     "id": 117,
+     "name": "Poachers",
+     "cleared": true
+    },
+    {
+     "id": 118,
+     "name": "Snow Fairy",
+     "cleared": true
+    },
+    {
+     "id": 119,
+     "name": "Revenge",
+     "cleared": false
+    },
+    {
+     "id": 120,
+     "name": "Retrieve Mail!",
+     "cleared": true
+    },
+    {
+     "id": 121,
+     "name": "A Challenge",
+     "cleared": true
+    },
+    {
+     "id": 128,
+     "name": "Watching You",
+     "cleared": true
+    },
+    {
+     "id": 129,
+     "name": "Golden Gil",
+     "cleared": true
+    },
+    {
+     "id": 130,
+     "name": "Dueling Sub",
+     "cleared": true
+    },
+    {
+     "id": 131,
+     "name": "Gulug Ghost",
+     "cleared": true
+    },
+    {
+     "id": 132,
+     "name": "Water City",
+     "cleared": true
+    },
+    {
+     "id": 133,
+     "name": "Mirage Tower",
+     "cleared": true
+    },
+    {
+     "id": 134,
+     "name": "A Barren Land",
+     "cleared": true
+    },
+    {
+     "id": 135,
+     "name": "Cadoan Meet",
+     "cleared": true
+    },
+    {
+     "id": 136,
+     "name": "Sprohm Meet",
+     "cleared": false
+    },
+    {
+     "id": 137,
+     "name": "Run For Fun",
+     "cleared": false
+    },
+    {
+     "id": 138,
+     "name": "Hungry Ghost",
+     "cleared": true
+    },
+    {
+     "id": 139,
+     "name": "Pirates Ahoy",
+     "cleared": true
+    },
+    {
+     "id": 140,
+     "name": "Castle Sit-In",
+     "cleared": true
+    },
+    {
+     "id": 141,
+     "name": "Wine Delivery",
+     "cleared": true
+    },
+    {
+     "id": 142,
+     "name": "Broken Tunes",
+     "cleared": false
+    },
+    {
+     "id": 143,
+     "name": "Falcon Flown",
+     "cleared": false
+    },
+    {
+     "id": 144,
+     "name": "Danger Pass",
+     "cleared": true
+    },
+    {
+     "id": 145,
+     "name": "Mist Stars",
+     "cleared": true
+    },
+    {
+     "id": 146,
+     "name": "Adaman Alloy",
+     "cleared": true
+    },
+    {
+     "id": 147,
+     "name": "Mysidia Alloy",
+     "cleared": true
+    },
+    {
+     "id": 148,
+     "name": "Crusite Alloy",
+     "cleared": false
+    },
+    {
+     "id": 149,
+     "name": "Faceless Dolls",
+     "cleared": true
+    },
+    {
+     "id": 150,
+     "name": "Faithful Fairy",
+     "cleared": true
+    },
+    {
+     "id": 151,
+     "name": "For The Lady",
+     "cleared": true
+    },
+    {
+     "id": 152,
+     "name": "Seven Nights",
+     "cleared": false
+    },
+    {
+     "id": 153,
+     "name": "Shady Deals",
+     "cleared": true
+    },
+    {
+     "id": 154,
+     "name": "Earthy Colors",
+     "cleared": false
+    },
+    {
+     "id": 155,
+     "name": "Lost Heirloom",
+     "cleared": true
+    },
+    {
+     "id": 156,
+     "name": "Young Love",
+     "cleared": true
+    },
+    {
+     "id": 157,
+     "name": "Ghosts Of War",
+     "cleared": true
+    },
+    {
+     "id": 158,
+     "name": "The Last Day",
+     "cleared": true
+    },
+    {
+     "id": 159,
+     "name": "The Bell Tolls",
+     "cleared": true
+    },
+    {
+     "id": 160,
+     "name": "Goblin Town",
+     "cleared": true
+    },
+    {
+     "id": 161,
+     "name": "Secret Books",
+     "cleared": true
+    },
+    {
+     "id": 162,
+     "name": "Words Of Love",
+     "cleared": true
+    },
+    {
+     "id": 163,
+     "name": "You, Immortal",
+     "cleared": false
+    },
+    {
+     "id": 164,
+     "name": "Clocktower",
+     "cleared": false
+    },
+    {
+     "id": 165,
+     "name": "An Education",
+     "cleared": true
+    },
+    {
+     "id": 166,
+     "name": "Morning Woes",
+     "cleared": true
+    },
+    {
+     "id": 167,
+     "name": "Down To Earth",
+     "cleared": true
+    },
+    {
+     "id": 168,
+     "name": "To Meden",
+     "cleared": true
+    },
+    {
+     "id": 169,
+     "name": "Neighbor!",
+     "cleared": true
+    },
+    {
+     "id": 170,
+     "name": "Honor Lost",
+     "cleared": true
+    },
+    {
+     "id": 171,
+     "name": "Inspiration",
+     "cleared": true
+    },
+    {
+     "id": 172,
+     "name": "Coo's Break",
+     "cleared": false
+    },
+    {
+     "id": 173,
+     "name": "The Match",
+     "cleared": true
+    },
+    {
+     "id": 174,
+     "name": "The Deep Sea",
+     "cleared": true
+    },
+    {
+     "id": 175,
+     "name": "A Worthy Eye",
+     "cleared": false
+    },
+    {
+     "id": 176,
+     "name": "Lost In Mist",
+     "cleared": true
+    },
+    {
+     "id": 177,
+     "name": "Darn Kids",
+     "cleared": false
+    },
+    {
+     "id": 178,
+     "name": "Stage Fright",
+     "cleared": true
+    },
+    {
+     "id": 179,
+     "name": "Diary Dilemma",
+     "cleared": true
+    },
+    {
+     "id": 180,
+     "name": "Hundred-Eye",
+     "cleared": true
+    },
+    {
+     "id": 181,
+     "name": "Runaway Boy",
+     "cleared": true
+    },
+    {
+     "id": 182,
+     "name": "Mad Alchemist",
+     "cleared": true
+    },
+    {
+     "id": 183,
+     "name": "Caravan Guard",
+     "cleared": true
+    },
+    {
+     "id": 184,
+     "name": "Lifework",
+     "cleared": true
+    },
+    {
+     "id": 185,
+     "name": "Cheap Laughs",
+     "cleared": true
+    },
+    {
+     "id": 186,
+     "name": "T.L.C.",
+     "cleared": true
+    },
+    {
+     "id": 187,
+     "name": "Frozen Spring",
+     "cleared": true
+    },
+    {
+     "id": 188,
+     "name": "No Scents",
+     "cleared": true
+    },
+    {
+     "id": 189,
+     "name": "On The Waves",
+     "cleared": false
+    },
+    {
+     "id": 190,
+     "name": "Spirited Boy",
+     "cleared": true
+    },
+    {
+     "id": 191,
+     "name": "Powder Worries",
+     "cleared": false
+    },
+    {
+     "id": 192,
+     "name": "The Blue Bolt",
+     "cleared": true
+    },
+    {
+     "id": 193,
+     "name": "Sweet Talk",
+     "cleared": true
+    },
+    {
+     "id": 194,
+     "name": "Scarface",
+     "cleared": true
+    },
+    {
+     "id": 195,
+     "name": "Mirage Town",
+     "cleared": false
+    },
+    {
+     "id": 196,
+     "name": "Soldier's Wish",
+     "cleared": false
+    },
+    {
+     "id": 197,
+     "name": "Dry Spell",
+     "cleared": true
+    },
+    {
+     "id": 198,
+     "name": "Swap Meet",
+     "cleared": false
+    },
+    {
+     "id": 199,
+     "name": "Adaman Order",
+     "cleared": false
+    },
+    {
+     "id": 200,
+     "name": "Magic Mysidia",
+     "cleared": false
+    },
+    {
+     "id": 201,
+     "name": "Conundrum",
+     "cleared": false
+    },
+    {
+     "id": 202,
+     "name": "Lucky Night",
+     "cleared": true
+    },
+    {
+     "id": 203,
+     "name": "Tutor Search",
+     "cleared": true
+    },
+    {
+     "id": 204,
+     "name": "Why Am I Wet?",
+     "cleared": true
+    },
+    {
+     "id": 205,
+     "name": "Run With Us",
+     "cleared": true
+    },
+    {
+     "id": 206,
+     "name": "Lucky Charm",
+     "cleared": true
+    },
+    {
+     "id": 207,
+     "name": "Alchemist Boy",
+     "cleared": false
+    },
+    {
+     "id": 208,
+     "name": "Thorny Dreams",
+     "cleared": true
+    },
+    {
+     "id": 209,
+     "name": "Free Cyril!",
+     "cleared": false
+    },
+    {
+     "id": 210,
+     "name": "Ship Needed",
+     "cleared": false
+    },
+    {
+     "id": 211,
+     "name": "Mind Ceffyl",
+     "cleared": false
+    },
+    {
+     "id": 212,
+     "name": "Body Ceffyl",
+     "cleared": false
+    },
+    {
+     "id": 213,
+     "name": "The Spiritstone",
+     "cleared": false
+    },
+    {
+     "id": 214,
+     "name": "Girl In Love",
+     "cleared": true
+    },
+    {
+     "id": 215,
+     "name": "Chocobo Help!",
+     "cleared": true
+    },
+    {
+     "id": 216,
+     "name": "The Skypole",
+     "cleared": true
+    },
+    {
+     "id": 217,
+     "name": "Ruins Survey",
+     "cleared": true
+    },
+    {
+     "id": 218,
+     "name": "Dig Dig Dig",
+     "cleared": false
+    },
+    {
+     "id": 219,
+     "name": "Seeking Silver",
+     "cleared": true
+    },
+    {
+     "id": 220,
+     "name": "Materite",
+     "cleared": true
+    },
+    {
+     "id": 221,
+     "name": "The Wormhole",
+     "cleared": false
+    },
+    {
+     "id": 222,
+     "name": "Metal Hunt",
+     "cleared": true
+    },
+    {
+     "id": 223,
+     "name": "Math Is Hard",
+     "cleared": true
+    },
+    {
+     "id": 224,
+     "name": "The Witness",
+     "cleared": true
+    },
+    {
+     "id": 225,
+     "name": "Life Or Death",
+     "cleared": true
+    },
+    {
+     "id": 226,
+     "name": "Karlos's Day",
+     "cleared": true
+    },
+    {
+     "id": 227,
+     "name": "To Father",
+     "cleared": false
+    },
+    {
+     "id": 228,
+     "name": "Oh Milese",
+     "cleared": true
+    },
+    {
+     "id": 229,
+     "name": "Skinning Time",
+     "cleared": true
+    },
+    {
+     "id": 230,
+     "name": "Wild River",
+     "cleared": true
+    },
+    {
+     "id": 231,
+     "name": "Magic Cloth",
+     "cleared": false
+    },
+    {
+     "id": 232,
+     "name": "Cotton Guard",
+     "cleared": true
+    },
+    {
+     "id": 233,
+     "name": "Help Dad",
+     "cleared": true
+    },
+    {
+     "id": 234,
+     "name": "Rubber or Real",
+     "cleared": true
+    },
+    {
+     "id": 235,
+     "name": "Into The Wood",
+     "cleared": false
+    },
+    {
+     "id": 236,
+     "name": "Jerky Days",
+     "cleared": false
+    },
+    {
+     "id": 237,
+     "name": "New Fields",
+     "cleared": true
+    },
+    {
+     "id": 238,
+     "name": "Strange Fires",
+     "cleared": true
+    },
+    {
+     "id": 239,
+     "name": "Better Living",
+     "cleared": true
+    },
+    {
+     "id": 240,
+     "name": "Malboro Hunt",
+     "cleared": false
+    },
+    {
+     "id": 241,
+     "name": "Chocobo Work",
+     "cleared": true
+    },
+    {
+     "id": 242,
+     "name": "Party Night",
+     "cleared": true
+    },
+    {
+     "id": 243,
+     "name": "Mama's Taste",
+     "cleared": false
+    },
+    {
+     "id": 244,
+     "name": "The Well Maze",
+     "cleared": false
+    },
+    {
+     "id": 245,
+     "name": "She's Gone",
+     "cleared": false
+    },
+    {
+     "id": 246,
+     "name": "Magic Vellum",
+     "cleared": false
+    },
+    {
+     "id": 247,
+     "name": "Novel Ascent",
+     "cleared": false
+    },
+    {
+     "id": 248,
+     "name": "Shiver",
+     "cleared": true
+    },
+    {
+     "id": 249,
+     "name": "Bread Woes",
+     "cleared": false
+    },
+    {
+     "id": 250,
+     "name": "Book Mess",
+     "cleared": true
+    },
+    {
+     "id": 251,
+     "name": "One More Tail",
+     "cleared": true
+    },
+    {
+     "id": 252,
+     "name": "Relax Time!",
+     "cleared": false
+    },
+    {
+     "id": 253,
+     "name": "Foma Jungle",
+     "cleared": false
+    },
+    {
+     "id": 254,
+     "name": "For A Flower",
+     "cleared": true
+    },
+    {
+     "id": 255,
+     "name": "Giza Plains",
+     "cleared": true
+    },
+    {
+     "id": 256,
+     "name": "Lutia Pass",
+     "cleared": true
+    },
+    {
+     "id": 257,
+     "name": "The Nubswood",
+     "cleared": false
+    },
+    {
+     "id": 258,
+     "name": "Eluut Sands",
+     "cleared": true
+    },
+    {
+     "id": 259,
+     "name": "Ulei River",
+     "cleared": true
+    },
+    {
+     "id": 260,
+     "name": "Aisenfield",
+     "cleared": true
+    },
+    {
+     "id": 261,
+     "name": "Roda Volcano",
+     "cleared": true
+    },
+    {
+     "id": 262,
+     "name": "Travel Aid",
+     "cleared": false
+    },
+    {
+     "id": 263,
+     "name": "The Salikawood",
+     "cleared": true
+    },
+    {
+     "id": 264,
+     "name": "Nargai Cave",
+     "cleared": true
+    },
+    {
+     "id": 265,
+     "name": "Kudik Peaks",
+     "cleared": false
+    },
+    {
+     "id": 266,
+     "name": "Jeraw Sands",
+     "cleared": false
+    },
+    {
+     "id": 267,
+     "name": "Uladon Bog",
+     "cleared": true
+    },
+    {
+     "id": 268,
+     "name": "Gotor Sands",
+     "cleared": true
+    },
+    {
+     "id": 269,
+     "name": "Delia Dunes",
+     "cleared": false
+    },
+    {
+     "id": 270,
+     "name": "Bugbusters",
+     "cleared": true
+    },
+    {
+     "id": 271,
+     "name": "Tubola Cave",
+     "cleared": false
+    },
+    {
+     "id": 272,
+     "name": "Deti Plains",
+     "cleared": false
+    },
+    {
+     "id": 273,
+     "name": "Siena Gorge",
+     "cleared": false
+    },
+    {
+     "id": 274,
+     "name": "Jagd Ahli",
+     "cleared": false
+    },
+    {
+     "id": 275,
+     "name": "Jagd Helje",
+     "cleared": false
+    },
+    {
+     "id": 276,
+     "name": "Jagd Dorsa",
+     "cleared": false
+    },
+    {
+     "id": 277,
+     "name": "Ambervale",
+     "cleared": true
+    },
+    {
+     "id": 278,
+     "name": "Ozmonfield",
+     "cleared": true
+    },
+    {
+     "id": 279,
+     "name": "Swords In Cyril",
+     "cleared": true
+    },
+    {
+     "id": 280,
+     "name": "Newbie Hall",
+     "cleared": false
+    },
+    {
+     "id": 281,
+     "name": "Voodoo Doll",
+     "cleared": true
+    },
+    {
+     "id": 282,
+     "name": "Come On Out",
+     "cleared": true
+    },
+    {
+     "id": 283,
+     "name": "Food For Truth",
+     "cleared": false
+    },
+    {
+     "id": 284,
+     "name": "Alba Cave",
+     "cleared": false
+    },
+    {
+     "id": 285,
+     "name": "The Performer",
+     "cleared": false
+    },
+    {
+     "id": 286,
+     "name": "One More Time",
+     "cleared": true
+    },
+    {
+     "id": 287,
+     "name": "Spring Tree",
+     "cleared": true
+    },
+    {
+     "id": 288,
+     "name": "Who Am I?",
+     "cleared": false
+    },
+    {
+     "id": 289,
+     "name": "Reaper Rumors",
+     "cleared": true
+    },
+    {
+     "id": 290,
+     "name": "Dog Days",
+     "cleared": true
+    },
+    {
+     "id": 291,
+     "name": "Good Bread",
+     "cleared": false
+    },
+    {
+     "id": 292,
+     "name": "Sword Needed",
+     "cleared": true
+    },
+    {
+     "id": 293,
+     "name": "El Ritmo",
+     "cleared": false
+    },
+    {
+     "id": 294,
+     "name": "Her Big Move",
+     "cleared": false
+    },
+    {
+     "id": 295,
+     "name": "Don't Look!",
+     "cleared": true
+    },
+    {
+     "id": 296,
+     "name": "Janitor Duty",
+     "cleared": true
+    },
+    {
+     "id": 297,
+     "name": "Unlucky Star",
+     "cleared": false
+    },
+    {
+     "id": 298,
+     "name": "Corral Care",
+     "cleared": false
+    },
+    {
+     "id": 299,
+     "name": "Beastly Gun",
+     "cleared": false
+    },
+    {
+     "id": 300,
+     "name": "Blade & Turtle",
+     "cleared": false
+    },
+    {
+     "id": 301,
+     "name": "Valuable Fake",
+     "cleared": false
+    },
+    {
+     "id": 302,
+     "name": "Weaver's War",
+     "cleared": false
+    },
+    {
+     "id": 303,
+     "name": "Fabled Sword",
+     "cleared": false
+    },
+    {
+     "id": 304,
+     "name": "Refurbishing",
+     "cleared": false
+    },
+    {
+     "id": 305,
+     "name": "Stone Secret",
+     "cleared": false
+    },
+    {
+     "id": 306,
+     "name": "Sword Stuff",
+     "cleared": false
+    },
+    {
+     "id": 307,
+     "name": "A Stormy Night",
+     "cleared": false
+    },
+    {
+     "id": 308,
+     "name": "Minstrel Song",
+     "cleared": false
+    },
+    {
+     "id": 309,
+     "name": "Gun Crazy",
+     "cleared": false
+    },
+    {
+     "id": 310,
+     "name": "Black Hat",
+     "cleared": false
+    },
+    {
+     "id": 311,
+     "name": "Hat For A Girl",
+     "cleared": false
+    },
+    {
+     "id": 312,
+     "name": "Armor & Turtle",
+     "cleared": false
+    },
+    {
+     "id": 313,
+     "name": "Dark Armor",
+     "cleared": false
+    },
+    {
+     "id": 314,
+     "name": "Fashion World",
+     "cleared": false
+    },
+    {
+     "id": 315,
+     "name": "Fashion Hoopla",
+     "cleared": false
+    }
+   ],
+   "special_case": 1,
+   "count": 191
+  },
+  "law_cards": [
+   {
+    "id": 9,
+    "kind": "Law",
+    "name": "Charge"
+   },
+   {
+    "id": 22,
+    "kind": "Law",
+    "name": "Ice"
+   },
+   {
+    "id": 24,
+    "kind": "Law",
+    "name": "Holy"
+   },
+   {
+    "id": 36,
+    "kind": "Law",
+    "name": "Target All"
+   },
+   {
+    "id": 88,
+    "kind": "Antilaw",
+    "name": "Anti: Color Magic"
+   },
+   {
+    "id": 91,
+    "kind": "Antilaw",
+    "name": "Anti: Defend"
+   },
+   {
+    "id": 109,
+    "kind": "Antilaw",
+    "name": "Anti: Holy"
+   },
+   {
+    "id": 122,
+    "kind": "Antilaw",
+    "name": "Anti: Swords"
+   },
+   {
+    "id": 125,
+    "kind": "Antilaw",
+    "name": "Anti: Knightswords"
+   },
+   {
+    "id": 126,
+    "kind": "Antilaw",
+    "name": "Anti: Greatswords"
+   },
+   {
+    "id": 135,
+    "kind": "Antilaw",
+    "name": "Anti: Missile"
+   },
+   {
+    "id": 157,
+    "kind": "Antilaw",
+    "name": "Anti: Stop"
+   },
+   {
+    "id": 160,
+    "kind": "Antilaw",
+    "name": "Anti: Protect"
+   },
+   {
+    "id": 171,
+    "kind": "Antilaw",
+    "name": "R1 Antilaw"
+   },
+   {
+    "id": 174,
+    "kind": "Antilaw",
+    "name": "R4 Antilaw"
+   }
+  ],
+  "quicksave_laws": [
+   "Stop",
+   "Sabers",
+   "Status"
   ],
   "units": [
    {
@@ -24372,8 +25980,8 @@
      "Silvril"
     ],
     "days_left": 25,
-    "law_card_ids": [
-     155
+    "law_cards": [
+     "Anti: Addle"
     ],
     "raw": "6f 00 08 19 00 00 90 00 90 01 00 00 9b 00 00 00"
    },
@@ -24382,7 +25990,7 @@
     "name": "Demon Redux",
     "reward_items": [],
     "days_left": null,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "6f 01 08 ff 00 00 d0 00 00 00 00 00 00 00 00 00"
    },
    {
@@ -24393,9 +26001,9 @@
      "Ninja Gear"
     ],
     "days_left": 26,
-    "law_card_ids": [
-     72,
-     43
+    "law_cards": [
+     "Stop",
+     "Knives"
     ],
     "raw": "ac 14 08 1a 00 00 cb 00 ce 01 38 01 48 00 2b 00"
    },
@@ -24407,9 +26015,9 @@
      "Lotus Mace"
     ],
     "days_left": 40,
-    "law_card_ids": [
-     171,
-     50
+    "law_cards": [
+     "R1 Antilaw",
+     "Missile"
     ],
     "raw": "c3 28 08 28 00 00 2a 00 f1 01 9c 00 ab 00 32 00"
    },
@@ -24421,9 +26029,9 @@
      "Shamshir"
     ],
     "days_left": 10,
-    "law_card_ids": [
-     3,
-     22
+    "law_cards": [
+     "Color Magic",
+     "Ice"
     ],
     "raw": "9a 14 0c 0a 00 00 94 00 b2 01 21 00 03 00 16 00"
    },
@@ -24435,9 +26043,9 @@
      "Flurry Robe"
     ],
     "days_left": 20,
-    "law_card_ids": [
-     11,
-     148
+    "law_cards": [
+     "Aim",
+     "Anti: Frog"
     ],
     "raw": "1c 11 0c 14 00 00 2e 01 47 00 49 01 0b 00 94 00"
    },
@@ -24449,9 +26057,9 @@
      "Flame Shield"
     ],
     "days_left": 20,
-    "law_card_ids": [
-     126,
-     2
+    "law_cards": [
+     "Anti: Greatswords",
+     "Techniques"
     ],
     "raw": "1d 3d 0c 14 00 00 3c 00 56 00 01 01 7e 00 02 00"
    },
@@ -24463,9 +26071,9 @@
      "Master Bow"
     ],
     "days_left": 12,
-    "law_card_ids": [
-     124,
-     157
+    "law_cards": [
+     "Anti: Sabers",
+     "Anti: Stop"
     ],
     "raw": "f7 28 0c 0c 00 00 33 01 b6 01 b6 00 7c 00 9d 00"
    },
@@ -24477,9 +26085,9 @@
      "Aegis Shield"
     ],
     "days_left": 14,
-    "law_card_ids": [
-     107,
-     19
+    "law_cards": [
+     "Anti: Ice",
+     "Summon"
     ],
     "raw": "cf 08 0c 0e 00 00 9c 00 d7 01 02 01 6b 00 13 00"
    },
@@ -24491,9 +26099,9 @@
      "Lohengrin"
     ],
     "days_left": 35,
-    "law_card_ids": [
-     99,
-     24
+    "law_cards": [
+     "Anti: Steal",
+     "Holy"
     ],
     "raw": "94 28 08 23 00 00 08 00 98 01 2c 00 63 00 18 00"
    },
@@ -24502,7 +26110,7 @@
     "name": "Newbie Hunt",
     "reward_items": [],
     "days_left": null,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "70 05 08 ff 00 00 0f 00 00 00 00 00 00 00 00 00"
    },
    {
@@ -24513,9 +26121,9 @@
      "Scarab"
     ],
     "days_left": 6,
-    "law_card_ids": [
-     67,
-     161
+    "law_cards": [
+     "Silence",
+     "Anti: Haste"
     ],
     "raw": "98 3c 0c 06 00 00 de 00 a8 01 66 01 43 00 a1 00"
    },
@@ -24527,9 +26135,9 @@
      "Death Claws"
     ],
     "days_left": 38,
-    "law_card_ids": [
-     167,
-     159
+    "law_cards": [
+     "Anti: Dmg2: Animal",
+     "Anti: Shell"
     ],
     "raw": "bd 14 08 26 00 00 c2 00 e6 01 e1 00 a7 00 9f 00"
    },
@@ -24538,7 +26146,7 @@
     "name": "Ezel's Letter",
     "reward_items": [],
     "days_left": null,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "73 09 08 ff 00 00 ca 00 00 00 00 00 00 00 00 00"
    },
    {
@@ -24549,9 +26157,9 @@
      "Pearl Blade"
     ],
     "days_left": 13,
-    "law_card_ids": [
-     152,
-     121
+    "law_cards": [
+     "Anti: Silence",
+     "Anti: Target All"
     ],
     "raw": "f9 50 0c 0d 00 00 f0 00 ae 01 17 00 98 00 79 00"
    },
@@ -24563,8 +26171,8 @@
      "SaveTheQueen"
     ],
     "days_left": 19,
-    "law_card_ids": [
-     153
+    "law_cards": [
+     "Anti: Charm"
     ],
     "raw": "da 04 0c 13 00 00 b0 00 8f 01 2d 00 99 00 00 00"
    },
@@ -24576,9 +26184,9 @@
      "Kain's Lance"
     ],
     "days_left": 8,
-    "law_card_ids": [
-     42,
-     155
+    "law_cards": [
+     "Broadswords",
+     "Anti: Addle"
     ],
     "raw": "8f 28 0c 08 00 00 62 00 88 01 c2 00 2a 00 9b 00"
    },
@@ -24590,9 +26198,9 @@
      "Excalibur"
     ],
     "days_left": 40,
-    "law_card_ids": [
-     129,
-     12
+    "law_cards": [
+     "Anti: Rapiers",
+     "Sharpshoot"
     ],
     "raw": "c6 14 08 28 00 00 99 00 f5 01 2f 00 81 00 0c 00"
    },
@@ -24601,7 +26209,7 @@
     "name": "Expert Hunt",
     "reward_items": [],
     "days_left": null,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "72 05 08 ff 00 00 b2 00 00 00 00 00 00 00 00 00"
    },
    {
@@ -24612,9 +26220,9 @@
      "Lost Gun"
     ],
     "days_left": 8,
-    "law_card_ids": [
-     39,
-     13
+    "law_cards": [
+     "Sabers",
+     "Gunmanship"
     ],
     "raw": "bf 28 0c 08 00 00 0a 01 e9 01 f5 00 27 00 0d 00"
    },
@@ -24623,7 +26231,7 @@
     "name": "Dark Wanderer",
     "reward_items": [],
     "days_left": null,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "6e 01 08 ff 00 00 72 00 00 00 00 00 00 00 00 00"
    },
    {
@@ -24631,7 +26239,7 @@
     "name": "Real Hunt",
     "reward_items": [],
     "days_left": null,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "71 05 08 ff 00 00 51 00 00 00 00 00 00 00 00 00"
    },
    {
@@ -24642,8 +26250,8 @@
      "Heal Chime"
     ],
     "days_left": 19,
-    "law_card_ids": [
-     38
+    "law_cards": [
+     "Blades"
     ],
     "raw": "84 08 0c 13 00 00 39 00 d1 01 d2 00 26 00 00 00"
    },
@@ -24655,7 +26263,7 @@
      "Char Bow"
     ],
     "days_left": 19,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "17 05 0c 13 00 00 0d 01 0a 00 a3 00 00 00 00 00"
    },
    {
@@ -24665,8 +26273,8 @@
      "Chill Rod"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     68
+    "law_cards": [
+     "Charm"
     ],
     "raw": "12 3d 0c 04 00 00 33 00 8f 00 00 00 44 00 00 00"
    },
@@ -24678,7 +26286,7 @@
      "El Cid Sword"
     ],
     "days_left": 14,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "fe 08 0c 0e 00 00 46 00 ed 01 42 00 00 00 00 00"
    },
    {
@@ -24689,9 +26297,9 @@
      "Magic Ring"
     ],
     "days_left": 7,
-    "law_card_ids": [
-     161,
-     129
+    "law_cards": [
+     "Anti: Haste",
+     "Anti: Rapiers"
     ],
     "raw": "a3 78 08 07 00 00 7f 00 c4 01 64 01 a1 00 81 00"
    },
@@ -24703,9 +26311,9 @@
      "Venus Blade"
     ],
     "days_left": 40,
-    "law_card_ids": [
-     92,
-     174
+    "law_cards": [
+     "Anti: Elementals",
+     "R4 Antilaw"
     ],
     "raw": "c9 28 08 28 00 00 02 01 98 01 19 00 5c 00 ae 00"
    },
@@ -24717,8 +26325,8 @@
      "Blood Sword"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     40
+    "law_cards": [
+     "Knightswords"
     ],
     "raw": "88 04 08 04 00 00 22 00 79 01 06 00 28 00 00 00"
    },
@@ -24730,8 +26338,8 @@
      "Heal Chime"
     ],
     "days_left": 19,
-    "law_card_ids": [
-     76
+    "law_cards": [
+     "Haste"
     ],
     "raw": "fb 28 0c 13 00 00 9e 00 c1 01 d2 00 4c 00 00 00"
    },
@@ -24743,8 +26351,8 @@
      "Perseus Bow"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     149
+    "law_cards": [
+     "Anti: Poison"
     ],
     "raw": "2b 00 0c 04 00 00 e6 00 33 00 aa 00 95 00 00 00"
    },
@@ -24756,9 +26364,9 @@
      "Red Boots"
     ],
     "days_left": 36,
-    "law_card_ids": [
-     88,
-     89
+    "law_cards": [
+     "Anti: Color Magic",
+     "Anti: Chivalry"
     ],
     "raw": "af 3c 08 24 00 00 67 00 d7 01 56 01 58 00 59 00"
    },
@@ -24770,9 +26378,9 @@
      "Force Rod"
     ],
     "days_left": 37,
-    "law_card_ids": [
-     99,
-     126
+    "law_cards": [
+     "Anti: Steal",
+     "Anti: Greatswords"
     ],
     "raw": "b1 04 08 25 00 00 bb 00 d9 01 8c 00 63 00 7e 00"
    },
@@ -24784,9 +26392,9 @@
      "Target Bow"
     ],
     "days_left": 10,
-    "law_card_ids": [
-     44,
-     107
+    "law_cards": [
+     "Rapiers",
+     "Anti: Ice"
     ],
     "raw": "f3 3c 0c 0a 00 00 3b 00 ad 01 a9 00 2c 00 6b 00"
    },
@@ -24798,9 +26406,9 @@
      "Petalchaser"
     ],
     "days_left": 9,
-    "law_card_ids": [
-     66,
-     18
+    "law_cards": [
+     "Berserk",
+     "Call"
     ],
     "raw": "a4 50 08 09 00 00 36 00 c5 01 6e 00 42 00 12 00"
    },
@@ -24812,8 +26420,8 @@
      "Terre Rod"
     ],
     "days_left": 18,
-    "law_card_ids": [
-     147
+    "law_cards": [
+     "Anti: Petrify"
     ],
     "raw": "de 3c 0c 12 00 00 26 01 93 01 8b 00 93 00 00 00"
    },
@@ -24824,8 +26432,8 @@
      "Vigilante"
     ],
     "days_left": null,
-    "law_card_ids": [
-     89
+    "law_cards": [
+     "Anti: Chivalry"
     ],
     "raw": "13 09 00 ff 00 00 01 00 38 00 00 00 59 00 00 00"
    },
@@ -24834,7 +26442,7 @@
     "name": "Pam Le Fey",
     "reward_items": [],
     "days_left": null,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "6d 01 08 ff 00 00 2e 01 00 00 00 00 00 00 00 00"
    },
    {
@@ -24844,8 +26452,8 @@
      "Gysahl Greens"
     ],
     "days_left": 19,
-    "law_card_ids": [
-     6
+    "law_cards": [
+     "Defend"
     ],
     "raw": "ed 28 0c 13 00 00 30 00 a6 01 00 00 06 00 00 00"
    },
@@ -24857,9 +26465,9 @@
      "Defender"
     ],
     "days_left": 25,
-    "law_card_ids": [
-     14,
-     24
+    "law_cards": [
+     "Steal",
+     "Holy"
     ],
     "raw": "89 04 08 19 00 00 c9 00 7a 01 28 00 0e 00 18 00"
    },
@@ -24871,9 +26479,9 @@
      "Feather Boots"
     ],
     "days_left": 8,
-    "law_card_ids": [
-     43,
-     21
+    "law_cards": [
+     "Knives",
+     "Fire"
     ],
     "raw": "c4 04 0c 08 00 00 cb 00 f2 01 57 01 2b 00 15 00"
    },
@@ -24885,8 +26493,8 @@
      "Nike Bow"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     94
+    "law_cards": [
+     "Anti: Charge"
     ],
     "raw": "3c 00 08 04 00 00 31 01 e7 01 b5 00 5e 00 00 00"
    },
@@ -24897,8 +26505,8 @@
      "Outsider"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     78
+    "law_cards": [
+     "Dmg2: Bangaa"
     ],
     "raw": "6b 00 08 04 00 00 e8 00 f9 00 00 00 4e 00 00 00"
    },
@@ -24910,9 +26518,9 @@
      "Kain's Lance"
     ],
     "days_left": 10,
-    "law_card_ids": [
-     46,
-     70
+    "law_cards": [
+     "Spears",
+     "Addle"
     ],
     "raw": "f4 3c 0c 0a 00 00 09 01 af 01 c2 00 2e 00 46 00"
    },
@@ -24923,8 +26531,8 @@
      "Aegis Shield"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     107
+    "law_cards": [
+     "Anti: Ice"
     ],
     "raw": "11 29 0c 04 00 00 64 00 02 01 00 00 6b 00 00 00"
    },
@@ -24935,8 +26543,8 @@
      "Scorpion Tail"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     35
+    "law_cards": [
+     "Target Area"
     ],
     "raw": "10 29 0c 04 00 00 fc 00 9d 00 00 00 23 00 00 00"
    },
@@ -24947,8 +26555,8 @@
      "Fairy Shoes"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     66
+    "law_cards": [
+     "Berserk"
     ],
     "raw": "0f 1d 0c 04 00 00 ba 00 5a 01 00 00 42 00 00 00"
    },
@@ -24959,8 +26567,8 @@
      "Perseus Bow"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     38
+    "law_cards": [
+     "Blades"
     ],
     "raw": "0e 1d 0c 04 00 00 14 00 aa 00 00 00 26 00 00 00"
    },
@@ -24971,8 +26579,8 @@
      "Harpe"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     33
+    "law_cards": [
+     "Copycat"
     ],
     "raw": "0d 1d 0c 04 00 00 68 00 23 00 00 00 21 00 00 00"
    },
@@ -24983,7 +26591,7 @@
      "Wizard Hat"
     ],
     "days_left": 4,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "ff 0c 0c 04 00 00 0f 00 19 01 00 00 00 00 00 00"
    },
    {
@@ -24993,8 +26601,8 @@
      "Ice Shield"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     50
+    "law_cards": [
+     "Missile"
     ],
     "raw": "00 0d 0c 04 00 00 52 00 00 01 00 00 32 00 00 00"
    },
@@ -25005,8 +26613,8 @@
      "Shamshir"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     73
+    "law_cards": [
+     "Status"
     ],
     "raw": "02 0d 0c 04 00 00 ee 00 21 00 00 00 49 00 00 00"
    },
@@ -25015,7 +26623,7 @@
     "name": "Ritz's Letter",
     "reward_items": [],
     "days_left": null,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "74 09 08 ff 00 00 2b 00 00 00 00 00 00 00 00 00"
    },
    {
@@ -25025,8 +26633,8 @@
      "Survivor"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     22
+    "law_cards": [
+     "Ice"
     ],
     "raw": "03 0d 0c 04 00 00 43 00 dd 00 00 00 16 00 00 00"
    },
@@ -25037,8 +26645,8 @@
      "Cure Staff"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     176
+    "law_cards": [
+     "R6 Antilaw"
     ],
     "raw": "04 0d 0c 04 00 00 a3 00 7c 00 00 00 b0 00 00 00"
    },
@@ -25049,8 +26657,8 @@
      "Cure Staff"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     16
+    "law_cards": [
+     "Control"
     ],
     "raw": "05 0d 0c 04 00 00 35 00 7c 00 00 00 10 00 00 00"
    },
@@ -25061,8 +26669,8 @@
      "Diamond Helm"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     127
+    "law_cards": [
+     "Anti: Broadswords"
     ],
     "raw": "06 15 0c 04 00 00 3d 00 0d 01 00 00 7f 00 00 00"
    },
@@ -25071,7 +26679,7 @@
     "name": "Cid's Letter",
     "reward_items": [],
     "days_left": null,
-    "law_card_ids": [],
+    "law_cards": [],
     "raw": "75 09 08 ff 00 00 09 01 00 00 00 00 00 00 00 00"
    },
    {
@@ -25081,8 +26689,8 @@
      "Mirror Mail"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     3
+    "law_cards": [
+     "Color Magic"
     ],
     "raw": "09 15 0c 04 00 00 7a 00 28 01 00 00 03 00 00 00"
    },
@@ -25093,8 +26701,8 @@
      "Zorlin Shape"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     15
+    "law_cards": [
+     "Corner"
     ],
     "raw": "0a 15 0c 04 00 00 f6 00 51 00 00 00 0f 00 00 00"
    },
@@ -25105,8 +26713,8 @@
      "Giot Gun"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     101
+    "law_cards": [
+     "Anti: Control"
     ],
     "raw": "0b 1d 0c 04 00 00 9a 00 f7 00 00 00 65 00 00 00"
    },
@@ -25117,8 +26725,8 @@
      "Fey Bow"
     ],
     "days_left": 4,
-    "law_card_ids": [
-     12
+    "law_cards": [
+     "Sharpshoot"
     ],
     "raw": "0c 1d 0c 04 00 00 0a 01 b3 00 00 00 0c 00 00 00"
    },
@@ -25130,9 +26738,9 @@
      "Artemis Bow"
     ],
     "days_left": 14,
-    "law_card_ids": [
-     71,
-     101
+    "law_cards": [
+     "Slow",
+     "Anti: Control"
     ],
     "raw": "1b 51 0c 0e 00 00 78 00 46 00 a7 00 47 00 65 00"
    }
@@ -25320,11 +26928,10 @@
    }
   ],
   "undecoded": {
-   "0x1F3C (15 sorted 16-bit values)": "09 00 16 00 18 00 24 00 58 00 5b 00 6d 00 7a 00 7d 00 7e 00 87 00 9d 00 a0 00 ab 00 ae 00 00 00",
    "0x1F68 (8 bytes after gil)": "00 05 06 10 d5 00 00 00",
-   "0x1F70 (bit flags)": "e2 ef ff df f7 7f 48 10 28 08 00 00 00 00 00 00",
+   "0x1F70 (event flags; only the mission bits are decoded)": "e2 ef ff df f7 7f 48 10 28 08 00 00 00 00 00 00",
    "0x1FB0 (bit flags)": "ff ff ff 0f 00 f8 ef ef 0f 40 02 6e 01 03 00 00",
-   "0x1FD0 (bit flags, probably mission related)": "ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e",
+   "0x1FD0 (event flags, including mission cleared bits)": "ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e",
    "0x2000 (mixed)": "00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 18 03 00 01 18 00 00 01 00 00 00 00 2d 00 07 00 00 00 00 00 00 00 00 00 00 00"
   }
  },
@@ -25334,6 +26941,7 @@
    "differs_in": {
     "date": "Madmoon 15",
     "play_time": "95:07:34",
+    "quicksave_laws": [],
     "units": [
      {
       "slot": 1,
@@ -40643,8 +42251,8 @@
        "Silvril"
       ],
       "days_left": 27,
-      "law_card_ids": [
-       155
+      "law_cards": [
+       "Anti: Addle"
       ],
       "raw": "6f 00 08 1b 00 00 90 00 90 01 00 00 9b 00 00 00"
      },
@@ -40653,7 +42261,7 @@
       "name": "Demon Redux",
       "reward_items": [],
       "days_left": null,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "6f 01 08 ff 00 00 d0 00 00 00 00 00 00 00 00 00"
      },
      {
@@ -40664,9 +42272,9 @@
        "Ninja Gear"
       ],
       "days_left": 28,
-      "law_card_ids": [
-       72,
-       43
+      "law_cards": [
+       "Stop",
+       "Knives"
       ],
       "raw": "ac 14 08 1c 00 00 cb 00 ce 01 38 01 48 00 2b 00"
      },
@@ -40678,8 +42286,8 @@
        "Javelin"
       ],
       "days_left": 2,
-      "law_card_ids": [
-       14
+      "law_cards": [
+       "Steal"
       ],
       "raw": "dc 28 0c 02 00 00 74 00 91 01 bd 00 0e 00 00 00"
      },
@@ -40691,9 +42299,9 @@
        "Shamshir"
       ],
       "days_left": 12,
-      "law_card_ids": [
-       3,
-       22
+      "law_cards": [
+       "Color Magic",
+       "Ice"
       ],
       "raw": "9a 14 0c 0c 00 00 94 00 b2 01 21 00 03 00 16 00"
      },
@@ -40705,9 +42313,9 @@
        "Flurry Robe"
       ],
       "days_left": 2,
-      "law_card_ids": [
-       11,
-       148
+      "law_cards": [
+       "Aim",
+       "Anti: Frog"
       ],
       "raw": "1c 11 08 02 00 00 2e 01 47 00 49 01 0b 00 94 00"
      },
@@ -40719,9 +42327,9 @@
        "Flame Shield"
       ],
       "days_left": 2,
-      "law_card_ids": [
-       126,
-       2
+      "law_cards": [
+       "Anti: Greatswords",
+       "Techniques"
       ],
       "raw": "1d 3d 08 02 00 00 3c 00 56 00 01 01 7e 00 02 00"
      },
@@ -40733,9 +42341,9 @@
        "Master Bow"
       ],
       "days_left": 14,
-      "law_card_ids": [
-       124,
-       157
+      "law_cards": [
+       "Anti: Sabers",
+       "Anti: Stop"
       ],
       "raw": "f7 28 0c 0e 00 00 33 01 b6 01 b6 00 7c 00 9d 00"
      },
@@ -40747,9 +42355,9 @@
        "Aegis Shield"
       ],
       "days_left": 16,
-      "law_card_ids": [
-       107,
-       19
+      "law_cards": [
+       "Anti: Ice",
+       "Summon"
       ],
       "raw": "cf 08 0c 10 00 00 9c 00 d7 01 02 01 6b 00 13 00"
      },
@@ -40761,9 +42369,9 @@
        "Lohengrin"
       ],
       "days_left": 37,
-      "law_card_ids": [
-       99,
-       24
+      "law_cards": [
+       "Anti: Steal",
+       "Holy"
       ],
       "raw": "94 28 08 25 00 00 08 00 98 01 2c 00 63 00 18 00"
      },
@@ -40772,7 +42380,7 @@
       "name": "Newbie Hunt",
       "reward_items": [],
       "days_left": null,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "70 05 08 ff 00 00 0f 00 00 00 00 00 00 00 00 00"
      },
      {
@@ -40783,9 +42391,9 @@
        "Scarab"
       ],
       "days_left": 8,
-      "law_card_ids": [
-       67,
-       161
+      "law_cards": [
+       "Silence",
+       "Anti: Haste"
       ],
       "raw": "98 3c 0c 08 00 00 de 00 a8 01 66 01 43 00 a1 00"
      },
@@ -40797,9 +42405,9 @@
        "Death Claws"
       ],
       "days_left": 40,
-      "law_card_ids": [
-       167,
-       159
+      "law_cards": [
+       "Anti: Dmg2: Animal",
+       "Anti: Shell"
       ],
       "raw": "bd 14 08 28 00 00 c2 00 e6 01 e1 00 a7 00 9f 00"
      },
@@ -40808,7 +42416,7 @@
       "name": "Ezel's Letter",
       "reward_items": [],
       "days_left": null,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "73 09 08 ff 00 00 ca 00 00 00 00 00 00 00 00 00"
      },
      {
@@ -40819,9 +42427,9 @@
        "Pearl Blade"
       ],
       "days_left": 15,
-      "law_card_ids": [
-       152,
-       121
+      "law_cards": [
+       "Anti: Silence",
+       "Anti: Target All"
       ],
       "raw": "f9 50 0c 0f 00 00 f0 00 ae 01 17 00 98 00 79 00"
      },
@@ -40833,8 +42441,8 @@
        "SaveTheQueen"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       153
+      "law_cards": [
+       "Anti: Charm"
       ],
       "raw": "da 04 08 01 00 00 b0 00 8f 01 2d 00 99 00 00 00"
      },
@@ -40846,9 +42454,9 @@
        "Kain's Lance"
       ],
       "days_left": 10,
-      "law_card_ids": [
-       42,
-       155
+      "law_cards": [
+       "Broadswords",
+       "Anti: Addle"
       ],
       "raw": "8f 28 0c 0a 00 00 62 00 88 01 c2 00 2a 00 9b 00"
      },
@@ -40859,8 +42467,8 @@
        "Jerky"
       ],
       "days_left": 2,
-      "law_card_ids": [
-       129
+      "law_cards": [
+       "Anti: Rapiers"
       ],
       "raw": "ec 14 0c 02 00 00 86 00 a5 01 00 00 81 00 00 00"
      },
@@ -40869,7 +42477,7 @@
       "name": "Expert Hunt",
       "reward_items": [],
       "days_left": null,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "72 05 08 ff 00 00 b2 00 00 00 00 00 00 00 00 00"
      },
      {
@@ -40880,9 +42488,9 @@
        "Lost Gun"
       ],
       "days_left": 10,
-      "law_card_ids": [
-       39,
-       13
+      "law_cards": [
+       "Sabers",
+       "Gunmanship"
       ],
       "raw": "bf 28 0c 0a 00 00 0a 01 e9 01 f5 00 27 00 0d 00"
      },
@@ -40891,7 +42499,7 @@
       "name": "Dark Wanderer",
       "reward_items": [],
       "days_left": null,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "6e 01 08 ff 00 00 72 00 00 00 00 00 00 00 00 00"
      },
      {
@@ -40899,7 +42507,7 @@
       "name": "Real Hunt",
       "reward_items": [],
       "days_left": null,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "71 05 08 ff 00 00 51 00 00 00 00 00 00 00 00 00"
      },
      {
@@ -40910,8 +42518,8 @@
        "Heal Chime"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       38
+      "law_cards": [
+       "Blades"
       ],
       "raw": "84 08 08 01 00 00 39 00 d1 01 d2 00 26 00 00 00"
      },
@@ -40923,7 +42531,7 @@
        "Char Bow"
       ],
       "days_left": 1,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "17 05 08 01 00 00 0d 01 0a 00 a3 00 00 00 00 00"
      },
      {
@@ -40933,8 +42541,8 @@
        "Chill Rod"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       68
+      "law_cards": [
+       "Charm"
       ],
       "raw": "12 3d 08 01 00 00 33 00 8f 00 00 00 44 00 00 00"
      },
@@ -40946,7 +42554,7 @@
        "El Cid Sword"
       ],
       "days_left": 16,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "fe 08 0c 10 00 00 46 00 ed 01 42 00 00 00 00 00"
      },
      {
@@ -40957,9 +42565,9 @@
        "Magic Ring"
       ],
       "days_left": 9,
-      "law_card_ids": [
-       161,
-       129
+      "law_cards": [
+       "Anti: Haste",
+       "Anti: Rapiers"
       ],
       "raw": "a3 78 08 09 00 00 7f 00 c4 01 64 01 a1 00 81 00"
      },
@@ -40971,7 +42579,7 @@
        "Bless Staff"
       ],
       "days_left": 2,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "db 3c 0c 02 00 00 fc 00 90 01 7e 00 00 00 00 00"
      },
      {
@@ -40982,8 +42590,8 @@
        "Blood Sword"
       ],
       "days_left": 6,
-      "law_card_ids": [
-       40
+      "law_cards": [
+       "Knightswords"
       ],
       "raw": "88 04 08 06 00 00 22 00 79 01 06 00 28 00 00 00"
      },
@@ -40995,8 +42603,8 @@
        "Heal Chime"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       76
+      "law_cards": [
+       "Haste"
       ],
       "raw": "fb 28 08 01 00 00 9e 00 c1 01 d2 00 4c 00 00 00"
      },
@@ -41008,8 +42616,8 @@
        "Perseus Bow"
       ],
       "days_left": 6,
-      "law_card_ids": [
-       149
+      "law_cards": [
+       "Anti: Poison"
       ],
       "raw": "2b 00 0c 06 00 00 e6 00 33 00 aa 00 95 00 00 00"
      },
@@ -41021,9 +42629,9 @@
        "Red Boots"
       ],
       "days_left": 38,
-      "law_card_ids": [
-       88,
-       89
+      "law_cards": [
+       "Anti: Color Magic",
+       "Anti: Chivalry"
       ],
       "raw": "af 3c 08 26 00 00 67 00 d7 01 56 01 58 00 59 00"
      },
@@ -41035,9 +42643,9 @@
        "Force Rod"
       ],
       "days_left": 39,
-      "law_card_ids": [
-       99,
-       126
+      "law_cards": [
+       "Anti: Steal",
+       "Anti: Greatswords"
       ],
       "raw": "b1 04 08 27 00 00 bb 00 d9 01 8c 00 63 00 7e 00"
      },
@@ -41049,9 +42657,9 @@
        "Target Bow"
       ],
       "days_left": 12,
-      "law_card_ids": [
-       44,
-       107
+      "law_cards": [
+       "Rapiers",
+       "Anti: Ice"
       ],
       "raw": "f3 3c 0c 0c 00 00 3b 00 ad 01 a9 00 2c 00 6b 00"
      },
@@ -41063,9 +42671,9 @@
        "Petalchaser"
       ],
       "days_left": 11,
-      "law_card_ids": [
-       66,
-       18
+      "law_cards": [
+       "Berserk",
+       "Call"
       ],
       "raw": "a4 50 08 0b 00 00 36 00 c5 01 6e 00 42 00 12 00"
      },
@@ -41077,8 +42685,8 @@
        "Terre Rod"
       ],
       "days_left": 20,
-      "law_card_ids": [
-       147
+      "law_cards": [
+       "Anti: Petrify"
       ],
       "raw": "de 3c 0c 14 00 00 26 01 93 01 8b 00 93 00 00 00"
      },
@@ -41089,8 +42697,8 @@
        "Vigilante"
       ],
       "days_left": null,
-      "law_card_ids": [
-       89
+      "law_cards": [
+       "Anti: Chivalry"
       ],
       "raw": "13 09 00 ff 00 00 01 00 38 00 00 00 59 00 00 00"
      },
@@ -41099,7 +42707,7 @@
       "name": "Pam Le Fey",
       "reward_items": [],
       "days_left": null,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "6d 01 08 ff 00 00 2e 01 00 00 00 00 00 00 00 00"
      },
      {
@@ -41109,8 +42717,8 @@
        "Gysahl Greens"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       6
+      "law_cards": [
+       "Defend"
       ],
       "raw": "ed 28 08 01 00 00 30 00 a6 01 00 00 06 00 00 00"
      },
@@ -41122,9 +42730,9 @@
        "Defender"
       ],
       "days_left": 27,
-      "law_card_ids": [
-       14,
-       24
+      "law_cards": [
+       "Steal",
+       "Holy"
       ],
       "raw": "89 04 08 1b 00 00 c9 00 7a 01 28 00 0e 00 18 00"
      },
@@ -41136,9 +42744,9 @@
        "Feather Boots"
       ],
       "days_left": 10,
-      "law_card_ids": [
-       43,
-       21
+      "law_cards": [
+       "Knives",
+       "Fire"
       ],
       "raw": "c4 04 0c 0a 00 00 cb 00 f2 01 57 01 2b 00 15 00"
      },
@@ -41150,8 +42758,8 @@
        "Nike Bow"
       ],
       "days_left": 6,
-      "law_card_ids": [
-       94
+      "law_cards": [
+       "Anti: Charge"
       ],
       "raw": "3c 00 08 06 00 00 31 01 e7 01 b5 00 5e 00 00 00"
      },
@@ -41162,8 +42770,8 @@
        "Outsider"
       ],
       "days_left": 6,
-      "law_card_ids": [
-       78
+      "law_cards": [
+       "Dmg2: Bangaa"
       ],
       "raw": "6b 00 08 06 00 00 e8 00 f9 00 00 00 4e 00 00 00"
      },
@@ -41175,9 +42783,9 @@
        "Kain's Lance"
       ],
       "days_left": 12,
-      "law_card_ids": [
-       46,
-       70
+      "law_cards": [
+       "Spears",
+       "Addle"
       ],
       "raw": "f4 3c 0c 0c 00 00 09 01 af 01 c2 00 2e 00 46 00"
      },
@@ -41188,8 +42796,8 @@
        "Aegis Shield"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       107
+      "law_cards": [
+       "Anti: Ice"
       ],
       "raw": "11 29 08 01 00 00 64 00 02 01 00 00 6b 00 00 00"
      },
@@ -41200,8 +42808,8 @@
        "Scorpion Tail"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       35
+      "law_cards": [
+       "Target Area"
       ],
       "raw": "10 29 08 01 00 00 fc 00 9d 00 00 00 23 00 00 00"
      },
@@ -41212,8 +42820,8 @@
        "Fairy Shoes"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       66
+      "law_cards": [
+       "Berserk"
       ],
       "raw": "0f 1d 08 01 00 00 ba 00 5a 01 00 00 42 00 00 00"
      },
@@ -41224,8 +42832,8 @@
        "Perseus Bow"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       38
+      "law_cards": [
+       "Blades"
       ],
       "raw": "0e 1d 08 01 00 00 14 00 aa 00 00 00 26 00 00 00"
      },
@@ -41236,8 +42844,8 @@
        "Harpe"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       33
+      "law_cards": [
+       "Copycat"
       ],
       "raw": "0d 1d 08 01 00 00 68 00 23 00 00 00 21 00 00 00"
      },
@@ -41248,7 +42856,7 @@
        "Wizard Hat"
       ],
       "days_left": 1,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "ff 0c 08 01 00 00 0f 00 19 01 00 00 00 00 00 00"
      },
      {
@@ -41258,8 +42866,8 @@
        "Ice Shield"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       50
+      "law_cards": [
+       "Missile"
       ],
       "raw": "00 0d 08 01 00 00 52 00 00 01 00 00 32 00 00 00"
      },
@@ -41270,8 +42878,8 @@
        "Shamshir"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       73
+      "law_cards": [
+       "Status"
       ],
       "raw": "02 0d 08 01 00 00 ee 00 21 00 00 00 49 00 00 00"
      },
@@ -41280,7 +42888,7 @@
       "name": "Ritz's Letter",
       "reward_items": [],
       "days_left": null,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "74 09 08 ff 00 00 2b 00 00 00 00 00 00 00 00 00"
      },
      {
@@ -41290,8 +42898,8 @@
        "Survivor"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       22
+      "law_cards": [
+       "Ice"
       ],
       "raw": "03 0d 08 01 00 00 43 00 dd 00 00 00 16 00 00 00"
      },
@@ -41302,8 +42910,8 @@
        "Cure Staff"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       176
+      "law_cards": [
+       "R6 Antilaw"
       ],
       "raw": "04 0d 08 01 00 00 a3 00 7c 00 00 00 b0 00 00 00"
      },
@@ -41314,8 +42922,8 @@
        "Cure Staff"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       16
+      "law_cards": [
+       "Control"
       ],
       "raw": "05 0d 08 01 00 00 35 00 7c 00 00 00 10 00 00 00"
      },
@@ -41326,8 +42934,8 @@
        "Diamond Helm"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       127
+      "law_cards": [
+       "Anti: Broadswords"
       ],
       "raw": "06 15 08 01 00 00 3d 00 0d 01 00 00 7f 00 00 00"
      },
@@ -41336,7 +42944,7 @@
       "name": "Cid's Letter",
       "reward_items": [],
       "days_left": null,
-      "law_card_ids": [],
+      "law_cards": [],
       "raw": "75 09 08 ff 00 00 09 01 00 00 00 00 00 00 00 00"
      },
      {
@@ -41346,8 +42954,8 @@
        "Mirror Mail"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       3
+      "law_cards": [
+       "Color Magic"
       ],
       "raw": "09 15 08 01 00 00 7a 00 28 01 00 00 03 00 00 00"
      },
@@ -41358,8 +42966,8 @@
        "Zorlin Shape"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       15
+      "law_cards": [
+       "Corner"
       ],
       "raw": "0a 15 08 01 00 00 f6 00 51 00 00 00 0f 00 00 00"
      },
@@ -41370,8 +42978,8 @@
        "Giot Gun"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       101
+      "law_cards": [
+       "Anti: Control"
       ],
       "raw": "0b 1d 08 01 00 00 9a 00 f7 00 00 00 65 00 00 00"
      },
@@ -41382,8 +42990,8 @@
        "Fey Bow"
       ],
       "days_left": 1,
-      "law_card_ids": [
-       12
+      "law_cards": [
+       "Sharpshoot"
       ],
       "raw": "0c 1d 08 01 00 00 0a 01 b3 00 00 00 0c 00 00 00"
      },
@@ -41395,19 +43003,18 @@
        "Artemis Bow"
       ],
       "days_left": 16,
-      "law_card_ids": [
-       71,
-       101
+      "law_cards": [
+       "Slow",
+       "Anti: Control"
       ],
       "raw": "1b 51 0c 10 00 00 78 00 46 00 a7 00 47 00 65 00"
      }
     ],
     "undecoded": {
-     "0x1F3C (15 sorted 16-bit values)": "09 00 16 00 18 00 24 00 58 00 5b 00 6d 00 7a 00 7d 00 7e 00 87 00 9d 00 a0 00 ab 00 ae 00 00 00",
      "0x1F68 (8 bytes after gil)": "00 05 06 0e d4 00 00 00",
-     "0x1F70 (bit flags)": "ea ef ff df f7 7f 48 10 08 08 00 00 00 00 00 00",
+     "0x1F70 (event flags; only the mission bits are decoded)": "ea ef ff df f7 7f 48 10 08 08 00 00 00 00 00 00",
      "0x1FB0 (bit flags)": "ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03 00 00",
-     "0x1FD0 (bit flags, probably mission related)": "ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e",
+     "0x1FD0 (event flags, including mission cleared bits)": "ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e",
      "0x2000 (mixed)": "00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04 00 00 00 00 00 00 00 00 00 00 00"
     }
    }

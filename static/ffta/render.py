@@ -85,12 +85,34 @@ def hero(doc, d, copies):
 
 def clan(doc, d):
     doc.heading(2, "Clan")
-    values = d["clan_values_0x21b4"]
-    doc.para("The game's eight clan skills are " + ", ".join(d["clan_skill_names"])
-             + ". The save holds the run of numbers below next to the clan name. The first matches "
-             "the clan level. Which of the others belongs to which skill has not been established, "
-             "so they are not labelled.")
-    doc.table([f"Byte {i}" for i in range(len(values))], [values], numeric=range(len(values)))
+    doc.para(f"Clan level {d['clan_level']}, with {d['clan_exp']} experience toward the next. "
+             "The eight clan skills:")
+    doc.table(["Skill", "Level", "EXP"], [[s["name"], s["level"], s["exp"]] for s in d["clan_skills"]],
+              numeric=(1, 2))
+
+
+def missions(doc, d):
+    m = d["missions"]
+    done = [x for x in m["listed"] if x["cleared"]]
+    todo = [x for x in m["listed"] if not x["cleared"]]
+    doc.heading(2, "Missions")
+    doc.para(f"{len(done)} of the {len(m['listed'])} missions the game counts are cleared, plus "
+             f"{m['special_case']} it counts by a separate rule, for a total of {m['count']}.")
+    for title, group in (("Cleared", done), ("Not cleared", todo)):
+        rows = [[x["id"], x["name"]] for x in group]
+        doc.heading(3, f"{title} ({len(group)})", "missions-" + title.lower().replace(" ", "-"))
+        if title == "Not cleared":
+            doc.para("Some of these may not be obtainable in a normal single-player game. "
+                     "The decoder does not check why a mission is open.")
+        doc.table(["ID", "Mission"], rows, numeric=(0,))
+
+
+def laws(doc, d):
+    doc.heading(2, f"Law cards ({len(d['law_cards'])} of 20 slots)", "law-cards")
+    doc.table(["Card", "Kind"], [[c["name"], c["kind"]] for c in d["law_cards"]])
+    if d["quicksave_laws"]:
+        doc.para("The quicksave also holds these in its active-law slots: "
+                 + ", ".join(d["quicksave_laws"]) + ". They may be left over from an earlier battle.")
 
 
 def roster(doc, d):
@@ -189,11 +211,11 @@ def world(doc, d):
 def quests(doc, d):
     doc.heading(2, "Quest list", "quests")
     doc.para(f"The {len(d['quests'])} entries in the clan's quest list at the time of saving, with "
-             "their item rewards and days left before they expire. Law card rewards are shown as ID numbers.")
-    doc.table(["Quest", "Days left", "Item rewards", "Law card IDs"],
+             "their rewards and days left before they expire.")
+    doc.table(["Quest", "Days left", "Item rewards", "Law card rewards"],
               [[q["name"], q["days_left"] if q["days_left"] is not None else "no limit",
                 ", ".join(q["reward_items"]) or "none",
-                ", ".join(map(str, q["law_card_ids"])) or "none"] for q in d["quests"]])
+                ", ".join(q["law_cards"]) or "none"] for q in d["quests"]])
 
 
 def armory(doc, d):
@@ -296,7 +318,7 @@ def main():
     doc = Doc()
     hero(doc, d, save["copies"])
     nav_at = len(doc.html)
-    for section in (clan, roster, units, world, quests, armory, collections):
+    for section in (clan, roster, units, world, missions, quests, laws, armory, collections):
         section(doc, d)
     save_file(doc, save)
 

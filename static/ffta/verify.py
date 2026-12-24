@@ -3,7 +3,6 @@
 Usage: uv run verify.py --rom GAME.gba [SAVE.sav]
 """
 import argparse
-import struct
 from collections import Counter
 from pathlib import Path
 
@@ -25,8 +24,6 @@ def main():
     def check(label, ok, detail=""):
         print(f"{'PASS' if ok else 'FAIL'}  {label}" + (f": {detail}" if detail else ""))
 
-    check("at least one save copy passes its checksum", any(c["crc_ok"] for c in copies),
-          ", ".join(f"counter {c['counter']} {'ok' if c['crc_ok'] else 'does not match'}" for c in copies))
     worn = Counter(n for u in d["units"] for n in u["equipment"])
     listed = Counter({i["name"]: i["equipped"] for i in d["inventory"] if i["equipped"]})
     check("inventory equipped counts equal the gear units wear", worn == listed)
@@ -52,14 +49,15 @@ def main():
     short = sum(a["ap"] < a["cost"] for a in skills)
     print(f"NOTE  {short} of {len(skills)} mastered flags have less AP than the ability costs")
 
-    # Why there is no per-mission cleared list: these words are pointers.
+    check("both save copies pass their checksums", all(c["crc_ok"] for c in copies))
     for c in copies:
-        words = [struct.unpack_from("<I", c["buf"], o)[0] for o in range(0x25C8, 0x28CC, 4)]
-        live = [n for n, w in enumerate(words, 1) if w]
-        holes = sorted(set(range(1, max(live) + 1)) - set(live))
-        print(f"NOTE  counter {c['counter']}: {len(live)} non-zero pointers at 0x25C8, holes {holes}, "
-              f"all in RAM: {all(w >> 24 == 2 for w in words if w)}")
-    print(f"NOTE  missions cleared counter: {d['missions_cleared']}")
+        got = decode.missions(c["buf"], rom)["count"]
+        stored = decode.u16(c["buf"], 0x76)
+        check(f"copy {c['counter']}: cleared-mission flags add up to the game's counter",
+              got == stored, f"flags {got}, counter {stored}")
+    cards = d["law_cards"] + [rom.law_card(i) for i in range(1, 177)]
+    check("every law card id resolves to a name",
+          all(c["name"] not in ("", "-") and "?" not in c["name"] and "dummy" not in c["name"] for c in cards))
 
 
 if __name__ == "__main__":

@@ -15,11 +15,18 @@
 
 ## Clan
 
-The game's eight clan skills are Combat, Magic, Smithing, Craft, Appraise, Gather, Negotiate, Track. The save holds the run of numbers below next to the clan name. The first matches the clan level. Which of the others belongs to which skill has not been established, so they are not labelled.
+Clan level 51, with 50 experience toward the next. The eight clan skills:
 
-| Byte 0 | Byte 1 | Byte 2 | Byte 3 | Byte 4 | Byte 5 | Byte 6 | Byte 7 | Byte 8 | Byte 9 | Byte 10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 51 | 50 | 45 | 40 | 50 | 40 | 44 | 30 | 39 | 70 | 43 |
+| Skill | Level | EXP |
+|---|---|---|
+| Combat | 45 | 40 |
+| Magic | 50 | 40 |
+| Smithing | 44 | 30 |
+| Craft | 39 | 70 |
+| Appraise | 43 | 0 |
+| Gather | 40 | 30 |
+| Negotiate | 46 | 0 |
+| Track | 46 | 90 |
 
 ## Roster
 
@@ -598,75 +605,413 @@ The flag column is the raw first byte of each record. Its meaning is not establi
 | 29 | Gotor Sands | 1 |
 | 30 | Tubola Cave | 1 |
 
+## Missions
+
+190 of the 300 missions the game counts are cleared, plus 1 it counts by a separate rule, for a total of 191.
+
+### Cleared (190)
+
+| ID | Mission |
+|---|---|
+| 3 | Herb Picking |
+| 4 | Thesis Hunt |
+| 5 | The Cheetahs |
+| 6 | Desert Peril |
+| 7 | Twisted Flow |
+| 8 | Antilaws |
+| 9 | Diamond Rain |
+| 10 | Hot Awakening |
+| 11 | Magic Wood |
+| 12 | Emerald Keep |
+| 13 | Pale Company |
+| 14 | Jagd Hunt |
+| 15 | The Bounty |
+| 16 | Golden Clock |
+| 17 | Scouring Time |
+| 18 | The Big Find |
+| 19 | Desert Patrol |
+| 20 | Quiet Sands |
+| 21 | Materite Now! |
+| 22 | Present Day |
+| 23 | Hidden Vein |
+| 24 | To Ambervale |
+| 25 | Over The Hill |
+| 28 | Wanted! |
+| 29 | Wanted! |
+| 30 | Wanted! |
+| 31 | Wanted! |
+| 32 | Wanted! |
+| 33 | Wanted! |
+| 34 | Ruby Red |
+| 40 | Village Hunt |
+| 41 | Fire! Fire! |
+| 42 | The Wanderer |
+| 43 | Battle Tourney |
+| 44 | Mage Tourney |
+| 45 | Swimming Meet |
+| 46 | Clan League |
+| 47 | Snow In Lutia |
+| 48 | Frosty Mage |
+| 49 | Prof In Trouble |
+| 50 | Hot Recipe |
+| 51 | S.O.S. |
+| 52 | A Lost Ring |
+| 53 | Staring Eyes |
+| 54 | Desert Rose |
+| 55 | Friend Trouble |
+| 56 | Flesh & Bones |
+| 57 | For A Song |
+| 58 | White Flowers |
+| 60 | Prison Break |
+| 61 | Royal Ruins |
+| 62 | Sketchy Thief |
+| 63 | Showdown! |
+| 64 | Hit Again |
+| 65 | Oasis Frogs |
+| 66 | Missing Prof |
+| 67 | Den of Evil |
+| 68 | Exploration |
+| 69 | A Dragon's Aid |
+| 71 | Missing Meow |
+| 72 | Fowl Thief |
+| 92 | The Worldwyrm |
+| 93 | Moogle Bride |
+| 94 | Clan Law |
+| 95 | Challengers? |
+| 96 | Cursed Bride |
+| 97 | Flan Breakout! |
+| 98 | Sorry, Friend |
+| 99 | Carrot! |
+| 100 | Shadow Clan |
+| 102 | The Hero Blade |
+| 105 | Clan Roundup |
+| 106 | Wyrms Awaken |
+| 111 | Mythril Rush |
+| 112 | Stolen Scoop |
+| 113 | Smuggle Bust |
+| 116 | Old Friends |
+| 117 | Poachers |
+| 118 | Snow Fairy |
+| 120 | Retrieve Mail! |
+| 121 | A Challenge |
+| 128 | Watching You |
+| 129 | Golden Gil |
+| 130 | Dueling Sub |
+| 131 | Gulug Ghost |
+| 132 | Water City |
+| 133 | Mirage Tower |
+| 134 | A Barren Land |
+| 135 | Cadoan Meet |
+| 138 | Hungry Ghost |
+| 139 | Pirates Ahoy |
+| 140 | Castle Sit-In |
+| 141 | Wine Delivery |
+| 144 | Danger Pass |
+| 145 | Mist Stars |
+| 146 | Adaman Alloy |
+| 147 | Mysidia Alloy |
+| 149 | Faceless Dolls |
+| 150 | Faithful Fairy |
+| 151 | For The Lady |
+| 153 | Shady Deals |
+| 155 | Lost Heirloom |
+| 156 | Young Love |
+| 157 | Ghosts Of War |
+| 158 | The Last Day |
+| 159 | The Bell Tolls |
+| 160 | Goblin Town |
+| 161 | Secret Books |
+| 162 | Words Of Love |
+| 165 | An Education |
+| 166 | Morning Woes |
+| 167 | Down To Earth |
+| 168 | To Meden |
+| 169 | Neighbor! |
+| 170 | Honor Lost |
+| 171 | Inspiration |
+| 173 | The Match |
+| 174 | The Deep Sea |
+| 176 | Lost In Mist |
+| 178 | Stage Fright |
+| 179 | Diary Dilemma |
+| 180 | Hundred-Eye |
+| 181 | Runaway Boy |
+| 182 | Mad Alchemist |
+| 183 | Caravan Guard |
+| 184 | Lifework |
+| 185 | Cheap Laughs |
+| 186 | T.L.C. |
+| 187 | Frozen Spring |
+| 188 | No Scents |
+| 190 | Spirited Boy |
+| 192 | The Blue Bolt |
+| 193 | Sweet Talk |
+| 194 | Scarface |
+| 197 | Dry Spell |
+| 202 | Lucky Night |
+| 203 | Tutor Search |
+| 204 | Why Am I Wet? |
+| 205 | Run With Us |
+| 206 | Lucky Charm |
+| 208 | Thorny Dreams |
+| 214 | Girl In Love |
+| 215 | Chocobo Help! |
+| 216 | The Skypole |
+| 217 | Ruins Survey |
+| 219 | Seeking Silver |
+| 220 | Materite |
+| 222 | Metal Hunt |
+| 223 | Math Is Hard |
+| 224 | The Witness |
+| 225 | Life Or Death |
+| 226 | Karlos's Day |
+| 228 | Oh Milese |
+| 229 | Skinning Time |
+| 230 | Wild River |
+| 232 | Cotton Guard |
+| 233 | Help Dad |
+| 234 | Rubber or Real |
+| 237 | New Fields |
+| 238 | Strange Fires |
+| 239 | Better Living |
+| 241 | Chocobo Work |
+| 242 | Party Night |
+| 248 | Shiver |
+| 250 | Book Mess |
+| 251 | One More Tail |
+| 254 | For A Flower |
+| 255 | Giza Plains |
+| 256 | Lutia Pass |
+| 258 | Eluut Sands |
+| 259 | Ulei River |
+| 260 | Aisenfield |
+| 261 | Roda Volcano |
+| 263 | The Salikawood |
+| 264 | Nargai Cave |
+| 267 | Uladon Bog |
+| 268 | Gotor Sands |
+| 270 | Bugbusters |
+| 277 | Ambervale |
+| 278 | Ozmonfield |
+| 279 | Swords In Cyril |
+| 281 | Voodoo Doll |
+| 282 | Come On Out |
+| 286 | One More Time |
+| 287 | Spring Tree |
+| 289 | Reaper Rumors |
+| 290 | Dog Days |
+| 292 | Sword Needed |
+| 295 | Don't Look! |
+| 296 | Janitor Duty |
+
+### Not cleared (110)
+
+Some of these may not be obtainable in a normal single-player game. The decoder does not check why a mission is open.
+
+| ID | Mission |
+|---|---|
+| 26 | Royal Valley |
+| 35 | Tower Ruins |
+| 36 | Battle In Aisen |
+| 37 | Magewyrm |
+| 38 | Salika Keep |
+| 39 | Twin Swords |
+| 59 | New Antilaw |
+| 73 | Free Sprohm! |
+| 74 | Raven's Oath |
+| 75 | Nubswood Base |
+| 76 | Lutia Mop-up |
+| 77 | Borzoi Falling |
+| 78 | Cadoan Watch |
+| 79 | Free Cadoan! |
+| 80 | Fire Sigil |
+| 81 | Free Baguba! |
+| 82 | Water Sigil |
+| 83 | Wind Sigil |
+| 84 | Earth Sigil |
+| 85 | The Redwings |
+| 86 | Free Muscadet! |
+| 87 | Foreign Fiend |
+| 88 | Foreign Fiend |
+| 89 | Foreign Fiend |
+| 90 | Last Stand |
+| 91 | Free Bervenia! |
+| 101 | The Dark Blade |
+| 103 | The Fey Blade |
+| 104 | Fiend Run |
+| 114 | Resistance |
+| 119 | Revenge |
+| 136 | Sprohm Meet |
+| 137 | Run For Fun |
+| 142 | Broken Tunes |
+| 143 | Falcon Flown |
+| 148 | Crusite Alloy |
+| 152 | Seven Nights |
+| 154 | Earthy Colors |
+| 163 | You, Immortal |
+| 164 | Clocktower |
+| 172 | Coo's Break |
+| 175 | A Worthy Eye |
+| 177 | Darn Kids |
+| 189 | On The Waves |
+| 191 | Powder Worries |
+| 195 | Mirage Town |
+| 196 | Soldier's Wish |
+| 198 | Swap Meet |
+| 199 | Adaman Order |
+| 200 | Magic Mysidia |
+| 201 | Conundrum |
+| 207 | Alchemist Boy |
+| 209 | Free Cyril! |
+| 210 | Ship Needed |
+| 211 | Mind Ceffyl |
+| 212 | Body Ceffyl |
+| 213 | The Spiritstone |
+| 218 | Dig Dig Dig |
+| 221 | The Wormhole |
+| 227 | To Father |
+| 231 | Magic Cloth |
+| 235 | Into The Wood |
+| 236 | Jerky Days |
+| 240 | Malboro Hunt |
+| 243 | Mama's Taste |
+| 244 | The Well Maze |
+| 245 | She's Gone |
+| 246 | Magic Vellum |
+| 247 | Novel Ascent |
+| 249 | Bread Woes |
+| 252 | Relax Time! |
+| 253 | Foma Jungle |
+| 257 | The Nubswood |
+| 262 | Travel Aid |
+| 265 | Kudik Peaks |
+| 266 | Jeraw Sands |
+| 269 | Delia Dunes |
+| 271 | Tubola Cave |
+| 272 | Deti Plains |
+| 273 | Siena Gorge |
+| 274 | Jagd Ahli |
+| 275 | Jagd Helje |
+| 276 | Jagd Dorsa |
+| 280 | Newbie Hall |
+| 283 | Food For Truth |
+| 284 | Alba Cave |
+| 285 | The Performer |
+| 288 | Who Am I? |
+| 291 | Good Bread |
+| 293 | El Ritmo |
+| 294 | Her Big Move |
+| 297 | Unlucky Star |
+| 298 | Corral Care |
+| 299 | Beastly Gun |
+| 300 | Blade & Turtle |
+| 301 | Valuable Fake |
+| 302 | Weaver's War |
+| 303 | Fabled Sword |
+| 304 | Refurbishing |
+| 305 | Stone Secret |
+| 306 | Sword Stuff |
+| 307 | A Stormy Night |
+| 308 | Minstrel Song |
+| 309 | Gun Crazy |
+| 310 | Black Hat |
+| 311 | Hat For A Girl |
+| 312 | Armor & Turtle |
+| 313 | Dark Armor |
+| 314 | Fashion World |
+| 315 | Fashion Hoopla |
+
 ## Quest list
 
-The 63 entries in the clan's quest list at the time of saving, with their item rewards and days left before they expire. Law card rewards are shown as ID numbers.
+The 63 entries in the clan's quest list at the time of saving, with their rewards and days left before they expire.
 
-| Quest | Days left | Item rewards | Law card IDs |
+| Quest | Days left | Item rewards | Law card rewards |
 |---|---|---|---|
-| Mythril Rush | 25 | Silvril | 155 |
+| Mythril Rush | 25 | Silvril | Anti: Addle |
 | Demon Redux | no limit | none | none |
-| Coo's Break | 26 | Bent Sword, Ninja Gear | 72, 43 |
-| Mirage Town | 40 | Magic Fruit, Lotus Mace | 171, 50 |
-| Earthy Colors | 10 | Ancient Text, Shamshir | 3, 22 |
-| Alba Cave | 20 | Beastsword, Flurry Robe | 11, 148 |
-| The Performer | 20 | Tonberrian, Flame Shield | 126, 2 |
-| Novel Ascent | 12 | Runba's Tale, Master Bow | 124, 157 |
-| Alchemist Boy | 14 | Insignia, Aegis Shield | 107, 19 |
-| Crusite Alloy | 35 | Crusite Alloy, Lohengrin | 99, 24 |
+| Coo's Break | 26 | Bent Sword, Ninja Gear | Stop, Knives |
+| Mirage Town | 40 | Magic Fruit, Lotus Mace | R1 Antilaw, Missile |
+| Earthy Colors | 10 | Ancient Text, Shamshir | Color Magic, Ice |
+| Alba Cave | 20 | Beastsword, Flurry Robe | Aim, Anti: Frog |
+| The Performer | 20 | Tonberrian, Flame Shield | Anti: Greatswords, Techniques |
+| Novel Ascent | 12 | Runba's Tale, Master Bow | Anti: Sabers, Anti: Stop |
+| Alchemist Boy | 14 | Insignia, Aegis Shield | Anti: Ice, Summon |
+| Crusite Alloy | 35 | Crusite Alloy, Lohengrin | Anti: Steal, Holy |
 | Newbie Hunt | no limit | none | none |
-| Seven Nights | 6 | Goldcap, Scarab | 67, 161 |
-| On The Waves | 38 | Skull, Death Claws | 167, 159 |
+| Seven Nights | 6 | Goldcap, Scarab | Silence, Anti: Haste |
+| On The Waves | 38 | Skull, Death Claws | Anti: Dmg2: Animal, Anti: Shell |
 | Ezel's Letter | no limit | none | none |
-| Bread Woes | 13 | Kiddy Bread, Pearl Blade | 152, 121 |
-| Dig Dig Dig | 19 | Zodiac Ore, SaveTheQueen | 153 |
-| Falcon Flown | 8 | Dame's Blush, Kain's Lance | 42, 155 |
-| Swap Meet | 40 | Ancient Bills, Excalibur | 129, 12 |
+| Bread Woes | 13 | Kiddy Bread, Pearl Blade | Anti: Silence, Anti: Target All |
+| Dig Dig Dig | 19 | Zodiac Ore, SaveTheQueen | Anti: Charm |
+| Falcon Flown | 8 | Dame's Blush, Kain's Lance | Broadswords, Anti: Addle |
+| Swap Meet | 40 | Ancient Bills, Excalibur | Anti: Rapiers, Sharpshoot |
 | Expert Hunt | no limit | none | none |
-| Powder Worries | 8 | Gun Gear, Lost Gun | 39, 13 |
+| Powder Worries | 8 | Gun Gear, Lost Gun | Sabers, Gunmanship |
 | Dark Wanderer | no limit | none | none |
 | Real Hunt | no limit | none | none |
-| Water City | 19 | Water Sigil, Heal Chime | 38 |
+| Water City | 19 | Water Sigil, Heal Chime | Blades |
 | Swords In Cyril | 19 | Victor Sword, Char Bow | none |
-| Jagd Ahli | 4 | Chill Rod | 68 |
+| Jagd Ahli | 4 | Chill Rod | Charm |
 | For A Flower | 14 | Telaq Flower, El Cid Sword | none |
-| You, Immortal | 7 | Stradivari, Magic Ring | 161, 129 |
-| Conundrum | 40 | Crusite Alloy, Venus Blade | 92, 174 |
-| Sprohm Meet | 4 | Fight Trophy, Blood Sword | 40 |
-| One More Tail | 19 | Rabbit Tail, Heal Chime | 76 |
-| Battle Tourney | 4 | Sequence, Perseus Bow | 149 |
-| A Worthy Eye | 36 | Insignia, Red Boots | 88, 89 |
-| Darn Kids | 37 | Ally Finder2, Force Rod | 99, 126 |
-| Mama's Taste | 10 | Choco Gratin, Target Bow | 44, 107 |
-| Clocktower | 9 | Clock Post, Petalchaser | 66, 18 |
-| Metal Hunt | 18 | Adamantite, Terre Rod | 147 |
-| Jagd Helje | no limit | Vigilante | 89 |
+| You, Immortal | 7 | Stradivari, Magic Ring | Anti: Haste, Anti: Rapiers |
+| Conundrum | 40 | Crusite Alloy, Venus Blade | Anti: Elementals, R4 Antilaw |
+| Sprohm Meet | 4 | Fight Trophy, Blood Sword | Knightswords |
+| One More Tail | 19 | Rabbit Tail, Heal Chime | Haste |
+| Battle Tourney | 4 | Sequence, Perseus Bow | Anti: Poison |
+| A Worthy Eye | 36 | Insignia, Red Boots | Anti: Color Magic, Anti: Chivalry |
+| Darn Kids | 37 | Ally Finder2, Force Rod | Anti: Steal, Anti: Greatswords |
+| Mama's Taste | 10 | Choco Gratin, Target Bow | Rapiers, Anti: Ice |
+| Clocktower | 9 | Clock Post, Petalchaser | Berserk, Call |
+| Metal Hunt | 18 | Adamantite, Terre Rod | Anti: Petrify |
+| Jagd Helje | no limit | Vigilante | Anti: Chivalry |
 | Pam Le Fey | no limit | none | none |
-| New Fields | 19 | Gysahl Greens | 6 |
-| Run For Fun | 25 | Sport Trophy, Defender | 14, 24 |
-| Soldier's Wish | 8 | Power Fruit, Feather Boots | 43, 21 |
-| Prison Break | 4 | Helje Key, Nike Bow | 94 |
-| Yellow Powerz | 4 | Outsider | 78 |
-| The Well Maze | 10 | Grownup Bread, Kain's Lance | 46, 70 |
-| Siena Gorge | 4 | Aegis Shield | 107 |
-| Deti Plains | 4 | Scorpion Tail | 35 |
-| Tubola Cave | 4 | Fairy Shoes | 66 |
-| Bugbusters | 4 | Perseus Bow | 38 |
-| Delia Dunes | 4 | Harpe | 33 |
+| New Fields | 19 | Gysahl Greens | Defend |
+| Run For Fun | 25 | Sport Trophy, Defender | Steal, Holy |
+| Soldier's Wish | 8 | Power Fruit, Feather Boots | Knives, Fire |
+| Prison Break | 4 | Helje Key, Nike Bow | Anti: Charge |
+| Yellow Powerz | 4 | Outsider | Dmg2: Bangaa |
+| The Well Maze | 10 | Grownup Bread, Kain's Lance | Spears, Addle |
+| Siena Gorge | 4 | Aegis Shield | Anti: Ice |
+| Deti Plains | 4 | Scorpion Tail | Target Area |
+| Tubola Cave | 4 | Fairy Shoes | Berserk |
+| Bugbusters | 4 | Perseus Bow | Blades |
+| Delia Dunes | 4 | Harpe | Copycat |
 | Giza Plains | 4 | Wizard Hat | none |
-| Lutia Pass | 4 | Ice Shield | 50 |
-| Eluut Sands | 4 | Shamshir | 73 |
+| Lutia Pass | 4 | Ice Shield | Missile |
+| Eluut Sands | 4 | Shamshir | Status |
 | Ritz's Letter | no limit | none | none |
-| Ulei River | 4 | Survivor | 22 |
-| Aisenfield | 4 | Cure Staff | 176 |
-| Roda Volcano | 4 | Cure Staff | 16 |
-| Travel Aid | 4 | Diamond Helm | 127 |
+| Ulei River | 4 | Survivor | Ice |
+| Aisenfield | 4 | Cure Staff | R6 Antilaw |
+| Roda Volcano | 4 | Cure Staff | Control |
+| Travel Aid | 4 | Diamond Helm | Anti: Broadswords |
 | Cid's Letter | no limit | none | none |
-| Kudik Peaks | 4 | Mirror Mail | 3 |
-| Jeraw Sands | 4 | Zorlin Shape | 15 |
-| Uladon Bog | 4 | Giot Gun | 101 |
-| Gotor Sands | 4 | Fey Bow | 12 |
-| Food For Truth | 14 | Rhomphaia, Artemis Bow | 71, 101 |
+| Kudik Peaks | 4 | Mirror Mail | Color Magic |
+| Jeraw Sands | 4 | Zorlin Shape | Corner |
+| Uladon Bog | 4 | Giot Gun | Anti: Control |
+| Gotor Sands | 4 | Fey Bow | Sharpshoot |
+| Food For Truth | 14 | Rhomphaia, Artemis Bow | Slow, Anti: Control |
+
+## Law cards (15 of 20 slots)
+
+| Card | Kind |
+|---|---|
+| Charge | Law |
+| Ice | Law |
+| Holy | Law |
+| Target All | Law |
+| Anti: Color Magic | Antilaw |
+| Anti: Defend | Antilaw |
+| Anti: Holy | Antilaw |
+| Anti: Swords | Antilaw |
+| Anti: Knightswords | Antilaw |
+| Anti: Greatswords | Antilaw |
+| Anti: Missile | Antilaw |
+| Anti: Stop | Antilaw |
+| Anti: Protect | Antilaw |
+| R1 Antilaw | Antilaw |
+| R4 Antilaw | Antilaw |
+
+The quicksave also holds these in its active-law slots: Stop, Sabers, Status. They may be left over from an earlier battle.
 
 ## Armory and supplies
 
@@ -1218,24 +1563,22 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 | Header sector | Sector chain | Slot byte | Write counter | Checksum |
 |---|---|---|---|---|
 | 9 | 9, 8, 7, 6 | 0 | 307 | ok |
-| 15 | 15, 14, 13, 12 | 2 | 308 | does not match |
+| 15 | 15, 14, 13, 12 | 2 | 308 | ok |
 
-The copy with write counter 307 differs from the one reported here in: date, play_time, units, quests, undecoded. It shows play time 95:07:34 and date Madmoon 15. Differences under units and quests are in raw bytes unless the decoded values above say otherwise.
+The copy with write counter 307 differs from the one reported here in: date, play_time, quicksave_laws, units, quests, undecoded. It shows play time 95:07:34 and date Madmoon 15. Differences under units and quests are in raw bytes unless the decoded values above say otherwise.
 
 ### Not yet decoded
 
 Raw bytes from persistent regions whose meaning is unknown, kept so later work has a starting point.
 
 ```
-0x1F3C (15 sorted 16-bit values)
-  09 00 16 00 18 00 24 00 58 00 5b 00 6d 00 7a 00 7d 00 7e 00 87 00 9d 00 a0 00 ab 00 ae 00 00 00
 0x1F68 (8 bytes after gil)
   00 05 06 10 d5 00 00 00
-0x1F70 (bit flags)
+0x1F70 (event flags; only the mission bits are decoded)
   e2 ef ff df f7 7f 48 10 28 08 00 00 00 00 00 00
 0x1FB0 (bit flags)
   ff ff ff 0f 00 f8 ef ef 0f 40 02 6e 01 03 00 00
-0x1FD0 (bit flags, probably mission related)
+0x1FD0 (event flags, including mission cleared bits)
   ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e
 0x2000 (mixed)
   00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 18 03 00 01 18 00 00 01 00 00 00 00 2d 00 07 00 00 00 00 00 00 00 00 00 00 00
@@ -1256,6 +1599,7 @@ All paths are relative to `static/ffta/`.
 | `decode.py` | Reads the save and the ROM, writes `data/save.json`. |
 | `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
 | `verify.py` | Re-runs the consistency checks listed below. |
+| `disasm.py` | Disassembles a range of the ROM, to check the code references below. |
 | `METHODOLOGY.md` | The source of this appendix. |
 | `README.md` | How to rebuild. |
 
@@ -1294,39 +1638,65 @@ uv run verify.py --rom /path/to/ffta.gba
 | `0x0074`, `0x0076` | Clan level, missions cleared |
 | `0x0080` | 24 unit records of `0x108` bytes |
 | `0x1940` | Inventory: item ID, quantity, equipped count |
+| `0x1F3C` | Law cards, 20 two-byte slots |
+| `0x1F70` | Event flag bits, including cleared missions |
 | `0x1F1C`, `0x1F64` | Player name, gil |
-| `0x21A0`, `0x21B4` | Clan name, clan values |
+| `0x21A0` | Clan name |
+| `0x21B4` | Clan level and experience, then level and experience for eight skills |
 | `0x21C8` | Quest list, 16 bytes per entry |
 | `0x2B08` | Mission items, 64 slots |
 | `0x2CC1` | World map, 30 records of 12 bytes |
 | `0x2E78` | Monster bank, 20 pens of 16 bytes |
 | `0x2FBA` | Month, day, play time |
+| `0x2FC4` | Quicksaves only: battle state, including active laws at `0x3C34` |
+
+### Reading the game's own code
+
+Community notes did not cover missions, law cards or clan skills, and the newer save copy appeared to fail its checksum. These were settled by disassembling the ROM (Thumb code). Addresses are file offsets; `uv run disasm.py GAME.gba START END` prints any range.
+
+| ROM offset | Routine | What it established |
+|---|---|---|
+| `0x13B2A8` | Writes a save | The checksum covers `0x2FC4` bytes, or `0x3CA8` when the save type is 2 (quicksave). |
+| `0x13ADF0` | Checksum | Standard CRC-32. |
+| `0x13B9F8` | Counts cleared missions | Walks the mission list at `0x529EE4` and tests flag `ID + 0x2FF` for each. Adds one if flag `0x36` is set or mission `0x17F` is on the quest list. |
+| `0x0C95D8` | Tests an event flag | Flag *n* is bit *n* mod 8 of the byte at `0x1F70 + n / 8`. |
+| `0x038628` and after | Adds and removes law cards | 20 two-byte slots at `0x1F3C`. |
+| `0x0CB4E0` | Names a law card | Name table entry `ID + 625` for IDs up to 85, otherwise `ID + 540`. |
+| `0x0CCA3C` | Reads a law card record | IDs above 85 use the record of `ID - 85`: the antilaw of the same law. |
+| `0x046200` to `0x04681E` | Draws the clan screen | Eight level and experience byte pairs starting at `0x21B6`. |
+
+The cleared-mission flags, plus the one special case, give 191 in both copies, which is the game's own counter.
+
+The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 170. The game draws those cards with the law's name.
 
 ### Checks
 
 | Check | Result |
 |---|---|
+| Save checksums | Both copies pass |
+| Cleared-mission flags against the game's counter | 191 and 191 in both copies |
+| Every law card ID resolves to a name | Pass |
 | Inventory "equipped" counts against the gear on all 19 units | Exact match |
 | Map positions across the 30 areas | Each of 1 to 30 exactly once |
 | Quest days-left between the two copies | 26 timers fall by exactly 2, the number of in-game days between them. 24 are higher, which fits quests being posted again. None falls by any other amount. |
 | Quest item rewards | The Crusite Alloy quest rewards Crusite Alloy |
 | Gear teaching table | Shortsword teaches Soldier and Warrior First Aid |
 | Marche's Paladin abilities and recruit names from the ROM | Read as sensible, matching names |
-| Save checksum | The older copy passes. The newer one does not under ffta-tool's method, for an unknown reason. |
 
-The newer copy is reported even though its checksum does not match. It may be a quicksave with a different rule; that is a guess. Its play time and date are about two minutes and two in-game days ahead of the older copy.
+The newer copy is the one reported. It is a quicksave, about two minutes of play and two in-game days after the older copy.
 
 ### Confidence
 
-- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions. Either cross-checked above or read straight from documented fields.
-- **Reasonable:** quest list and monster bank. The layouts are documented and the values make sense, but they have not been compared with the game screen.
+- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards. Cross-checked above, or read from the game's own code.
+- **Reasonable:** clan skill levels (the bytes come from the game's code; matching them to names assumes they are stored in the order of the game's skill name table), quest list, monster bank, active laws in the quicksave.
 - **Inferred:** the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
-- **Not established:** which clan value is which skill, the map record flag, law card names and holdings, and the regions listed under "Not yet decoded".
+- **Not established:** the map record flag, most event flags, the 12 battle records in the quicksave, and the regions listed under "Not yet decoded".
 
 Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.
 
 ### Dead ends and corrections
 
-- **No list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, and which positions are empty differs between the two copies (42 and 77, then 77 and 87) while the counter stays at 191. `verify.py` prints this. The bit field at `0x1FD0` is stable between copies and may hold mission status, but no way of indexing it satisfied both the count and the mission prerequisites.
+- **A false list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, and which positions are empty differs between the two copies. The real flags were found later, in the game's code.
+- **A checksum that seemed to fail.** An earlier version checked every copy over `0x2FC4` bytes, so the quicksave did not match.
 - **A unit misidentified as Cid.** An earlier pass guessed from the job number. The ROM shows the job is Runeseeker, which makes the unit Babus.
 - **Abilities mastered without the AP.** 16 mastered flags have less stored AP than the ability costs, mostly on recruited units. The flag is treated as authoritative, on the assumption that they joined with the ability.

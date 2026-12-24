@@ -23,6 +23,9 @@ JOBS, ITEMS = 0x521A14, 0x51D1A0
 NAMES, ABILITY_NAMES, MISSION_NAMES, RECRUITS = 0x526680, 0x5567F0, 0x55A64C, 0x5680DC
 TEACHING = 0x520080  # 20-byte groups: count, pad, then (job, ability index) pairs
 CLAN_SKILLS = 98     # ability-name ids 98..105
+MISSION_LIST = 0x529EE4  # u16 mission ids ending 0xFFFF; the game counts these
+LAWS = 85                # card ids 1..85 are law cards, 86..170 their antilaws
+FLAGS = 0x1F70           # event flag bits; mission N is cleared if bit N+0x2FF is set
 AREA_NAMES = 718     # item-name ids 718..747
 ABILITY_KINDS = {1: "Action", 2: "Reaction", 3: "Support", 5: "Combo"}
 ITEM_TYPES = ["None", "Sword", "Blade", "Saber", "Knight Sword", "Great Sword", "Broad Sword",
@@ -56,7 +59,7 @@ Power Fruit|Vermillion|Stolen Gil|Ancient Bills|Ancient Coins""".replace("\n", "
 
 
 def text(raw):
-    punct = {0x9F: " ", 0xE4: ".", 0xEA: "?", 0xEB: "!", 0xEC: ",", 0xEE: ":", 0xF3: "'",
+    punct = {0x9F: " ", 0xE4: ".", 0xEA: "?", 0xEB: "!", 0xEC: ",", 0xEE: ":", 0xF1: "/", 0xF3: "'",
              0xF4: "'", 0xF7: "(", 0xF8: ")", 0xFD: "+", 0xFE: "-"}
     wide = {1: "=", 2: "<", 3: ">", 7: "%", 8: "&", 9: "*"}
     out, i = "", 0
@@ -93,9 +96,11 @@ def slots(data):
         check = bytearray(buf)
         check[0x0C:0x10] = bytes(4)
         check[0x12:0x17] = bytes(5)
+        # Quicksaves (type 2) checksum a longer block than ordinary saves.
+        length = 0x3CA8 if head[0x10] > 1 else 0x2FC4
         yield {"sector": sector, "chain": chain, "slot_byte": head[0x10],
                "counter": struct.unpack_from("<I", head, 8)[0],
-               "crc_ok": zlib.crc32(check[:0x2FC4]) == stored, "buf": bytes(buf)}
+               "crc_ok": zlib.crc32(check[:length]) == stored, "buf": bytes(buf)}
 
 
 class Rom:
@@ -139,6 +144,19 @@ class Rom:
                 **{k: signed(0x10 + i) for i, k in enumerate(
                     ["attack", "defense", "power", "resistance", "speed", "evade", "move", "jump"])},
                 "teaches": teaches}
+
+    def law_card(self, card):
+        """Name of a law card, using the same id arithmetic as the game."""
+        name = self.name(NAMES, card + (625 if card <= LAWS else 540))
+        antilaw = LAWS < card <= 2 * LAWS
+        return {"id": card, "kind": "Antilaw" if card > LAWS else "Law",
+                "name": f"Anti: {name}" if antilaw else name}
+
+    def mission_list(self):
+        o = MISSION_LIST
+        while (mission := u16(self.b, o)) != 0xFFFF:
+            yield mission
+            o += 2
 
     def reward(self, value):
         if not value:
@@ -196,7 +214,7 @@ def quests(buf, rom):
         out.append({"id": quest, "name": name,
                     "reward_items": [rom.reward(u16(rec, x)) for x in (8, 10) if u16(rec, x)],
                     "days_left": None if rec[3] == 0xFF else rec[3],
-                    "law_card_ids": [u16(rec, x) for x in (12, 14) if u16(rec, x)],
+                    "law_cards": [rom.law_card(u16(rec, x))["name"] for x in (12, 14) if u16(rec, x)],
                     "raw": rec.hex(" ")})
     return out
 
@@ -209,6 +227,20 @@ def world_map(buf, rom):
         out.append({"area": rom.name(NAMES, AREA_NAMES + i), "position": rec[2], "flag": rec[0],
                     "raw": rec.hex(" ")})
     return out
+
+
+def flag(buf, n):
+    return bool(buf[FLAGS + (n >> 3)] >> (n & 7) & 1)
+
+
+def missions(buf, rom):
+    """Cleared state of every mission the game counts, plus one it counts separately."""
+    listed = [{"id": m, "name": rom.name(MISSION_NAMES, m), "cleared": flag(buf, m + 0x2FF)}
+              for m in rom.mission_list()]
+    # The game adds one more if flag 0x36 is set or mission 0x17F is on the quest list.
+    extra = flag(buf, 0x36) or any(q["id"] == 0x17F for q in quests(buf, rom))
+    return {"listed": listed, "special_case": int(extra),
+            "count": sum(m["cleared"] for m in listed) + extra}
 
 
 def decode(buf, rom):
@@ -236,8 +268,13 @@ def decode(buf, rom):
         "missions_cleared": u16(buf, 0x76),
         "date": f"{MONTHS.get(month, month)} {day}",
         "play_time": f"{hours}:{minutes:02}:{seconds:02}",
-        "clan_skill_names": [rom.name(ABILITY_NAMES, CLAN_SKILLS + i) for i in range(8)],
-        "clan_values_0x21b4": list(buf[0x21B4:0x21BF]),
+        "clan_exp": buf[0x21B5],
+        "clan_skills": [{"name": rom.name(ABILITY_NAMES, CLAN_SKILLS + i),
+                         "level": buf[0x21B6 + 2 * i], "exp": buf[0x21B7 + 2 * i]} for i in range(8)],
+        "missions": missions(buf, rom),
+        "law_cards": [rom.law_card(u16(buf, o)) for o in range(0x1F3C, 0x1F64, 2) if u16(buf, o)],
+        "quicksave_laws": ([rom.law_card(u16(buf, o))["name"] for o in range(0x3C34, 0x3C3C, 2)
+                            if u16(buf, o)] if buf[0x10] == 2 else []),
         "units": [x for x in (unit(buf, i, rom) for i in range(24)) if x],
         "inventory": inventory,
         "equipment_not_in_inventory": [rom.item(i) for i in range(1, 362) if i not in owned],
@@ -247,11 +284,10 @@ def decode(buf, rom):
         "quests": quests(buf, rom),
         "world_map": world_map(buf, rom),
         "undecoded": {
-            "0x1F3C (15 sorted 16-bit values)": raw(0x1F3C, 0x1F5C),
             "0x1F68 (8 bytes after gil)": raw(0x1F68, 0x1F70),
-            "0x1F70 (bit flags)": raw(0x1F70, 0x1F80),
+            "0x1F70 (event flags; only the mission bits are decoded)": raw(0x1F70, 0x1F80),
             "0x1FB0 (bit flags)": raw(0x1FB0, 0x1FC0),
-            "0x1FD0 (bit flags, probably mission related)": raw(0x1FD0, 0x2000),
+            "0x1FD0 (event flags, including mission cleared bits)": raw(0x1FD0, 0x2000),
             "0x2000 (mixed)": raw(0x2000, 0x2070),
         },
     }
