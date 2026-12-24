@@ -51,3 +51,15 @@ The bestiary is one short: the Rare Ghost. Both castles are fully mapped. The re
 | TOM | Hard | 23:09:31 | 62 | 100.0% | 119 of 120 | 257,341 |
 
 The one soul TOM's file lacks is the Hippogryph ability, still waiting on the Top Floor. The bestiary has 112 of 113: only Chaos, the final boss, is unrecorded. The best Boss Rush time is 5:42.76, and the report lists [what is left to collect](/castlevania/aria-of-sorrow/#what-is-left-for-100).
+
+## F-Zero: Maximum Velocity
+
+[Open the full F-Zero report](/fzero/), with the racing line of the record run, course records, Grand Prix clears and every ranking table.
+
+| | BIGTOM | TOM2010 |
+|---|---|---|
+| Times in the rankings | 184 | 27 |
+| Grand Prix clears | 12 | 4 |
+| Extra machines | 4 of 6 | 0 of 6 |
+
+The cartridge still holds a button-by-button recording of BIGTOM's best Championship run: [1'47"35 in The Stingray](/fzero/#record-run), with a 20"01 best lap. The game can replay it, and in 6,933 frames the brake is never touched.
