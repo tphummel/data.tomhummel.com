@@ -18,7 +18,8 @@ MONTHS = {1: "Kingmoon", 2: "Madmoon", 3: "Sagemoon", 4: "Huntmoon", 5: "Bardmoo
 GEAR_SLOTS = 5
 RACES = {1: "Hume", 2: "Bangaa", 3: "Nu Mou", 4: "Viera", 5: "Moogle"}
 # Race ability tables; ability index 1 is the first 8-byte entry at each offset.
-RACE_ABILITIES = {1: 0x51BB6C, 2: 0x51BFDC, 3: 0x51C244, 4: 0x51C53C, 5: 0x51C7E4}
+RACE_ABILITIES = {1: 0x51BB6C, 2: 0x51BFDC, 3: 0x51C244, 4: 0x51C53C, 5: 0x51C7E4,
+                  20: 0x51CF4C}  # 20 is the Runeseeker (Babus)
 JOBS, ITEMS = 0x521A14, 0x51D1A0
 NAMES, ABILITY_NAMES, MISSION_NAMES, RECRUITS = 0x526680, 0x5567F0, 0x55A64C, 0x5680DC
 TEACHING = 0x520080  # 20-byte groups: count, pad, then (job, ability index) pairs
@@ -175,7 +176,8 @@ def unit(b, index, rom):
                 else STORY.get(identity, f"Story character #{identity}"))
     job = rom.job(u[7])
     jobs, set_names = [], {}
-    for j in range(2, 44):
+    # Story-only races have a single job, which the unit is already in.
+    for j in (range(2, 44) if race in RACES else [u[7]]):
         info = rom.job(j)
         if info["race"] != race:
             continue
@@ -189,7 +191,7 @@ def unit(b, index, rom):
             skills.append({**a, "index": i, "mastered": bool(raw & 128), "ap": (raw & 127) * 10})
         jobs.append({"job": info["name"], "abilities": skills})
     equipped = [u16(u, 0x2A + 2 * n) for n in range(GEAR_SLOTS)]
-    slot = lambda o: rom.ability(race, u[o])["name"] if u[o] and race in RACES else "-"
+    slot = lambda o: rom.ability(race, u[o])["name"] if u[o] and race in RACE_ABILITIES else "-"
     return {
         "slot": index + 1, "name": name, "name_id": name_id, "identity": identity,
         "race": RACES.get(race, "Unique"), "job": job["name"],

@@ -7118,16 +7118,70 @@
      "Red Boots"
     ],
     "command_sets": [
-     "set #63"
+     "Runeseeker"
     ],
-    "reaction": "-",
-    "support": "-",
+    "reaction": "Counter",
+    "support": "Weapon Def+",
     "combo": "-",
     "knockouts": 0,
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
-    "jobs": [],
+    "jobs": [
+     {
+      "job": "Runeseeker",
+      "abilities": [
+       {
+        "name": "Explode",
+        "kind": "Action",
+        "cost": 300,
+        "index": 1,
+        "mastered": true,
+        "ap": 1000
+       },
+       {
+        "name": "Stillness",
+        "kind": "Action",
+        "cost": 300,
+        "index": 2,
+        "mastered": true,
+        "ap": 1000
+       },
+       {
+        "name": "Quarter",
+        "kind": "Action",
+        "cost": 200,
+        "index": 3,
+        "mastered": true,
+        "ap": 1000
+       },
+       {
+        "name": "Demi",
+        "kind": "Action",
+        "cost": 300,
+        "index": 4,
+        "mastered": true,
+        "ap": 1000
+       },
+       {
+        "name": "Counter",
+        "kind": "Reaction",
+        "cost": 300,
+        "index": 5,
+        "mastered": true,
+        "ap": 1000
+       },
+       {
+        "name": "Weapon Def+",
+        "kind": "Support",
+        "cost": 300,
+        "index": 6,
+        "mastered": true,
+        "ap": 1000
+       }
+      ]
+     }
+    ],
     "raw_record": "0900000009531453002102000101010101010101010000000d010d01590159016201d80079010301000018014c019f00020156010b3f0100000005060000000000e4e4e4e4e4e4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009200000000000000000000000000000000000000000000000000000000000000000000000c0401000005010103fc00000000ff00019c"
    },
    {
@@ -26980,7 +27034,7 @@
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 751,
+   "unexplained_bytes": 745,
    "other_flags_set": 135,
    "within_records": [
     {
@@ -27001,12 +27055,6 @@
       "0x17",
       "0x34",
       "0x3D",
-      "0x41",
-      "0x42",
-      "0x43",
-      "0x44",
-      "0x45",
-      "0x46",
       "0xF6",
       "0xF7",
       "0xF8",
@@ -27022,7 +27070,7 @@
       "0x106",
       "0x107"
      ],
-     "bytes": 386
+     "bytes": 380
     },
     {
      "record": "Quest list",

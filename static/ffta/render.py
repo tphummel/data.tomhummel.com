@@ -131,10 +131,10 @@ def career(doc, d):
     fought = sorted((u for u in units if u["knockouts"] or u["yellow_cards"] or u["red_cards"]),
                     key=lambda u: -u["knockouts"])
     doc.heading(3, "Battle record", "battle-record")
-    doc.para("Knockouts are confirmed from the game's code and stop counting at 255. The special "
-             "column is a second counter for one kind of target that has not been identified; those "
-             "knockouts are already in the total. The card columns use a community tool's labels and "
-             "are not confirmed. Units with nothing recorded are left out.")
+    doc.para("Knockouts and cards are both confirmed from the game's code. Knockout counts stop at "
+             "255 and card counts at 9. The special column is a second counter for one kind of target "
+             "that has not been identified; those knockouts are already in the total. Units with "
+             "nothing recorded are left out.")
     doc.table(["Unit", "Knockouts", "Of which special", "Yellow cards", "Red cards"],
               [[u["name"], u["knockouts"], u["knockouts_special"], u["yellow_cards"], u["red_cards"]]
                for u in fought], numeric=(1, 2, 3, 4))

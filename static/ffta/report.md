@@ -19,7 +19,7 @@
 |---|---|
 | Missions cleared | 191 (190 of the 300 listed, plus 1) |
 | Knockouts dealt by the clan | 889 |
-| Abilities mastered across all units | 274 |
+| Abilities mastered across all units | 280 |
 | Different pieces of equipment held | 275 of 361 |
 | Pieces in the armory | 546 |
 | Mission item slots filled | 64 of 64 |
@@ -28,7 +28,7 @@
 
 ### Battle record
 
-Knockouts are confirmed from the game's code and stop counting at 255. The special column is a second counter for one kind of target that has not been identified; those knockouts are already in the total. The card columns use a community tool's labels and are not confirmed. Units with nothing recorded are left out.
+Knockouts and cards are both confirmed from the game's code. Knockout counts stop at 255 and card counts at 9. The special column is a second counter for one kind of target that has not been identified; those knockouts are already in the total. Units with nothing recorded are left out.
 
 | Unit | Knockouts | Of which special | Yellow cards | Red cards |
 |---|---|---|---|---|
@@ -64,7 +64,7 @@ Clan level 51, with 50 experience toward the next. The eight clan skills:
 | Benton | Nu Mou | Black Mage | 50 | 10 | 1 | 320 | 356 | 363 | 426 | 533 | 527 | 158 | 46/93 |
 | Gilbert | Hume | Ninja | 49 | 74 | 7 | 349 | 120 | 447 | 416 | 413 | 458 | 183 | 32/138 |
 | Liza | Viera | Assassin | 49 | 18 | 9 | 329 | 213 | 457 | 419 | 486 | 436 | 202 | 33/84 |
-| Babus | Unique | Runeseeker | 33 | 2 | 0 | 269 | 345 | 354 | 216 | 377 | 259 | 146 | n/a |
+| Babus | Unique | Runeseeker | 33 | 2 | 0 | 269 | 345 | 354 | 216 | 377 | 259 | 146 | 6/6 |
 | Shara (inferred) | Viera | Sniper | 38 | 0 | 0 | 258 | 96 | 439 | 320 | 363 | 356 | 175 | 6/84 |
 | Elvos | Viera | Sniper | 44 | 0 | 0 | 298 | 114 | 500 | 364 | 409 | 401 | 189 | 4/84 |
 | Jon | Hume | Black Mage | 41 | 0 | 0 | 275 | 236 | 312 | 373 | 424 | 414 | 158 | 4/138 |
@@ -252,7 +252,7 @@ Commands: Assassin, Sniper. Reaction: Auto-Regen. Support: Concentrate. Combo: -
 
 Max HP 269 · Max MP 345 · W.Atk 354 · W.Def 216 · M.Pow 377 · M.Res 259 · Speed 146 · EXP 2 · JP 0
 
-Commands: set #63. Reaction: -. Support: -. Combo: -.
+Commands: Runeseeker. Reaction: Counter. Support: Weapon Def+. Combo: -.
 
 | Equipped | Type | Stat values |
 |---|---|---|
@@ -262,7 +262,9 @@ Commands: set #63. Reaction: -. Support: -. Combo: -.
 | Aegis Shield | Shield | defense +5, resistance +5, evade +10 |
 | Red Boots | Shoes | defense +3, resistance +5, evade +2 |
 
-This unit's job has its own command set, which the decoder does not read.
+| Job | Mastered | Abilities mastered | In progress (AP) | Not started |
+|---|---|---|---|---|
+| Runeseeker | 6/6 | Explode, Stillness, Quarter, Demi, Counter, Weapon Def+ | none | none |
 
 ### Shara (inferred) · level 38 Viera Sniper
 
@@ -1584,7 +1586,7 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 
 ## Not yet decoded
 
-Of the 3,666 non-zero bytes in the save, 2,915 (80%) are accounted for and 751 are not. Zero bytes are not counted, so a field that happens to be zero would not show here.
+Of the 3,666 non-zero bytes in the save, 2,921 (80%) are accounted for and 745 are not. Zero bytes are not counted, so a field that happens to be zero would not show here.
 
 ### Open questions
 
@@ -1601,7 +1603,7 @@ Of the 3,666 non-zero bytes in the save, 2,915 (80%) are accounted for and 751 a
 
 | Record | Non-zero unread bytes | Offsets within the record |
 |---|---|---|
-| Unit records | 386 | 0x05, 0x08, 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14, 0x16, 0x17, 0x34, 0x3D, 0x41, 0x42, 0x43, 0x44, 0x45, 0x46, 0xF6, 0xF7, 0xF8, 0xF9, 0xFA, 0xFB, 0xFC, 0xFD, 0xFE, 0xFF, 0x101, 0x104, 0x106, 0x107 |
+| Unit records | 380 | 0x05, 0x08, 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14, 0x16, 0x17, 0x34, 0x3D, 0xF6, 0xF7, 0xF8, 0xF9, 0xFA, 0xFB, 0xFC, 0xFD, 0xFE, 0xFF, 0x101, 0x104, 0x106, 0x107 |
 | Quest list | 136 | 0x02, 0x06, 0x07 |
 | World map | 58 | 0x07, 0x08, 0x09 |
 | Monster bank | 2 | 0x04 |
@@ -1737,6 +1739,9 @@ Community notes did not cover missions, law cards or clan skills. These were set
 | `0x0CCA3C` | Reads a law card record | IDs above 85 use the record of `ID - 85`: the antilaw of the same law. |
 | `0x046200` to `0x04681E` | Draws the clan screen | Eight level and experience byte pairs starting at `0x21B6`. |
 | `0x0A2670` and `0x132AEA` | Combat knockouts | The attacker's unit byte `0xF1` goes up by one, stopping at 255. `0xF2` also goes up when the target lacks battle flag 4. |
+| `0x1317C4` | An attack formula | Returns ten times the unit's `0xF1`, capped at 999, so the count also feeds battle maths. |
+| `0x134A84` | Judge penalty | Clears judge points, then adds a yellow card (`0x103`) or a red card (`0x102`, which also starts a jail sentence). Each stops at 9. |
+| `0x51BA88` | Ability table pointers | Includes race 20, the Runeseeker, whose abilities name Babus's six mastered skills. |
 
 The cleared-mission flags, plus the one special case, give 191, which is the game's own counter.
 
@@ -1757,10 +1762,10 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 ### Confidence
 
-- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals. Cross-checked above, or read from the game's own code.
+- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts. Cross-checked above, or read from the game's own code.
 - **Reasonable:** clan skill levels (the bytes come from the game's code; matching them to names assumes they are stored in the order of the game's skill name table), quest list, monster bank.
 - **Inferred:** the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
-- **Borrowed, unconfirmed:** red and yellow card counts (`0x102`, `0x103`), labelled by [ffta-tool](https://github.com/izaac/ffta-tool). The same tool calls `0x101` a jail sentence, which does not fit these units, so it is left undecoded. It also treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters.
+- **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, which does not fit these units, so that byte is left undecoded.
 - **Not established:** what the second knockout counter's targets have in common, the map record flag, most event flags, and everything listed under "Not yet decoded".
 
 Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.

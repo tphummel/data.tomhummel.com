@@ -23,7 +23,7 @@ Final Fantasy Tactics Advance. [Open the full FFTA report](/ffta/) for every tab
 | Gil | 1,582,070 |
 | Clan level | 51 |
 | Units | 19 |
-| Abilities mastered | 274 |
+| Abilities mastered | 280 |
 | Equipment held | 275 of 361 kinds |
 | Mission item slots filled | 64 of 64 |
 | Areas placed on the map | 30 of 30 |
@@ -37,7 +37,9 @@ Final Fantasy Tactics Advance. [Open the full FFTA report](/ffta/) for every tab
 | Benton | 114 | 46 | 6 | 2 |
 | Montblanc | 104 | 32 | 1 | 1 |
 
-A unit's knockout count stops at 255, so Marche was three short of the limit. The card counts rely on a community tool's labels and are not confirmed.
+A unit's knockout count stops at 255, so Marche was three short of the limit. Card counts stop at 9. All three counters are confirmed from the game's code.
+
+Babus, the Runeseeker, has all six job abilities mastered: Explode, Stillness, Quarter, Demi, Counter and Weapon Def+.
 
 ### What is decoded
 
