@@ -9,6 +9,8 @@ Everything for this report is in one folder. The game ROM is not included.
 | `input/screen.json` | Values read from the game's own screens, compared with the decoding by `verify.py`. |
 | `data/save.json` | Everything decoded from the save, including every collected tank's room and position. |
 | `data/tables.json` | Area names, tank totals and story step names. |
+| `data/maps.json` | The game's area maps, map tile graphics, colours and room positions, read from the ROM. |
+| `maps.py`, `mapview.py` | Rebuild `data/maps.json` from your own ROM, and draw the maps. |
 | `decode.py` | Save to `data/save.json`. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
@@ -49,6 +51,16 @@ words, with the checksum fields taken as 0 and `0xFFFFFFFF`.
 
 The item percentage counts tanks only: 20 energy, 48 missile and 32 Power Bomb tanks.
 
+## Maps
+
+Each area's map is a 32 by 32 grid of tiles, stored compressed in the ROM. `maps.py` finds it using
+the addresses in the decompilation's `database.json`. Visited squares come from the save and are
+coloured as the game colours them. Rooms the map station does not reveal are drawn faintly until
+visited. Each collected tank is placed using its room's position on the map, and turns that square's
+dot into a ring, as the game does. The Main Deck has a second layout which the game uses after the
+restricted laboratory detaches; squares visited in the laboratory are then no longer on the map. The explored percentage is visited squares over all non-empty squares,
+secret rooms included. The game itself shows no such figure.
+
 ## Checks
 
 `verify.py` confirms that each used file passes its checksum in both copies, that the collected tank
@@ -66,13 +78,14 @@ ordinary bombs, so that one item rests on the save bit alone.
 - The Geron and Gadora flags are counted, but which creature each bit stands for was not worked out,
   nor how many there are.
 - Story steps are recorded as one number, so steps listed as reached include ones that can be skipped.
-- Map squares are drawn from the visited bits alone. The game's full map for each area is in the ROM
-  and is not reproduced, so there is no percentage of the map explored.
+- The maps do not show the changes the game makes to them as the story goes on, apart from the second
+  Main Deck layout.
 
 ## Reproducing
 
 ```sh
 uv run tables.py /path/to/mf
+uv run maps.py --rom /path/to/fusion.gba --decomp /path/to/mf
 uv run decode.py
 uv run render.py
 uv run verify.py

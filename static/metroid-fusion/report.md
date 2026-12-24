@@ -30,7 +30,7 @@ Have a save of your own? [Build a report from it](tool/index.html).
 | Missiles | 164 / 165 | empty | 20 / 20 |
 | Power Bombs | 26 / 28 | empty | 10 / 10 |
 | Security level | 4 | empty | 0 |
-| Map squares visited | 877 | empty | 54 |
+| Map explored | 871 / 1030 squares (84%) | empty | 54 / 1036 squares (5%) |
 
 ## File A
 
@@ -56,20 +56,24 @@ Have a save of your own? [Build a report from it](tool/index.html).
 
 ### Tanks by area
 
-| Area | Energy | Missile | Power Bomb | Map squares | Map downloaded |
+| Area | Energy | Missile | Power Bomb | Explored | Map downloaded |
 | --- | --- | --- | --- | --- | --- |
-| Main Deck | 2 / 3 | 5 / 7 | 1 / 3 | 178 | yes |
-| Sector 1 (SRX) | 0 / 3 | 4 / 6 | 1 / 3 | 121 | yes |
-| Sector 2 (TRO) | 2 / 3 | 3 / 9 | 3 / 5 | 132 | yes |
-| Sector 3 (PYR) | 1 / 3 | 4 / 7 | 0 / 6 | 95 | yes |
-| Sector 4 (AQA) | 2 / 2 | 7 / 9 | 2 / 4 | 144 | yes |
-| Sector 5 (ARC) | 3 / 3 | 2 / 4 | 2 / 8 | 116 | yes |
-| Sector 6 (NOC) | 1 / 3 | 6 / 6 | 0 / 3 | 91 | yes |
-| Total | 11 / 20 | 31 / 48 | 9 / 32 | 877 |  |
+| Main Deck | 2 / 3 | 5 / 7 | 1 / 3 | 172 / 200 (86%) | yes |
+| Sector 1 (SRX) | 0 / 3 | 4 / 6 | 1 / 3 | 121 / 135 (89%) | yes |
+| Sector 2 (TRO) | 2 / 3 | 3 / 9 | 3 / 5 | 132 / 160 (82%) | yes |
+| Sector 3 (PYR) | 1 / 3 | 4 / 7 | 0 / 6 | 95 / 134 (70%) | yes |
+| Sector 4 (AQA) | 2 / 2 | 7 / 9 | 2 / 4 | 144 / 153 (94%) | yes |
+| Sector 5 (ARC) | 3 / 3 | 2 / 4 | 2 / 8 | 116 / 133 (87%) | yes |
+| Sector 6 (NOC) | 1 / 3 | 6 / 6 | 0 / 3 | 91 / 115 (79%) | yes |
+| Total | 11 / 20 | 31 / 48 | 9 / 32 | 871 / 1030 (84%) |  |
 
-### Where you have been
+### Maps
 
-The visited map of each area is drawn in the web version.
+The game's full map of each area, coloured by where this file has been.
+
+6 more visited squares on the Main Deck were in the restricted laboratory, which has since detached. They are not counted here.
+
+The maps are in the web version.
 
 ### Changes to the station
 
@@ -195,20 +199,22 @@ Latest step reached: Second conversation.
 
 ### Tanks by area
 
-| Area | Energy | Missile | Power Bomb | Map squares | Map downloaded |
+| Area | Energy | Missile | Power Bomb | Explored | Map downloaded |
 | --- | --- | --- | --- | --- | --- |
-| Main Deck | 0 / 3 | 2 / 7 | 0 / 3 | 54 | yes |
-| Sector 1 (SRX) | 0 / 3 | 0 / 6 | 0 / 3 | 0 | no |
-| Sector 2 (TRO) | 0 / 3 | 0 / 9 | 0 / 5 | 0 | no |
-| Sector 3 (PYR) | 0 / 3 | 0 / 7 | 0 / 6 | 0 | no |
-| Sector 4 (AQA) | 0 / 2 | 0 / 9 | 0 / 4 | 0 | no |
-| Sector 5 (ARC) | 0 / 3 | 0 / 4 | 0 / 8 | 0 | no |
-| Sector 6 (NOC) | 0 / 3 | 0 / 6 | 0 / 3 | 0 | no |
-| Total | 0 / 20 | 2 / 48 | 0 / 32 | 54 |  |
+| Main Deck | 0 / 3 | 2 / 7 | 0 / 3 | 54 / 206 (26%) | yes |
+| Sector 1 (SRX) | 0 / 3 | 0 / 6 | 0 / 3 | 0 / 135 (0%) | no |
+| Sector 2 (TRO) | 0 / 3 | 0 / 9 | 0 / 5 | 0 / 160 (0%) | no |
+| Sector 3 (PYR) | 0 / 3 | 0 / 7 | 0 / 6 | 0 / 134 (0%) | no |
+| Sector 4 (AQA) | 0 / 2 | 0 / 9 | 0 / 4 | 0 / 153 (0%) | no |
+| Sector 5 (ARC) | 0 / 3 | 0 / 4 | 0 / 8 | 0 / 133 (0%) | no |
+| Sector 6 (NOC) | 0 / 3 | 0 / 6 | 0 / 3 | 0 / 115 (0%) | no |
+| Total | 0 / 20 | 2 / 48 | 0 / 32 | 54 / 1036 (5%) |  |
 
-### Where you have been
+### Maps
 
-The visited map of each area is drawn in the web version.
+The game's full map of each area, coloured by where this file has been.
+
+The maps are in the web version.
 
 ### Changes to the station
 
@@ -236,6 +242,12 @@ Latest step reached: Navigation room after missiles.
 8. Entered navigation room power outage
 9. Navigation room after missiles
 
+## Map reference
+
+Every area in full, secret rooms included, as if all of it had been visited. Items are shown uncollected.
+
+The maps are in the web version.
+
 ## Save file
 
 | Item | Value |
@@ -259,6 +271,8 @@ Everything for this report is in one folder. The game ROM is not included.
 | `input/screen.json` | Values read from the game's own screens, compared with the decoding by `verify.py`. |
 | `data/save.json` | Everything decoded from the save, including every collected tank's room and position. |
 | `data/tables.json` | Area names, tank totals and story step names. |
+| `data/maps.json` | The game's area maps, map tile graphics, colours and room positions, read from the ROM. |
+| `maps.py`, `mapview.py` | Rebuild `data/maps.json` from your own ROM, and draw the maps. |
 | `decode.py` | Save to `data/save.json`. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
@@ -299,6 +313,16 @@ words, with the checksum fields taken as 0 and `0xFFFFFFFF`.
 
 The item percentage counts tanks only: 20 energy, 48 missile and 32 Power Bomb tanks.
 
+### Maps
+
+Each area's map is a 32 by 32 grid of tiles, stored compressed in the ROM. `maps.py` finds it using
+the addresses in the decompilation's `database.json`. Visited squares come from the save and are
+coloured as the game colours them. Rooms the map station does not reveal are drawn faintly until
+visited. Each collected tank is placed using its room's position on the map, and turns that square's
+dot into a ring, as the game does. The Main Deck has a second layout which the game uses after the
+restricted laboratory detaches; squares visited in the laboratory are then no longer on the map. The explored percentage is visited squares over all non-empty squares,
+secret rooms included. The game itself shows no such figure.
+
 ### Checks
 
 `verify.py` confirms that each used file passes its checksum in both copies, that the collected tank
@@ -316,13 +340,14 @@ ordinary bombs, so that one item rests on the save bit alone.
 - The Geron and Gadora flags are counted, but which creature each bit stands for was not worked out,
   nor how many there are.
 - Story steps are recorded as one number, so steps listed as reached include ones that can be skipped.
-- Map squares are drawn from the visited bits alone. The game's full map for each area is in the ROM
-  and is not reproduced, so there is no percentage of the map explored.
+- The maps do not show the changes the game makes to them as the story goes on, apart from the second
+  Main Deck layout.
 
 ### Reproducing
 
 ```sh
 uv run tables.py /path/to/mf
+uv run maps.py --rom /path/to/fusion.gba --decomp /path/to/mf
 uv run decode.py
 uv run render.py
 uv run verify.py

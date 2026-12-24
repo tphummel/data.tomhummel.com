@@ -6,6 +6,7 @@ Usage: uv run verify.py
 import json
 from pathlib import Path
 
+import mapview
 from decode import decode
 
 HERE = Path(__file__).parent
@@ -29,6 +30,17 @@ def main():
         for kind, total in s["tanks"].items():
             check(f"file {letter}: {kind} tank records match the equipment total ({total})",
                   sum(a["tanks"][kind] for a in s["areas"]) == total)
+        def lost(i, a):
+            """Visited squares that are a room on neither the current layout nor the original one."""
+            tiles = [mapview.AREAS[n]["tiles"] for n in (i, mapview.layout(s, i))]
+            return [n for n in range(1024) if int(a["map_rows"][n // 32], 16) >> (n % 32) & 1
+                    and all(t[n] & 0x3FF == mapview.BLANK for t in tiles)]
+
+        check(f"file {letter}: every visited square is a room on the game's map",
+              not any(lost(i, a) for i, a in enumerate(s["areas"])))
+        check(f"file {letter}: every collected tank falls on a room on the game's map",
+              all(mapview.AREAS[mapview.layout(s, i)]["tiles"][y * 32 + x] & 0x3FF != mapview.BLANK
+                  for i, a in enumerate(s["areas"]) for x, y in mapview.item_squares(i, a["items"])))
         owned = len(s["beams"] + s["weapons"] + s["suit_items"])
         check(f"file {letter}: ability count matches the equipment ({owned})", owned == s["abilities"])
 

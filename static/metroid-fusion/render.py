@@ -9,6 +9,8 @@ Usage: uv run render.py
 import html, json, re
 from pathlib import Path
 
+import mapview
+
 HERE = Path(__file__).parent
 CSS = """
 :root{--bg:#f2efe8;--card:#fffdf8;--ink:#23201c;--mute:#726a5e;--line:#dbd3c2;--accent:#b4521f;--gold:#2f6f62}
@@ -30,13 +32,12 @@ dd{margin:0;font-size:1.5rem;font-variant-numeric:tabular-nums}
 table{border-collapse:collapse;width:100%;background:var(--card);margin:.6em 0;font-size:.9rem}
 th,td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top}
 thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
-.screens,.maps{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.screens,.maps{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:18px}
 .screens figure{margin:0;width:min(480px,100%)}
 .screens img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
 figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
-.maps figure{margin:0;width:220px}
-.maps svg{width:100%;background:var(--card);border:1px solid var(--line);border-radius:6px}
-.maps rect{fill:var(--gold)}
+.maps figure{margin:0}
+.maps img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
 .chip{display:inline-block;margin:2px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);font-size:.82rem}
 .chip.off{color:var(--mute);border-style:dashed;text-decoration:line-through}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
@@ -75,10 +76,21 @@ def title(name):
     return name.replace("_", " ").capitalize()
 
 
-def map_svg(rows):
-    cells = "".join(f'<rect x="{x * 4}" y="{y * 4}" width="3.4" height="3.4"/>'
-                    for y, row in enumerate(rows) for x in range(32) if int(row, 16) >> x & 1)
-    return f'<svg viewBox="0 0 128 128" role="img" aria-label="Visited map squares">{cells}</svg>'
+def map_figure(picture, caption):
+    src, width, height = picture
+    return (f'<figure style="width:min({width * 2}px,100%)"><img src="{src}" width="{width * 2}" height="{height * 2}" alt="{html.escape(caption)}">'
+            f"<figcaption>{html.escape(caption)}</figcaption></figure>")
+
+
+def share(area, a):
+    seen, total = mapview.explored(area, a["map_rows"])
+    return f"{seen} / {total} ({seen * 100 // total}%)"
+
+
+def explored_total(s):
+    pairs = [mapview.explored(mapview.layout(s, i), a["map_rows"]) for i, a in enumerate(s["areas"])]
+    seen, total = map(sum, zip(*pairs))
+    return seen, total, seen * 100 // total
 
 
 def chips(names):
@@ -123,7 +135,7 @@ def build(save, appendix, screens=True):
         row("Missiles", ammo("missile")),
         row("Power Bombs", ammo("powerBomb")),
         row("Security level", lambda s: s["security_level"]),
-        row("Map squares visited", lambda s: sum(a["map_tiles"] for a in s["areas"])),
+        row("Map explored", lambda s: "{} / {} squares ({}%)".format(*explored_total(s))),
     ])
 
     for s in used:
@@ -134,15 +146,19 @@ def build(save, appendix, screens=True):
         doc.heading(3, "Tanks by area")
         kinds = [("energy", "Energy"), ("missile", "Missile"), ("powerBomb", "Power Bomb")]
         rows = [[a["name"]] + [f'{a["tanks"][k]} / {a["tank_totals"][k]}' for k, _ in kinds]
-                + [a["map_tiles"], "yes" if a["map_downloaded"] else "no"] for a in s["areas"]]
+                + [share(mapview.layout(s, i), a), "yes" if a["map_downloaded"] else "no"] for i, a in enumerate(s["areas"])]
         rows.append(["Total"] + [f'{sum(a["tanks"][k] for a in s["areas"])} / {sum(a["tank_totals"][k] for a in s["areas"])}'
-                                 for k, _ in kinds] + [sum(a["map_tiles"] for a in s["areas"]), ""])
-        doc.table(["Area"] + [n for _, n in kinds] + ["Map squares", "Map downloaded"], rows)
-        doc.heading(3, "Where you have been")
+                                 for k, _ in kinds] + ["{} / {} ({}%)".format(*explored_total(s)), ""])
+        doc.table(["Area"] + [n for _, n in kinds] + ["Explored", "Map downloaded"], rows)
+        doc.heading(3, "Maps")
+        doc.para("The game's full map of each area, coloured by where this file has been.")
+        gone = s["areas"][0]["map_tiles"] - mapview.explored(mapview.layout(s, 0), s["areas"][0]["map_rows"])[0]
+        if gone:
+            doc.para(f"{gone} more visited squares on the Main Deck were in the restricted laboratory, which "
+                     "has since detached. They are not counted here.")
         doc.raw('<div class="maps">' + "".join(
-            f'<figure>{map_svg(a["map_rows"])}<figcaption>{a["name"]}: {a["map_tiles"]} squares</figcaption></figure>'
-            for a in s["areas"] if a["map_tiles"]) + "</div>",
-            "The visited map of each area is drawn in the web version.")
+            map_figure(mapview.draw(mapview.layout(s, i), a["map_rows"], a["items"]), f'{a["name"]}: {share(mapview.layout(s, i), a)} squares visited')
+            for i, a in enumerate(s["areas"])) + "</div>", "The maps are in the web version.")
         st = s["station"]
         doc.heading(3, "Changes to the station")
         doc.table(["Change", "State"], [
@@ -161,6 +177,12 @@ def build(save, appendix, screens=True):
                 + "".join(f"<li>{html.escape(n)}</li>" for n in done) + "</ol></details>",
                 "\n".join(f"{i}. {n}" for i, n in enumerate(done, 1)))
 
+    doc.heading(2, "Map reference", "maps")
+    doc.para("Every area in full, secret rooms included, as if all of it had been visited. Items are shown "
+             "uncollected.")
+    doc.raw('<div class="maps">' + "".join(
+        map_figure(mapview.draw(i), name) for i, name in enumerate(mapview.NAMES)) + "</div>",
+        "The maps are in the web version.")
     doc.heading(2, "Save file", "save")
     doc.table(["Item", "Value"], [["File", save["source"]], ["SHA-256", save["sha256"]]] + [
         [f"File {s['slot']}", ("both copies pass their checksums, "
