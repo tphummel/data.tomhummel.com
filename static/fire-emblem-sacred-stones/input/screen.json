@@ -1,0 +1,130 @@
+{
+ "files": [
+  {
+   "chapter": "Turning Traitor",
+   "time": "9:31:05",
+   "gold": 6405
+  },
+  {
+   "chapter": "Turning Traitor"
+  },
+  {
+   "time": "25:29:47",
+   "completed": true
+  }
+ ],
+ "units": [
+  {
+   "file": 1,
+   "name": "Ephraim",
+   "class": "Lord",
+   "level": 13,
+   "exp": 55,
+   "hp": 29,
+   "pow": 13,
+   "skl": 13,
+   "spd": 17,
+   "lck": 12,
+   "def": 11,
+   "res": 6,
+   "mov": 5,
+   "con": 8
+  },
+  {
+   "file": 1,
+   "name": "Joshua",
+   "class": "Myrmidon",
+   "level": 16,
+   "exp": 8,
+   "hp": 32
+  },
+  {
+   "file": 1,
+   "name": "Artur",
+   "class": "Monk",
+   "level": 15,
+   "exp": 44,
+   "hp": 26
+  },
+  {
+   "file": 1,
+   "name": "Franz",
+   "class": "Cavalier",
+   "level": 14,
+   "exp": 22,
+   "hp": 31
+  },
+  {
+   "file": 1,
+   "name": "Vanessa",
+   "class": "Pegasus Kn.",
+   "level": 13,
+   "exp": 82,
+   "hp": 28
+  },
+  {
+   "file": 1,
+   "name": "Lute",
+   "class": "Mage",
+   "level": 13,
+   "exp": 84,
+   "hp": 22
+  }
+ ],
+ "items": {
+  "file": 1,
+  "name": "Ephraim",
+  "items": [
+   [
+    "Axereaver",
+    11
+   ],
+   [
+    "Reginleif",
+    24
+   ],
+   [
+    "Iron Lance",
+    36
+   ],
+   [
+    "Steel Lance",
+    4
+   ]
+  ]
+ },
+ "records": [
+  {
+   "file": 1,
+   "name": "Ephraim",
+   "battles": 40,
+   "kills": 35,
+   "times_fallen": 0
+  }
+ ],
+ "army_at": {
+  "1": "Bethroen",
+  "3": "Black Temple"
+ },
+ "sound_percent": 89,
+ "support_percent": 2,
+ "locked_tracks": [
+  5,
+  8,
+  10,
+  29,
+  31,
+  32,
+  61
+ ],
+ "settings": {
+  "1": {
+   "Animation": "1",
+   "Game speed": "Normal",
+   "Text speed": "Normal",
+   "Terrain window": "On",
+   "Unit window": "Panel",
+   "Combat preview": "Strategic"
+  }
+ }
+}

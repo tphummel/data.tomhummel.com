@@ -81,3 +81,9 @@ The cartridge still holds a button-by-button recording of BIGTOM's best Champion
 Two save files. The finished one is cleared with 51% of the items and about 5 hours on the clock.
 
 The [full Fusion report](/metroid-fusion/) covers each file's equipment, tanks, visited map and story progress.
+
+## Fire Emblem: The Sacred Stones
+
+Three save files. Ephraim's route is finished on Normal in 25 hours 29 minutes, and two more files are at chapter 10.
+
+The [full Sacred Stones report](/fire-emblem-sacred-stones/) covers each file's army, items, battle records, chapter log and world map, plus the rankings and supports.

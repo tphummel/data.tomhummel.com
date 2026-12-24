@@ -1,0 +1,9332 @@
+{
+ "game": "Fire Emblem: The Sacred Stones",
+ "source": "sacred-stones.sav",
+ "sha256": "fa5c5ba3a2ed393cc02353dfc3c5f5e239a3c1b05d61c1f273c1da2b09639462",
+ "shared": {
+  "support_percent": 2,
+  "checksum_ok": true,
+  "game_completed": true,
+  "clear_modes": [
+   "Ephraim, Normal"
+  ],
+  "playthroughs_cleared": 1,
+  "support_log": [
+   {
+    "a": "Seth",
+    "b": "Franz",
+    "level": "C"
+   },
+   {
+    "a": "Garcia",
+    "b": "Neimi",
+    "level": "C"
+   },
+   {
+    "a": "Colm",
+    "b": "Neimi",
+    "level": "B"
+   },
+   {
+    "a": "Neimi",
+    "b": "Artur",
+    "level": "B"
+   },
+   {
+    "a": "Artur",
+    "b": "Lute",
+    "level": "C"
+   }
+  ],
+  "support_pairs": 83,
+  "characters_known": [
+   "Eirika",
+   "Seth",
+   "Gilliam",
+   "Franz",
+   "Moulder",
+   "Vanessa",
+   "Ross",
+   "Neimi",
+   "Colm",
+   "Garcia",
+   "Innes",
+   "Lute",
+   "Natasha",
+   "Cormag",
+   "Ephraim",
+   "Forde",
+   "Kyle",
+   "Amelia",
+   "Artur",
+   "Gerik",
+   "Tethys",
+   "Marisa",
+   "Saleh",
+   "Ewan",
+   "L'Arachel",
+   "Dozla",
+   "Rennac",
+   "Duessel",
+   "Myrrh",
+   "Knoll",
+   "Joshua",
+   "Syrene",
+   "Tana"
+  ],
+  "last_slot": 3
+ },
+ "slots": [
+  {
+   "slot": 1,
+   "used": true,
+   "time": {
+    "seconds": 34265,
+    "text": "9:31:05"
+   },
+   "gold": 6405,
+   "chapter_id": 24,
+   "chapter": "Turning Traitor",
+   "turn": 0,
+   "route": "Ephraim",
+   "hector": false,
+   "difficulty": "Normal",
+   "completed": false,
+   "preparing": true,
+   "playthrough": 1,
+   "settings": {
+    "Animation": "1",
+    "Game speed": "Normal",
+    "Text speed": "Normal",
+    "Terrain window": "On",
+    "Unit window": "Panel",
+    "Combat preview": "Strategic",
+    "Show objective": "On",
+    "Subtitle help": "On",
+    "Auto cursor": "On",
+    "Auto end turns": "On",
+    "Music": "On",
+    "Sound effects": "On",
+    "Window colour": "1"
+   },
+   "tactician": "",
+   "total_gold": 86368,
+   "units": [
+    {
+     "id": 15,
+     "name": "Ephraim",
+     "class_id": 1,
+     "class": "Lord",
+     "level": 13,
+     "exp": 55,
+     "hp": 29,
+     "pow": 13,
+     "skl": 13,
+     "spd": 17,
+     "def": 11,
+     "res": 6,
+     "lck": 12,
+     "con": 8,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 30,
+       "name": "Axereaver",
+       "uses": 11,
+       "max_uses": 15
+      },
+      {
+       "id": 120,
+       "name": "Reginleif",
+       "uses": 24,
+       "max_uses": 45
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 36,
+       "max_uses": 45
+      },
+      {
+       "id": 22,
+       "name": "Steel Lance",
+       "uses": 4,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eirika",
+       "points": 54,
+       "level": ""
+      },
+      {
+       "with": "Kyle",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Myrrh",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Duessel",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Tana",
+       "points": 28,
+       "level": ""
+      }
+     ],
+     "position": [
+      18,
+      2
+     ],
+     "growth": {
+      "level_ups": 9,
+      "average": {
+       "hp": 30.2,
+       "pow": 12.9,
+       "skl": 13.9,
+       "spd": 15.1,
+       "def": 10.2,
+       "res": 4.2,
+       "lck": 12.5
+      }
+     }
+    },
+    {
+     "id": 6,
+     "name": "Vanessa",
+     "class_id": 72,
+     "class": "Pegasus Kn.",
+     "level": 13,
+     "exp": 82,
+     "hp": 28,
+     "pow": 7,
+     "skl": 11,
+     "spd": 20,
+     "def": 9,
+     "res": 7,
+     "lck": 11,
+     "con": 5,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 26,
+       "name": "Killer Lance",
+       "uses": 5,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 21,
+       "name": "Slim Lance",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 149,
+       "name": "Heavy Spear",
+       "uses": 16,
+       "max_uses": 16
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 161
+      }
+     ],
+     "supports": [
+      {
+       "with": "Moulder",
+       "points": 57,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 22,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 7,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      17,
+      2
+     ],
+     "growth": {
+      "level_ups": 12,
+      "average": {
+       "hp": 23.0,
+       "pow": 9.2,
+       "skl": 13.6,
+       "spd": 18.2,
+       "def": 8.4,
+       "res": 8.6,
+       "lck": 10.0
+      }
+     }
+    },
+    {
+     "id": 5,
+     "name": "Moulder",
+     "class_id": 69,
+     "class": "Priest",
+     "level": 9,
+     "exp": 61,
+     "hp": 24,
+     "pow": 7,
+     "skl": 8,
+     "spd": 11,
+     "def": 3,
+     "res": 7,
+     "lck": 4,
+     "con": 9,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 76,
+       "name": "Mend",
+       "uses": 17,
+       "max_uses": 20
+      },
+      {
+       "id": 75,
+       "name": "Heal",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 109,
+       "name": "Elixir",
+       "uses": 2,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Vanessa",
+       "points": 57,
+       "level": ""
+      },
+      {
+       "with": "Colm",
+       "points": 28,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      20,
+      4
+     ],
+     "growth": {
+      "level_ups": 6,
+      "average": {
+       "hp": 24.2,
+       "pow": 6.4,
+       "skl": 9.0,
+       "spd": 11.4,
+       "def": 3.5,
+       "res": 6.5,
+       "lck": 2.2
+      }
+     }
+    },
+    {
+     "id": 9,
+     "name": "Colm",
+     "class_id": 13,
+     "class": "Thief",
+     "level": 12,
+     "exp": 49,
+     "hp": 23,
+     "pow": 8,
+     "skl": 13,
+     "spd": 14,
+     "def": 5,
+     "res": 2,
+     "lck": 12,
+     "con": 6,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 19,
+       "max_uses": 46
+      },
+      {
+       "id": 2,
+       "name": "Slim Sword",
+       "uses": 24,
+       "max_uses": 30
+      },
+      {
+       "id": 107,
+       "name": "Lockpick",
+       "uses": 4,
+       "max_uses": 15
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "C",
+       "points": 93
+      }
+     ],
+     "supports": [
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rennac",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Moulder",
+       "points": 28,
+       "level": ""
+      },
+      {
+       "with": "Kyle",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      18,
+      4
+     ],
+     "growth": {
+      "level_ups": 10,
+      "average": {
+       "hp": 25.5,
+       "pow": 8.0,
+       "skl": 8.0,
+       "spd": 16.5,
+       "def": 5.5,
+       "res": 3.0,
+       "lck": 12.5
+      }
+     }
+    },
+    {
+     "id": 12,
+     "name": "Lute",
+     "class_id": 38,
+     "class": "Mage",
+     "level": 13,
+     "exp": 84,
+     "hp": 22,
+     "pow": 13,
+     "skl": 12,
+     "spd": 12,
+     "def": 5,
+     "res": 8,
+     "lck": 14,
+     "con": 3,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 110,
+       "name": "Pure Water",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 56,
+       "name": "Fire",
+       "uses": 40,
+       "max_uses": 40
+      },
+      {
+       "id": 56,
+       "name": "Fire",
+       "uses": 40,
+       "max_uses": 40
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Anima",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Artur",
+       "points": 78,
+       "level": ""
+      },
+      {
+       "with": "Ross",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Knoll",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Kyle",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vanessa",
+       "points": 22,
+       "level": ""
+      }
+     ],
+     "position": [
+      19,
+      2
+     ],
+     "growth": {
+      "level_ups": 12,
+      "average": {
+       "hp": 22.4,
+       "pow": 13.8,
+       "skl": 9.6,
+       "spd": 12.4,
+       "def": 4.8,
+       "res": 9.8,
+       "lck": 13.4
+      }
+     }
+    },
+    {
+     "id": 32,
+     "name": "Joshua",
+     "class_id": 19,
+     "class": "Myrmidon",
+     "level": 16,
+     "exp": 8,
+     "hp": 32,
+     "pow": 15,
+     "skl": 17,
+     "spd": 20,
+     "def": 11,
+     "res": 6,
+     "lck": 10,
+     "con": 8,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 5,
+       "max_uses": 30
+      },
+      {
+       "id": 15,
+       "name": "Wyrmslayer",
+       "uses": 25,
+       "max_uses": 30
+      },
+      {
+       "id": 13,
+       "name": "Killing Edge",
+       "uses": 11,
+       "max_uses": 20
+      },
+      {
+       "id": 14,
+       "name": "Armorslayer",
+       "uses": 8,
+       "max_uses": 18
+      },
+      {
+       "id": 2,
+       "name": "Slim Sword",
+       "uses": 6,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Natasha",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Artur",
+       "points": 45,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Gerik",
+       "points": 15,
+       "level": ""
+      }
+     ],
+     "position": [
+      19,
+      3
+     ],
+     "growth": {
+      "level_ups": 11,
+      "average": {
+       "hp": 32.8,
+       "pow": 11.8,
+       "skl": 19.1,
+       "spd": 20,
+       "def": 7.2,
+       "res": 4.2,
+       "lck": 10.3
+      }
+     }
+    },
+    {
+     "id": 19,
+     "name": "Artur",
+     "class_id": 68,
+     "class": "Monk",
+     "level": 15,
+     "exp": 44,
+     "hp": 26,
+     "pow": 11,
+     "skl": 14,
+     "spd": 12,
+     "def": 5,
+     "res": 15,
+     "lck": 9,
+     "con": 6,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 63,
+       "name": "Lightning",
+       "uses": 2,
+       "max_uses": 35
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 111,
+       "name": "Antitoxin",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 106,
+       "name": "Door Key",
+       "uses": 1,
+       "max_uses": 1
+      },
+      {
+       "id": 63,
+       "name": "Lightning",
+       "uses": 35,
+       "max_uses": 35
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Light",
+       "rank": "C",
+       "points": 104
+      }
+     ],
+     "supports": [
+      {
+       "with": "Lute",
+       "points": 78,
+       "level": ""
+      },
+      {
+       "with": "Tethys",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Joshua",
+       "points": 45,
+       "level": ""
+      }
+     ],
+     "position": [
+      17,
+      1
+     ],
+     "growth": {
+      "level_ups": 13,
+      "average": {
+       "hp": 26.1,
+       "pow": 12.5,
+       "skl": 12.5,
+       "spd": 13.2,
+       "def": 4.0,
+       "res": 13.2,
+       "lck": 5.2
+      }
+     }
+    },
+    {
+     "id": 4,
+     "name": "Franz",
+     "class_id": 5,
+     "class": "Cavalier",
+     "level": 14,
+     "exp": 22,
+     "hp": 31,
+     "pow": 13,
+     "skl": 11,
+     "spd": 17,
+     "def": 9,
+     "res": 2,
+     "lck": 9,
+     "con": 9,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 17,
+       "max_uses": 46
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 9,
+       "max_uses": 45
+      },
+      {
+       "id": 106,
+       "name": "Door Key",
+       "uses": 1,
+       "max_uses": 1
+      },
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 22,
+       "name": "Steel Lance",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 45
+      },
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 171
+      }
+     ],
+     "supports": [
+      {
+       "with": "Seth",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Natasha",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      19,
+      1
+     ],
+     "growth": {
+      "level_ups": 13,
+      "average": {
+       "hp": 30.4,
+       "pow": 12.2,
+       "skl": 10.2,
+       "spd": 13.5,
+       "def": 9.2,
+       "res": 3.6,
+       "lck": 7.2
+      }
+     }
+    },
+    {
+     "id": 2,
+     "name": "Seth",
+     "class_id": 7,
+     "class": "Paladin",
+     "level": 4,
+     "exp": 34,
+     "hp": 32,
+     "pow": 16,
+     "skl": 15,
+     "spd": 14,
+     "def": 13,
+     "res": 10,
+     "lck": 14,
+     "con": 11,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 5,
+       "name": "Iron Blade",
+       "uses": 29,
+       "max_uses": 35
+      },
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 28,
+       "max_uses": 30
+      },
+      {
+       "id": 23,
+       "name": "Silver Lance",
+       "uses": 13,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 109,
+       "name": "Elixir",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Lance",
+       "rank": "A",
+       "points": 193
+      }
+     ],
+     "supports": [
+      {
+       "with": "Franz",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 70,
+       "level": ""
+      },
+      {
+       "with": "Garcia",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Natasha",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      18,
+      1
+     ],
+     "growth": {
+      "level_ups": 3,
+      "average": {
+       "hp": 32.7,
+       "pow": 15.5,
+       "skl": 14.3,
+       "spd": 13.3,
+       "def": 12.2,
+       "res": 8.9,
+       "lck": 13.8
+      }
+     }
+    },
+    {
+     "id": 3,
+     "name": "Gilliam",
+     "class_id": 9,
+     "class": "Knight",
+     "level": 5,
+     "exp": 62,
+     "hp": 25,
+     "pow": 10,
+     "skl": 7,
+     "spd": 3,
+     "def": 9,
+     "res": 3,
+     "lck": 3,
+     "con": 14,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 33,
+       "max_uses": 45
+      },
+      {
+       "id": 105,
+       "name": "Chest Key",
+       "uses": 1,
+       "max_uses": 1
+      },
+      {
+       "id": 109,
+       "name": "Elixir",
+       "uses": 1,
+       "max_uses": 3
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 45,
+       "max_uses": 45
+      },
+      {
+       "id": 22,
+       "name": "Steel Lance",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "C",
+       "points": 88
+      }
+     ],
+     "supports": [
+      {
+       "with": "Garcia",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Moulder",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      17,
+      3
+     ],
+     "growth": {
+      "level_ups": 1,
+      "average": {
+       "hp": 25.9,
+       "pow": 9.4,
+       "skl": 6.3,
+       "spd": 3.3,
+       "def": 9.6,
+       "res": 3.2,
+       "lck": 3.3
+      }
+     }
+    },
+    {
+     "id": 13,
+     "name": "Natasha",
+     "class_id": 74,
+     "class": "Cleric",
+     "level": 1,
+     "exp": 36,
+     "hp": 18,
+     "pow": 2,
+     "skl": 4,
+     "spd": 8,
+     "def": 2,
+     "res": 6,
+     "lck": 6,
+     "con": 4,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "D",
+       "points": 40
+      }
+     ],
+     "supports": [
+      {
+       "with": "Joshua",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Knoll",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      16,
+      1
+     ],
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 18.0,
+       "pow": 2.0,
+       "skl": 4.0,
+       "spd": 8.0,
+       "def": 2.0,
+       "res": 6.0,
+       "lck": 6.0
+      }
+     }
+    },
+    {
+     "id": 17,
+     "name": "Kyle",
+     "class_id": 5,
+     "class": "Cavalier",
+     "level": 8,
+     "exp": 66,
+     "hp": 28,
+     "pow": 10,
+     "skl": 8,
+     "spd": 9,
+     "def": 10,
+     "res": 1,
+     "lck": 7,
+     "con": 10,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": true,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 32,
+       "max_uses": 46
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 38,
+       "max_uses": 45
+      },
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 23,
+       "max_uses": 30
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 105,
+       "name": "Chest Key",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 51
+      },
+      {
+       "weapon": "Lance",
+       "rank": "C",
+       "points": 89
+      }
+     ],
+     "supports": [
+      {
+       "with": "Forde",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Ephraim",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Colm",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 1,
+     "name": "Eirika",
+     "class_id": 2,
+     "class": "Lord",
+     "level": 12,
+     "exp": 0,
+     "hp": 24,
+     "pow": 11,
+     "skl": 14,
+     "spd": 15,
+     "def": 3,
+     "res": 3,
+     "lck": 15,
+     "con": 5,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 39,
+       "max_uses": 46
+      },
+      {
+       "id": 2,
+       "name": "Slim Sword",
+       "uses": 26,
+       "max_uses": 30
+      },
+      {
+       "id": 9,
+       "name": "Rapier",
+       "uses": 17,
+       "max_uses": 40
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "C",
+       "points": 87
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ephraim",
+       "points": 54,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 70,
+       "level": ""
+      },
+      {
+       "with": "Saleh",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Tana",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 24,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 8,
+     "name": "Neimi",
+     "class_id": 26,
+     "class": "Archer",
+     "level": 1,
+     "exp": 75,
+     "hp": 17,
+     "pow": 4,
+     "skl": 5,
+     "spd": 6,
+     "def": 3,
+     "res": 2,
+     "lck": 4,
+     "con": 5,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 45,
+       "name": "Iron Bow",
+       "uses": 36,
+       "max_uses": 45
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "D",
+       "points": 44
+      }
+     ],
+     "supports": [
+      {
+       "with": "Colm",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Garcia",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Artur",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 17.0,
+       "pow": 4.0,
+       "skl": 5.0,
+       "spd": 6.0,
+       "def": 3.0,
+       "res": 2.0,
+       "lck": 4.0
+      }
+     }
+    },
+    {
+     "id": 7,
+     "name": "Ross",
+     "class_id": 61,
+     "class": "Journeyman",
+     "level": 1,
+     "exp": 0,
+     "hp": 15,
+     "pow": 5,
+     "skl": 2,
+     "spd": 3,
+     "def": 3,
+     "res": 0,
+     "lck": 8,
+     "con": 8,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "E",
+       "points": 1
+      }
+     ],
+     "supports": [
+      {
+       "with": "Garcia",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Ewan",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Gerik",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 10,
+     "name": "Garcia",
+     "class_id": 63,
+     "class": "Fighter",
+     "level": 4,
+     "exp": 0,
+     "hp": 28,
+     "pow": 8,
+     "skl": 7,
+     "spd": 7,
+     "def": 5,
+     "res": 1,
+     "lck": 3,
+     "con": 14,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 40,
+       "name": "Hand Axe",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 31,
+       "name": "Iron Axe",
+       "uses": 45,
+       "max_uses": 45
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "C",
+       "points": 71
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ross",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Dozla",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 16,
+     "name": "Forde",
+     "class_id": 5,
+     "class": "Cavalier",
+     "level": 8,
+     "exp": 29,
+     "hp": 26,
+     "pow": 8,
+     "skl": 9,
+     "spd": 8,
+     "def": 8,
+     "res": 2,
+     "lck": 9,
+     "con": 9,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 46,
+       "max_uses": 46
+      },
+      {
+       "id": 2,
+       "name": "Slim Sword",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 42
+      },
+      {
+       "weapon": "Lance",
+       "rank": "C",
+       "points": 78
+      }
+     ],
+     "supports": [
+      {
+       "with": "Kyle",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vanessa",
+       "points": 7,
+       "level": ""
+      },
+      {
+       "with": "Ephraim",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 24,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 34,
+     "name": "Tana",
+     "class_id": 72,
+     "class": "Pegasus Kn.",
+     "level": 4,
+     "exp": 0,
+     "hp": 20,
+     "pow": 7,
+     "skl": 9,
+     "spd": 13,
+     "def": 6,
+     "res": 7,
+     "lck": 8,
+     "con": 5,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 21,
+       "name": "Slim Lance",
+       "uses": 10,
+       "max_uses": 30
+      },
+      {
+       "id": 22,
+       "name": "Steel Lance",
+       "uses": 27,
+       "max_uses": 30
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 19,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 31
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ephraim",
+       "points": 28,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 20.0,
+       "pow": 7.0,
+       "skl": 9.0,
+       "spd": 13.0,
+       "def": 6.0,
+       "res": 7.0,
+       "lck": 8.0
+      }
+     }
+    },
+    {
+     "id": 18,
+     "name": "Amelia",
+     "class_id": 71,
+     "class": "Recruit",
+     "level": 1,
+     "exp": 0,
+     "hp": 16,
+     "pow": 4,
+     "skl": 3,
+     "spd": 4,
+     "def": 2,
+     "res": 3,
+     "lck": 6,
+     "con": 6,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "E",
+       "points": 1
+      }
+     ],
+     "supports": [
+      {
+       "with": "Neimi",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Duessel",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Ewan",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Ross",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 5,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    }
+   ],
+   "convoy": [
+    {
+     "id": 4,
+     "name": "Silver Sword",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 63,
+     "name": "Lightning",
+     "uses": 35,
+     "max_uses": 35
+    },
+    {
+     "id": 101,
+     "name": "Knight Crest",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 102,
+     "name": "Orion's Bolt",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 103,
+     "name": "Elysian Whip",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 1,
+     "max_uses": 3
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 75,
+     "name": "Heal",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 40,
+     "name": "Hand Axe",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 151,
+     "name": "Ocean Seal",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 1,
+     "max_uses": 3
+    }
+   ],
+   "records": [
+    {
+     "id": 1,
+     "name": "Eirika",
+     "times_fallen": 2,
+     "favour": 9635,
+     "turns_acted": 112,
+     "status_views": 9,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 5,
+     "squares_moved": 288,
+     "fell_cause": 0,
+     "exp_gained": 554,
+     "kills": 14,
+     "battles": 27,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 2,
+     "name": "Seth",
+     "times_fallen": 0,
+     "favour": 8430,
+     "turns_acted": 112,
+     "status_views": 17,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 5,
+     "squares_moved": 390,
+     "fell_cause": 0,
+     "exp_gained": 334,
+     "kills": 28,
+     "battles": 36,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 3,
+     "name": "Gilliam",
+     "times_fallen": 0,
+     "favour": 7330,
+     "turns_acted": 76,
+     "status_views": 9,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 4,
+     "squares_moved": 187,
+     "fell_cause": 0,
+     "exp_gained": 162,
+     "kills": 2,
+     "battles": 18,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 4,
+     "name": "Franz",
+     "times_fallen": 2,
+     "favour": 11769,
+     "turns_acted": 168,
+     "status_views": 18,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 523,
+     "fell_cause": 0,
+     "exp_gained": 1322,
+     "kills": 40,
+     "battles": 75,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 5,
+     "name": "Moulder",
+     "times_fallen": 0,
+     "favour": 9923,
+     "turns_acted": 157,
+     "status_views": 4,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 341,
+     "fell_cause": 0,
+     "exp_gained": 661,
+     "kills": 0,
+     "battles": 1,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 6,
+     "name": "Vanessa",
+     "times_fallen": 0,
+     "favour": 11340,
+     "turns_acted": 157,
+     "status_views": 13,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 503,
+     "fell_cause": 0,
+     "exp_gained": 1282,
+     "kills": 34,
+     "battles": 63,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 8,
+     "name": "Neimi",
+     "times_fallen": 2,
+     "favour": 8341,
+     "turns_acted": 30,
+     "status_views": 2,
+     "fell_where": 6,
+     "fell_turn": 5,
+     "deployments": 2,
+     "squares_moved": 70,
+     "fell_cause": 2,
+     "exp_gained": 75,
+     "kills": 1,
+     "battles": 5,
+     "killer": 32,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 9,
+     "name": "Colm",
+     "times_fallen": 0,
+     "favour": 10667,
+     "turns_acted": 137,
+     "status_views": 9,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 406,
+     "fell_cause": 0,
+     "exp_gained": 1049,
+     "kills": 14,
+     "battles": 50,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 12,
+     "name": "Lute",
+     "times_fallen": 0,
+     "favour": 11172,
+     "turns_acted": 123,
+     "status_views": 12,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 9,
+     "squares_moved": 326,
+     "fell_cause": 0,
+     "exp_gained": 1284,
+     "kills": 36,
+     "battles": 52,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 13,
+     "name": "Natasha",
+     "times_fallen": 0,
+     "favour": 6282,
+     "turns_acted": 16,
+     "status_views": 2,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 25,
+     "fell_cause": 0,
+     "exp_gained": 36,
+     "kills": 0,
+     "battles": 0,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 15,
+     "name": "Ephraim",
+     "times_fallen": 0,
+     "favour": 10469,
+     "turns_acted": 103,
+     "status_views": 10,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 5,
+     "squares_moved": 316,
+     "fell_cause": 0,
+     "exp_gained": 955,
+     "kills": 35,
+     "battles": 40,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 16,
+     "name": "Forde",
+     "times_fallen": 0,
+     "favour": 7219,
+     "turns_acted": 33,
+     "status_views": 5,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 89,
+     "fell_cause": 0,
+     "exp_gained": 229,
+     "kills": 7,
+     "battles": 9,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 17,
+     "name": "Kyle",
+     "times_fallen": 1,
+     "favour": 8350,
+     "turns_acted": 62,
+     "status_views": 5,
+     "fell_where": 23,
+     "fell_turn": 11,
+     "deployments": 2,
+     "squares_moved": 217,
+     "fell_cause": 2,
+     "exp_gained": 366,
+     "kills": 9,
+     "battles": 23,
+     "killer": 128,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 19,
+     "name": "Artur",
+     "times_fallen": 1,
+     "favour": 11532,
+     "turns_acted": 147,
+     "status_views": 15,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 340,
+     "fell_cause": 0,
+     "exp_gained": 1344,
+     "kills": 38,
+     "battles": 48,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 32,
+     "name": "Joshua",
+     "times_fallen": 0,
+     "favour": 10912,
+     "turns_acted": 118,
+     "status_views": 7,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 8,
+     "squares_moved": 334,
+     "fell_cause": 0,
+     "exp_gained": 1108,
+     "kills": 37,
+     "battles": 51,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 34,
+     "name": "Tana",
+     "times_fallen": 0,
+     "favour": 7878,
+     "turns_acted": 17,
+     "status_views": 5,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 40,
+     "fell_cause": 0,
+     "exp_gained": 0,
+     "kills": 0,
+     "battles": 0,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 66,
+     "name": "Orson",
+     "times_fallen": 0,
+     "favour": 8458,
+     "turns_acted": 21,
+     "status_views": 4,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 68,
+     "fell_cause": 0,
+     "exp_gained": 42,
+     "kills": 9,
+     "battles": 16,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    }
+   ],
+   "chapter_log": [
+    {
+     "chapter_id": 0,
+     "chapter": "The Fall of Renais",
+     "turns": 3,
+     "time": {
+      "seconds": 552,
+      "text": "0:09:12"
+     }
+    },
+    {
+     "chapter_id": 1,
+     "chapter": "Escape!",
+     "turns": 9,
+     "time": {
+      "seconds": 945,
+      "text": "0:15:45"
+     }
+    },
+    {
+     "chapter_id": 2,
+     "chapter": "The Protected",
+     "turns": 7,
+     "time": {
+      "seconds": 2016,
+      "text": "0:33:36"
+     }
+    },
+    {
+     "chapter_id": 3,
+     "chapter": "The Bandits of Borgo",
+     "turns": 10,
+     "time": {
+      "seconds": 1572,
+      "text": "0:26:12"
+     }
+    },
+    {
+     "chapter_id": 4,
+     "chapter": "Ancient Horrors",
+     "turns": 9,
+     "time": {
+      "seconds": 1710,
+      "text": "0:28:30"
+     }
+    },
+    {
+     "chapter_id": 6,
+     "chapter": "The Empire's Reach",
+     "turns": 12,
+     "time": {
+      "seconds": 1959,
+      "text": "0:32:39"
+     }
+    },
+    {
+     "chapter_id": 5,
+     "chapter": "Unbroken Heart",
+     "turns": 23,
+     "time": {
+      "seconds": 2103,
+      "text": "0:35:03"
+     }
+    },
+    {
+     "chapter_id": 7,
+     "chapter": "Victims of War",
+     "turns": 7,
+     "time": {
+      "seconds": 2580,
+      "text": "0:43:00"
+     }
+    },
+    {
+     "chapter_id": 8,
+     "chapter": "Waterside Renvall",
+     "turns": 12,
+     "time": {
+      "seconds": 1674,
+      "text": "0:27:54"
+     }
+    },
+    {
+     "chapter_id": 9,
+     "chapter": "It's a Trap!",
+     "turns": 24,
+     "time": {
+      "seconds": 3744,
+      "text": "1:02:24"
+     }
+    },
+    {
+     "chapter_id": 23,
+     "chapter": "Fort Rigwald",
+     "turns": 24,
+     "time": {
+      "seconds": 5778,
+      "text": "1:36:18"
+     }
+    }
+   ],
+   "permanent_flags": [
+    12,
+    33,
+    35,
+    36,
+    37,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    175
+   ],
+   "bonus_claimed": 0,
+   "world": {
+    "army_at": "Bethroen",
+    "open": [
+     "Border Mulan",
+     "Castle Frelia",
+     "Ide",
+     "Borgo Ridge",
+     "Za'ha Woods",
+     "Serafew",
+     "Adlas Plains",
+     "Renvall",
+     "Fort Rigwald",
+     "Bethroen",
+     "Tower of Valni"
+    ],
+    "cleared": [
+     "Bethroen"
+    ],
+    "paths": 10,
+    "skirmish_sites": [
+     "Castle Frelia",
+     "Border Mulan",
+     "Border Mulan"
+    ],
+    "dungeons": [
+     {
+      "name": "Tower of Valni",
+      "exp": 0,
+      "units_used": 0,
+      "turns": 0,
+      "map_time": 0,
+      "enemies": 51,
+      "clears": 0
+     }
+    ]
+   }
+  },
+  {
+   "slot": 2,
+   "used": true,
+   "time": {
+    "seconds": 33104,
+    "text": "9:11:44"
+   },
+   "gold": 11905,
+   "chapter_id": 24,
+   "chapter": "Turning Traitor",
+   "turn": 4,
+   "route": "Ephraim",
+   "hector": false,
+   "difficulty": "Normal",
+   "completed": false,
+   "preparing": false,
+   "playthrough": 1,
+   "settings": {
+    "Animation": "1",
+    "Game speed": "Normal",
+    "Text speed": "Normal",
+    "Terrain window": "On",
+    "Unit window": "Panel",
+    "Combat preview": "Strategic",
+    "Show objective": "On",
+    "Subtitle help": "On",
+    "Auto cursor": "On",
+    "Auto end turns": "On",
+    "Music": "On",
+    "Sound effects": "On",
+    "Window colour": "1"
+   },
+   "tactician": "",
+   "total_gold": 86368,
+   "units": [
+    {
+     "id": 15,
+     "name": "Ephraim",
+     "class_id": 1,
+     "class": "Lord",
+     "level": 13,
+     "exp": 55,
+     "hp": 29,
+     "pow": 13,
+     "skl": 13,
+     "spd": 17,
+     "def": 11,
+     "res": 6,
+     "lck": 12,
+     "con": 8,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 30,
+       "name": "Axereaver",
+       "uses": 11,
+       "max_uses": 15
+      },
+      {
+       "id": 120,
+       "name": "Reginleif",
+       "uses": 24,
+       "max_uses": 45
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 36,
+       "max_uses": 45
+      },
+      {
+       "id": 22,
+       "name": "Steel Lance",
+       "uses": 4,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eirika",
+       "points": 54,
+       "level": ""
+      },
+      {
+       "with": "Kyle",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Myrrh",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Duessel",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Tana",
+       "points": 28,
+       "level": ""
+      }
+     ],
+     "position": [
+      5,
+      7
+     ],
+     "growth": {
+      "level_ups": 9,
+      "average": {
+       "hp": 30.2,
+       "pow": 12.9,
+       "skl": 13.9,
+       "spd": 15.1,
+       "def": 10.2,
+       "res": 4.2,
+       "lck": 12.5
+      }
+     }
+    },
+    {
+     "id": 6,
+     "name": "Vanessa",
+     "class_id": 72,
+     "class": "Pegasus Kn.",
+     "level": 13,
+     "exp": 82,
+     "hp": 28,
+     "pow": 7,
+     "skl": 11,
+     "spd": 20,
+     "def": 9,
+     "res": 7,
+     "lck": 11,
+     "con": 5,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 26,
+       "name": "Killer Lance",
+       "uses": 5,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 161
+      }
+     ],
+     "supports": [
+      {
+       "with": "Moulder",
+       "points": 57,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 22,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 7,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      6,
+      6
+     ],
+     "growth": {
+      "level_ups": 12,
+      "average": {
+       "hp": 23.0,
+       "pow": 9.2,
+       "skl": 13.6,
+       "spd": 18.2,
+       "def": 8.4,
+       "res": 8.6,
+       "lck": 10.0
+      }
+     }
+    },
+    {
+     "id": 5,
+     "name": "Moulder",
+     "class_id": 69,
+     "class": "Priest",
+     "level": 9,
+     "exp": 61,
+     "hp": 24,
+     "pow": 7,
+     "skl": 8,
+     "spd": 11,
+     "def": 3,
+     "res": 7,
+     "lck": 4,
+     "con": 9,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Vanessa",
+       "points": 57,
+       "level": ""
+      },
+      {
+       "with": "Colm",
+       "points": 28,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      6,
+      13
+     ],
+     "growth": {
+      "level_ups": 6,
+      "average": {
+       "hp": 24.2,
+       "pow": 6.4,
+       "skl": 9.0,
+       "spd": 11.4,
+       "def": 3.5,
+       "res": 6.5,
+       "lck": 2.2
+      }
+     }
+    },
+    {
+     "id": 9,
+     "name": "Colm",
+     "class_id": 13,
+     "class": "Thief",
+     "level": 12,
+     "exp": 49,
+     "hp": 23,
+     "pow": 8,
+     "skl": 13,
+     "spd": 14,
+     "def": 5,
+     "res": 2,
+     "lck": 12,
+     "con": 6,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 19,
+       "max_uses": 46
+      },
+      {
+       "id": 2,
+       "name": "Slim Sword",
+       "uses": 24,
+       "max_uses": 30
+      },
+      {
+       "id": 107,
+       "name": "Lockpick",
+       "uses": 4,
+       "max_uses": 15
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 151,
+       "name": "Ocean Seal",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "C",
+       "points": 93
+      }
+     ],
+     "supports": [
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rennac",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Moulder",
+       "points": 28,
+       "level": ""
+      },
+      {
+       "with": "Kyle",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      4,
+      7
+     ],
+     "growth": {
+      "level_ups": 10,
+      "average": {
+       "hp": 25.5,
+       "pow": 8.0,
+       "skl": 8.0,
+       "spd": 16.5,
+       "def": 5.5,
+       "res": 3.0,
+       "lck": 12.5
+      }
+     }
+    },
+    {
+     "id": 12,
+     "name": "Lute",
+     "class_id": 38,
+     "class": "Mage",
+     "level": 13,
+     "exp": 84,
+     "hp": 22,
+     "pow": 13,
+     "skl": 12,
+     "spd": 12,
+     "def": 5,
+     "res": 8,
+     "lck": 14,
+     "con": 3,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 110,
+       "name": "Pure Water",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Anima",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Artur",
+       "points": 78,
+       "level": ""
+      },
+      {
+       "with": "Ross",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Knoll",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Kyle",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vanessa",
+       "points": 22,
+       "level": ""
+      }
+     ],
+     "position": [
+      8,
+      17
+     ],
+     "growth": {
+      "level_ups": 12,
+      "average": {
+       "hp": 22.4,
+       "pow": 13.8,
+       "skl": 9.6,
+       "spd": 12.4,
+       "def": 4.8,
+       "res": 9.8,
+       "lck": 13.4
+      }
+     }
+    },
+    {
+     "id": 32,
+     "name": "Joshua",
+     "class_id": 19,
+     "class": "Myrmidon",
+     "level": 16,
+     "exp": 8,
+     "hp": 32,
+     "pow": 15,
+     "skl": 17,
+     "spd": 20,
+     "def": 11,
+     "res": 6,
+     "lck": 10,
+     "con": 8,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 5,
+       "max_uses": 30
+      },
+      {
+       "id": 15,
+       "name": "Wyrmslayer",
+       "uses": 25,
+       "max_uses": 30
+      },
+      {
+       "id": 13,
+       "name": "Killing Edge",
+       "uses": 11,
+       "max_uses": 20
+      },
+      {
+       "id": 14,
+       "name": "Armorslayer",
+       "uses": 8,
+       "max_uses": 18
+      },
+      {
+       "id": 2,
+       "name": "Slim Sword",
+       "uses": 6,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Natasha",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Artur",
+       "points": 45,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Gerik",
+       "points": 15,
+       "level": ""
+      }
+     ],
+     "position": [
+      8,
+      5
+     ],
+     "growth": {
+      "level_ups": 11,
+      "average": {
+       "hp": 32.8,
+       "pow": 11.8,
+       "skl": 19.1,
+       "spd": 20,
+       "def": 7.2,
+       "res": 4.2,
+       "lck": 10.3
+      }
+     }
+    },
+    {
+     "id": 19,
+     "name": "Artur",
+     "class_id": 68,
+     "class": "Monk",
+     "level": 15,
+     "exp": 44,
+     "hp": 26,
+     "pow": 11,
+     "skl": 14,
+     "spd": 12,
+     "def": 5,
+     "res": 15,
+     "lck": 9,
+     "con": 6,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 63,
+       "name": "Lightning",
+       "uses": 2,
+       "max_uses": 35
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 1,
+       "max_uses": 3
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 111,
+       "name": "Antitoxin",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 106,
+       "name": "Door Key",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Light",
+       "rank": "C",
+       "points": 104
+      }
+     ],
+     "supports": [
+      {
+       "with": "Lute",
+       "points": 78,
+       "level": ""
+      },
+      {
+       "with": "Tethys",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Joshua",
+       "points": 45,
+       "level": ""
+      }
+     ],
+     "position": [
+      5,
+      5
+     ],
+     "growth": {
+      "level_ups": 13,
+      "average": {
+       "hp": 26.1,
+       "pow": 12.5,
+       "skl": 12.5,
+       "spd": 13.2,
+       "def": 4.0,
+       "res": 13.2,
+       "lck": 5.2
+      }
+     }
+    },
+    {
+     "id": 4,
+     "name": "Franz",
+     "class_id": 5,
+     "class": "Cavalier",
+     "level": 14,
+     "exp": 22,
+     "hp": 31,
+     "pow": 13,
+     "skl": 11,
+     "spd": 17,
+     "def": 9,
+     "res": 2,
+     "lck": 9,
+     "con": 9,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 17,
+       "max_uses": 46
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 9,
+       "max_uses": 45
+      },
+      {
+       "id": 106,
+       "name": "Door Key",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 45
+      },
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 171
+      }
+     ],
+     "supports": [
+      {
+       "with": "Seth",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Natasha",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      12,
+      5
+     ],
+     "growth": {
+      "level_ups": 13,
+      "average": {
+       "hp": 30.4,
+       "pow": 12.2,
+       "skl": 10.2,
+       "spd": 13.5,
+       "def": 9.2,
+       "res": 3.6,
+       "lck": 7.2
+      }
+     }
+    },
+    {
+     "id": 17,
+     "name": "Kyle",
+     "class_id": 5,
+     "class": "Cavalier",
+     "level": 8,
+     "exp": 66,
+     "hp": 28,
+     "pow": 10,
+     "skl": 8,
+     "spd": 9,
+     "def": 10,
+     "res": 1,
+     "lck": 7,
+     "con": 10,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 32,
+       "max_uses": 46
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 38,
+       "max_uses": 45
+      },
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 23,
+       "max_uses": 30
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 105,
+       "name": "Chest Key",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 51
+      },
+      {
+       "weapon": "Lance",
+       "rank": "C",
+       "points": 89
+      }
+     ],
+     "supports": [
+      {
+       "with": "Forde",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Ephraim",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Colm",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 2,
+     "name": "Seth",
+     "class_id": 7,
+     "class": "Paladin",
+     "level": 4,
+     "exp": 34,
+     "hp": 32,
+     "pow": 16,
+     "skl": 15,
+     "spd": 14,
+     "def": 13,
+     "res": 10,
+     "lck": 14,
+     "con": 11,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 5,
+       "name": "Iron Blade",
+       "uses": 29,
+       "max_uses": 35
+      },
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 28,
+       "max_uses": 30
+      },
+      {
+       "id": 23,
+       "name": "Silver Lance",
+       "uses": 13,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 109,
+       "name": "Elixir",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Lance",
+       "rank": "A",
+       "points": 193
+      }
+     ],
+     "supports": [
+      {
+       "with": "Franz",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 70,
+       "level": ""
+      },
+      {
+       "with": "Garcia",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Natasha",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 3,
+      "average": {
+       "hp": 32.7,
+       "pow": 15.5,
+       "skl": 14.3,
+       "spd": 13.3,
+       "def": 12.2,
+       "res": 8.9,
+       "lck": 13.8
+      }
+     }
+    },
+    {
+     "id": 3,
+     "name": "Gilliam",
+     "class_id": 9,
+     "class": "Knight",
+     "level": 5,
+     "exp": 62,
+     "hp": 25,
+     "pow": 10,
+     "skl": 7,
+     "spd": 3,
+     "def": 9,
+     "res": 3,
+     "lck": 3,
+     "con": 14,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 33,
+       "max_uses": 45
+      },
+      {
+       "id": 105,
+       "name": "Chest Key",
+       "uses": 1,
+       "max_uses": 1
+      },
+      {
+       "id": 109,
+       "name": "Elixir",
+       "uses": 1,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "C",
+       "points": 88
+      }
+     ],
+     "supports": [
+      {
+       "with": "Garcia",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Moulder",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 1,
+      "average": {
+       "hp": 25.9,
+       "pow": 9.4,
+       "skl": 6.3,
+       "spd": 3.3,
+       "def": 9.6,
+       "res": 3.2,
+       "lck": 3.3
+      }
+     }
+    },
+    {
+     "id": 1,
+     "name": "Eirika",
+     "class_id": 2,
+     "class": "Lord",
+     "level": 12,
+     "exp": 0,
+     "hp": 24,
+     "pow": 11,
+     "skl": 14,
+     "spd": 15,
+     "def": 3,
+     "res": 3,
+     "lck": 15,
+     "con": 5,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 39,
+       "max_uses": 46
+      },
+      {
+       "id": 2,
+       "name": "Slim Sword",
+       "uses": 26,
+       "max_uses": 30
+      },
+      {
+       "id": 9,
+       "name": "Rapier",
+       "uses": 17,
+       "max_uses": 40
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "C",
+       "points": 87
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ephraim",
+       "points": 54,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 70,
+       "level": ""
+      },
+      {
+       "with": "Saleh",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Tana",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 24,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 13,
+     "name": "Natasha",
+     "class_id": 74,
+     "class": "Cleric",
+     "level": 1,
+     "exp": 36,
+     "hp": 18,
+     "pow": 2,
+     "skl": 4,
+     "spd": 8,
+     "def": 2,
+     "res": 6,
+     "lck": 6,
+     "con": 4,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "D",
+       "points": 40
+      }
+     ],
+     "supports": [
+      {
+       "with": "Joshua",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Knoll",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 18.0,
+       "pow": 2.0,
+       "skl": 4.0,
+       "spd": 8.0,
+       "def": 2.0,
+       "res": 6.0,
+       "lck": 6.0
+      }
+     }
+    },
+    {
+     "id": 8,
+     "name": "Neimi",
+     "class_id": 26,
+     "class": "Archer",
+     "level": 1,
+     "exp": 75,
+     "hp": 17,
+     "pow": 4,
+     "skl": 5,
+     "spd": 6,
+     "def": 3,
+     "res": 2,
+     "lck": 4,
+     "con": 5,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 45,
+       "name": "Iron Bow",
+       "uses": 36,
+       "max_uses": 45
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "D",
+       "points": 44
+      }
+     ],
+     "supports": [
+      {
+       "with": "Colm",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Garcia",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Artur",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 17.0,
+       "pow": 4.0,
+       "skl": 5.0,
+       "spd": 6.0,
+       "def": 3.0,
+       "res": 2.0,
+       "lck": 4.0
+      }
+     }
+    },
+    {
+     "id": 7,
+     "name": "Ross",
+     "class_id": 61,
+     "class": "Journeyman",
+     "level": 1,
+     "exp": 0,
+     "hp": 15,
+     "pow": 5,
+     "skl": 2,
+     "spd": 3,
+     "def": 3,
+     "res": 0,
+     "lck": 8,
+     "con": 8,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "E",
+       "points": 1
+      }
+     ],
+     "supports": [
+      {
+       "with": "Garcia",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Ewan",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Gerik",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 10,
+     "name": "Garcia",
+     "class_id": 63,
+     "class": "Fighter",
+     "level": 4,
+     "exp": 0,
+     "hp": 28,
+     "pow": 8,
+     "skl": 7,
+     "spd": 7,
+     "def": 5,
+     "res": 1,
+     "lck": 3,
+     "con": 14,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 40,
+       "name": "Hand Axe",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 31,
+       "name": "Iron Axe",
+       "uses": 45,
+       "max_uses": 45
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "C",
+       "points": 71
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ross",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Dozla",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 16,
+     "name": "Forde",
+     "class_id": 5,
+     "class": "Cavalier",
+     "level": 8,
+     "exp": 29,
+     "hp": 26,
+     "pow": 8,
+     "skl": 9,
+     "spd": 8,
+     "def": 8,
+     "res": 2,
+     "lck": 9,
+     "con": 9,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 42
+      },
+      {
+       "weapon": "Lance",
+       "rank": "C",
+       "points": 78
+      }
+     ],
+     "supports": [
+      {
+       "with": "Kyle",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vanessa",
+       "points": 7,
+       "level": ""
+      },
+      {
+       "with": "Ephraim",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 24,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 34,
+     "name": "Tana",
+     "class_id": 72,
+     "class": "Pegasus Kn.",
+     "level": 4,
+     "exp": 0,
+     "hp": 20,
+     "pow": 7,
+     "skl": 9,
+     "spd": 13,
+     "def": 6,
+     "res": 7,
+     "lck": 8,
+     "con": 5,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 21,
+       "name": "Slim Lance",
+       "uses": 10,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 31
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ephraim",
+       "points": 28,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 20.0,
+       "pow": 7.0,
+       "skl": 9.0,
+       "spd": 13.0,
+       "def": 6.0,
+       "res": 7.0,
+       "lck": 8.0
+      }
+     }
+    },
+    {
+     "id": 18,
+     "name": "Amelia",
+     "class_id": 71,
+     "class": "Recruit",
+     "level": 1,
+     "exp": 0,
+     "hp": 16,
+     "pow": 4,
+     "skl": 3,
+     "spd": 4,
+     "def": 2,
+     "res": 3,
+     "lck": 6,
+     "con": 6,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "E",
+       "points": 1
+      }
+     ],
+     "supports": [
+      {
+       "with": "Neimi",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Duessel",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Ewan",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Ross",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 5,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    }
+   ],
+   "convoy": [
+    {
+     "id": 1,
+     "name": "Iron Sword",
+     "uses": 46,
+     "max_uses": 46
+    },
+    {
+     "id": 4,
+     "name": "Silver Sword",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 101,
+     "name": "Knight Crest",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 102,
+     "name": "Orion's Bolt",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 103,
+     "name": "Elysian Whip",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 1,
+     "max_uses": 3
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 22,
+     "name": "Steel Lance",
+     "uses": 27,
+     "max_uses": 30
+    },
+    {
+     "id": 40,
+     "name": "Hand Axe",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 149,
+     "name": "Heavy Spear",
+     "uses": 16,
+     "max_uses": 16
+    },
+    {
+     "id": 21,
+     "name": "Slim Lance",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 2,
+     "name": "Slim Sword",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 28,
+     "name": "Javelin",
+     "uses": 19,
+     "max_uses": 20
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 2,
+     "max_uses": 3
+    },
+    {
+     "id": 76,
+     "name": "Mend",
+     "uses": 17,
+     "max_uses": 20
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    }
+   ],
+   "records": [
+    {
+     "id": 1,
+     "name": "Eirika",
+     "times_fallen": 2,
+     "favour": 9635,
+     "turns_acted": 112,
+     "status_views": 9,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 5,
+     "squares_moved": 288,
+     "fell_cause": 0,
+     "exp_gained": 554,
+     "kills": 14,
+     "battles": 27,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 2,
+     "name": "Seth",
+     "times_fallen": 0,
+     "favour": 8428,
+     "turns_acted": 112,
+     "status_views": 16,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 5,
+     "squares_moved": 390,
+     "fell_cause": 0,
+     "exp_gained": 334,
+     "kills": 28,
+     "battles": 36,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 3,
+     "name": "Gilliam",
+     "times_fallen": 0,
+     "favour": 7330,
+     "turns_acted": 76,
+     "status_views": 9,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 4,
+     "squares_moved": 187,
+     "fell_cause": 0,
+     "exp_gained": 162,
+     "kills": 2,
+     "battles": 18,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 4,
+     "name": "Franz",
+     "times_fallen": 2,
+     "favour": 11767,
+     "turns_acted": 168,
+     "status_views": 17,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 523,
+     "fell_cause": 0,
+     "exp_gained": 1322,
+     "kills": 40,
+     "battles": 75,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 5,
+     "name": "Moulder",
+     "times_fallen": 0,
+     "favour": 9923,
+     "turns_acted": 157,
+     "status_views": 4,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 341,
+     "fell_cause": 0,
+     "exp_gained": 661,
+     "kills": 0,
+     "battles": 1,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 6,
+     "name": "Vanessa",
+     "times_fallen": 0,
+     "favour": 11340,
+     "turns_acted": 157,
+     "status_views": 13,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 503,
+     "fell_cause": 0,
+     "exp_gained": 1282,
+     "kills": 34,
+     "battles": 63,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 8,
+     "name": "Neimi",
+     "times_fallen": 2,
+     "favour": 8341,
+     "turns_acted": 30,
+     "status_views": 2,
+     "fell_where": 6,
+     "fell_turn": 5,
+     "deployments": 2,
+     "squares_moved": 70,
+     "fell_cause": 2,
+     "exp_gained": 75,
+     "kills": 1,
+     "battles": 5,
+     "killer": 32,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 9,
+     "name": "Colm",
+     "times_fallen": 0,
+     "favour": 10665,
+     "turns_acted": 137,
+     "status_views": 8,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 406,
+     "fell_cause": 0,
+     "exp_gained": 1049,
+     "kills": 14,
+     "battles": 50,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 12,
+     "name": "Lute",
+     "times_fallen": 0,
+     "favour": 11170,
+     "turns_acted": 123,
+     "status_views": 11,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 9,
+     "squares_moved": 326,
+     "fell_cause": 0,
+     "exp_gained": 1284,
+     "kills": 36,
+     "battles": 52,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 13,
+     "name": "Natasha",
+     "times_fallen": 0,
+     "favour": 6280,
+     "turns_acted": 16,
+     "status_views": 1,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 25,
+     "fell_cause": 0,
+     "exp_gained": 36,
+     "kills": 0,
+     "battles": 0,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 15,
+     "name": "Ephraim",
+     "times_fallen": 0,
+     "favour": 10469,
+     "turns_acted": 103,
+     "status_views": 10,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 5,
+     "squares_moved": 316,
+     "fell_cause": 0,
+     "exp_gained": 955,
+     "kills": 35,
+     "battles": 40,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 16,
+     "name": "Forde",
+     "times_fallen": 0,
+     "favour": 7217,
+     "turns_acted": 33,
+     "status_views": 4,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 89,
+     "fell_cause": 0,
+     "exp_gained": 229,
+     "kills": 7,
+     "battles": 9,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 17,
+     "name": "Kyle",
+     "times_fallen": 1,
+     "favour": 8350,
+     "turns_acted": 62,
+     "status_views": 5,
+     "fell_where": 23,
+     "fell_turn": 11,
+     "deployments": 2,
+     "squares_moved": 217,
+     "fell_cause": 2,
+     "exp_gained": 366,
+     "kills": 9,
+     "battles": 23,
+     "killer": 128,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 19,
+     "name": "Artur",
+     "times_fallen": 0,
+     "favour": 11438,
+     "turns_acted": 147,
+     "status_views": 15,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 10,
+     "squares_moved": 340,
+     "fell_cause": 0,
+     "exp_gained": 1344,
+     "kills": 38,
+     "battles": 48,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 32,
+     "name": "Joshua",
+     "times_fallen": 0,
+     "favour": 10910,
+     "turns_acted": 118,
+     "status_views": 6,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 8,
+     "squares_moved": 334,
+     "fell_cause": 0,
+     "exp_gained": 1108,
+     "kills": 37,
+     "battles": 51,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 34,
+     "name": "Tana",
+     "times_fallen": 0,
+     "favour": 7876,
+     "turns_acted": 17,
+     "status_views": 4,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 40,
+     "fell_cause": 0,
+     "exp_gained": 0,
+     "kills": 0,
+     "battles": 0,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 66,
+     "name": "Orson",
+     "times_fallen": 0,
+     "favour": 8458,
+     "turns_acted": 21,
+     "status_views": 4,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 68,
+     "fell_cause": 0,
+     "exp_gained": 42,
+     "kills": 9,
+     "battles": 16,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    }
+   ],
+   "chapter_log": [
+    {
+     "chapter_id": 0,
+     "chapter": "The Fall of Renais",
+     "turns": 3,
+     "time": {
+      "seconds": 552,
+      "text": "0:09:12"
+     }
+    },
+    {
+     "chapter_id": 1,
+     "chapter": "Escape!",
+     "turns": 9,
+     "time": {
+      "seconds": 945,
+      "text": "0:15:45"
+     }
+    },
+    {
+     "chapter_id": 2,
+     "chapter": "The Protected",
+     "turns": 7,
+     "time": {
+      "seconds": 2016,
+      "text": "0:33:36"
+     }
+    },
+    {
+     "chapter_id": 3,
+     "chapter": "The Bandits of Borgo",
+     "turns": 10,
+     "time": {
+      "seconds": 1572,
+      "text": "0:26:12"
+     }
+    },
+    {
+     "chapter_id": 4,
+     "chapter": "Ancient Horrors",
+     "turns": 9,
+     "time": {
+      "seconds": 1710,
+      "text": "0:28:30"
+     }
+    },
+    {
+     "chapter_id": 6,
+     "chapter": "The Empire's Reach",
+     "turns": 12,
+     "time": {
+      "seconds": 1959,
+      "text": "0:32:39"
+     }
+    },
+    {
+     "chapter_id": 5,
+     "chapter": "Unbroken Heart",
+     "turns": 23,
+     "time": {
+      "seconds": 2103,
+      "text": "0:35:03"
+     }
+    },
+    {
+     "chapter_id": 7,
+     "chapter": "Victims of War",
+     "turns": 7,
+     "time": {
+      "seconds": 2580,
+      "text": "0:43:00"
+     }
+    },
+    {
+     "chapter_id": 8,
+     "chapter": "Waterside Renvall",
+     "turns": 12,
+     "time": {
+      "seconds": 1674,
+      "text": "0:27:54"
+     }
+    },
+    {
+     "chapter_id": 9,
+     "chapter": "It's a Trap!",
+     "turns": 24,
+     "time": {
+      "seconds": 3744,
+      "text": "1:02:24"
+     }
+    },
+    {
+     "chapter_id": 23,
+     "chapter": "Fort Rigwald",
+     "turns": 24,
+     "time": {
+      "seconds": 5778,
+      "text": "1:36:18"
+     }
+    }
+   ],
+   "permanent_flags": [
+    12,
+    33,
+    35,
+    36,
+    37,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    175
+   ],
+   "bonus_claimed": 0,
+   "world": {
+    "army_at": "Tower of Valni",
+    "open": [
+     "Border Mulan",
+     "Castle Frelia",
+     "Ide",
+     "Borgo Ridge",
+     "Za'ha Woods",
+     "Serafew",
+     "Adlas Plains",
+     "Renvall",
+     "Fort Rigwald",
+     "Bethroen",
+     "Tower of Valni"
+    ],
+    "cleared": [
+     "Bethroen"
+    ],
+    "paths": 10,
+    "skirmish_sites": [
+     "Ide",
+     "Border Mulan",
+     "Border Mulan"
+    ],
+    "dungeons": [
+     {
+      "name": "Tower of Valni",
+      "exp": 0,
+      "units_used": 0,
+      "turns": 0,
+      "map_time": 0,
+      "enemies": 51,
+      "clears": 0
+     }
+    ]
+   }
+  },
+  {
+   "slot": 3,
+   "used": true,
+   "time": {
+    "seconds": 91787,
+    "text": "25:29:47"
+   },
+   "gold": 17383,
+   "chapter_id": 35,
+   "chapter": "Sacred Stone",
+   "turn": 2,
+   "route": "Ephraim",
+   "hector": false,
+   "difficulty": "Normal",
+   "completed": true,
+   "preparing": false,
+   "playthrough": 2,
+   "settings": {
+    "Animation": "Off",
+    "Game speed": "Fast",
+    "Text speed": "Fast",
+    "Terrain window": "On",
+    "Unit window": "Panel",
+    "Combat preview": "Strategic",
+    "Show objective": "On",
+    "Subtitle help": "On",
+    "Auto cursor": "On",
+    "Auto end turns": "On",
+    "Music": "On",
+    "Sound effects": "On",
+    "Window colour": "4"
+   },
+   "tactician": "",
+   "total_gold": 265410,
+   "units": [
+    {
+     "id": 15,
+     "name": "Ephraim",
+     "class_id": 3,
+     "class": "Great Lord",
+     "level": 12,
+     "exp": 59,
+     "hp": 47,
+     "pow": 24,
+     "skl": 25,
+     "spd": 23,
+     "def": 19,
+     "res": 14,
+     "lck": 17,
+     "con": 10,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 142,
+       "name": "Vidofnir",
+       "uses": 24,
+       "max_uses": 30
+      },
+      {
+       "id": 146,
+       "name": "Siegmund",
+       "uses": 20,
+       "max_uses": 30
+      },
+      {
+       "id": 21,
+       "name": "Slim Lance",
+       "uses": 19,
+       "max_uses": 30
+      },
+      {
+       "id": 22,
+       "name": "Steel Lance",
+       "uses": 11,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eirika",
+       "points": 58,
+       "level": ""
+      },
+      {
+       "with": "Kyle",
+       "points": 44,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 32,
+       "level": ""
+      },
+      {
+       "with": "Myrrh",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 59,
+       "level": ""
+      },
+      {
+       "with": "Duessel",
+       "points": 42,
+       "level": ""
+      },
+      {
+       "with": "Tana",
+       "points": 61,
+       "level": ""
+      }
+     ],
+     "position": [
+      10,
+      6
+     ],
+     "growth": {
+      "level_ups": 27,
+      "average": {
+       "hp": 48.6,
+       "pow": 24.9,
+       "skl": 26,
+       "spd": 24,
+       "def": 18.4,
+       "res": 13.8,
+       "lck": 21.5
+      }
+     }
+    },
+    {
+     "id": 1,
+     "name": "Eirika",
+     "class_id": 4,
+     "class": "Great Lord",
+     "level": 14,
+     "exp": 53,
+     "hp": 41,
+     "pow": 23,
+     "skl": 27,
+     "spd": 30,
+     "def": 9,
+     "res": 17,
+     "lck": 27,
+     "con": 7,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 133,
+       "name": "Sieglinde",
+       "uses": 16,
+       "max_uses": 30
+      },
+      {
+       "id": 145,
+       "name": "Audhulma",
+       "uses": 28,
+       "max_uses": 30
+      },
+      {
+       "id": 5,
+       "name": "Iron Blade",
+       "uses": 1,
+       "max_uses": 35
+      },
+      {
+       "id": 1,
+       "name": "Iron Sword",
+       "uses": 36,
+       "max_uses": 46
+      },
+      {
+       "id": 17,
+       "name": "Runesword",
+       "uses": 12,
+       "max_uses": 15
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ephraim",
+       "points": 58,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 55,
+       "level": ""
+      },
+      {
+       "with": "Saleh",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 36,
+       "level": ""
+      },
+      {
+       "with": "Tana",
+       "points": 38,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 12,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 22,
+       "level": ""
+      }
+     ],
+     "position": [
+      12,
+      6
+     ],
+     "growth": {
+      "level_ups": 26,
+      "average": {
+       "hp": 38.2,
+       "pow": 16.4,
+       "skl": 25.6,
+       "spd": 25.6,
+       "def": 13.8,
+       "res": 13.8,
+       "lck": 20.6
+      }
+     }
+    },
+    {
+     "id": 9,
+     "name": "Colm",
+     "class_id": 23,
+     "class": "Assassin",
+     "level": 18,
+     "exp": 62,
+     "hp": 43,
+     "pow": 20,
+     "skl": 18,
+     "spd": 30,
+     "def": 15,
+     "res": 9,
+     "lck": 28,
+     "con": 8,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [
+      "pow",
+      "spd"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 5,
+       "name": "Iron Blade",
+       "uses": 12,
+       "max_uses": 35
+      },
+      {
+       "id": 14,
+       "name": "Armorslayer",
+       "uses": 6,
+       "max_uses": 18
+      },
+      {
+       "id": 11,
+       "name": "Brave Sword",
+       "uses": 28,
+       "max_uses": 30
+      },
+      {
+       "id": 12,
+       "name": "Shamshir",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 124,
+       "name": "Hoplon Guard",
+       "uses": null,
+       "max_uses": null
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Neimi",
+       "points": 224,
+       "level": "B"
+      },
+      {
+       "with": "Marisa",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rennac",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Moulder",
+       "points": 72,
+       "level": ""
+      },
+      {
+       "with": "Kyle",
+       "points": 5,
+       "level": ""
+      }
+     ],
+     "position": [
+      11,
+      9
+     ],
+     "growth": {
+      "level_ups": 35,
+      "average": {
+       "hp": 47.2,
+       "pow": 19.0,
+       "skl": 18.0,
+       "spd": 30,
+       "def": 13.8,
+       "res": 10.0,
+       "lck": 23.8
+      }
+     }
+    },
+    {
+     "id": 34,
+     "name": "Tana",
+     "class_id": 73,
+     "class": "Falcoknight",
+     "level": 17,
+     "exp": 70,
+     "hp": 43,
+     "pow": 23,
+     "skl": 20,
+     "spd": 28,
+     "def": 13,
+     "res": 15,
+     "lck": 27,
+     "con": 6,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [
+      "pow",
+      "spd"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 5,
+       "name": "Iron Blade",
+       "uses": 14,
+       "max_uses": 35
+      },
+      {
+       "id": 13,
+       "name": "Killing Edge",
+       "uses": 15,
+       "max_uses": 20
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 10,
+       "max_uses": 20
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 43,
+       "max_uses": 45
+      },
+      {
+       "id": 113,
+       "name": "Fili Shield",
+       "uses": null,
+       "max_uses": null
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 250
+      },
+      {
+       "weapon": "Lance",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ephraim",
+       "points": 61,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 38,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      10,
+      8
+     ],
+     "growth": {
+      "level_ups": 32,
+      "average": {
+       "hp": 45.8,
+       "pow": 23,
+       "skl": 21.8,
+       "spd": 28,
+       "def": 14.4,
+       "res": 17.0,
+       "lck": 27.2
+      }
+     }
+    },
+    {
+     "id": 19,
+     "name": "Artur",
+     "class_id": 39,
+     "class": "Sage",
+     "level": 12,
+     "exp": 95,
+     "hp": 37,
+     "pow": 24,
+     "skl": 21,
+     "spd": 25,
+     "def": 13,
+     "res": 25,
+     "lck": 7,
+     "con": 7,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [
+      "res"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 59,
+       "name": "Bolting",
+       "uses": 5,
+       "max_uses": 5
+      },
+      {
+       "id": 76,
+       "name": "Mend",
+       "uses": 12,
+       "max_uses": 20
+      },
+      {
+       "id": 56,
+       "name": "Fire",
+       "uses": 22,
+       "max_uses": 40
+      },
+      {
+       "id": 135,
+       "name": "Ivaldi",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 91,
+       "name": "Angelic Robe",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "C",
+       "points": 103
+      },
+      {
+       "weapon": "Anima",
+       "rank": "A",
+       "points": 231
+      },
+      {
+       "weapon": "Light",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Lute",
+       "points": 160,
+       "level": "C"
+      },
+      {
+       "with": "Tethys",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Neimi",
+       "points": 212,
+       "level": "B"
+      },
+      {
+       "with": "Joshua",
+       "points": 5,
+       "level": ""
+      }
+     ],
+     "position": [
+      12,
+      11
+     ],
+     "growth": {
+      "level_ups": 29,
+      "average": {
+       "hp": 39.0,
+       "pow": 21.5,
+       "skl": 20.5,
+       "spd": 19.6,
+       "def": 9.3,
+       "res": 24.9,
+       "lck": 9.2
+      }
+     }
+    },
+    {
+     "id": 12,
+     "name": "Lute",
+     "class_id": 40,
+     "class": "Sage",
+     "level": 14,
+     "exp": 10,
+     "hp": 35,
+     "pow": 27,
+     "skl": 18,
+     "spd": 24,
+     "def": 13,
+     "res": 17,
+     "lck": 25,
+     "con": 4,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 65,
+       "name": "Divine",
+       "uses": 19,
+       "max_uses": 25
+      },
+      {
+       "id": 75,
+       "name": "Heal",
+       "uses": 19,
+       "max_uses": 30
+      },
+      {
+       "id": 60,
+       "name": "Fimbulvetr",
+       "uses": 15,
+       "max_uses": 20
+      },
+      {
+       "id": 58,
+       "name": "Elfire",
+       "uses": 6,
+       "max_uses": 30
+      },
+      {
+       "id": 62,
+       "name": "Excalibur",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "C",
+       "points": 101
+      },
+      {
+       "weapon": "Anima",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Light",
+       "rank": "A",
+       "points": 232
+      }
+     ],
+     "supports": [
+      {
+       "with": "Artur",
+       "points": 160,
+       "level": "C"
+      },
+      {
+       "with": "Ross",
+       "points": 7,
+       "level": ""
+      },
+      {
+       "with": "Knoll",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Kyle",
+       "points": 8,
+       "level": ""
+      },
+      {
+       "with": "Vanessa",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      10,
+      10
+     ],
+     "growth": {
+      "level_ups": 32,
+      "average": {
+       "hp": 34.4,
+       "pow": 27.8,
+       "skl": 16.6,
+       "spd": 21.4,
+       "def": 10.8,
+       "res": 20.8,
+       "lck": 22.4
+      }
+     }
+    },
+    {
+     "id": 8,
+     "name": "Neimi",
+     "class_id": 28,
+     "class": "Sniper",
+     "level": 11,
+     "exp": 9,
+     "hp": 39,
+     "pow": 19,
+     "skl": 18,
+     "spd": 22,
+     "def": 9,
+     "res": 23,
+     "lck": 23,
+     "con": 6,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 51,
+       "name": "Short Bow",
+       "uses": 20,
+       "max_uses": 22
+      },
+      {
+       "id": 47,
+       "name": "Silver Bow",
+       "uses": 12,
+       "max_uses": 20
+      },
+      {
+       "id": 50,
+       "name": "Brave Bow",
+       "uses": 27,
+       "max_uses": 30
+      },
+      {
+       "id": 148,
+       "name": "Nidhogg",
+       "uses": 20,
+       "max_uses": 30
+      },
+      {
+       "id": 52,
+       "name": "Longbow",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Colm",
+       "points": 224,
+       "level": "B"
+      },
+      {
+       "with": "Garcia",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Artur",
+       "points": 212,
+       "level": "B"
+      },
+      {
+       "with": "Gilliam",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      12,
+      10
+     ],
+     "growth": {
+      "level_ups": 29,
+      "average": {
+       "hp": 37.0,
+       "pow": 20.1,
+       "skl": 20.5,
+       "spd": 24.4,
+       "def": 9.3,
+       "res": 14.2,
+       "lck": 18.5
+      }
+     }
+    },
+    {
+     "id": 4,
+     "name": "Franz",
+     "class_id": 53,
+     "class": "Great Knight",
+     "level": 13,
+     "exp": 98,
+     "hp": 44,
+     "pow": 22,
+     "skl": 20,
+     "spd": 21,
+     "def": 18,
+     "res": 9,
+     "lck": 14,
+     "con": 13,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 23,
+       "name": "Silver Lance",
+       "uses": 13,
+       "max_uses": 20
+      },
+      {
+       "id": 5,
+       "name": "Iron Blade",
+       "uses": 23,
+       "max_uses": 35
+      },
+      {
+       "id": 147,
+       "name": "Garm",
+       "uses": 26,
+       "max_uses": 30
+      },
+      {
+       "id": 36,
+       "name": "Killer Axe",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 22,
+       "name": "Steel Lance",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 250
+      },
+      {
+       "weapon": "Lance",
+       "rank": "A",
+       "points": 250
+      },
+      {
+       "weapon": "Axe",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Seth",
+       "points": 83,
+       "level": "C"
+      },
+      {
+       "with": "Gilliam",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Natasha",
+       "points": 12,
+       "level": ""
+      }
+     ],
+     "position": [
+      11,
+      11
+     ],
+     "growth": {
+      "level_ups": 31,
+      "average": {
+       "hp": 47.8,
+       "pow": 21.4,
+       "skl": 18.4,
+       "spd": 24,
+       "def": 15.8,
+       "res": 8.2,
+       "lck": 14.4
+      }
+     }
+    },
+    {
+     "id": 5,
+     "name": "Moulder",
+     "class_id": 43,
+     "class": "Bishop",
+     "level": 18,
+     "exp": 30,
+     "hp": 45,
+     "pow": 23,
+     "skl": 21,
+     "spd": 24,
+     "def": 13,
+     "res": 15,
+     "lck": 5,
+     "con": 11,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 79,
+       "name": "Fortify",
+       "uses": 6,
+       "max_uses": 8
+      },
+      {
+       "id": 78,
+       "name": "Physic",
+       "uses": 14,
+       "max_uses": 15
+      },
+      {
+       "id": 76,
+       "name": "Mend",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 65,
+       "name": "Divine",
+       "uses": 23,
+       "max_uses": 25
+      },
+      {
+       "id": 140,
+       "name": "Latona",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Light",
+       "rank": "A",
+       "points": 241
+      }
+     ],
+     "supports": [
+      {
+       "with": "Vanessa",
+       "points": 21,
+       "level": ""
+      },
+      {
+       "with": "Colm",
+       "points": 72,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      10,
+      12
+     ],
+     "growth": {
+      "level_ups": 34,
+      "average": {
+       "hp": 46.8,
+       "pow": 19.6,
+       "skl": 24.0,
+       "spd": 22.6,
+       "def": 13.5,
+       "res": 15.5,
+       "lck": 7.8
+      }
+     }
+    },
+    {
+     "id": 25,
+     "name": "L'Arachel",
+     "class_id": 75,
+     "class": "Troubadour",
+     "level": 11,
+     "exp": 56,
+     "hp": 22,
+     "pow": 9,
+     "skl": 10,
+     "spd": 14,
+     "def": 5,
+     "res": 11,
+     "lck": 17,
+     "con": 5,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 76,
+       "name": "Mend",
+       "uses": 19,
+       "max_uses": 20
+      },
+      {
+       "id": 75,
+       "name": "Heal",
+       "uses": 17,
+       "max_uses": 30
+      },
+      {
+       "id": 88,
+       "name": "Unlock",
+       "uses": 8,
+       "max_uses": 10
+      },
+      {
+       "id": 80,
+       "name": "Restore",
+       "uses": 5,
+       "max_uses": 10
+      },
+      {
+       "id": 87,
+       "name": "Hammerne",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Dozla",
+       "points": 43,
+       "level": ""
+      },
+      {
+       "with": "Rennac",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Joshua",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 36,
+       "level": ""
+      },
+      {
+       "with": "Ephraim",
+       "points": 59,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 5,
+       "level": ""
+      }
+     ],
+     "position": [
+      9,
+      12
+     ],
+     "growth": {
+      "level_ups": 8,
+      "average": {
+       "hp": 21.6,
+       "pow": 10.0,
+       "skl": 9.6,
+       "spd": 13.6,
+       "def": 6.2,
+       "res": 12.0,
+       "lck": 17.2
+      }
+     }
+    },
+    {
+     "id": 2,
+     "name": "Seth",
+     "class_id": 7,
+     "class": "Paladin",
+     "level": 15,
+     "exp": 31,
+     "hp": 44,
+     "pow": 20,
+     "skl": 20,
+     "spd": 18,
+     "def": 17,
+     "res": 12,
+     "lck": 14,
+     "con": 11,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 15,
+       "name": "Wyrmslayer",
+       "uses": 24,
+       "max_uses": 30
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 16,
+       "max_uses": 45
+      },
+      {
+       "id": 141,
+       "name": "Dragonspear",
+       "uses": 24,
+       "max_uses": 30
+      },
+      {
+       "id": 3,
+       "name": "Steel Sword",
+       "uses": 18,
+       "max_uses": 30
+      },
+      {
+       "id": 25,
+       "name": "Brave Lance",
+       "uses": 28,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Lance",
+       "rank": "A",
+       "points": 250
+      }
+     ],
+     "supports": [
+      {
+       "with": "Franz",
+       "points": 83,
+       "level": "C"
+      },
+      {
+       "with": "Eirika",
+       "points": 55,
+       "level": ""
+      },
+      {
+       "with": "Garcia",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Natasha",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      11,
+      7
+     ],
+     "growth": {
+      "level_ups": 14,
+      "average": {
+       "hp": 42.6,
+       "pow": 21.0,
+       "skl": 19.3,
+       "spd": 18.3,
+       "def": 16.6,
+       "res": 12.2,
+       "lck": 16.5
+      }
+     }
+    },
+    {
+     "id": 29,
+     "name": "Duessel",
+     "class_id": 53,
+     "class": "Great Knight",
+     "level": 10,
+     "exp": 45,
+     "hp": 42,
+     "pow": 19,
+     "skl": 13,
+     "spd": 13,
+     "def": 19,
+     "res": 11,
+     "lck": 8,
+     "con": 15,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 29,
+       "name": "Spear",
+       "uses": 11,
+       "max_uses": 15
+      },
+      {
+       "id": 35,
+       "name": "Brave Axe",
+       "uses": 25,
+       "max_uses": 30
+      },
+      {
+       "id": 43,
+       "name": "Swordslayer",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 13,
+       "name": "Killing Edge",
+       "uses": 15,
+       "max_uses": 20
+      },
+      {
+       "id": 30,
+       "name": "Axereaver",
+       "uses": 15,
+       "max_uses": 15
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 195
+      },
+      {
+       "weapon": "Lance",
+       "rank": "A",
+       "points": 188
+      },
+      {
+       "weapon": "Axe",
+       "rank": "A",
+       "points": 190
+      }
+     ],
+     "supports": [
+      {
+       "with": "Cormag",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Knoll",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Ephraim",
+       "points": 42,
+       "level": ""
+      }
+     ],
+     "position": [
+      12,
+      12
+     ],
+     "growth": {
+      "level_ups": 2,
+      "average": {
+       "hp": 42.7,
+       "pow": 18.1,
+       "skl": 12.8,
+       "spd": 12.6,
+       "def": 17.9,
+       "res": 9.6,
+       "lck": 8.4
+      }
+     }
+    },
+    {
+     "id": 26,
+     "name": "Dozla",
+     "class_id": 67,
+     "class": "Berserker",
+     "level": 5,
+     "exp": 8,
+     "hp": 45,
+     "pow": 16,
+     "skl": 12,
+     "spd": 12,
+     "def": 12,
+     "res": 6,
+     "lck": 6,
+     "con": 16,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 32,
+       "name": "Steel Axe",
+       "uses": 18,
+       "max_uses": 30
+      },
+      {
+       "id": 134,
+       "name": "Battle Axe",
+       "uses": 12,
+       "max_uses": 20
+      },
+      {
+       "id": 36,
+       "name": "Killer Axe",
+       "uses": 18,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "B",
+       "points": 180
+      }
+     ],
+     "supports": [
+      {
+       "with": "L'Arachel",
+       "points": 43,
+       "level": ""
+      },
+      {
+       "with": "Myrrh",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rennac",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Ewan",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Garcia",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 4,
+      "average": {
+       "hp": 46.4,
+       "pow": 18.0,
+       "skl": 12.4,
+       "spd": 10.6,
+       "def": 12.2,
+       "res": 7.0,
+       "lck": 5.2
+      }
+     }
+    },
+    {
+     "id": 30,
+     "name": "Myrrh",
+     "class_id": 60,
+     "class": "Manakete",
+     "level": 15,
+     "exp": 76,
+     "hp": 34,
+     "pow": 17,
+     "skl": 15,
+     "spd": 16,
+     "def": 20,
+     "res": 12,
+     "lck": 4,
+     "con": 5,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [
+      "def"
+     ],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 170,
+       "name": "Dragonstone",
+       "uses": 32,
+       "max_uses": 50
+      },
+      {
+       "id": 109,
+       "name": "Elixir",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 18,
+       "name": "Lancereaver",
+       "uses": 15,
+       "max_uses": 15
+      },
+      {
+       "id": 111,
+       "name": "Antitoxin",
+       "uses": 2,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [],
+     "supports": [
+      {
+       "with": "Saleh",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dozla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Ephraim",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 14,
+      "average": {
+       "hp": 33.2,
+       "pow": 15.6,
+       "skl": 12.9,
+       "spd": 14.1,
+       "def": 20,
+       "res": 11.2,
+       "lck": 7.2
+      }
+     }
+    },
+    {
+     "id": 16,
+     "name": "Forde",
+     "class_id": 5,
+     "class": "Cavalier",
+     "level": 9,
+     "exp": 70,
+     "hp": 27,
+     "pow": 10,
+     "skl": 10,
+     "spd": 9,
+     "def": 8,
+     "res": 3,
+     "lck": 8,
+     "con": 9,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 36
+      },
+      {
+       "weapon": "Lance",
+       "rank": "C",
+       "points": 104
+      }
+     ],
+     "supports": [
+      {
+       "with": "Kyle",
+       "points": 66,
+       "level": ""
+      },
+      {
+       "with": "Vanessa",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Ephraim",
+       "points": 32,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 22,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 7,
+     "name": "Ross",
+     "class_id": 61,
+     "class": "Journeyman",
+     "level": 3,
+     "exp": 0,
+     "hp": 17,
+     "pow": 6,
+     "skl": 2,
+     "spd": 3,
+     "def": 3,
+     "res": 0,
+     "lck": 9,
+     "con": 8,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "E",
+       "points": 7
+      }
+     ],
+     "supports": [
+      {
+       "with": "Garcia",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 7,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Ewan",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Gerik",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 2,
+      "average": {
+       "hp": 16.4,
+       "pow": 6.0,
+       "skl": 2.7,
+       "spd": 3.6,
+       "def": 3.5,
+       "res": 0.4,
+       "lck": 8.8
+      }
+     }
+    },
+    {
+     "id": 13,
+     "name": "Natasha",
+     "class_id": 74,
+     "class": "Cleric",
+     "level": 1,
+     "exp": 36,
+     "hp": 18,
+     "pow": 2,
+     "skl": 4,
+     "spd": 8,
+     "def": 2,
+     "res": 6,
+     "lck": 6,
+     "con": 4,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "D",
+       "points": 40
+      }
+     ],
+     "supports": [
+      {
+       "with": "Joshua",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Knoll",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Cormag",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 12,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 18.0,
+       "pow": 2.0,
+       "skl": 4.0,
+       "spd": 8.0,
+       "def": 2.0,
+       "res": 6.0,
+       "lck": 6.0
+      }
+     }
+    },
+    {
+     "id": 6,
+     "name": "Vanessa",
+     "class_id": 72,
+     "class": "Pegasus Kn.",
+     "level": 1,
+     "exp": 11,
+     "hp": 17,
+     "pow": 5,
+     "skl": 7,
+     "spd": 11,
+     "def": 6,
+     "res": 5,
+     "lck": 4,
+     "con": 5,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 36
+      }
+     ],
+     "supports": [
+      {
+       "with": "Moulder",
+       "points": 21,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Forde",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 17.0,
+       "pow": 5.0,
+       "skl": 7.0,
+       "spd": 11.0,
+       "def": 6.0,
+       "res": 5.0,
+       "lck": 4.0
+      }
+     }
+    },
+    {
+     "id": 31,
+     "name": "Knoll",
+     "class_id": 45,
+     "class": "Shaman",
+     "level": 10,
+     "exp": 50,
+     "hp": 21,
+     "pow": 12,
+     "skl": 9,
+     "spd": 8,
+     "def": 2,
+     "res": 10,
+     "lck": 0,
+     "con": 7,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Dark",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 71,
+       "name": "Nosferatu",
+       "uses": 19,
+       "max_uses": 20
+      },
+      {
+       "id": 69,
+       "name": "Flux",
+       "uses": 45,
+       "max_uses": 45
+      },
+      {
+       "id": 108,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Dark",
+       "rank": "C",
+       "points": 73
+      }
+     ],
+     "supports": [
+      {
+       "with": "Natasha",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Duessel",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 10,
+     "name": "Garcia",
+     "class_id": 64,
+     "class": "Warrior",
+     "level": 6,
+     "exp": 89,
+     "hp": 48,
+     "pow": 19,
+     "skl": 22,
+     "spd": 8,
+     "def": 12,
+     "res": 8,
+     "lck": 12,
+     "con": 16,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 39,
+       "name": "Devil Axe",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 32,
+       "name": "Steel Axe",
+       "uses": 25,
+       "max_uses": 30
+      },
+      {
+       "id": 45,
+       "name": "Iron Bow",
+       "uses": 12,
+       "max_uses": 45
+      },
+      {
+       "id": 42,
+       "name": "Swordreaver",
+       "uses": 13,
+       "max_uses": 15
+      },
+      {
+       "id": 45,
+       "name": "Iron Bow",
+       "uses": 45,
+       "max_uses": 45
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Bow",
+       "rank": "C",
+       "points": 82
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ross",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dozla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 21,
+      "average": {
+       "hp": 47.8,
+       "pow": 22.6,
+       "skl": 17.4,
+       "spd": 11.2,
+       "def": 13.2,
+       "res": 7.2,
+       "lck": 11.4
+      }
+     }
+    },
+    {
+     "id": 3,
+     "name": "Gilliam",
+     "class_id": 9,
+     "class": "Knight",
+     "level": 8,
+     "exp": 70,
+     "hp": 27,
+     "pow": 11,
+     "skl": 6,
+     "spd": 4,
+     "def": 12,
+     "res": 5,
+     "lck": 3,
+     "con": 14,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 43,
+       "max_uses": 45
+      },
+      {
+       "id": 20,
+       "name": "Iron Lance",
+       "uses": 21,
+       "max_uses": 45
+      },
+      {
+       "id": 21,
+       "name": "Slim Lance",
+       "uses": 29,
+       "max_uses": 30
+      },
+      {
+       "id": 22,
+       "name": "Steel Lance",
+       "uses": 22,
+       "max_uses": 30
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 16,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 129
+      }
+     ],
+     "supports": [
+      {
+       "with": "Garcia",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Moulder",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Neimi",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 4,
+      "average": {
+       "hp": 28.6,
+       "pow": 10.8,
+       "skl": 7.4,
+       "spd": 4.2,
+       "def": 11.2,
+       "res": 3.8,
+       "lck": 4.2
+      }
+     }
+    },
+    {
+     "id": 32,
+     "name": "Joshua",
+     "class_id": 19,
+     "class": "Myrmidon",
+     "level": 5,
+     "exp": 0,
+     "hp": 24,
+     "pow": 8,
+     "skl": 13,
+     "spd": 14,
+     "def": 5,
+     "res": 2,
+     "lck": 7,
+     "con": 8,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "C",
+       "points": 71
+      }
+     ],
+     "supports": [
+      {
+       "with": "Natasha",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Innes",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Artur",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Gerik",
+       "points": 15,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 17,
+     "name": "Kyle",
+     "class_id": 5,
+     "class": "Cavalier",
+     "level": 8,
+     "exp": 58,
+     "hp": 28,
+     "pow": 10,
+     "skl": 9,
+     "spd": 7,
+     "def": 11,
+     "res": 2,
+     "lck": 6,
+     "con": 10,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 42
+      },
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 123
+      }
+     ],
+     "supports": [
+      {
+       "with": "Forde",
+       "points": 66,
+       "level": ""
+      },
+      {
+       "with": "Ephraim",
+       "points": 44,
+       "level": ""
+      },
+      {
+       "with": "Syrene",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Colm",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Lute",
+       "points": 8,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 18,
+     "name": "Amelia",
+     "class_id": 71,
+     "class": "Recruit",
+     "level": 1,
+     "exp": 0,
+     "hp": 16,
+     "pow": 4,
+     "skl": 3,
+     "spd": 4,
+     "def": 2,
+     "res": 3,
+     "lck": 6,
+     "con": 6,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "E",
+       "points": 1
+      }
+     ],
+     "supports": [
+      {
+       "with": "Neimi",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Duessel",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Ewan",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Ross",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Franz",
+       "points": 5,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 14,
+     "name": "Cormag",
+     "class_id": 31,
+     "class": "Wyvern Rider",
+     "level": 9,
+     "exp": 0,
+     "hp": 30,
+     "pow": 14,
+     "skl": 9,
+     "spd": 10,
+     "def": 12,
+     "res": 2,
+     "lck": 4,
+     "con": 11,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "C",
+       "points": 71
+      }
+     ],
+     "supports": [
+      {
+       "with": "Duessel",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Tana",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Natasha",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Artur",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Seth",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 24,
+     "name": "Ewan",
+     "class_id": 62,
+     "class": "Pupil",
+     "level": 1,
+     "exp": 0,
+     "hp": 15,
+     "pow": 3,
+     "skl": 2,
+     "spd": 5,
+     "def": 0,
+     "res": 3,
+     "lck": 5,
+     "con": 5,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Anima",
+       "rank": "E",
+       "points": 1
+      }
+     ],
+     "supports": [
+      {
+       "with": "Tethys",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Saleh",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Dozla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Amelia",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Ross",
+       "points": 5,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 22,
+     "name": "Marisa",
+     "class_id": 20,
+     "class": "Myrmidon",
+     "level": 5,
+     "exp": 0,
+     "hp": 23,
+     "pow": 7,
+     "skl": 12,
+     "spd": 13,
+     "def": 4,
+     "res": 3,
+     "lck": 9,
+     "con": 5,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 31
+      }
+     ],
+     "supports": [
+      {
+       "with": "Tana",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Tethys",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Gerik",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Joshua",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Colm",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 21,
+     "name": "Tethys",
+     "class_id": 77,
+     "class": "Dancer",
+     "level": 1,
+     "exp": 31,
+     "hp": 18,
+     "pow": 1,
+     "skl": 2,
+     "spd": 12,
+     "def": 5,
+     "res": 4,
+     "lck": 10,
+     "con": 5,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 95,
+       "name": "Goddess Icon",
+       "uses": 1,
+       "max_uses": 1
+      },
+      {
+       "id": 109,
+       "name": "Elixir",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [],
+     "supports": [
+      {
+       "with": "Ewan",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Gerik",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rennac",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Artur",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 18.0,
+       "pow": 1.0,
+       "skl": 2.0,
+       "spd": 12.0,
+       "def": 5.0,
+       "res": 4.0,
+       "lck": 10.0
+      }
+     }
+    },
+    {
+     "id": 20,
+     "name": "Gerik",
+     "class_id": 15,
+     "class": "Mercenary",
+     "level": 10,
+     "exp": 1,
+     "hp": 32,
+     "pow": 14,
+     "skl": 13,
+     "spd": 13,
+     "def": 10,
+     "res": 4,
+     "lck": 8,
+     "con": 13,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "C",
+       "points": 71
+      }
+     ],
+     "supports": [
+      {
+       "with": "Innes",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Tethys",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Marisa",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Saleh",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Joshua",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Ross",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 32.0,
+       "pow": 14.0,
+       "skl": 13.0,
+       "spd": 13.0,
+       "def": 10.0,
+       "res": 4.0,
+       "lck": 8.0
+      }
+     }
+    },
+    {
+     "id": 28,
+     "name": "Rennac",
+     "class_id": 51,
+     "class": "Rogue",
+     "level": 1,
+     "exp": 0,
+     "hp": 28,
+     "pow": 10,
+     "skl": 16,
+     "spd": 17,
+     "def": 9,
+     "res": 11,
+     "lck": 5,
+     "con": 7,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Dark",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "B",
+       "points": 121
+      }
+     ],
+     "supports": [
+      {
+       "with": "Tethys",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Dozla",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Colm",
+       "points": 5,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 11,
+     "name": "Innes",
+     "class_id": 27,
+     "class": "Sniper",
+     "level": 3,
+     "exp": 59,
+     "hp": 33,
+     "pow": 15,
+     "skl": 15,
+     "spd": 17,
+     "def": 12,
+     "res": 10,
+     "lck": 14,
+     "con": 9,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "A",
+       "points": 196
+      }
+     ],
+     "supports": [
+      {
+       "with": "Gerik",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Vanessa",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Tana",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Joshua",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "L'Arachel",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 12,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 23,
+     "name": "Saleh",
+     "class_id": 39,
+     "class": "Sage",
+     "level": 4,
+     "exp": 73,
+     "hp": 30,
+     "pow": 17,
+     "skl": 19,
+     "spd": 15,
+     "def": 9,
+     "res": 14,
+     "lck": 11,
+     "con": 8,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "C",
+       "points": 71
+      },
+      {
+       "weapon": "Anima",
+       "rank": "A",
+       "points": 215
+      },
+      {
+       "weapon": "Light",
+       "rank": "B",
+       "points": 121
+      }
+     ],
+     "supports": [
+      {
+       "with": "Myrrh",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Ewan",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Gerik",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Eirika",
+       "points": 5,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": null
+    },
+    {
+     "id": 33,
+     "name": "Syrene",
+     "class_id": 73,
+     "class": "Falcoknight",
+     "level": 1,
+     "exp": 37,
+     "hp": 27,
+     "pow": 12,
+     "skl": 13,
+     "spd": 15,
+     "def": 10,
+     "res": 12,
+     "lck": 12,
+     "con": 7,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "C",
+       "points": 71
+      },
+      {
+       "weapon": "Lance",
+       "rank": "A",
+       "points": 183
+      }
+     ],
+     "supports": [
+      {
+       "with": "Kyle",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Vanessa",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Moulder",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Gilliam",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Tana",
+       "points": 20,
+       "level": ""
+      }
+     ],
+     "position": null,
+     "growth": {
+      "level_ups": 0,
+      "average": {
+       "hp": 27.0,
+       "pow": 12.0,
+       "skl": 13.0,
+       "spd": 15.0,
+       "def": 10.0,
+       "res": 12.0,
+       "lck": 12.0
+      }
+     }
+    }
+   ],
+   "convoy": [
+    {
+     "id": 20,
+     "name": "Iron Lance",
+     "uses": 1,
+     "max_uses": 45
+    },
+    {
+     "id": 20,
+     "name": "Iron Lance",
+     "uses": 7,
+     "max_uses": 45
+    },
+    {
+     "id": 20,
+     "name": "Iron Lance",
+     "uses": 13,
+     "max_uses": 45
+    },
+    {
+     "id": 20,
+     "name": "Iron Lance",
+     "uses": 15,
+     "max_uses": 45
+    },
+    {
+     "id": 20,
+     "name": "Iron Lance",
+     "uses": 38,
+     "max_uses": 45
+    },
+    {
+     "id": 20,
+     "name": "Iron Lance",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 22,
+     "name": "Steel Lance",
+     "uses": 4,
+     "max_uses": 30
+    },
+    {
+     "id": 22,
+     "name": "Steel Lance",
+     "uses": 14,
+     "max_uses": 30
+    },
+    {
+     "id": 22,
+     "name": "Steel Lance",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 22,
+     "name": "Steel Lance",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 22,
+     "name": "Steel Lance",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 22,
+     "name": "Steel Lance",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 28,
+     "name": "Javelin",
+     "uses": 4,
+     "max_uses": 20
+    },
+    {
+     "id": 28,
+     "name": "Javelin",
+     "uses": 19,
+     "max_uses": 20
+    },
+    {
+     "id": 29,
+     "name": "Spear",
+     "uses": 2,
+     "max_uses": 15
+    },
+    {
+     "id": 150,
+     "name": "Short Spear",
+     "uses": 4,
+     "max_uses": 18
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 11,
+     "max_uses": 45
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 18,
+     "max_uses": 45
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 31,
+     "name": "Iron Axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 32,
+     "name": "Steel Axe",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 38,
+     "name": "Hammer",
+     "uses": 2,
+     "max_uses": 20
+    },
+    {
+     "id": 38,
+     "name": "Hammer",
+     "uses": 6,
+     "max_uses": 20
+    },
+    {
+     "id": 38,
+     "name": "Hammer",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 38,
+     "name": "Hammer",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 39,
+     "name": "Devil Axe",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 40,
+     "name": "Hand Axe",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 40,
+     "name": "Hand Axe",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 41,
+     "name": "Tomahawk",
+     "uses": 15,
+     "max_uses": 15
+    },
+    {
+     "id": 43,
+     "name": "Swordslayer",
+     "uses": 6,
+     "max_uses": 20
+    },
+    {
+     "id": 44,
+     "name": "Hatchet",
+     "uses": 47,
+     "max_uses": 50
+    },
+    {
+     "id": 45,
+     "name": "Iron Bow",
+     "uses": 4,
+     "max_uses": 45
+    },
+    {
+     "id": 45,
+     "name": "Iron Bow",
+     "uses": 25,
+     "max_uses": 45
+    },
+    {
+     "id": 45,
+     "name": "Iron Bow",
+     "uses": 33,
+     "max_uses": 45
+    },
+    {
+     "id": 45,
+     "name": "Iron Bow",
+     "uses": 34,
+     "max_uses": 45
+    },
+    {
+     "id": 45,
+     "name": "Iron Bow",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 45,
+     "name": "Iron Bow",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 46,
+     "name": "Steel Bow",
+     "uses": 7,
+     "max_uses": 30
+    },
+    {
+     "id": 46,
+     "name": "Steel Bow",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 46,
+     "name": "Steel Bow",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 51,
+     "name": "Short Bow",
+     "uses": 22,
+     "max_uses": 22
+    },
+    {
+     "id": 1,
+     "name": "Iron Sword",
+     "uses": 1,
+     "max_uses": 46
+    },
+    {
+     "id": 1,
+     "name": "Iron Sword",
+     "uses": 5,
+     "max_uses": 46
+    },
+    {
+     "id": 1,
+     "name": "Iron Sword",
+     "uses": 6,
+     "max_uses": 46
+    },
+    {
+     "id": 1,
+     "name": "Iron Sword",
+     "uses": 7,
+     "max_uses": 46
+    },
+    {
+     "id": 1,
+     "name": "Iron Sword",
+     "uses": 10,
+     "max_uses": 46
+    },
+    {
+     "id": 75,
+     "name": "Heal",
+     "uses": 6,
+     "max_uses": 30
+    },
+    {
+     "id": 75,
+     "name": "Heal",
+     "uses": 6,
+     "max_uses": 30
+    },
+    {
+     "id": 75,
+     "name": "Heal",
+     "uses": 21,
+     "max_uses": 30
+    },
+    {
+     "id": 80,
+     "name": "Restore",
+     "uses": 5,
+     "max_uses": 10
+    },
+    {
+     "id": 85,
+     "name": "Rescue",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 86,
+     "name": "Torch",
+     "uses": 7,
+     "max_uses": 10
+    },
+    {
+     "id": 89,
+     "name": "Barrier",
+     "uses": 14,
+     "max_uses": 15
+    },
+    {
+     "id": 63,
+     "name": "Lightning",
+     "uses": 11,
+     "max_uses": 35
+    },
+    {
+     "id": 64,
+     "name": "Shine",
+     "uses": 9,
+     "max_uses": 30
+    },
+    {
+     "id": 65,
+     "name": "Divine",
+     "uses": 25,
+     "max_uses": 25
+    },
+    {
+     "id": 56,
+     "name": "Fire",
+     "uses": 27,
+     "max_uses": 40
+    },
+    {
+     "id": 100,
+     "name": "Hero Crest",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 101,
+     "name": "Knight Crest",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 101,
+     "name": "Knight Crest",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 104,
+     "name": "Guiding Ring",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 2,
+     "max_uses": 3
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 2,
+     "max_uses": 3
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 2,
+     "max_uses": 3
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 110,
+     "name": "Pure Water",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 111,
+     "name": "Antitoxin",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 70,
+     "name": "Luna",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 74,
+     "name": "Gleipnir",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 71,
+     "name": "Nosferatu",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 73,
+     "name": "Fenrir",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 106,
+     "name": "Door Key",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 106,
+     "name": "Door Key",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 6,
+     "name": "Steel Blade",
+     "uses": 25,
+     "max_uses": 25
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 57,
+     "name": "Thunder",
+     "uses": 13,
+     "max_uses": 35
+    },
+    {
+     "id": 58,
+     "name": "Elfire",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 2,
+     "max_uses": 3
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 3,
+     "name": "Steel Sword",
+     "uses": 27,
+     "max_uses": 30
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 1,
+     "max_uses": 3
+    },
+    {
+     "id": 108,
+     "name": "Vulnerary",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 1,
+     "name": "Iron Sword",
+     "uses": 40,
+     "max_uses": 46
+    },
+    {
+     "id": 109,
+     "name": "Elixir",
+     "uses": 2,
+     "max_uses": 3
+    },
+    {
+     "id": 6,
+     "name": "Steel Blade",
+     "uses": 25,
+     "max_uses": 25
+    },
+    {
+     "id": 106,
+     "name": "Door Key",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 106,
+     "name": "Door Key",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 136,
+     "name": "Master Seal",
+     "uses": 1,
+     "max_uses": 1
+    }
+   ],
+   "records": [
+    {
+     "id": 1,
+     "name": "Eirika",
+     "times_fallen": 1,
+     "favour": 15490,
+     "turns_acted": 200,
+     "status_views": 28,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 20,
+     "squares_moved": 943,
+     "fell_cause": 0,
+     "exp_gained": 2699,
+     "kills": 104,
+     "battles": 170,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 2,
+     "name": "Seth",
+     "times_fallen": 1,
+     "favour": 10645,
+     "turns_acted": 200,
+     "status_views": 32,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 26,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 1431,
+     "kills": 172,
+     "battles": 243,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 3,
+     "name": "Gilliam",
+     "times_fallen": 2,
+     "favour": 7301,
+     "turns_acted": 192,
+     "status_views": 12,
+     "fell_where": 37,
+     "fell_turn": 7,
+     "deployments": 12,
+     "squares_moved": 435,
+     "fell_cause": 2,
+     "exp_gained": 470,
+     "kills": 7,
+     "battles": 40,
+     "killer": 181,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 4,
+     "name": "Franz",
+     "times_fallen": 2,
+     "favour": 16371,
+     "turns_acted": 200,
+     "status_views": 50,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 39,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 3198,
+     "kills": 201,
+     "battles": 331,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 5,
+     "name": "Moulder",
+     "times_fallen": 0,
+     "favour": 16384,
+     "turns_acted": 200,
+     "status_views": 41,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 44,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 3430,
+     "kills": 86,
+     "battles": 105,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 6,
+     "name": "Vanessa",
+     "times_fallen": 0,
+     "favour": 0,
+     "turns_acted": 20,
+     "status_views": 1,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 47,
+     "fell_cause": 0,
+     "exp_gained": 11,
+     "kills": 0,
+     "battles": 1,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 7,
+     "name": "Ross",
+     "times_fallen": 0,
+     "favour": 0,
+     "turns_acted": 40,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 2,
+     "squares_moved": 100,
+     "fell_cause": 0,
+     "exp_gained": 200,
+     "kills": 2,
+     "battles": 4,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 8,
+     "name": "Neimi",
+     "times_fallen": 0,
+     "favour": 15663,
+     "turns_acted": 200,
+     "status_views": 27,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 39,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 2909,
+     "kills": 113,
+     "battles": 181,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 9,
+     "name": "Colm",
+     "times_fallen": 0,
+     "favour": 16384,
+     "turns_acted": 200,
+     "status_views": 44,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 41,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 3562,
+     "kills": 152,
+     "battles": 218,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 10,
+     "name": "Garcia",
+     "times_fallen": 3,
+     "favour": 14668,
+     "turns_acted": 200,
+     "status_views": 24,
+     "fell_where": 43,
+     "fell_turn": 8,
+     "deployments": 32,
+     "squares_moved": 1000,
+     "fell_cause": 2,
+     "exp_gained": 2189,
+     "kills": 130,
+     "battles": 213,
+     "killer": 178,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 11,
+     "name": "Innes",
+     "times_fallen": 0,
+     "favour": 4609,
+     "turns_acted": 15,
+     "status_views": 1,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 45,
+     "fell_cause": 0,
+     "exp_gained": 59,
+     "kills": 6,
+     "battles": 12,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 12,
+     "name": "Lute",
+     "times_fallen": 1,
+     "favour": 16384,
+     "turns_acted": 200,
+     "status_views": 67,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 43,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 3210,
+     "kills": 153,
+     "battles": 182,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 13,
+     "name": "Natasha",
+     "times_fallen": 0,
+     "favour": 0,
+     "turns_acted": 12,
+     "status_views": 2,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 32,
+     "fell_cause": 0,
+     "exp_gained": 36,
+     "kills": 0,
+     "battles": 0,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 15,
+     "name": "Ephraim",
+     "times_fallen": 0,
+     "favour": 13373,
+     "turns_acted": 200,
+     "status_views": 39,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 27,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 2759,
+     "kills": 149,
+     "battles": 204,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 16,
+     "name": "Forde",
+     "times_fallen": 0,
+     "favour": 0,
+     "turns_acted": 71,
+     "status_views": 7,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 236,
+     "fell_cause": 0,
+     "exp_gained": 370,
+     "kills": 8,
+     "battles": 21,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 17,
+     "name": "Kyle",
+     "times_fallen": 0,
+     "favour": 0,
+     "turns_acted": 53,
+     "status_views": 7,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 185,
+     "fell_cause": 0,
+     "exp_gained": 358,
+     "kills": 9,
+     "battles": 23,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 19,
+     "name": "Artur",
+     "times_fallen": 0,
+     "favour": 16384,
+     "turns_acted": 200,
+     "status_views": 61,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 44,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 2995,
+     "kills": 155,
+     "battles": 185,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 20,
+     "name": "Gerik",
+     "times_fallen": 0,
+     "favour": 3325,
+     "turns_acted": 9,
+     "status_views": 3,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 37,
+     "fell_cause": 0,
+     "exp_gained": 1,
+     "kills": 0,
+     "battles": 1,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 21,
+     "name": "Tethys",
+     "times_fallen": 1,
+     "favour": 8141,
+     "turns_acted": 10,
+     "status_views": 1,
+     "fell_where": 26,
+     "fell_turn": 8,
+     "deployments": 0,
+     "squares_moved": 35,
+     "fell_cause": 2,
+     "exp_gained": 31,
+     "kills": 0,
+     "battles": 2,
+     "killer": 68,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 23,
+     "name": "Saleh",
+     "times_fallen": 0,
+     "favour": 4713,
+     "turns_acted": 12,
+     "status_views": 1,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 46,
+     "fell_cause": 0,
+     "exp_gained": 73,
+     "kills": 12,
+     "battles": 12,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 24,
+     "name": "Ewan",
+     "times_fallen": 0,
+     "favour": 976,
+     "turns_acted": 5,
+     "status_views": 2,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 4,
+     "fell_cause": 0,
+     "exp_gained": 0,
+     "kills": 0,
+     "battles": 0,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 25,
+     "name": "L'Arachel",
+     "times_fallen": 2,
+     "favour": 8242,
+     "turns_acted": 200,
+     "status_views": 24,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 18,
+     "squares_moved": 764,
+     "fell_cause": 0,
+     "exp_gained": 856,
+     "kills": 0,
+     "battles": 26,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 26,
+     "name": "Dozla",
+     "times_fallen": 0,
+     "favour": 2650,
+     "turns_acted": 56,
+     "status_views": 3,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 3,
+     "squares_moved": 165,
+     "fell_cause": 0,
+     "exp_gained": 408,
+     "kills": 12,
+     "battles": 31,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 29,
+     "name": "Duessel",
+     "times_fallen": 0,
+     "favour": 883,
+     "turns_acted": 48,
+     "status_views": 19,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 3,
+     "squares_moved": 169,
+     "fell_cause": 0,
+     "exp_gained": 245,
+     "kills": 11,
+     "battles": 20,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 30,
+     "name": "Myrrh",
+     "times_fallen": 1,
+     "favour": 7728,
+     "turns_acted": 49,
+     "status_views": 6,
+     "fell_where": 33,
+     "fell_turn": 9,
+     "deployments": 4,
+     "squares_moved": 160,
+     "fell_cause": 2,
+     "exp_gained": 1476,
+     "kills": 17,
+     "battles": 27,
+     "killer": 65,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 31,
+     "name": "Knoll",
+     "times_fallen": 1,
+     "favour": 5406,
+     "turns_acted": 4,
+     "status_views": 3,
+     "fell_where": 31,
+     "fell_turn": 3,
+     "deployments": 1,
+     "squares_moved": 15,
+     "fell_cause": 2,
+     "exp_gained": 50,
+     "kills": 1,
+     "battles": 2,
+     "killer": 185,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 33,
+     "name": "Syrene",
+     "times_fallen": 0,
+     "favour": 6969,
+     "turns_acted": 4,
+     "status_views": 1,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 5,
+     "fell_cause": 0,
+     "exp_gained": 37,
+     "kills": 1,
+     "battles": 1,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 34,
+     "name": "Tana",
+     "times_fallen": 0,
+     "favour": 16384,
+     "turns_acted": 200,
+     "status_views": 30,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 33,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 3270,
+     "kills": 172,
+     "battles": 242,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 66,
+     "name": "Orson",
+     "times_fallen": 0,
+     "favour": 8578,
+     "turns_acted": 27,
+     "status_views": 3,
+     "fell_where": 31,
+     "fell_turn": 7,
+     "deployments": 0,
+     "squares_moved": 110,
+     "fell_cause": 3,
+     "exp_gained": 48,
+     "kills": 12,
+     "battles": 13,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    }
+   ],
+   "chapter_log": [
+    {
+     "chapter_id": 0,
+     "chapter": "The Fall of Renais",
+     "turns": 3,
+     "time": {
+      "seconds": 408,
+      "text": "0:06:48"
+     }
+    },
+    {
+     "chapter_id": 1,
+     "chapter": "Escape!",
+     "turns": 11,
+     "time": {
+      "seconds": 756,
+      "text": "0:12:36"
+     }
+    },
+    {
+     "chapter_id": 2,
+     "chapter": "The Protected",
+     "turns": 6,
+     "time": {
+      "seconds": 1098,
+      "text": "0:18:18"
+     }
+    },
+    {
+     "chapter_id": 3,
+     "chapter": "The Bandits of Borgo",
+     "turns": 9,
+     "time": {
+      "seconds": 1404,
+      "text": "0:23:24"
+     }
+    },
+    {
+     "chapter_id": 4,
+     "chapter": "Ancient Horrors",
+     "turns": 7,
+     "time": {
+      "seconds": 1269,
+      "text": "0:21:09"
+     }
+    },
+    {
+     "chapter_id": 6,
+     "chapter": "The Empire's Reach",
+     "turns": 10,
+     "time": {
+      "seconds": 1242,
+      "text": "0:20:42"
+     }
+    },
+    {
+     "chapter_id": 5,
+     "chapter": "Unbroken Heart",
+     "turns": 22,
+     "time": {
+      "seconds": 1884,
+      "text": "0:31:24"
+     }
+    },
+    {
+     "chapter_id": 7,
+     "chapter": "Victims of War",
+     "turns": 7,
+     "time": {
+      "seconds": 1035,
+      "text": "0:17:15"
+     }
+    },
+    {
+     "chapter_id": 8,
+     "chapter": "Waterside Renvall",
+     "turns": 13,
+     "time": {
+      "seconds": 1647,
+      "text": "0:27:27"
+     }
+    },
+    {
+     "chapter_id": 9,
+     "chapter": "It's a Trap!",
+     "turns": 16,
+     "time": {
+      "seconds": 3141,
+      "text": "0:52:21"
+     }
+    },
+    {
+     "chapter_id": 23,
+     "chapter": "Fort Rigwald",
+     "turns": 24,
+     "time": {
+      "seconds": 3420,
+      "text": "0:57:00"
+     }
+    },
+    {
+     "chapter_id": 24,
+     "chapter": "Turning Traitor",
+     "turns": 11,
+     "time": {
+      "seconds": 2589,
+      "text": "0:43:09"
+     }
+    },
+    {
+     "chapter_id": 62,
+     "chapter": "Phantom Ship",
+     "turns": 8,
+     "time": {
+      "seconds": 1467,
+      "text": "0:24:27"
+     }
+    },
+    {
+     "chapter_id": 25,
+     "chapter": "Landing at Taizel",
+     "turns": 17,
+     "time": {
+      "seconds": 4188,
+      "text": "1:09:48"
+     }
+    },
+    {
+     "chapter_id": 26,
+     "chapter": "Fluorspar's Oath",
+     "turns": 13,
+     "time": {
+      "seconds": 2403,
+      "text": "0:40:03"
+     }
+    },
+    {
+     "chapter_id": 27,
+     "chapter": "Father and Son",
+     "turns": 17,
+     "time": {
+      "seconds": 3624,
+      "text": "1:00:24"
+     }
+    },
+    {
+     "chapter_id": 28,
+     "chapter": "Scorched Sand",
+     "turns": 12,
+     "time": {
+      "seconds": 3144,
+      "text": "0:52:24"
+     }
+    },
+    {
+     "chapter_id": 29,
+     "chapter": "Ruled by Madness",
+     "turns": 19,
+     "time": {
+      "seconds": 3306,
+      "text": "0:55:06"
+     }
+    },
+    {
+     "chapter_id": 30,
+     "chapter": "River of Regrets",
+     "turns": 7,
+     "time": {
+      "seconds": 1671,
+      "text": "0:27:51"
+     }
+    },
+    {
+     "chapter_id": 31,
+     "chapter": "Two Faces of Evil",
+     "turns": 8,
+     "time": {
+      "seconds": 1575,
+      "text": "0:26:15"
+     }
+    },
+    {
+     "chapter_id": 32,
+     "chapter": "Last Hope",
+     "turns": 14,
+     "time": {
+      "seconds": 3876,
+      "text": "1:04:36"
+     }
+    },
+    {
+     "chapter_id": 33,
+     "chapter": "Darkling Woods",
+     "turns": 13,
+     "time": {
+      "seconds": 4392,
+      "text": "1:13:12"
+     }
+    },
+    {
+     "chapter_id": 35,
+     "chapter": "Sacred Stone",
+     "turns": 12,
+     "time": {
+      "seconds": 2466,
+      "text": "0:41:06"
+     }
+    },
+    {
+     "chapter_id": 35,
+     "chapter": "Sacred Stone",
+     "turns": 2,
+     "time": {
+      "seconds": 579,
+      "text": "0:09:39"
+     }
+    }
+   ],
+   "permanent_flags": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    29,
+    31,
+    33,
+    35,
+    36,
+    37,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    142,
+    143,
+    147,
+    151,
+    158,
+    159,
+    160,
+    162,
+    163,
+    164,
+    165,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    190,
+    191,
+    193
+   ],
+   "bonus_claimed": 0,
+   "world": {
+    "army_at": "Black Temple",
+    "open": [
+     "Border Mulan",
+     "Castle Frelia",
+     "Ide",
+     "Borgo Ridge",
+     "Za'ha Woods",
+     "Serafew",
+     "Adlas Plains",
+     "Renvall",
+     "Port Kiris",
+     "Teraz Plateau",
+     "Caer Pelyn",
+     "Hamill Canyon",
+     "Fort Rigwald",
+     "Bethroen",
+     "Taizel",
+     "Za'albul Marsh",
+     "Grado Keep",
+     "Jehanna Hall",
+     "Renais Castle",
+     "Narube River",
+     "Neleras Peak",
+     "Rausten Court",
+     "Black Temple",
+     "Tower of Valni",
+     "Lagdou Ruins",
+     "Melkaen Coast"
+    ],
+    "cleared": [
+     "Black Temple"
+    ],
+    "paths": 29,
+    "skirmish_sites": [
+     "Castle Frelia",
+     "Ide",
+     "Castle Frelia"
+    ],
+    "dungeons": [
+     {
+      "name": "Tower of Valni",
+      "exp": 3656,
+      "units_used": 63,
+      "turns": 72,
+      "map_time": 7829,
+      "enemies": 521,
+      "clears": 1
+     },
+     {
+      "name": "Lagdou Ruins",
+      "exp": 0,
+      "units_used": 0,
+      "turns": 0,
+      "map_time": 0,
+      "enemies": 47,
+      "clears": 0
+     }
+    ]
+   }
+  }
+ ],
+ "suspends": [],
+ "rankings": [
+  {
+   "table": "Ephraim, Normal",
+   "overall": "B",
+   "tactics": "E",
+   "survival": "D",
+   "funds": "A",
+   "experience": "A",
+   "combat": "A",
+   "favourite": "Colm",
+   "chapters": 11,
+   "time": "9:29:48",
+   "gold": 265410,
+   "tactician": ""
+  }
+ ],
+ "sound_room": {
+  "percent": 89,
+  "open": 62,
+  "listed": 69,
+  "locked": [
+   {
+    "number": 5,
+    "name": "Treasured Memories",
+    "secret": false,
+    "open": false
+   },
+   {
+    "number": 8,
+    "name": "Ray of Hope",
+    "secret": false,
+    "open": false
+   },
+   {
+    "number": 10,
+    "name": "Rise Above",
+    "secret": false,
+    "open": false
+   },
+   {
+    "number": 29,
+    "name": "The Prince's Despair",
+    "secret": false,
+    "open": false
+   },
+   {
+    "number": 31,
+    "name": "Sacred Strength",
+    "secret": false,
+    "open": false
+   },
+   {
+    "number": 32,
+    "name": "Tethys",
+    "secret": false,
+    "open": false
+   },
+   {
+    "number": 61,
+    "name": "Colosseum Defeat",
+    "secret": false,
+    "open": false
+   }
+  ],
+  "secret_locked": 0
+ },
+ "arena_teams": []
+}
