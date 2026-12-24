@@ -68,7 +68,7 @@ Have a save of your own? [Build a report from it](tool/index.html).
 
 ### Maps
 
-The game's full map of each area, coloured by where this file has been.
+The game's full map of each area, coloured by where this file has been. Black dots are blocks broken for good.
 
 The maps are in the web version.
 
@@ -128,7 +128,7 @@ Struck-through equipment is owned but switched off.
 
 ### Maps
 
-The game's full map of each area, coloured by where this file has been.
+The game's full map of each area, coloured by where this file has been. Black dots are blocks broken for good.
 
 The maps are in the web version.
 
@@ -167,7 +167,7 @@ The maps are in the web version.
 
 ### Maps
 
-The game's full map of each area, coloured by where this file has been.
+The game's full map of each area, coloured by where this file has been. Black dots are blocks broken for good.
 
 The maps are in the web version.
 
@@ -184,12 +184,111 @@ The maps are in the web version.
 | Difficulties cleared | Normal |
 | Ending pictures in the gallery | 1 (numbers: 0) |
 | Pictures from linking with Metroid Fusion | 0 |
+| Time attack mode | unlocked |
+| Last file played | C |
 
 ## Map reference
 
 Every area in full, secret rooms included, as if all of it had been visited. Items are shown uncollected.
 
 The maps are in the web version.
+
+## Every byte
+
+The save has 5,457 bytes that are neither 0x00 nor 0xFF. This is what each of them is.
+
+| Kind | Bytes | Share |
+| --- | --- | --- |
+| Progress, decoded in this report | 1,599 | 29.3% |
+| Text markers and checksums | 296 | 5.4% |
+| Identical second copy of the above | 2,711 | 49.7% |
+| Named, but not progress (camera, pose, animation, sound) | 851 | 15.6% |
+| Not identified | 0 | 0.0% |
+
+| Block | Kind | Bytes |
+| --- | --- | --- |
+| File B: collected items | Progress, decoded in this report | 235 |
+| File A: visited map squares | Progress, decoded in this report | 227 |
+| File A: blocks broken for good | Progress, decoded in this report | 211 |
+| File A: collected items | Progress, decoded in this report | 211 |
+| File B: visited map squares | Progress, decoded in this report | 210 |
+| File B: blocks broken for good | Progress, decoded in this report | 180 |
+| File A: hatches | Progress, decoded in this report | 70 |
+| File B: hatches | Progress, decoded in this report | 58 |
+| File C: blocks broken for good | Progress, decoded in this report | 26 |
+| File A: clock, best and boss times | Progress, decoded in this report | 20 |
+| File C: visited map squares | Progress, decoded in this report | 17 |
+| File A: equipment | Progress, decoded in this report | 14 |
+| File B: equipment | Progress, decoded in this report | 13 |
+| File A: block and item counts | Progress, decoded in this report | 12 |
+| File B: clock, best and boss times | Progress, decoded in this report | 11 |
+| File C: collected items | Progress, decoded in this report | 11 |
+| File B: block and item counts | Progress, decoded in this report | 10 |
+| File C: equipment | Progress, decoded in this report | 8 |
+| File A: story flags | Progress, decoded in this report | 6 |
+| File C: hatches | Progress, decoded in this report | 6 |
+| File B: story flags | Progress, decoded in this report | 5 |
+| Shared options: Fusion link and time attack | Progress, decoded in this report | 4 |
+| File C: clock, best and boss times | Progress, decoded in this report | 4 |
+| File C: story flags | Progress, decoded in this report | 4 |
+| File A: cleared, intro, language | Progress, decoded in this report | 3 |
+| Shared options: gallery and difficulties cleared | Progress, decoded in this report | 2 |
+| File A: area and room | Progress, decoded in this report | 2 |
+| File A: map position | Progress, decoded in this report | 2 |
+| File B: cleared, intro, language | Progress, decoded in this report | 2 |
+| File B: area and room | Progress, decoded in this report | 2 |
+| File B: map position | Progress, decoded in this report | 2 |
+| File C: cleared, intro, language | Progress, decoded in this report | 2 |
+| File C: map position | Progress, decoded in this report | 2 |
+| File C: block and item counts | Progress, decoded in this report | 2 |
+| File A: difficulty | Progress, decoded in this report | 1 |
+| File B: difficulty | Progress, decoded in this report | 1 |
+| File C: area and room | Progress, decoded in this report | 1 |
+| Setting: last file used | Progress, decoded in this report | 1 |
+| Setting: language | Progress, decoded in this report | 1 |
+| File A: text marker | Text markers and checksums | 48 |
+| File B: text marker | Text markers and checksums | 48 |
+| File C: text marker | Text markers and checksums | 48 |
+| Shared options: version text | Text markers and checksums | 20 |
+| Setting, last file used: checksum and text | Text markers and checksums | 20 |
+| Setting, language: checksum and text | Text markers and checksums | 20 |
+| Setting, last file used: end text | Text markers and checksums | 16 |
+| Setting, language: end text | Text markers and checksums | 16 |
+| Memory test text | Text markers and checksums | 16 |
+| File C: checksum | Text markers and checksums | 14 |
+| Shared options: checksum | Text markers and checksums | 8 |
+| File A: checksum | Text markers and checksums | 8 |
+| File B: checksum | Text markers and checksums | 8 |
+| Shared options: marker | Text markers and checksums | 2 |
+| Shared options: region and marker | Text markers and checksums | 2 |
+| Setting, last file used: marker | Text markers and checksums | 1 |
+| Setting, language: marker | Text markers and checksums | 1 |
+| Second copies | Identical second copy of the above | 2,711 |
+| File C: Samus pose, weapons and effects | Named, but not progress (camera, pose, animation, sound) | 269 |
+| File B: Samus pose, weapons and effects | Named, but not progress (camera, pose, animation, sound) | 267 |
+| File A: Samus pose, weapons and effects | Named, but not progress (camera, pose, animation, sound) | 266 |
+| File C: camera and background scroll | Named, but not progress (camera, pose, animation, sound) | 8 |
+| File A: camera and background scroll | Named, but not progress (camera, pose, animation, sound) | 6 |
+| File B: camera and background scroll | Named, but not progress (camera, pose, animation, sound) | 6 |
+| File B: music | Named, but not progress (camera, pose, animation, sound) | 3 |
+| File A: hazard and timer state | Named, but not progress (camera, pose, animation, sound) | 2 |
+| File A: music | Named, but not progress (camera, pose, animation, sound) | 2 |
+| File A: cutscene flags | Named, but not progress (camera, pose, animation, sound) | 2 |
+| File B: hazard and timer state | Named, but not progress (camera, pose, animation, sound) | 2 |
+| File B: cutscene flags | Named, but not progress (camera, pose, animation, sound) | 2 |
+| File C: hazard and timer state | Named, but not progress (camera, pose, animation, sound) | 2 |
+| File C: music | Named, but not progress (camera, pose, animation, sound) | 2 |
+| File C: cutscene flags | Named, but not progress (camera, pose, animation, sound) | 2 |
+| Shared options: write counter | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File A: has been saved | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File A: last door | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File A: which mother ship door | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File B: has been saved | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File B: last door | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File C: has been saved | Named, but not progress (camera, pose, animation, sound) | 1 |
+| File C: last door | Named, but not progress (camera, pose, animation, sound) | 1 |
+| Setting, last file used: write counter | Named, but not progress (camera, pose, animation, sound) | 1 |
+| Setting, language: write counter | Named, but not progress (camera, pose, animation, sound) | 1 |
 
 ## Save file
 
@@ -219,6 +318,7 @@ Everything for this report is in one folder. The game ROM is not included.
 | `decode.py` | Save to `data/save.json`. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
+| `account.py`, `data/coverage.json` | What every non-blank byte of the save is. |
 | `tables.py` | Rebuilds `data/tables.json` from a clone of the decompilation. |
 | `screens/`, `screens.py`, `emu.c` | The screenshots, the script that captures them, and the small mGBA driver it uses. |
 | `tool/` | A browser page that builds this report from any save, running `decode.py` and `render.py` with [Pyodide](https://pyodide.org). The save stays in the browser. |
@@ -255,6 +355,7 @@ were calibrated against the text markers inside each file.
 | `0x1FC` | In-game clock: hours, minutes, seconds, frames. |
 | `0x200`, `0x230` | Best clear times, and the clock at each recorded boss. |
 | `0x300` | Visited map squares: a 32 by 32 bit grid per area. |
+| `0x700` | Blocks broken for good: x, y pairs, with a pair starting 0 to name the room. |
 | `0xF00` | Collected items, four bytes each: room, type, x, y. |
 | `0x1100` | Hatches, 256 bits per area. A bit is cleared when the hatch is opened. |
 | `0x1200` | Story flags. |
@@ -280,6 +381,8 @@ were read by eye.
 
 ### Not decoded
 
+- The cutscene flags. The game starts them from its own data, and they are the same in all three
+  files, so they were not read as progress.
 - The camera and background scroll positions, Samus's pose, and animation and effect state saved so
   that play resumes mid-motion.
 - The time attack records and password data, the demo recording and the debug block outside the
@@ -294,6 +397,7 @@ were read by eye.
 uv run tables.py /path/to/mzm
 uv run maps.py --rom /path/to/zero-mission.gba --decomp /path/to/mzm
 uv run decode.py
+uv run account.py
 uv run render.py
 uv run verify.py
 cc -O2 emu.c -o emu -lmgba

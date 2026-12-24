@@ -14,6 +14,7 @@ Everything for this report is in one folder. The game ROM is not included.
 | `decode.py` | Save to `data/save.json`. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
+| `account.py`, `data/coverage.json` | What every non-blank byte of the save is. |
 | `tables.py` | Rebuilds `data/tables.json` from a clone of the decompilation. |
 | `screens/`, `screens.py`, `emu.c` | The screenshots, the script that captures them, and the small mGBA driver it uses. |
 | `tool/` | A browser page that builds this report from any save, running `decode.py` and `render.py` with [Pyodide](https://pyodide.org). The save stays in the browser. |
@@ -50,6 +51,7 @@ were calibrated against the text markers inside each file.
 | `0x1FC` | In-game clock: hours, minutes, seconds, frames. |
 | `0x200`, `0x230` | Best clear times, and the clock at each recorded boss. |
 | `0x300` | Visited map squares: a 32 by 32 bit grid per area. |
+| `0x700` | Blocks broken for good: x, y pairs, with a pair starting 0 to name the room. |
 | `0xF00` | Collected items, four bytes each: room, type, x, y. |
 | `0x1100` | Hatches, 256 bits per area. A bit is cleared when the hatch is opened. |
 | `0x1200` | Story flags. |
@@ -75,6 +77,8 @@ were read by eye.
 
 ## Not decoded
 
+- The cutscene flags. The game starts them from its own data, and they are the same in all three
+  files, so they were not read as progress.
 - The camera and background scroll positions, Samus's pose, and animation and effect state saved so
   that play resumes mid-motion.
 - The time attack records and password data, the demo recording and the debug block outside the
@@ -89,6 +93,7 @@ were read by eye.
 uv run tables.py /path/to/mzm
 uv run maps.py --rom /path/to/zero-mission.gba --decomp /path/to/mzm
 uv run decode.py
+uv run account.py
 uv run render.py
 uv run verify.py
 cc -O2 emu.c -o emu -lmgba

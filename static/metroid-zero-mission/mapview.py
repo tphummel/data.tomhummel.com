@@ -10,6 +10,7 @@ from pathlib import Path
 BLANK = 0x140                  # the empty grid square
 SECRET = 3                     # palettes from this up are rooms the map station does not show
 BACKGROUND = (16, 30, 28)
+BLOCK = (0, 0, 0)              # the mark for a block broken for good
 
 
 def load():
@@ -43,7 +44,17 @@ def item_squares(area, items):
     return out
 
 
-def draw(area, visited_rows=None, items=()):
+def block_squares(area, blocks):
+    """(map square, pixel within it) of each block."""
+    out = []
+    for b in blocks:
+        x, y = AREAS[area]["rooms"][b["room"]]
+        (sx, px), (sy, py) = divmod(b["x"] - 2, 15), divmod(b["y"] - 2, 10)
+        out.append(((x + sx, y + sy), (px * 8 // 15, py * 8 // 10)))
+    return out
+
+
+def draw(area, visited_rows=None, items=(), blocks=()):
     """(data: URI, width, height) of an area, cropped to its rooms.
 
     Without visited_rows, every square is shown as visited.
@@ -74,12 +85,15 @@ def draw(area, visited_rows=None, items=()):
                 pixels[(row * 8 + y) * 256 + col * 8 + x] = index
     plain = COLOURS + [BACKGROUND]
     dim = [tuple((c + 3 * b) // 4 for c, b in zip(rgb, BACKGROUND)) for rgb in plain]
+    mark = 2 * len(plain)
+    for (x, y), (px, py) in block_squares(area, blocks):
+        pixels[(y * 8 + py) * 256 + x * 8 + px] = mark
     used = [n for n, e in enumerate(tiles) if e & 0x3FF != BLANK]
     left, right = max(min(n % 32 for n in used) - 1, 0), min(max(n % 32 for n in used) + 2, 32)
     top, bottom = max(min(n // 32 for n in used) - 1, 0), min(max(n // 32 for n in used) + 2, 32)
     width, height = (right - left) * 8, (bottom - top) * 8
     cut = b"".join(bytes(pixels[y * 256 + left * 8:y * 256 + right * 8]) for y in range(top * 8, bottom * 8))
-    uri = "data:image/png;base64," + base64.b64encode(png(cut, width, height, plain + dim)).decode()
+    uri = "data:image/png;base64," + base64.b64encode(png(cut, width, height, plain + dim + [BLOCK])).decode()
     return uri, width, height
 
 

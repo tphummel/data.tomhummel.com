@@ -36,6 +36,9 @@ def main():
         check(f"file {letter}: every collected item falls on a room on the game's map",
               all(mapview.AREAS[i]["tiles"][y * 32 + x] & 0x3FF != mapview.BLANK
                   for i, a in enumerate(s["areas"]) for x, y in mapview.item_squares(i, a["items"])))
+        check(f"file {letter}: every broken block falls on a room on the game's map",
+              all(mapview.AREAS[i]["tiles"][y * 32 + x] & 0x3FF != mapview.BLANK
+                  for i, a in enumerate(s["areas"]) for (x, y), _ in mapview.block_squares(i, a["blocks"])))
         records = sum(len(a["items"]) for a in s["areas"])
         check(f"file {letter}: {records} item records match the {s['percentage']}% formula", records == s["percentage"])
 

@@ -159,9 +159,10 @@ def build(save, appendix, screens=True):
                     + ["{} / {} ({}%)".format(*explored_total(s)), sum(a["hatches_opened"] for a in s["areas"]), ""])
         doc.table(["Area"] + [n for _, n in kinds] + ["Explored", "Hatches", "Map downloaded"], rows)
         doc.heading(3, "Maps")
-        doc.para("The game's full map of each area, coloured by where this file has been.")
+        doc.para("The game's full map of each area, coloured by where this file has been. "
+                 "Black dots are blocks broken for good.")
         doc.raw('<div class="maps">' + "".join(
-            map_figure(mapview.draw(i, a["map_rows"], a["items"]), f'{a["name"]}: {share(i, a)} squares visited')
+            map_figure(mapview.draw(i, a["map_rows"], a["items"], a["blocks"]), f'{a["name"]}: {share(i, a)} squares visited, {len(a["blocks"])} blocks broken')
             for i, a in enumerate(s["areas"])) + "</div>", "The maps are in the web version.")
         if s["boss_times"]:
             doc.heading(3, "Time at each recorded boss")
@@ -184,6 +185,8 @@ def build(save, appendix, screens=True):
         ["Difficulties cleared", ", ".join(o["cleared_difficulties"]) or "none"],
         ["Ending pictures in the gallery", f'{len(o["gallery_pictures"])} (numbers: {", ".join(map(str, o["gallery_pictures"])) or "none"})'],
         ["Pictures from linking with Metroid Fusion", o["fusion_link_pictures"]],
+        ["Time attack mode", "unlocked" if o["time_attack_unlocked"] else "locked"],
+        ["Last file played", save["last_file"] or "not recorded"],
     ])
     doc.heading(2, "Map reference", "maps")
     doc.para("Every area in full, secret rooms included, as if all of it had been visited. Items are shown "
@@ -191,6 +194,15 @@ def build(save, appendix, screens=True):
     doc.raw('<div class="maps">' + "".join(
         map_figure(mapview.draw(i), name) for i, name in enumerate(mapview.NAMES)) + "</div>",
         "The maps are in the web version.")
+    if appendix and (HERE / "data/coverage.json").exists():
+        c = json.loads((HERE / "data/coverage.json").read_text())
+        total = sum(c["totals"].values())
+        doc.heading(2, "Every byte", "bytes")
+        doc.para(f"The save has {total:,} bytes that are neither 0x00 nor 0xFF. This is what each of them is.")
+        doc.table(["Kind", "Bytes", "Share"], [[c["kinds"][k], f"{n:,}", f"{n * 100 / total:.1f}%"]
+                                               for k, n in c["totals"].items()])
+        doc.table(["Block", "Kind", "Bytes"], [[r["name"], c["kinds"][r["kind"]], f'{r["bytes"]:,}']
+                                               for r in c["regions"]])
     doc.heading(2, "Save file", "save")
     doc.table(["Item", "Value"], [["File", save["source"]], ["SHA-256", save["sha256"]]] + [
         [f"File {s['slot']}", ("main and backup copies pass their checksums, "

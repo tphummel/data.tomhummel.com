@@ -59,6 +59,7 @@ def slot(f, tables):
     counts = list(f[0x47:0x4F])
     at = WORLD + 0xC00
     areas = []
+    broken = WORLD + 0x400
     for i, name in enumerate(tables["areas"]):
         items = []
         for _ in range(counts[i]):
@@ -66,6 +67,15 @@ def slot(f, tables):
             items.append({"room": room, "type": ITEMS.get(kind, "ability"), "x": x, "y": y})
             at += 4
         rows = struct.unpack_from("<32I", f, WORLD + 128 * i)
+        # Broken blocks are x, y pairs. A pair starting with 0 names the room of those that follow.
+        blocks, room = [], None
+        for _ in range(f[0x3F + i]):
+            x, y = f[broken:broken + 2]
+            broken += 2
+            if x == 0:
+                room = y
+            elif x != 0xFF:
+                blocks.append({"room": room, "x": x, "y": y})
         areas.append({
             "name": name,
             "items": items,
@@ -76,7 +86,7 @@ def slot(f, tables):
             # A hatch's bit starts at 1 and is cleared when the hatch is opened.
             "hatches_opened": sum(32 - bin(w).count("1")
                                   for w in struct.unpack_from("<8I", f, WORLD + 0xE00 + 32 * i)),
-            "blocks_broken_for_good": f[0x3F + i],
+            "blocks": blocks,
             "map_downloaded": bool(f[e + 16] >> i & 1),
         })
 
@@ -134,6 +144,7 @@ def decode(data, tables, source="save"):
             entry.update(slot(f, tables))
         slots.append(entry)
     head = data[:0x40]
+    last = data[0x6D80 + 0x16]
     return {
         "game": "Metroid: Zero Mission (USA)",
         "source": source,
@@ -142,8 +153,10 @@ def decode(data, tables, source="save"):
             "checksum_ok": checksum_ok(head),
             "gallery_pictures": [i for i in range(16) if struct.unpack_from("<H", head, 0x0C)[0] >> i & 1],
             "cleared_difficulties": [d for i, d in enumerate(DIFFICULTIES) if head[0x0E] >> i & 1],
+            "time_attack_unlocked": bool(struct.unpack_from("<I", head, 0x18)[0] & 1),
             "fusion_link_pictures": bin(struct.unpack_from("<H", head, 0x14)[0]).count("1"),
         },
+        "last_file": "ABC"[last] if last < 3 else None,
         "slots": slots,
     }
 
