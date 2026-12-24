@@ -22,3 +22,9 @@ driver built from `../../ffta/emu.c`:
 ```
 cd .. && uv run screens.py --emu ./emu cotm=/path/to/cotm.gba
 ```
+
+`tool/index.html`, published at `/castlevania/circle-of-the-moon/tool/`, takes an uploaded `.sav`
+and builds the same report in the browser. It runs this folder's `decode.py` and
+`render.py` under Pyodide (`../tool/tool.js` and `../tool/builder.py`), so a change
+here changes the tool too. An uploaded save's report has no screenshots or appendix,
+and Aria of Sorrow's suspend saves are not shown.

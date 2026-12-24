@@ -22,23 +22,25 @@ NAMES = json.loads((HERE / "names.json").read_text())
 MAXUPS = len(NAMES["maxup_flags"])
 
 
-def main():
-    data = json.loads((HERE / "data/save.json").read_text())
+def build(data, own=True):
+    """The report as a Doc. own: the published one, with screenshots."""
     files = data["files"]
     top = max(files, key=lambda f: f["level"])
-    doc = Doc()
+    doc = Doc(own)
     doc.hero("Castlevania: Circle of the Moon", "Circle of the Moon", f"{len(files)} save file{'s' if len(files) > 1 else ''}; headline figures are {top['name']}'s",
              [("Play time", top["play_time"]), ("Level", top["level"]), ("Squares mapped", top["squares_stored"]),
               ("Max ups found", f"{top['maxup_flags_set']}/{MAXUPS}"),
               ("DSS cards", f"{len(top['attribute_cards']) + len(top['action_cards'])}/20"),
               ("Bosses", f"{have(top['bosses'])}/{len(top['bosses'])}")])
 
-    doc.screens(HERE, [
-        ("title", "Title screen"),
-        ("action", "Nathan's whip landing on a poltergeist, just outside the save room"),
-        ("status", "TOM's status screen"),
-        ("map", "The in-game map, 100.0%"),
-    ])
+    doc.own_save_link()
+    if own:
+        doc.screens(HERE, [
+            ("title", "Title screen"),
+            ("action", "Nathan's whip landing on a poltergeist, just outside the save room"),
+            ("status", "TOM's status screen"),
+            ("map", "The in-game map, 100.0%"),
+        ])
 
     doc.heading(2, "The files")
     doc.table(["", *[f"File {f['file']}: {f['name']}" for f in files]], [
@@ -120,6 +122,8 @@ def main():
     for f in files:
         doc.heading(3, f"{f['name']}: still to do")
         rows = [["Boss", b, "not yet flagged as beaten"] for b, done in f["bosses"].items() if not done]
+        if f["squares_stored"] < 980:
+            rows.append(["Map", f"{980 - f['squares_stored']} squares", "the grey squares on the map"])
         if not f["arena_cleared"]:
             rows.append(["Arena", "Battle Arena", "not yet cleared"])
         rows += [["DSS card", c, how_to_get(f"{c} card", NAMES["enemies"])]
@@ -135,7 +139,12 @@ def main():
         doc.heading(3, f"{f['name']}: equipment not held")
         doc.table(["Item", "How to get it"], [[n, how_to_get(n, NAMES["enemies"])]
                                               for n in NAMES["equipment"][:40] if n not in f["inventory"]])
-    doc.write(HERE, "Circle of the Moon")
+    return doc
+
+
+def main():
+    data = json.loads((HERE / "data/save.json").read_text())
+    build(data).write(HERE, "Circle of the Moon")
 
 
 if __name__ == "__main__":

@@ -4,8 +4,6 @@ import base64
 from html import escape
 from pathlib import Path
 
-import markdown
-
 CSS = """
 :root{--bg:#f4efe3;--card:#fffdf7;--ink:#26211a;--mute:#756b5a;--line:#ddd2bb;--accent:#7a2230;--gold:#a87b1f}
 @media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1d2024;--ink:#e8e2d4;--mute:#9a9281;--line:#343840;--accent:#e08a93;--gold:#dcae52}}
@@ -112,14 +110,16 @@ def popcount(data):
 class Doc:
     """Collects each block once and emits both Markdown and HTML."""
 
-    def __init__(self):
-        self.md, self.html, self.toc, self.nav_at = [], [], [], 0
+    def __init__(self, own=True):
+        """own: the published report, with its link home; False for an uploaded save."""
+        self.md, self.html, self.toc, self.nav_at, self.own = [], [], [], 0, own
 
     def hero(self, game, title, subtitle, facts):
         self.md.append(f"# {title}\n\n*{game} · {subtitle}*\n")
         self.md.append("\n".join(["| Field | Value |", "|---|---|"] + [f"| {k} | {v} |" for k, v in facts]) + "\n")
         self.html.append(
-            f'<p><a href="/report/adhoc/game-boy/">← Game Boy</a></p><header><p class="kicker">{escape(game)}</p>'
+            ('<p><a href="/report/adhoc/game-boy/">← Game Boy</a></p>' if self.own else "")
+            + f'<header><p class="kicker">{escape(game)}</p>'
             f"<h1>{escape(title)}</h1><p>{escape(subtitle)}</p><dl>"
             + "".join(f"<div><dt>{escape(k)}</dt><dd>{escape(str(v))}</dd></div>" for k, v in facts) + "</dl></header>")
         self.nav_at = len(self.html)
@@ -173,17 +173,28 @@ class Doc:
                            f'alt="{escape(caption)}"><figcaption>{escape(caption)}</figcaption></figure>')
         self.html.append('<div class="screens">' + "".join(figures) + "</div>")
 
-    def write(self, here: Path, title):
-        appendix = (here / "METHODOLOGY.md").read_text()
-        self.toc.append(("appendix", "Appendix"))
-        self.md.append(appendix)
-        self.html.append('<section id="appendix">'
-                         + markdown.markdown(appendix, extensions=["tables", "fenced_code"]) + "</section>")
-        nav = "<nav>" + "".join(f'<a href="#{a}">{escape(t)}</a>' for a, t in self.toc) + "</nav>"
-        self.html.insert(self.nav_at, nav)
-        (here / "report.md").write_text("\n".join(self.md))
-        (here / "index.html").write_text(
+    def output(self, title, appendix=None):
+        """(markdown, html) for the whole report."""
+        md, body, toc = list(self.md), list(self.html), list(self.toc)
+        if appendix:
+            import markdown  # only the published reports need it
+            toc.append(("appendix", "Appendix"))
+            md.append(appendix)
+            body.append('<section id="appendix">'
+                        + markdown.markdown(appendix, extensions=["tables", "fenced_code"]) + "</section>")
+        body.insert(self.nav_at, "<nav>" + "".join(f'<a href="#{a}">{escape(t)}</a>' for a, t in toc) + "</nav>")
+        return "\n".join(md), (
             '<!doctype html><html lang="en"><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f"<title>{escape(title)}</title><style>{CSS}</style><body>" + "\n".join(self.html) + "</body></html>\n")
+            f"<title>{escape(title)}</title><style>{CSS}</style><body>" + "\n".join(body) + "</body></html>\n")
+
+    def write(self, here: Path, title):
+        md, page = self.output(title, (here / "METHODOLOGY.md").read_text())
+        (here / "report.md").write_text(md)
+        (here / "index.html").write_text(page)
         print("wrote report.md and index.html")
+
+    def own_save_link(self):
+        if self.own:
+            self.md.append("Have a save of your own? [Build a report from it](tool/index.html).\n")
+            self.html.append('<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>')

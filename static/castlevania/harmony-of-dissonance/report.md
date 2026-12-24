@@ -11,6 +11,8 @@
 | Bosses | 18/18 |
 | Bestiary | 99/100 |
 
+Have a save of your own? [Build a report from it](tool/index.html).
+
 ## From the game
 
 ![Title screen](screens/title.png)

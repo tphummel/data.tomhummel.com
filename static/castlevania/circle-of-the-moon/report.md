@@ -11,6 +11,8 @@
 | DSS cards | 14/20 |
 | Bosses | 9/10 |
 
+Have a save of your own? [Build a report from it](tool/index.html).
+
 ## From the game
 
 ![Title screen](screens/title.png)
@@ -258,6 +260,7 @@ Cards and equipment come from enemy drops read from the ROM. The save does not r
 | Boss | Hugh | not yet flagged as beaten |
 | Boss | Dracula (first form) | not yet flagged as beaten |
 | Boss | Dracula (final form) | not yet flagged as beaten |
+| Map | 385 squares | the grey squares on the map |
 | Arena | Battle Arena | not yet cleared |
 | Relic | Cleansing | not yet held |
 | Relic | Roc Wing | not yet held |

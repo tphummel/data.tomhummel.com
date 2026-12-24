@@ -21,11 +21,11 @@ def play_time_cs(frames):
     return f"{frames // 3600:02}:{frames // 60 % 60:02}:{frames % 60 * 100 // 60:02}"
 
 
-def main():
-    data = json.loads((HERE / "data/save.json").read_text())
+def build(data, own=True):
+    """The report as a Doc. own: the published one, with screenshots."""
     files = data["files"]
     top = max(files, key=lambda f: f["level"])
-    doc = Doc()
+    doc = Doc(own)
     soul_groups = [("Bullet souls", "red"), ("Guardian souls", "blue"), ("Enchanted souls", "yellow"),
                    ("Ability souls", "ability")]
     kinds = lambda f: f"{sum(have(f[k]) for _, k in soul_groups)}/{sum(len(f[k]) for _, k in soul_groups)}"
@@ -37,12 +37,14 @@ def main():
     head = [f"File {f['file']}: {f['name']}" for f in files]
     num = range(1, len(files) + 1)
 
-    doc.screens(HERE, [
-        ("title", "Title screen"),
-        ("action", "Soma swinging Claimh Solais (staged: see the appendix)"),
-        ("status", "TOM's status screen"),
-        ("map", "The in-game map, 100.0% (staged: see the appendix)"),
-    ])
+    doc.own_save_link()
+    if own:
+        doc.screens(HERE, [
+            ("title", "Title screen"),
+            ("action", "Soma swinging Claimh Solais (staged: see the appendix)"),
+            ("status", "TOM's status screen"),
+            ("map", "The in-game map, 100.0% (staged: see the appendix)"),
+        ])
 
     doc.heading(2, "The files")
     rows = [["Character", *[f["character"] for f in files]],
@@ -71,7 +73,11 @@ def main():
     doc.table(["Breakable wall", *head], [[n, *[yes(f["walls"][n]) for f in files]] for n in top["walls"]])
 
     doc.heading(2, "Bosses")
-    doc.para("Defeat flags from the save. No file has the flag for Chaos, the final boss; that may be because the game does not save after that fight.")
+    note = "Defeat flags from the save."
+    if not any(f["bosses"]["Chaos"] for f in files):
+        note += (" No file has the flag for Chaos, the final boss; that may be because the game does not "
+                 "save after that fight.")
+    doc.para(note)
     doc.table(["Boss", *head], [[b, *[yes(f["bosses"][b]) for f in files]] for b in top["bosses"]])
 
     doc.heading(2, "Souls")
@@ -115,13 +121,18 @@ def main():
                   numeric=(0, 3, 4, 5, 6))
     everywhere = [(p["what"], p["where"]) for p in json.loads((HERE / "names.json").read_text())["pickups"]]
     doc.heading(2, "What is left for 100%")
-    doc.para("The map is done. What remains is souls, the bestiary and the collections. The save does not "
-             "record what has ever been held, so equipment that was used up or sold is listed too.")
+    intro = "The save does not record what has ever been held, so equipment that was used up or sold is listed too."
+    if all(f["completion"] >= 100 for f in files):
+        intro = "The map is done. What remains is souls, the bestiary and the collections. " + intro
+    doc.para(intro)
     for f in files:
         waiting = [(p["what"], p["where"]) for p in f["pickups_missing"]]
         doc.heading(3, f"{f['name']}: still to do")
         rows = [["Soul", n, how_to_get(f"{n} (soul)", [], waiting)]
                 for _, k in soul_groups for n, c in f[k].items() if not c]
+        rows += [["Boss", b, "not yet defeated"] for b, done in f["bosses"].items() if not done and b != "Chaos"]
+        if f["completion"] < 100:
+            rows.append(["Map", f"{f['completion']}% explored", "the grey squares on the map"])
         rows += [["Bestiary", e["name"], "not yet recorded as defeated"] for e in f["bestiary"] if not e["defeated"]]
         rows += [["Pickup", p["what"], p["where"] + (f" ({p['needs']})" if p["needs"] else "")]
                  for p in f["pickups_missing"]
@@ -135,7 +146,12 @@ def main():
                  if e[k] and not e[g]]
         doc.heading(3, f"{f['name']}: drops never obtained ({len(drops)})")
         doc.table(["Enemy", "Drop"], drops)
-    doc.write(HERE, "Aria of Sorrow")
+    return doc
+
+
+def main():
+    data = json.loads((HERE / "data/save.json").read_text())
+    build(data).write(HERE, "Aria of Sorrow")
 
 
 if __name__ == "__main__":

@@ -12,6 +12,8 @@
 | Gold | 257,341 |
 | Mode | Hard |
 
+Have a save of your own? [Build a report from it](tool/index.html).
+
 ## From the game
 
 ![Title screen](screens/title.png)
