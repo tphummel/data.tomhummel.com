@@ -28349,14 +28349,14 @@
     {
      "where": "Unit records: 0xFC, 0xFD",
      "status": "Likely purpose",
-     "note": "Movement data read by battle code, next to Jump.",
+     "note": "Movement values copied from a packed byte in the job record, adjusted by Feather Boots and Fairy Shoes. What each value measures is not confirmed.",
      "count": 38,
      "bytes": ""
     },
     {
      "where": "Unit records: 0x104",
      "status": "Likely purpose",
-     "note": "A per-battle number. It was reset when a battle started in the emulator; its meaning is not confirmed.",
+     "note": "A per-battle number, different for each combatant in an emulator battle, possibly turn order.",
      "count": 24,
      "bytes": ""
     },

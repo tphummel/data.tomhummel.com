@@ -396,8 +396,8 @@ BLOCKS = [  # start, end, status, note
 ]
 FIELDS = [  # record, offsets, status, note
     ("Unit records", [0x0C], UNKNOWN, "1 for every unit and monster seen. It comes just before the eight elemental affinities."),
-    ("Unit records", range(0xFC, 0xFE), PARTIAL, "Movement data read by battle code, next to Jump."),
-    ("Unit records", [0x104], PARTIAL, "A per-battle number. It was reset when a battle started in the emulator; its meaning is not confirmed."),
+    ("Unit records", range(0xFC, 0xFE), PARTIAL, "Movement values copied from a packed byte in the job record, adjusted by Feather Boots and Fairy Shoes. What each value measures is not confirmed."),
+    ("Unit records", [0x104], PARTIAL, "A per-battle number, different for each combatant in an emulator battle, possibly turn order."),
     ("Unit records", [0x3D, 0xFB, 0x107], UNKNOWN, "No confirmed meaning. 0xFB changes from battle to battle and may be the unit's number in the last one."),
     ("Quest list", [6, 7], UNKNOWN, "Rewritten when a quest is accepted, so probably progress from then on. What they hold while on offer is unknown."),
     ("World map", range(3, 12), UNKNOWN, "A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs."),

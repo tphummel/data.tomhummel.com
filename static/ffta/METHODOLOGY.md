@@ -225,6 +225,9 @@ The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the R
 | Meet a clan on the road, set the enemies' health to zero and finish the battle | The battle was won, paying gil, an item, a law card and 50 AP. `0x1F6C` went from 212 to 213, the turn counts were cleared and the nine bytes at `0x0C` did not change |
 | Compare each combatant's bytes `0x0D` to `0x14` with its job record | All seven in the test battle match. In the ROM, Bomb absorbs fire and is weak to ice, the Ice Flan is the reverse, and the Vampire is weak to holy and absorbs dark |
 | Change one unit's equipment, then job | Re-equipping left the affinities alone. Changing job reset them to the new job's values and removed the equipment |
+| Change quest bytes `0x6` and `0x7` to four other values on four missions | The three detail pages stayed pixel-identical |
+| Compare movement bytes with the job records | `0xFC` and `0xFD` are the two halves of job byte `0x2B`, except that both Feather Boots wearers have `0xFD` one higher and the Fairy Shoes wearer has `0xFC` two higher |
+| Compare the world map records after travel and a battle | Bytes `0x7` to `0x9` did not change |
 | Compare memory after loading with the file | Differences are name pointers, a few header bytes, the seconds and short runs near `0x2C10` and `0x2F38` |
 
 ### Leads for the open items
@@ -237,7 +240,7 @@ For anyone who picks this up again. Values are from this save.
 | Liza's affinities | Fire and Air immune, Earth, Lightning and Holy weak, Ice half, Dark absorbed. No job has this mix, so what set it is unknown. |
 | Unit `0x3D` | 5 for Shara and Littlevili, 6 for Nina, otherwise 0. |
 | Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. In an emulator battle against six enemies, the one unit deployed went from 1 to 6, so it may be a unit's number in the last battle. |
-| Unit `0xFC`, `0xFD` | `0xFC` is 1 except Nina (3). `0xFD` is mostly 2, 3 for both Snipers, 1 for Babus. Likely movement type and leap distance. |
+| Unit `0xFC`, `0xFD` | Halves of job byte `0x2B`, adjusted by footwear. Likely movement type and leap distance. |
 | Unit `0x104` | 255 for everyone outside the six main units. Reset when a battle starts. |
 | Unit `0xF2` | Counts knockouts of targets lacking battle flag 4 (at `0xE8` in battle memory). What that flag marks is unknown. |
 | Quest byte `0x4` | Zero while on offer. `0x6A` just after accepting a dispatch; zero on the accepted Jagd Helje. |
