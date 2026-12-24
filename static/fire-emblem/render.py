@@ -235,6 +235,26 @@ def growth_section(doc, slot):
                for u in units])
 
 
+def battle_section(doc, save):
+    for b in save["suspends"]:
+        doc.heading(2, "Suspended battle", "suspended")
+        saved = save["slots"][b["slot"] - 1]
+        doc.para(f"A battle suspended from file {b['slot']}: {b['chapter']}, turn {b['turn']}, at {b['time']['text']} "
+                 f"on the clock, where the file itself was last saved at {saved['time']['text']}.")
+        note = HERE / "input/notes.json"
+        if doc.own and note.exists():
+            doc.para(json.loads(note.read_text())["suspend"])
+        place = lambda u: f"{u['position'][0]}, {u['position'][1]}" if u["position"] else "off the map"
+        columns = ["Unit", "Class", "Lv", "HP", "Str/Mag", "Skl", "Spd", "Lck", "Def", "Res", "At (x, y)", "Carrying"]
+        for side, title in (("player", "Your units"), ("enemy", "Enemies"), ("other", "Others")):
+            if b[side]:
+                doc.heading(3, f"{title} ({len(b[side])})")
+                doc.table(columns, [[u["name"], u["class"], u["level"],
+                                     "fallen" if u["fallen"] else f"{u['hp']} of {u['max_hp']}", u["pow"], u["skl"],
+                                     u["spd"], u["lck"], u["def"], u["res"], place(u),
+                                     ", ".join(map(uses, u["items"])) or "nothing"] for u in b[side]])
+
+
 def file_section(doc, tables, slot):
     doc.heading(2, f"File {slot['slot']}", f"file-{slot['slot']}")
     facts = [["Route", slot["route"]], ["Difficulty", slot["difficulty"]], ["Where it stands", where(slot)],
@@ -319,6 +339,7 @@ def build(save, appendix, screens=True):
     main = max(used, key=lambda s: (s["completed"], s["time"]["seconds"]))
     s = save["shared"]
     doc = Doc()
+    doc.own = screens
     stats = [("Play time", main["time"]["text"]), ("Route", main["route"]), ("Difficulty", main["difficulty"]),
              ("Units", len(main["units"])), ("Enemies defeated", f'{sum(r["kills"] for r in main["records"]):,}'),
              ("Files used", len(used))]
@@ -354,6 +375,7 @@ def build(save, appendix, screens=True):
     settings_section(doc, used)
     for slot in used:
         file_section(doc, tables, slot)
+    battle_section(doc, save)
 
     doc.heading(2, "Shared by all files", "shared")
     doc.table(["Record", "Value"], [

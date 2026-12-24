@@ -736,6 +736,51 @@ Everything carried by the army and held in the convoy.
 | 3 | Ch. 13: In Search of Truth | 10 | 0:21:03 |
 | 4 | Ch. 14: False Friends | 10 | 0:33:33 |
 
+## Suspended battle
+
+A battle suspended from file 3: Ch. 15: Noble Lady of Caelin, turn 3, at 2:01:41 on the clock, where the file itself was last saved at 1:46:19.
+
+Resumed in an emulator, it picks up partway through the enemy's turn, with Lyn about to be struck down.
+
+### Your units (15)
+
+| Unit | Class | Lv | HP | Str/Mag | Skl | Spd | Lck | Def | Res | At (x, y) | Carrying |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Eliwood | Lord | 2 | 18 of 18 | 5 | 6 | 7 | 8 | 6 | 1 | 7, 8 | Rapier (33/40), Vulnerary (3/3), Mine (1/1) |
+| Marcus | Paladin | 4 | 31 of 31 | 17 | 16 | 12 | 10 | 11 | 8 | 7, 10 | Silver lance (15/20), Steel sword (9/30), Steel lance (9/30) |
+| Lowen | Cavalier | 5 | 23 of 25 | 8 | 6 | 8 | 4 | 8 | 2 | 8, 8 | Javelin (17/20), Iron sword (25/46) |
+| Rebecca | Archer | 3 | 17 of 18 | 6 | 5 | 8 | 6 | 3 | 3 | 6, 8 | Iron bow (36/45), Vulnerary (3/3) |
+| Bartre | Fighter | 5 | 29 of 30 | 11 | 5 | 3 | 5 | 7 | 0 | 8, 9 | Iron axe (34/45), Hand axe (17/20) |
+| Hector | Lord | 2 | 18 of 20 | 8 | 5 | 5 | 3 | 9 | 0 | 8, 10 | Wolf Beil (24/30), Vulnerary (3/3) |
+| Oswin | Knight | 9 | 28 of 28 | 13 | 9 | 5 | 3 | 13 | 3 | 7, 9 | Javelin (17/20), Iron lance (41/45) |
+| Serra | Cleric | 1 | 12 of 17 | 2 | 5 | 8 | 6 | 2 | 5 | 7, 7 | Heal (23/30), Vulnerary (3/3) |
+| Matthew | Thief | 3 | fallen | 4 | 5 | 12 | 2 | 3 | 0 | off the map | Iron sword (37/46), Lockpick (15/15) |
+| Dorcas | Fighter | 3 | fallen | 7 | 7 | 6 | 3 | 3 | 0 | off the map | Steel axe (27/30), Energy ring (1/1) |
+| Lyn | Lord | 4 | 3 of 18 | 5 | 10 | 11 | 5 | 2 | 0 | 16, 16 | Mani Katti (43/45), Vulnerary (3/3), Blue gem (1/1) |
+| Florina | Peg Knight | 3 | 9 of 18 | 6 | 8 | 9 | 8 | 4 | 5 | 7, 6 | Slim lance (26/30), Javelin (20/20), Vulnerary (3/3) |
+| Wil | Archer | 4 | 21 of 21 | 6 | 5 | 6 | 7 | 5 | 1 | 18, 14 | Steel bow (30/30), Iron bow (45/45), Vulnerary (3/3) |
+| Kent | Cavalier | 5 | 20 of 23 | 8 | 7 | 8 | 4 | 6 | 1 | 18, 13 | Steel sword (30/30), Javelin (19/20) |
+| Sain | Cavalier | 4 | 16 of 22 | 9 | 5 | 7 | 5 | 7 | 0 | 16, 15 | Iron sword (44/46), Steel lance (30/30) |
+
+### Enemies (14)
+
+| Unit | Class | Lv | HP | Str/Mag | Skl | Spd | Lck | Def | Res | At (x, y) | Carrying |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bauker | Knight | 18 | 31 of 31 | 13 | 10 | 4 | 4 | 11 | 11 | 21, 3 | Javelin (20/20) |
+| Bandit | Brigand | 3 | 22 of 22 | 6 | 1 | 5 | 0 | 3 | 0 | 8, 0 | Iron axe (45/45) |
+| Laus | Cavalier | 3 | 22 of 22 | 6 | 3 | 6 | 0 | 6 | 0 | 12, 2 | Iron sword (46/46) |
+| Laus | Cavalier | 4 | 22 of 22 | 5 | 3 | 6 | 0 | 7 | 1 | 14, 2 | Javelin (20/20) |
+| Laus | Mercenary | 5 | 21 of 21 | 6 | 9 | 9 | 0 | 4 | 1 | 14, 8 | Steel sword (30/30), Vulnerary (3/3) |
+| Laus | Thief | 3 | 17 of 17 | 3 | 2 | 10 | 0 | 2 | 0 | 14, 11 | Iron sword (46/46), Lockpick (15/15) |
+| Laus | Mercenary | 5 | 6 of 21 | 5 | 10 | 10 | 0 | 5 | 1 | 16, 14 | Iron sword (44/46), Horseslayer (16/16) |
+| Laus | Archer | 5 | 21 of 21 | 5 | 4 | 4 | 0 | 3 | 1 | 13, 6 | Iron bow (45/45) |
+| Laus | Archer | 6 | 21 of 21 | 5 | 6 | 5 | 0 | 4 | 1 | 17, 6 | Steel bow (30/30) |
+| Laus | Myrmidon | 2 | 7 of 17 | 4 | 9 | 9 | 0 | 2 | 0 | 17, 13 | Iron sword (44/46) |
+| Laus | Cavalier | 5 | 23 of 23 | 6 | 3 | 6 | 0 | 6 | 0 | 12, 4 | Iron lance (45/45), Vulnerary (3/3) |
+| Laus | Cavalier | 3 | 21 of 21 | 6 | 2 | 5 | 0 | 6 | 1 | 13, 4 | Iron sword (46/46) |
+| Laus | Mage | 9 | 21 of 21 | 5 | 5 | 6 | 0 | 3 | 5 | 18, 2 | Thunder (35/35) |
+| Laus | Mercenary | 5 | 22 of 22 | 5 | 9 | 9 | 0 | 4 | 0 | 11, 11 | Steel sword (30/30) |
+
 ## Shared by all files
 
 | Record | Value |
@@ -1086,6 +1131,15 @@ of level-ups, plus the promotion bonuses, limited by the class caps.
 - **Limits:** joining levels come from the character data, and stat items are not recorded in the save.
 - **Check:** units with no level-ups must show their base stats.
 
+### Suspended battle
+
+Two copies are kept, and the newer is read. Each holds the play state (`0x48` bytes), the turn's action
+(`0x1C` bytes), then at `0x64` units of `0x34` bytes: 51 of the player's, 50 enemies and 10 others. The
+order of writing is from `WriteSuspendSave` in the Japanese decompilation, and the unit layout from
+`SuspendSavePackedUnit` in the Sacred Stones one. The battle was resumed on a copy of the save and every
+value of the player's 15 units matched the game's memory. Traps, the convoy and event flags in this block
+are not read.
+
 ### Checks against the game
 
 `verify.py` confirms the checksums, that no item has more uses than its maximum, that nobody has defeated
@@ -1104,7 +1158,7 @@ Screenshots were taken from a copy of the save in mGBA 0.10.2, driven by `screen
 
 ### Not decoded
 
-- **The suspended battle** is read only for its chapter, turn, clock and gold. Its units and map state are not.
+- **The rest of the suspended battle:** traps, convoy, turn action and event flags.
 - **Event and treasure flags** are counted, but which event each bit stands for was not worked out.
 - **Cursor positions and running rank values** in each file are named but not reported.
 - **The link arena score table** still holds the game's starting entries. The bonus item list was not decoded.

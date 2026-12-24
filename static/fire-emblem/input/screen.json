@@ -243,5 +243,241 @@
  "locked_tracks": [
   79,
   81
+ ],
+ "suspend_units": [
+  {
+   "name": "Eliwood",
+   "level": 2,
+   "max_hp": 18,
+   "hp": 18,
+   "pow": 5,
+   "skl": 6,
+   "spd": 7,
+   "def": 6,
+   "res": 1,
+   "lck": 8,
+   "position": [
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Marcus",
+   "level": 4,
+   "max_hp": 31,
+   "hp": 31,
+   "pow": 17,
+   "skl": 16,
+   "spd": 12,
+   "def": 11,
+   "res": 8,
+   "lck": 10,
+   "position": [
+    7,
+    10
+   ]
+  },
+  {
+   "name": "Lowen",
+   "level": 5,
+   "max_hp": 25,
+   "hp": 23,
+   "pow": 8,
+   "skl": 6,
+   "spd": 8,
+   "def": 8,
+   "res": 2,
+   "lck": 4,
+   "position": [
+    8,
+    8
+   ]
+  },
+  {
+   "name": "Rebecca",
+   "level": 3,
+   "max_hp": 18,
+   "hp": 17,
+   "pow": 6,
+   "skl": 5,
+   "spd": 8,
+   "def": 3,
+   "res": 3,
+   "lck": 6,
+   "position": [
+    6,
+    8
+   ]
+  },
+  {
+   "name": "Bartre",
+   "level": 5,
+   "max_hp": 30,
+   "hp": 29,
+   "pow": 11,
+   "skl": 5,
+   "spd": 3,
+   "def": 7,
+   "res": 0,
+   "lck": 5,
+   "position": [
+    8,
+    9
+   ]
+  },
+  {
+   "name": "Hector",
+   "level": 2,
+   "max_hp": 20,
+   "hp": 18,
+   "pow": 8,
+   "skl": 5,
+   "spd": 5,
+   "def": 9,
+   "res": 0,
+   "lck": 3,
+   "position": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "Oswin",
+   "level": 9,
+   "max_hp": 28,
+   "hp": 28,
+   "pow": 13,
+   "skl": 9,
+   "spd": 5,
+   "def": 13,
+   "res": 3,
+   "lck": 3,
+   "position": [
+    7,
+    9
+   ]
+  },
+  {
+   "name": "Serra",
+   "level": 1,
+   "max_hp": 17,
+   "hp": 12,
+   "pow": 2,
+   "skl": 5,
+   "spd": 8,
+   "def": 2,
+   "res": 5,
+   "lck": 6,
+   "position": [
+    7,
+    7
+   ]
+  },
+  {
+   "name": "Matthew",
+   "level": 3,
+   "max_hp": 19,
+   "hp": 19,
+   "pow": 4,
+   "skl": 5,
+   "spd": 12,
+   "def": 3,
+   "res": 0,
+   "lck": 2,
+   "position": null
+  },
+  {
+   "name": "Dorcas",
+   "level": 3,
+   "max_hp": 30,
+   "hp": 30,
+   "pow": 7,
+   "skl": 7,
+   "spd": 6,
+   "def": 3,
+   "res": 0,
+   "lck": 3,
+   "position": null
+  },
+  {
+   "name": "Lyn",
+   "level": 4,
+   "max_hp": 18,
+   "hp": 3,
+   "pow": 5,
+   "skl": 10,
+   "spd": 11,
+   "def": 2,
+   "res": 0,
+   "lck": 5,
+   "position": [
+    16,
+    16
+   ]
+  },
+  {
+   "name": "Florina",
+   "level": 3,
+   "max_hp": 18,
+   "hp": 9,
+   "pow": 6,
+   "skl": 8,
+   "spd": 9,
+   "def": 4,
+   "res": 5,
+   "lck": 8,
+   "position": [
+    7,
+    6
+   ]
+  },
+  {
+   "name": "Wil",
+   "level": 4,
+   "max_hp": 21,
+   "hp": 21,
+   "pow": 6,
+   "skl": 5,
+   "spd": 6,
+   "def": 5,
+   "res": 1,
+   "lck": 7,
+   "position": [
+    18,
+    14
+   ]
+  },
+  {
+   "name": "Kent",
+   "level": 5,
+   "max_hp": 23,
+   "hp": 20,
+   "pow": 8,
+   "skl": 7,
+   "spd": 8,
+   "def": 6,
+   "res": 1,
+   "lck": 4,
+   "position": [
+    18,
+    13
+   ]
+  },
+  {
+   "name": "Sain",
+   "level": 4,
+   "max_hp": 22,
+   "hp": 16,
+   "pow": 9,
+   "skl": 5,
+   "spd": 7,
+   "def": 7,
+   "res": 0,
+   "lck": 5,
+   "position": [
+    16,
+    15
+   ]
+  }
  ]
 }

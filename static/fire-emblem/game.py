@@ -42,3 +42,7 @@ SCREENS = [
     ("stats", "Eliwood in file 3", _CH15 + "tap R 6 150\n"),
     ("chapter", "File 3 at the start of chapter 15", _CH15),
 ]
+
+# Units in a suspended battle: offset in the block, then how many of each side, 0x34 bytes each.
+SUSPEND_UNITS = 0x64
+SUSPEND_SIDES = (("player", 51), ("enemy", 50), ("other", 10))

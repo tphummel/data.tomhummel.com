@@ -271,6 +271,37 @@ def suspend(tables, data, index):
     return {"slot": slot + 1, "chapter": s["chapter"], "turn": s["turn"], "time": s["time"], "gold": s["gold"]}
 
 
+def suspend_unit(tables, raw):
+    """One unit of a suspended battle, or None for an empty place."""
+    pid, jid, _, _, state = struct.unpack_from("<BBBBI", raw)
+    if not pid or not jid:
+        return None
+    max_hp, hp, exp = struct.unpack_from("<bbB", raw, 0x0E)
+    stats, more, last = struct.unpack_from("<3I", raw, 0x24)
+    held = list(struct.unpack_from("<3H", raw, 8)) + [last >> 4 & 0x3FFF, last >> 18]
+    x, y = stats >> 5 & 63, stats >> 11 & 63
+    return {"name": character(tables, pid)["name"], "class": tables["classes"].get(str(jid), {}).get("name", f"class {jid}"),
+            "level": stats & 31, "exp": None if exp == 0xFF else exp, "hp": hp, "max_hp": max_hp,
+            "pow": stats >> 17 & 31, "skl": stats >> 22 & 31, "spd": stats >> 27, "def": more & 31,
+            "res": more >> 5 & 31, "lck": more >> 10 & 31, "fallen": bool(state & 4),
+            "position": None if x == 63 else [x, y], "items": [i for i in (item(tables, v) for v in held) if i]}
+
+
+def battle(tables, data):
+    """The newer of the two suspend copies, with every unit on the map."""
+    good = [i for i in range(2) if block_info(data, 3 + i)["checksum_ok"]]
+    if not good:
+        return []
+    newest = max(good, key=lambda i: u32(data, block_info(data, 3 + i)["offset"]))
+    out = suspend(tables, data, newest)
+    at = block_info(data, 3 + newest)["offset"] + game.SUSPEND_UNITS
+    for side, count in game.SUSPEND_SIDES:
+        units = (suspend_unit(tables, data[at + 0x34 * i:at + 0x34 * i + 0x34]) for i in range(count))
+        out[side] = [u for u in units if u]
+        at += 0x34 * count
+    return [out]
+
+
 def unique(items):
     out = []
     for i in items:
@@ -362,7 +393,7 @@ def decode(data, tables, source):
     assert len(data) >= 0x8000 and data[:8] == game.MARKER and u32(data, 8) == game.MAGIC32, "not this game's save"
     return {"game": game.TITLE, "source": source, "sha256": hashlib.sha256(data).hexdigest(),
             "shared": shared(tables, data), "slots": [with_growth(tables, game_slot(tables, data, i)) for i in range(3)],
-            "suspends": unique(suspend(tables, data, i) for i in range(2)),
+            "suspends": battle(tables, data),
             "rankings": rankings(tables, data), "sound_room": sound_room(tables, data),
             "arena_teams": arena_teams(tables, data)}
 

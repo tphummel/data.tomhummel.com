@@ -75,6 +75,11 @@ def main():
     if "suspend" in screen:
         check("suspended battle's clock and chapter",
               any(x["time"]["text"] == screen["suspend"]["time"] and x["chapter"] == screen["suspend"]["chapter"] for x in save["suspends"]))
+    if "suspend_units" in screen:
+        got = {u["name"]: u for u in save["suspends"][0]["player"]}
+        same = [w for w in screen["suspend_units"] if all(got.get(w["name"], {}).get(k) == v for k, v in w.items())]
+        check(f"suspended battle: {len(same)} of {len(screen['suspend_units'])} units as in the game's memory",
+              len(same) == len(screen["suspend_units"]) == len(got))
     for want in screen.get("rankings", []):
         got = next((r for r in save["rankings"] if r["table"] == want["table"]), {})
         check(f"ranking table {want['table']}", all(got.get(k) == v for k, v in want.items()))

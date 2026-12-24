@@ -78,6 +78,15 @@ of level-ups, plus the promotion bonuses, limited by the class caps.
 - **Limits:** joining levels come from the character data, and stat items are not recorded in the save.
 - **Check:** units with no level-ups must show their base stats.
 
+## Suspended battle
+
+Two copies are kept, and the newer is read. Each holds the play state (`0x48` bytes), the turn's action
+(`0x1C` bytes), then at `0x64` units of `0x34` bytes: 51 of the player's, 50 enemies and 10 others. The
+order of writing is from `WriteSuspendSave` in the Japanese decompilation, and the unit layout from
+`SuspendSavePackedUnit` in the Sacred Stones one. The battle was resumed on a copy of the save and every
+value of the player's 15 units matched the game's memory. Traps, the convoy and event flags in this block
+are not read.
+
 ## Checks against the game
 
 `verify.py` confirms the checksums, that no item has more uses than its maximum, that nobody has defeated
@@ -96,7 +105,7 @@ Screenshots were taken from a copy of the save in mGBA 0.10.2, driven by `screen
 
 ## Not decoded
 
-- **The suspended battle** is read only for its chapter, turn, clock and gold. Its units and map state are not.
+- **The rest of the suspended battle:** traps, convoy, turn action and event flags.
 - **Event and treasure flags** are counted, but which event each bit stands for was not worked out.
 - **Cursor positions and running rank values** in each file are named but not reported.
 - **The link arena score table** still holds the game's starting entries. The bonus item list was not decoded.

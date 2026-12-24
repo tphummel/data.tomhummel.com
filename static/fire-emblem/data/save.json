@@ -8980,7 +8980,933 @@
     "seconds": 7301,
     "text": "2:01:41"
    },
-   "gold": 10000
+   "gold": 10000,
+   "player": [
+    {
+     "name": "Eliwood",
+     "class": "Lord",
+     "level": 2,
+     "exp": 46,
+     "hp": 18,
+     "max_hp": 18,
+     "pow": 5,
+     "skl": 6,
+     "spd": 7,
+     "def": 6,
+     "res": 1,
+     "lck": 8,
+     "fallen": false,
+     "position": [
+      7,
+      8
+     ],
+     "items": [
+      {
+       "id": 9,
+       "name": "Rapier",
+       "uses": 33,
+       "max_uses": 40
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 121,
+       "name": "Mine",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ]
+    },
+    {
+     "name": "Marcus",
+     "class": "Paladin",
+     "level": 4,
+     "exp": 87,
+     "hp": 31,
+     "max_hp": 31,
+     "pow": 17,
+     "skl": 16,
+     "spd": 12,
+     "def": 11,
+     "res": 8,
+     "lck": 10,
+     "fallen": false,
+     "position": [
+      7,
+      10
+     ],
+     "items": [
+      {
+       "id": 23,
+       "name": "Silver lance",
+       "uses": 15,
+       "max_uses": 20
+      },
+      {
+       "id": 3,
+       "name": "Steel sword",
+       "uses": 9,
+       "max_uses": 30
+      },
+      {
+       "id": 22,
+       "name": "Steel lance",
+       "uses": 9,
+       "max_uses": 30
+      }
+     ]
+    },
+    {
+     "name": "Lowen",
+     "class": "Cavalier",
+     "level": 5,
+     "exp": 74,
+     "hp": 23,
+     "max_hp": 25,
+     "pow": 8,
+     "skl": 6,
+     "spd": 8,
+     "def": 8,
+     "res": 2,
+     "lck": 4,
+     "fallen": false,
+     "position": [
+      8,
+      8
+     ],
+     "items": [
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 17,
+       "max_uses": 20
+      },
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 25,
+       "max_uses": 46
+      }
+     ]
+    },
+    {
+     "name": "Rebecca",
+     "class": "Archer",
+     "level": 3,
+     "exp": 15,
+     "hp": 17,
+     "max_hp": 18,
+     "pow": 6,
+     "skl": 5,
+     "spd": 8,
+     "def": 3,
+     "res": 3,
+     "lck": 6,
+     "fallen": false,
+     "position": [
+      6,
+      8
+     ],
+     "items": [
+      {
+       "id": 44,
+       "name": "Iron bow",
+       "uses": 36,
+       "max_uses": 45
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ]
+    },
+    {
+     "name": "Bartre",
+     "class": "Fighter",
+     "level": 5,
+     "exp": 19,
+     "hp": 29,
+     "max_hp": 30,
+     "pow": 11,
+     "skl": 5,
+     "spd": 3,
+     "def": 7,
+     "res": 0,
+     "lck": 5,
+     "fallen": false,
+     "position": [
+      8,
+      9
+     ],
+     "items": [
+      {
+       "id": 31,
+       "name": "Iron axe",
+       "uses": 34,
+       "max_uses": 45
+      },
+      {
+       "id": 40,
+       "name": "Hand axe",
+       "uses": 17,
+       "max_uses": 20
+      }
+     ]
+    },
+    {
+     "name": "Hector",
+     "class": "Lord",
+     "level": 2,
+     "exp": 19,
+     "hp": 18,
+     "max_hp": 20,
+     "pow": 8,
+     "skl": 5,
+     "spd": 5,
+     "def": 9,
+     "res": 0,
+     "lck": 3,
+     "fallen": false,
+     "position": [
+      8,
+      10
+     ],
+     "items": [
+      {
+       "id": 141,
+       "name": "Wolf Beil",
+       "uses": 24,
+       "max_uses": 30
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ]
+    },
+    {
+     "name": "Oswin",
+     "class": "Knight",
+     "level": 9,
+     "exp": 74,
+     "hp": 28,
+     "max_hp": 28,
+     "pow": 13,
+     "skl": 9,
+     "spd": 5,
+     "def": 13,
+     "res": 3,
+     "lck": 3,
+     "fallen": false,
+     "position": [
+      7,
+      9
+     ],
+     "items": [
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 17,
+       "max_uses": 20
+      },
+      {
+       "id": 20,
+       "name": "Iron lance",
+       "uses": 41,
+       "max_uses": 45
+      }
+     ]
+    },
+    {
+     "name": "Serra",
+     "class": "Cleric",
+     "level": 1,
+     "exp": 78,
+     "hp": 12,
+     "max_hp": 17,
+     "pow": 2,
+     "skl": 5,
+     "spd": 8,
+     "def": 2,
+     "res": 5,
+     "lck": 6,
+     "fallen": false,
+     "position": [
+      7,
+      7
+     ],
+     "items": [
+      {
+       "id": 74,
+       "name": "Heal",
+       "uses": 23,
+       "max_uses": 30
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ]
+    },
+    {
+     "name": "Matthew",
+     "class": "Thief",
+     "level": 3,
+     "exp": 16,
+     "hp": 19,
+     "max_hp": 19,
+     "pow": 4,
+     "skl": 5,
+     "spd": 12,
+     "def": 3,
+     "res": 0,
+     "lck": 2,
+     "fallen": true,
+     "position": null,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 37,
+       "max_uses": 46
+      },
+      {
+       "id": 106,
+       "name": "Lockpick",
+       "uses": 15,
+       "max_uses": 15
+      }
+     ]
+    },
+    {
+     "name": "Dorcas",
+     "class": "Fighter",
+     "level": 3,
+     "exp": 53,
+     "hp": 30,
+     "max_hp": 30,
+     "pow": 7,
+     "skl": 7,
+     "spd": 6,
+     "def": 3,
+     "res": 0,
+     "lck": 3,
+     "fallen": true,
+     "position": null,
+     "items": [
+      {
+       "id": 32,
+       "name": "Steel axe",
+       "uses": 27,
+       "max_uses": 30
+      },
+      {
+       "id": 91,
+       "name": "Energy ring",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ]
+    },
+    {
+     "name": "Lyn",
+     "class": "Lord",
+     "level": 4,
+     "exp": 19,
+     "hp": 3,
+     "max_hp": 18,
+     "pow": 5,
+     "skl": 10,
+     "spd": 11,
+     "def": 2,
+     "res": 0,
+     "lck": 5,
+     "fallen": false,
+     "position": [
+      16,
+      16
+     ],
+     "items": [
+      {
+       "id": 10,
+       "name": "Mani Katti",
+       "uses": 43,
+       "max_uses": 45
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 116,
+       "name": "Blue gem",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ]
+    },
+    {
+     "name": "Florina",
+     "class": "Peg Knight",
+     "level": 3,
+     "exp": 67,
+     "hp": 9,
+     "max_hp": 18,
+     "pow": 6,
+     "skl": 8,
+     "spd": 9,
+     "def": 4,
+     "res": 5,
+     "lck": 8,
+     "fallen": false,
+     "position": [
+      7,
+      6
+     ],
+     "items": [
+      {
+       "id": 21,
+       "name": "Slim lance",
+       "uses": 26,
+       "max_uses": 30
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ]
+    },
+    {
+     "name": "Wil",
+     "class": "Archer",
+     "level": 4,
+     "exp": 1,
+     "hp": 21,
+     "max_hp": 21,
+     "pow": 6,
+     "skl": 5,
+     "spd": 6,
+     "def": 5,
+     "res": 1,
+     "lck": 7,
+     "fallen": false,
+     "position": [
+      18,
+      14
+     ],
+     "items": [
+      {
+       "id": 45,
+       "name": "Steel bow",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 44,
+       "name": "Iron bow",
+       "uses": 45,
+       "max_uses": 45
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ]
+    },
+    {
+     "name": "Kent",
+     "class": "Cavalier",
+     "level": 5,
+     "exp": 36,
+     "hp": 20,
+     "max_hp": 23,
+     "pow": 8,
+     "skl": 7,
+     "spd": 8,
+     "def": 6,
+     "res": 1,
+     "lck": 4,
+     "fallen": false,
+     "position": [
+      18,
+      13
+     ],
+     "items": [
+      {
+       "id": 3,
+       "name": "Steel sword",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 19,
+       "max_uses": 20
+      }
+     ]
+    },
+    {
+     "name": "Sain",
+     "class": "Cavalier",
+     "level": 4,
+     "exp": 20,
+     "hp": 16,
+     "max_hp": 22,
+     "pow": 9,
+     "skl": 5,
+     "spd": 7,
+     "def": 7,
+     "res": 0,
+     "lck": 5,
+     "fallen": false,
+     "position": [
+      16,
+      15
+     ],
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 44,
+       "max_uses": 46
+      },
+      {
+       "id": 22,
+       "name": "Steel lance",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ]
+    }
+   ],
+   "enemy": [
+    {
+     "name": "Bauker",
+     "class": "Knight",
+     "level": 18,
+     "exp": null,
+     "hp": 31,
+     "max_hp": 31,
+     "pow": 13,
+     "skl": 10,
+     "spd": 4,
+     "def": 11,
+     "res": 11,
+     "lck": 4,
+     "fallen": false,
+     "position": [
+      21,
+      3
+     ],
+     "items": [
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ]
+    },
+    {
+     "name": "Bandit",
+     "class": "Brigand",
+     "level": 3,
+     "exp": null,
+     "hp": 22,
+     "max_hp": 22,
+     "pow": 6,
+     "skl": 1,
+     "spd": 5,
+     "def": 3,
+     "res": 0,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      8,
+      0
+     ],
+     "items": [
+      {
+       "id": 31,
+       "name": "Iron axe",
+       "uses": 45,
+       "max_uses": 45
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Cavalier",
+     "level": 3,
+     "exp": null,
+     "hp": 22,
+     "max_hp": 22,
+     "pow": 6,
+     "skl": 3,
+     "spd": 6,
+     "def": 6,
+     "res": 0,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      12,
+      2
+     ],
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 46,
+       "max_uses": 46
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Cavalier",
+     "level": 4,
+     "exp": null,
+     "hp": 22,
+     "max_hp": 22,
+     "pow": 5,
+     "skl": 3,
+     "spd": 6,
+     "def": 7,
+     "res": 1,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      14,
+      2
+     ],
+     "items": [
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Mercenary",
+     "level": 5,
+     "exp": null,
+     "hp": 21,
+     "max_hp": 21,
+     "pow": 6,
+     "skl": 9,
+     "spd": 9,
+     "def": 4,
+     "res": 1,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      14,
+      8
+     ],
+     "items": [
+      {
+       "id": 3,
+       "name": "Steel sword",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Thief",
+     "level": 3,
+     "exp": null,
+     "hp": 17,
+     "max_hp": 17,
+     "pow": 3,
+     "skl": 2,
+     "spd": 10,
+     "def": 2,
+     "res": 0,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      14,
+      11
+     ],
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 46,
+       "max_uses": 46
+      },
+      {
+       "id": 106,
+       "name": "Lockpick",
+       "uses": 15,
+       "max_uses": 15
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Mercenary",
+     "level": 5,
+     "exp": null,
+     "hp": 6,
+     "max_hp": 21,
+     "pow": 5,
+     "skl": 10,
+     "spd": 10,
+     "def": 5,
+     "res": 1,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      16,
+      14
+     ],
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 44,
+       "max_uses": 46
+      },
+      {
+       "id": 27,
+       "name": "Horseslayer",
+       "uses": 16,
+       "max_uses": 16
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Archer",
+     "level": 5,
+     "exp": null,
+     "hp": 21,
+     "max_hp": 21,
+     "pow": 5,
+     "skl": 4,
+     "spd": 4,
+     "def": 3,
+     "res": 1,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      13,
+      6
+     ],
+     "items": [
+      {
+       "id": 44,
+       "name": "Iron bow",
+       "uses": 45,
+       "max_uses": 45
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Archer",
+     "level": 6,
+     "exp": null,
+     "hp": 21,
+     "max_hp": 21,
+     "pow": 5,
+     "skl": 6,
+     "spd": 5,
+     "def": 4,
+     "res": 1,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      17,
+      6
+     ],
+     "items": [
+      {
+       "id": 45,
+       "name": "Steel bow",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Myrmidon",
+     "level": 2,
+     "exp": null,
+     "hp": 7,
+     "max_hp": 17,
+     "pow": 4,
+     "skl": 9,
+     "spd": 9,
+     "def": 2,
+     "res": 0,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      17,
+      13
+     ],
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 44,
+       "max_uses": 46
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Cavalier",
+     "level": 5,
+     "exp": null,
+     "hp": 23,
+     "max_hp": 23,
+     "pow": 6,
+     "skl": 3,
+     "spd": 6,
+     "def": 6,
+     "res": 0,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      12,
+      4
+     ],
+     "items": [
+      {
+       "id": 20,
+       "name": "Iron lance",
+       "uses": 45,
+       "max_uses": 45
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Cavalier",
+     "level": 3,
+     "exp": null,
+     "hp": 21,
+     "max_hp": 21,
+     "pow": 6,
+     "skl": 2,
+     "spd": 5,
+     "def": 6,
+     "res": 1,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      13,
+      4
+     ],
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 46,
+       "max_uses": 46
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Mage",
+     "level": 9,
+     "exp": null,
+     "hp": 21,
+     "max_hp": 21,
+     "pow": 5,
+     "skl": 5,
+     "spd": 6,
+     "def": 3,
+     "res": 5,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      18,
+      2
+     ],
+     "items": [
+      {
+       "id": 56,
+       "name": "Thunder",
+       "uses": 35,
+       "max_uses": 35
+      }
+     ]
+    },
+    {
+     "name": "Laus",
+     "class": "Mercenary",
+     "level": 5,
+     "exp": null,
+     "hp": 22,
+     "max_hp": 22,
+     "pow": 5,
+     "skl": 9,
+     "spd": 9,
+     "def": 4,
+     "res": 0,
+     "lck": 0,
+     "fallen": false,
+     "position": [
+      11,
+      11
+     ],
+     "items": [
+      {
+       "id": 3,
+       "name": "Steel sword",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ]
+    }
+   ],
+   "other": []
   }
  ],
  "rankings": [
