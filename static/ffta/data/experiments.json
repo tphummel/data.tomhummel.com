@@ -1,4 +1,15 @@
 {
+ "save_copy_types_before": [
+  0,
+  2
+ ],
+ "save_copy_types_after_resume": [
+  0
+ ],
+ "save_copy_types_after_load": [
+  0,
+  2
+ ],
  "bytes_that_differ_after_loading": [
   "0x0012",
   "0x0013",

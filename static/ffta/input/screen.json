@@ -400,5 +400,15 @@
   277,
   280,
   281
- ]
+ ],
+ "mission_in_progress": {
+  "name": "Jagd Helje",
+  "rank": 7,
+  "dispatched": "Elmon",
+  "to_clear": "2 more enemies",
+  "gil": 2400,
+  "item": "Vigilante",
+  "law_card": "Chivalry",
+  "cancellable": true
+ }
 }

@@ -50,6 +50,10 @@ Running the game in an emulator confirmed the figures its screens show: all 19 u
 
 Babus, the Runeseeker, has all six job abilities mastered: Explode, Stillness, Quarter, Demi, Counter and Weapon Def+.
 
+### Picking it back up
+
+All 24 story missions are done. Jagd Helje is in progress, and a battle against the Bloodthirsters is paused in the quicksave. The report explains [how to resume and what is left](/ffta/#resume).
+
 ### What is decoded
 
 - **Clan:** name, level, experience, all eight skill levels and the rewards they earned.
@@ -60,12 +64,12 @@ Babus, the Runeseeker, has all six job abilities mastered: Explode, Stillness, Q
 
 ### What is not yet decoded
 
-More than four fifths of the non-zero bytes in the save are decoded. The [report lists every remaining byte](/ffta/#not-decoded) with what is known about it. Of the 598 left:
+More than four fifths of the non-zero bytes in the save are decoded. The [report lists every remaining byte](/ffta/#not-decoded) with what is known about it. Of the 596 left:
 
 | Status | Bytes | What it means |
 |---|---|---|
 | Likely purpose | 232 | The game code or a community source hints at what it is for. |
-| Unresolved | 326 | No confirmed meaning. |
+| Unresolved | 324 | No confirmed meaning. |
 | Working data | 40 | The game's own bookkeeping, not a record of play. |
 
 The largest open items:

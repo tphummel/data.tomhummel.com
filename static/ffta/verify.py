@@ -63,6 +63,10 @@ def main():
           and d["laws_in_force"]["recommended"] == screen["laws_recommended"])
     check("law cards and mission items held",
           (len(d["law_cards"]), len(d["mission_items"])) == (screen["law_cards_held"], screen["mission_item_slots"]))
+    sent = screen["mission_in_progress"]
+    check("the unit away on a mission",
+          {(u["name"], u["dispatched_on"]) for u in d["units"] if u["dispatched_on"]}
+          == {(sent["dispatched"], sent["name"])})
     cleared = [n for n, m in enumerate(d["missions"]["listed"], 1) if m["cleared"]]
     check("mission report, all 300 entries", cleared == screen["mission_report_cleared"])
     keys = ["name", "job", "yellow_cards", "red_cards", "move", "jump", "evade"]

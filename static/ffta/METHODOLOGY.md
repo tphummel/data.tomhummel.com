@@ -90,7 +90,7 @@ uv run romtools.py /path/to/ffta.gba fields
 ### How the save was read
 
 1. The file is 16 sectors of 4 KiB. A header starting `FFTEX000` names the four sectors that make up one 16 KiB save copy. There are two copies: a normal save and a quicksave.
-2. The normal save is reported. The quicksave is ignored, apart from supplying the battle screenshot.
+2. The normal save is reported. The quicksave is ignored by the data tables; it supplies the battle screenshot and the notes on resuming play.
 3. Each sector header holds a write counter at `0x08`, a CRC-32 at `0x0C`, the copy type at `0x10` (2 is a quicksave) and the four sector numbers at `0x12`. The checksum covers the first `0x2FC4` bytes of a normal save, or `0x3CA8` of a quicksave, with `0x0C` to `0x0F` and `0x12` to `0x16` zeroed.
 4. Offsets within a copy match the game's working memory from address `0x02000000`, so published memory addresses can be used directly as file offsets.
 5. IDs are turned into names through the ROM's pointer tables and custom character encoding.
@@ -129,6 +129,7 @@ Offsets are from the start of each record. Fields not listed are undecoded.
 | `0x04`, `0x05`, `0x06` | Story identity, sprite (per ffta-tool), race |
 | `0x07`, `0x08` | Job, secondary job |
 | `0x09`, `0x0A` | Level, experience |
+| `0x16` | Mission the unit is away on (two bytes) |
 | `0x18` to `0x27` | HP, max HP, MP, max MP, weapon attack and defence, magic power and resistance (two bytes each) |
 | `0x2A` | Five equipment item IDs |
 | `0x35`, `0x36` | Command sets |
@@ -199,7 +200,7 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 ### Running the game
 
-The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. `experiments.py` repeats the measurable ones. The values in `input/screen.json` were read from screenshots by eye, except the mission report, which was classified by pixel brightness. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.
+The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. `experiments.py` repeats the measurable ones. The "Picking the game back up" section rests on these experiments and on screens read from the game. The values in `input/screen.json` were read from screenshots by eye, except the mission report, which was classified by pixel brightness. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.
 
 | Experiment | Result |
 |---|---|
@@ -213,6 +214,9 @@ The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the R
 | Remove each of one unit's five items | Bytes `0x0C` to `0x14` did not change |
 | Raise each of 24 non-zero bytes from `0x2E3A` to `0x2E71` by one | The Law screen did not change |
 | Raise `0x1F68` to `0x1F6B` by one | Only `0x1F6A` changed the Law screen; an out-of-range set corrupts it |
+| Resume the quicksave, then read the file | The quicksave copy is gone; the regular save is untouched |
+| Load the regular save, then read the file | Both copies remain |
+| Read the current mission's screens | Elmon is dispatched on Jagd Helje, mission 275, the value in Elmon's bytes `0x16` and `0x17` |
 | Open the job-change screen | Nothing on it corresponds to the nine bytes at `0x0C` |
 | Compare memory after loading with the file | Differences are name pointers, a few header bytes, the seconds and short runs near `0x2C10` and `0x2F38` |
 
@@ -223,7 +227,6 @@ For anyone who picks this up again. Values are from this save.
 | Item | What is known |
 |---|---|
 | Unit `0x0C` to `0x14` | Nine bytes, all 1 for every unit but Liza. ffta-tool calls them job mastery markers. |
-| Unit `0x16`, `0x17` | Non-zero only for Elmon: 19 and 1. |
 | Unit `0x3D` | 5 for Shara and Littlevili, 6 for Nina, otherwise 0. |
 | Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. Possibly deployment order. |
 | Unit `0xFC`, `0xFD` | `0xFC` is 1 except Nina (3). `0xFD` is mostly 2, 3 for both Snipers, 1 for Babus. Likely movement type and leap distance. |

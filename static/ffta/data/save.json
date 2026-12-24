@@ -2346,6 +2346,7 @@
     "red_cards": 0,
     "yellow_cards": 3,
     "secondary_job": "Thief",
+    "dispatched_on": null,
     "turns": 10,
     "tile": [
      5,
@@ -3558,6 +3559,7 @@
     "red_cards": 1,
     "yellow_cards": 1,
     "secondary_job": "Time Mage",
+    "dispatched_on": null,
     "turns": 10,
     "tile": [
      5,
@@ -4338,6 +4340,7 @@
     "red_cards": 3,
     "yellow_cards": 3,
     "secondary_job": "Defender",
+    "dispatched_on": null,
     "turns": 7,
     "tile": [
      7,
@@ -5034,6 +5037,7 @@
     "red_cards": 2,
     "yellow_cards": 6,
     "secondary_job": "White Mage",
+    "dispatched_on": null,
     "turns": 7,
     "tile": [
      7,
@@ -5871,6 +5875,7 @@
     "red_cards": 1,
     "yellow_cards": 7,
     "secondary_job": "Thief",
+    "dispatched_on": null,
     "turns": 8,
     "tile": [
      6,
@@ -7083,6 +7088,7 @@
     "red_cards": 0,
     "yellow_cards": 4,
     "secondary_job": "Sniper",
+    "dispatched_on": null,
     "turns": 10,
     "tile": [
      5,
@@ -7847,6 +7853,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      12,
@@ -7952,6 +7959,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      10,
@@ -8716,6 +8724,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      8,
@@ -9480,6 +9489,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      0,
@@ -10691,6 +10701,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      0,
@@ -11455,6 +11466,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      0,
@@ -12150,6 +12162,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      0,
@@ -12914,6 +12927,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      0,
@@ -13609,6 +13623,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      0,
@@ -14389,6 +14404,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      0,
@@ -15153,6 +15169,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": "Jagd Helje",
     "turns": 0,
     "tile": [
      0,
@@ -15989,6 +16006,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      12,
@@ -16753,6 +16771,7 @@
     "red_cards": 0,
     "yellow_cards": 0,
     "secondary_job": null,
+    "dispatched_on": null,
     "turns": 0,
     "tile": [
      0,
@@ -27910,7 +27929,7 @@
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 598,
+   "unexplained_bytes": 596,
    "other_flags_set": 158,
    "entries": [
     {
@@ -28026,10 +28045,10 @@
      "bytes": ""
     },
     {
-     "where": "Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x107",
+     "where": "Unit records: 0x3D, 0xFB, 0x107",
      "status": "Unresolved",
      "note": "No confirmed meaning. 0xFB counts 0 to 5 across the six main units.",
-     "count": 21,
+     "count": 19,
      "bytes": ""
     },
     {

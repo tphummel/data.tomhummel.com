@@ -35,6 +35,77 @@
 
 *Marche, level 50 Paladin.*
 
+## Picking the game back up
+
+### Where things stand
+
+24 of the 24 story missions are cleared, ending with Royal Valley, so what is left is optional. The cartridge holds two saves:
+
+| Save | Play time | Where you land |
+|---|---|---|
+| Regular save | 95:07:34 | The world map at Jagd Ahli, Madmoon 15 |
+| Quicksave | 95:09 | Mid-battle against the Bloodthirsters, on Liza's turn |
+
+### Starting up
+
+- Back up first. Playing changes the cartridge's save. The copy this report was made from is input/ffta.sav, with both saves in it.
+- Press START at the title, then choose Saved Game.
+- To continue the fight, choose Resume Battle. Confirm past the warning; the cursor starts on No. Resuming uses up the quicksave, so you cannot resume the same point twice.
+- To skip the fight, choose Load, then File No. 1. This leaves the quicksave in place.
+- To save, press START on the world map, then choose System and Save.
+
+### What is in progress
+
+Jagd Helje (rank 7). Elmon is away on it. To clear it, the game asks for 2 more enemies. The reward is 2,400 gil, Vigilante and a Chivalry card. It can be cancelled.
+
+### What to do next
+
+- Resume the paused battle, or skip it by loading the regular save.
+- Finish Jagd Helje.
+- Look at the offers about to expire before moving far: moving between areas passes days.
+- Longer goals: 109 missions still uncleared, and 26 of 30 areas not freed.
+- Clan rewards not yet earned: Zanmato (Smithing 50, now 44); Ribbon (Craft 50, now 39); Caligula (Craft 45, now 39).
+- Marche is 3 knockouts from the counter's limit of 255.
+
+### Uncleared missions on the quest list (32)
+
+Days left as of the regular save. I have not visited a pub to check which of these are on offer there.
+
+| Mission | Days left | Item rewards |
+|---|---|---|
+| Delia Dunes | 1 | Harpe |
+| Deti Plains | 1 | Scorpion Tail |
+| Dig Dig Dig | 1 | Zodiac Ore, SaveTheQueen |
+| Jagd Ahli | 1 | Chill Rod |
+| Jeraw Sands | 1 | Zorlin Shape |
+| Kudik Peaks | 1 | Mirror Mail |
+| Siena Gorge | 1 | Aegis Shield |
+| Travel Aid | 1 | Diamond Helm |
+| Tubola Cave | 1 | Fairy Shoes |
+| Alba Cave | 2 | Beastsword, Flurry Robe |
+| Jerky Days | 2 | Jerky |
+| The Performer | 2 | Tonberrian, Flame Shield |
+| Sprohm Meet | 6 | Fight Trophy, Blood Sword |
+| Seven Nights | 8 | Goldcap, Scarab |
+| You, Immortal | 9 | Stradivari, Magic Ring |
+| Falcon Flown | 10 | Dame's Blush, Kain's Lance |
+| Powder Worries | 10 | Gun Gear, Lost Gun |
+| Soldier's Wish | 10 | Power Fruit, Feather Boots |
+| Clocktower | 11 | Clock Post, Petalchaser |
+| Earthy Colors | 12 | Ancient Text, Shamshir |
+| Mama's Taste | 12 | Choco Gratin, Target Bow |
+| The Well Maze | 12 | Grownup Bread, Kain's Lance |
+| Novel Ascent | 14 | Runba's Tale, Master Bow |
+| Bread Woes | 15 | Kiddy Bread, Pearl Blade |
+| Alchemist Boy | 16 | Insignia, Aegis Shield |
+| Food For Truth | 16 | Rhomphaia, Artemis Bow |
+| Run For Fun | 27 | Sport Trophy, Defender |
+| Coo's Break | 28 | Bent Sword, Ninja Gear |
+| Crusite Alloy | 37 | Crusite Alloy, Lohengrin |
+| A Worthy Eye | 38 | Insignia, Red Boots |
+| Darn Kids | 39 | Ally Finder2, Force Rod |
+| On The Waves | 40 | Skull, Death Claws |
+
 ## Career
 
 | Achievement | Total |
@@ -1741,13 +1812,13 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 
 ## Not yet decoded
 
-Of the 3,666 non-zero bytes in the save, 3,068 (84%) are decoded. The other 598 are listed below with what is known about each. Zero bytes are not counted.
+Of the 3,666 non-zero bytes in the save, 3,070 (84%) are decoded. The other 596 are listed below with what is known about each. Zero bytes are not counted.
 
 | Status | Bytes | Meaning |
 |---|---|---|
 | Working data | 40 | The game's own bookkeeping, not a record of play |
 | Likely purpose | 232 | A lead from the game code or a community source; values not decoded |
-| Unresolved | 326 | No confirmed meaning |
+| Unresolved | 324 | No confirmed meaning |
 
 | Where | Status | Bytes | What is known |
 |---|---|---|---|
@@ -1767,7 +1838,7 @@ Of the 3,666 non-zero bytes in the save, 3,068 (84%) are decoded. The other 598 
 | Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14 | Unresolved | 168 | A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them. |
 | Unit records: 0xFC, 0xFD | Likely purpose | 38 | Movement data read by battle code, next to Jump. |
 | Unit records: 0x104 | Likely purpose | 24 | Unit state. A community tool reads 0xFF as ready. |
-| Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x107 | Unresolved | 21 | No confirmed meaning. 0xFB counts 0 to 5 across the six main units. |
+| Unit records: 0x3D, 0xFB, 0x107 | Unresolved | 19 | No confirmed meaning. 0xFB counts 0 to 5 across the six main units. |
 | Quest list: 0x02 | Likely purpose | 62 | Information fee status, per the Japanese address list. |
 | Quest list: 0x06, 0x07 | Unresolved | 74 | The same list also marks these unknown. |
 | World map: 0x07, 0x08, 0x09 | Unresolved | 58 | A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs. |
@@ -1813,7 +1884,7 @@ Of the 3,666 non-zero bytes in the save, 3,068 (84%) are decoded. The other 598 
 |---|---|---|---|
 | 9 | 9, 8, 7, 6 | 307 | ok |
 
-The file also holds a quicksave, a snapshot of a battle in progress. None of the data in this report comes from it; only the battle screenshot does.
+The file also holds a quicksave, a snapshot of a battle in progress. The data tables do not use it. The battle screenshot and the notes on resuming play do.
 
 ## Appendix: files and methodology
 
@@ -1907,7 +1978,7 @@ uv run romtools.py /path/to/ffta.gba fields
 ### How the save was read
 
 1. The file is 16 sectors of 4 KiB. A header starting `FFTEX000` names the four sectors that make up one 16 KiB save copy. There are two copies: a normal save and a quicksave.
-2. The normal save is reported. The quicksave is ignored, apart from supplying the battle screenshot.
+2. The normal save is reported. The quicksave is ignored by the data tables; it supplies the battle screenshot and the notes on resuming play.
 3. Each sector header holds a write counter at `0x08`, a CRC-32 at `0x0C`, the copy type at `0x10` (2 is a quicksave) and the four sector numbers at `0x12`. The checksum covers the first `0x2FC4` bytes of a normal save, or `0x3CA8` of a quicksave, with `0x0C` to `0x0F` and `0x12` to `0x16` zeroed.
 4. Offsets within a copy match the game's working memory from address `0x02000000`, so published memory addresses can be used directly as file offsets.
 5. IDs are turned into names through the ROM's pointer tables and custom character encoding.
@@ -1946,6 +2017,7 @@ Offsets are from the start of each record. Fields not listed are undecoded.
 | `0x04`, `0x05`, `0x06` | Story identity, sprite (per ffta-tool), race |
 | `0x07`, `0x08` | Job, secondary job |
 | `0x09`, `0x0A` | Level, experience |
+| `0x16` | Mission the unit is away on (two bytes) |
 | `0x18` to `0x27` | HP, max HP, MP, max MP, weapon attack and defence, magic power and resistance (two bytes each) |
 | `0x2A` | Five equipment item IDs |
 | `0x35`, `0x36` | Command sets |
@@ -2016,7 +2088,7 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 ### Running the game
 
-The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. `experiments.py` repeats the measurable ones. The values in `input/screen.json` were read from screenshots by eye, except the mission report, which was classified by pixel brightness. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.
+The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. `experiments.py` repeats the measurable ones. The "Picking the game back up" section rests on these experiments and on screens read from the game. The values in `input/screen.json` were read from screenshots by eye, except the mission report, which was classified by pixel brightness. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.
 
 | Experiment | Result |
 |---|---|
@@ -2030,6 +2102,9 @@ The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the R
 | Remove each of one unit's five items | Bytes `0x0C` to `0x14` did not change |
 | Raise each of 24 non-zero bytes from `0x2E3A` to `0x2E71` by one | The Law screen did not change |
 | Raise `0x1F68` to `0x1F6B` by one | Only `0x1F6A` changed the Law screen; an out-of-range set corrupts it |
+| Resume the quicksave, then read the file | The quicksave copy is gone; the regular save is untouched |
+| Load the regular save, then read the file | Both copies remain |
+| Read the current mission's screens | Elmon is dispatched on Jagd Helje, mission 275, the value in Elmon's bytes `0x16` and `0x17` |
 | Open the job-change screen | Nothing on it corresponds to the nine bytes at `0x0C` |
 | Compare memory after loading with the file | Differences are name pointers, a few header bytes, the seconds and short runs near `0x2C10` and `0x2F38` |
 
@@ -2040,7 +2115,6 @@ For anyone who picks this up again. Values are from this save.
 | Item | What is known |
 |---|---|
 | Unit `0x0C` to `0x14` | Nine bytes, all 1 for every unit but Liza. ffta-tool calls them job mastery markers. |
-| Unit `0x16`, `0x17` | Non-zero only for Elmon: 19 and 1. |
 | Unit `0x3D` | 5 for Shara and Littlevili, 6 for Nina, otherwise 0. |
 | Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. Possibly deployment order. |
 | Unit `0xFC`, `0xFD` | `0xFC` is 1 except Nina (3). `0xFD` is mostly 2, 3 for both Snipers, 1 for Babus. Likely movement type and leap distance. |

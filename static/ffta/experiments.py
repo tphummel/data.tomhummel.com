@@ -69,7 +69,18 @@ def main():
     save = decode.ordinary_save((HERE / "input/ffta.sav").read_bytes())["buf"]
     out = {}
 
+    def copies():
+        return [c["slot_byte"] for c in decode.slots(e.read("play.sav"))]
+
+    # What resuming the quicksave, or loading the regular save, leaves in the file.
+    resume = BOOT + ["tap A 6 300", "tap A 6 200", "tap A 6 200", "tap LEFT 6 30", "tap A 6 900", "run 600"]
+    out["save_copy_types_before"] = copies()
+    e.run(resume)
+    out["save_copy_types_after_resume"] = copies()
+    shutil.copyfile(HERE / "input/ffta.sav", e.dir / "play.sav")
+
     e.run(LOAD + ["state map.st", "dump map.ram"])
+    out["save_copy_types_after_load"] = copies()
     ram = e.read("map.ram")
     out["bytes_that_differ_after_loading"] = [f"0x{o:04X}" for o in range(0x2FC4) if ram[o] != save[o]]
 

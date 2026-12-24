@@ -211,6 +211,8 @@ def unit(b, index, rom):
         "knockouts": u[0xF1], "knockouts_special": u[0xF2],
         "red_cards": u[0x102], "yellow_cards": u[0x103],
         "secondary_job": rom.job(u[8])["name"] if u[8] else None,
+        # The mission a unit has been sent away on.
+        "dispatched_on": rom.name(MISSION_NAMES, u16(u, 0x16)) if u16(u, 0x16) else None,
         # Left over from battle: turns taken, and the grid tile last recorded.
         "turns": u[0x101], "tile": [u[0xF6], u[0xF7]], "facing": u[0xF8],
         "jobs": jobs, "raw_record": u.hex(),
@@ -343,7 +345,7 @@ def decode(buf, rom):
 # Byte ranges, within each repeating record, that the decoder reads.
 UNIT_FIELDS = [(0, 2), (4, 11), (0x34, 0x35), (0xF6, 0xFB), (0x101, 0x102), (0x18, 0x34), (0x35, 0x37), (0x3A, 0x3D),
                (0xD2, 0xD4), (0xD6, 0xD7),
-               (0xF1, 0xF3), (0x102, 0x104), (0xFE, 0x100), (0x106, 0x107)]
+               (0xF1, 0xF3), (0x102, 0x104), (0xFE, 0x100), (0x106, 0x107), (0x16, 0x18)]
 RECORDS = [  # label, start, count, size, fields read
     ("Unit records", 0x80, 24, 0x108, UNIT_FIELDS),
     ("Quest list", 0x21C8, 64, 16, [(0, 2), (3, 4), (8, 16)]),
@@ -383,7 +385,7 @@ FIELDS = [  # record, offsets, status, note
     ("Unit records", range(0x0C, 0x15), UNKNOWN, "A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them."),
     ("Unit records", range(0xFC, 0xFE), PARTIAL, "Movement data read by battle code, next to Jump."),
     ("Unit records", [0x104], PARTIAL, "Unit state. A community tool reads 0xFF as ready."),
-    ("Unit records", [0x16, 0x17, 0x3D, 0xFB, 0x107], UNKNOWN, "No confirmed meaning. 0xFB counts 0 to 5 across the six main units."),
+    ("Unit records", [0x3D, 0xFB, 0x107], UNKNOWN, "No confirmed meaning. 0xFB counts 0 to 5 across the six main units."),
     ("Quest list", [2], PARTIAL, "Information fee status, per the Japanese address list."),
     ("Quest list", [6, 7], UNKNOWN, "The same list also marks these unknown."),
     ("World map", range(3, 12), UNKNOWN, "A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs."),

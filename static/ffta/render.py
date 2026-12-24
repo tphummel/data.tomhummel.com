@@ -45,6 +45,10 @@ class Doc:
         self.md.append(text + "\n")
         self.html.append(f"<p>{escape(text)}</p>")
 
+    def bullets(self, items):
+        self.both("\n".join(f"- {i}" for i in items) + "\n",
+                  "<ul>" + "".join(f"<li>{escape(i)}</li>" for i in items) + "</ul>")
+
     def table(self, head, rows, numeric=(), cls=""):
         cell = lambda c: str(c).replace("|", "\\|")
         self.md.append("\n".join(
@@ -159,6 +163,62 @@ def screens(doc, d):
         figures.append(f'<figure><img src="data:image/png;base64,{data}" width="480" height="320" '
                        f'alt="{escape(caption)}"><figcaption>{escape(caption)}</figcaption></figure>')
     doc.both("\n".join(md), '<div class="screens">' + "".join(figures) + "</div>")
+
+
+def resume(doc, d):
+    now = json.loads((HERE / "input/screen.json").read_text())["mission_in_progress"]
+    listed = d["missions"]["listed"]
+    story = listed[:24]  # the list opens with the story missions, ending at Royal Valley
+    todo = {m["id"] for m in listed if not m["cleared"]}
+    offers = sorted((q for q in d["quests"] if q["id"] in todo and q["name"] != now["name"]),
+                    key=lambda q: (q["days_left"] is None, q["days_left"], q["name"]))
+    skills = {s["name"]: s["level"] for s in d["clan_skills"]}
+    missing = "; ".join(
+        f"{r['item']} ({', '.join(f'{k} {v}, now {skills[k]}' for k, v in r['needs'].items())})"
+        for r in d["clan_rewards"] if not r["received"])
+    freed = sum(a["freed"] for a in d["world_map"])
+    close = [f"{u['name']} is {255 - u['knockouts']} knockouts from the counter's limit of 255"
+             for u in d["units"] if 245 <= u["knockouts"] < 255]
+
+    doc.heading(2, "Picking the game back up", "resume")
+    doc.heading(3, "Where things stand", "resume-now")
+    doc.para(f"{sum(m['cleared'] for m in story)} of the {len(story)} story missions are cleared, "
+             f"ending with {story[-1]['name']}, so what is left is optional. The cartridge holds two saves:")
+    doc.table(["Save", "Play time", "Where you land"], [
+        ["Regular save", d["play_time"], f"The world map at Jagd Ahli, {d['date']}"],
+        ["Quicksave", "95:09", "Mid-battle against the Bloodthirsters, on Liza's turn"]])
+
+    doc.heading(3, "Starting up", "resume-start")
+    doc.bullets([
+        "Back up first. Playing changes the cartridge's save. The copy this report was made from "
+        "is input/ffta.sav, with both saves in it.",
+        "Press START at the title, then choose Saved Game.",
+        "To continue the fight, choose Resume Battle. Confirm past the warning; the cursor starts on No. "
+        "Resuming uses up the quicksave, so you cannot resume the same point twice.",
+        "To skip the fight, choose Load, then File No. 1. This leaves the quicksave in place.",
+        "To save, press START on the world map, then choose System and Save.",
+    ])
+
+    doc.heading(3, "What is in progress", "resume-mission")
+    doc.para(f"{now['name']} (rank {now['rank']}). {now['dispatched']} is away on it. To clear it, the "
+             f"game asks for {now['to_clear']}. The reward is {now['gil']:,} gil, {now['item']} and a "
+             f"{now['law_card']} card. It can be cancelled.")
+
+    doc.heading(3, "What to do next", "resume-next")
+    doc.bullets([
+        "Resume the paused battle, or skip it by loading the regular save.",
+        f"Finish {now['name']}.",
+        "Look at the offers about to expire before moving far: moving between areas passes days.",
+        f"Longer goals: {len(todo)} missions still uncleared, and {30 - freed} of 30 areas not freed.",
+        f"Clan rewards not yet earned: {missing}.",
+        *[c + "." for c in close],
+    ])
+    doc.heading(3, f"Uncleared missions on the quest list ({len(offers)})", "resume-offers")
+    doc.para("Days left as of the regular save. I have not visited a pub to check which of these "
+             "are on offer there.")
+    doc.table(["Mission", "Days left", "Item rewards"],
+              [[q["name"], q["days_left"] if q["days_left"] is not None else "no limit",
+                ", ".join(q["reward_items"]) or "none"] for q in offers], numeric=(1,))
 
 
 def career(doc, d):
@@ -367,8 +427,8 @@ def save_file(doc, save):
     doc.table(["Header sector", "Sector chain", "Write counter", "Checksum"],
               [[c["sector"], ", ".join(map(str, c["chain"])), c["counter"],
                 "ok" if c["crc_ok"] else "does not match"]], numeric=(0, 2))
-    doc.para("The file also holds a quicksave, a snapshot of a battle in progress. None of the data "
-             "in this report comes from it; only the battle screenshot does.")
+    doc.para("The file also holds a quicksave, a snapshot of a battle in progress. The data "
+             "tables do not use it. The battle screenshot and the notes on resuming play do.")
 
 
 CSS = """
@@ -420,7 +480,7 @@ def main():
     doc = Doc()
     hero(doc, d)
     nav_at = len(doc.html)
-    for section in (screens, career, clan, rewards, roster, units, world, missions, uncounted, quests, in_force, laws, armory, collections):
+    for section in (screens, resume, career, clan, rewards, roster, units, world, missions, uncounted, quests, in_force, laws, armory, collections):
         section(doc, d)
     save_file(doc, save)
 
