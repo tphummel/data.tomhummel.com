@@ -1679,6 +1679,536 @@
    ],
    "count": 191
   },
+  "clan_rewards": [
+   {
+    "item": "Maximillian",
+    "needs": {
+     "Combat": 30,
+     "Magic": 30,
+     "Smithing": 30,
+     "Craft": 30,
+     "Appraise": 30,
+     "Gather": 30,
+     "Negotiate": 30,
+     "Track": 30
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Dragon Mail",
+    "needs": {
+     "Combat": 15,
+     "Magic": 15,
+     "Smithing": 15,
+     "Craft": 15,
+     "Appraise": 15,
+     "Gather": 15,
+     "Negotiate": 15,
+     "Track": 15
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Mirror Mail",
+    "needs": {
+     "Combat": 5,
+     "Magic": 5,
+     "Smithing": 5,
+     "Craft": 5,
+     "Appraise": 5,
+     "Gather": 5,
+     "Negotiate": 5,
+     "Track": 5
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Excalibur",
+    "needs": {
+     "Combat": 20,
+     "Magic": 20
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Arch Sword",
+    "needs": {
+     "Combat": 10,
+     "Magic": 10
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Dream Watcher",
+    "needs": {
+     "Magic": 50
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Zanmato",
+    "needs": {
+     "Smithing": 50
+    },
+    "qualified": false,
+    "received": false
+   },
+   {
+    "item": "Ribbon",
+    "needs": {
+     "Craft": 50
+    },
+    "qualified": false,
+    "received": false
+   },
+   {
+    "item": "Sage Robe",
+    "needs": {
+     "Magic": 45
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Caligula",
+    "needs": {
+     "Craft": 45
+    },
+    "qualified": false,
+    "received": false
+   },
+   {
+    "item": "Tiara",
+    "needs": {
+     "Track": 45
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Cactus Stick",
+    "needs": {
+     "Magic": 40
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Eclipse",
+    "needs": {
+     "Smithing": 40
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "La Seraphica",
+    "needs": {
+     "Appraise": 40
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Greaseburst",
+    "needs": {
+     "Gather": 40
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Madu",
+    "needs": {
+     "Negotiate": 40
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Max's Oathbow",
+    "needs": {
+     "Track": 40
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Barette",
+    "needs": {
+     "Craft": 35
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Manganese",
+    "needs": {
+     "Gather": 35
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Stardust Rod",
+    "needs": {
+     "Magic": 30
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Vajra",
+    "needs": {
+     "Smithing": 30
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Cachusha",
+    "needs": {
+     "Craft": 30
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Bone Armlets",
+    "needs": {
+     "Appraise": 30
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Cinquedea",
+    "needs": {
+     "Negotiate": 30
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Wygar",
+    "needs": {
+     "Track": 30
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Trident",
+    "needs": {
+     "Combat": 25
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Thor Rod",
+    "needs": {
+     "Magic": 25
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Blood Strings",
+    "needs": {
+     "Craft": 25
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Longbarrel",
+    "needs": {
+     "Appraise": 25
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Tiger Fangs",
+    "needs": {
+     "Gather": 25
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Orichalcum",
+    "needs": {
+     "Negotiate": 25
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Kain's Lance",
+    "needs": {
+     "Combat": 20
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Nosada",
+    "needs": {
+     "Smithing": 20
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Angel Ring",
+    "needs": {
+     "Craft": 20
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Aegis Shield",
+    "needs": {
+     "Appraise": 20
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "White Fangs",
+    "needs": {
+     "Gather": 20
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Colichemarde",
+    "needs": {
+     "Negotiate": 20
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Ninja Gear",
+    "needs": {
+     "Track": 20
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Venus Blade",
+    "needs": {
+     "Combat": 15
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Black Robe",
+    "needs": {
+     "Magic": 15
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "El Cid Sword",
+    "needs": {
+     "Smithing": 15
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Heal Chime",
+    "needs": {
+     "Craft": 15
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Giot Gun",
+    "needs": {
+     "Appraise": 15
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Ether",
+    "needs": {
+     "Gather": 15
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Diamond Helm",
+    "needs": {
+     "Negotiate": 15
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Hades Bow",
+    "needs": {
+     "Track": 15
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Thief Armlets",
+    "needs": {
+     "Appraise": 12
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Restorer",
+    "needs": {
+     "Combat": 10
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Spring Staff",
+    "needs": {
+     "Magic": 10
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Petalchaser",
+    "needs": {
+     "Smithing": 10
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Ruby Earring",
+    "needs": {
+     "Craft": 10
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Cureall",
+    "needs": {
+     "Gather": 10
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Cross Helm",
+    "needs": {
+     "Negotiate": 10
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Thief Hat",
+    "needs": {
+     "Track": 10
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "X-Potion",
+    "needs": {
+     "Appraise": 7
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Blood Sword",
+    "needs": {
+     "Combat": 5
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "White Robe",
+    "needs": {
+     "Magic": 5
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Hardedge",
+    "needs": {
+     "Smithing": 5
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Scarab",
+    "needs": {
+     "Craft": 5
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Phoenix Down",
+    "needs": {
+     "Gather": 5
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Yoichi Bow",
+    "needs": {
+     "Track": 5
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Holy Water",
+    "needs": {
+     "Combat": 3
+    },
+    "qualified": true,
+    "received": true
+   },
+   {
+    "item": "Hi-Potion",
+    "needs": {
+     "Appraise": 3
+    },
+    "qualified": true,
+    "received": true
+   }
+  ],
+  "battles": 212,
   "law_cards": [
    {
     "id": 9,
@@ -27277,151 +27807,162 @@
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 653,
-   "other_flags_set": 108,
-   "within_records": [
+   "unexplained_bytes": 644,
+   "other_flags_set": 158,
+   "entries": [
     {
-     "record": "Unit records",
-     "offsets": [
-      "0x0C",
-      "0x0D",
-      "0x0E",
-      "0x0F",
-      "0x10",
-      "0x11",
-      "0x12",
-      "0x13",
-      "0x14",
-      "0x16",
-      "0x17",
-      "0x3D",
-      "0xFB",
-      "0xFC",
-      "0xFD",
-      "0xFE",
-      "0xFF",
-      "0x104",
-      "0x106",
-      "0x107"
-     ],
-     "bytes": 295
+     "where": "0x0032 to 0x0035",
+     "status": "Working data",
+     "note": "Save header. The save routine writes a constant here.",
+     "count": 1,
+     "bytes": "01 00 00 00"
     },
     {
-     "record": "Quest list",
-     "offsets": [
-      "0x02",
-      "0x06",
-      "0x07"
-     ],
-     "bytes": 136
+     "where": "0x0072 to 0x0073",
+     "status": "Purpose known",
+     "note": "Set from the save menu and checked when loading.",
+     "count": 1,
+     "bytes": "01 00"
     },
     {
-     "record": "World map",
-     "offsets": [
-      "0x07",
-      "0x08",
-      "0x09"
-     ],
-     "bytes": 58
+     "where": "0x1F68 to 0x1F6F",
+     "status": "Purpose known",
+     "note": "Small game-state values: a counter capped at 99, a table index, and a number worked out from the date.",
+     "count": 3,
+     "bytes": "00 05 06 0e d4 00 00 00"
     },
     {
-     "record": "Monster bank",
-     "offsets": [
-      "0x04"
-     ],
-     "bytes": 2
-    }
-   ],
-   "regions": [
-    {
-     "start": "0x0032",
-     "end": "0x0036",
-     "bytes": "01 00 00 00 14"
+     "where": "0x1F70 to 0x202F",
+     "status": "Purpose known",
+     "note": "Event flags. Mission bits are decoded. Flags from 0x200 are referenced by mission records, apparently as unlock conditions; low flags include battle milestones.",
+     "count": 40,
+     "bytes": "ea ef ff df f7 7f 48 10 08 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e 00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00"
     },
     {
-     "start": "0x0072",
-     "end": "0x0072",
-     "bytes": "01"
+     "where": "0x2030 to 0x20CF",
+     "status": "Purpose known",
+     "note": "Event variables, one byte each, read and written by number.",
+     "count": 25,
+     "bytes": "00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 16 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
     },
     {
-     "start": "0x1F69",
-     "end": "0x1F79",
-     "bytes": "05 06 0e d4 00 00 00 ea ef ff df f7 7f 48 10 08 08"
-    },
-    {
-     "start": "0x1FB0",
-     "end": "0x1FBD",
-     "bytes": "ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03"
-    },
-    {
-     "start": "0x1FD3",
-     "end": "0x1FD3",
-     "bytes": "fd"
-    },
-    {
-     "start": "0x2001",
-     "end": "0x2064",
-     "bytes": "a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04"
-    },
-    {
-     "start": "0x20B0",
-     "end": "0x20B2",
-     "bytes": "16 00 02"
-    },
-    {
-     "start": "0x20D0",
-     "end": "0x20E7",
+     "where": "0x20D0 to 0x20E7",
+     "status": "Working data",
+     "note": "A structure the game engine works in.",
+     "count": 14,
      "bytes": "18 24 00 02 80 00 00 02 00 00 00 00 01 00 ee 01 00 04 02 00 01 01 ff ff"
     },
     {
-     "start": "0x2168",
-     "end": "0x2177",
-     "bytes": "a9 17 0c 11 26 68 b8 08 e7 00 d6 00 00 00 03 07"
+     "where": "0x2155 to 0x219F",
+     "status": "Purpose known",
+     "note": "Working values used by interface code (inferred from which code touches them).",
+     "count": 16,
+     "bytes": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 a9 17 0c 11 26 68 b8 08 e7 00 d6 00 00 00 03 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1e 1e a9 00 00 00 00 00 00 00 00 00 00 00 85 00"
     },
     {
-     "start": "0x2190",
-     "end": "0x219E",
-     "bytes": "1e 1e a9 00 00 00 00 00 00 00 00 00 00 00 85"
+     "where": "0x21C6 to 0x21C7",
+     "status": "Purpose known",
+     "note": "A loop position left by code that walks event flags.",
+     "count": 1,
+     "bytes": "12 00"
     },
     {
-     "start": "0x21C6",
-     "end": "0x21C6",
-     "bytes": "12"
+     "where": "0x2C10 to 0x2C2F",
+     "status": "Unresolved",
+     "note": "Status bits and short values. Code reads them, purpose not traced.",
+     "count": 15,
+     "bytes": "00 00 00 f6 00 00 70 00 58 00 70 58 00 00 ff ff ff 00 00 0b 54 00 5a 00 00 00 05 1d 04 18 00 00"
     },
     {
-     "start": "0x2C08",
-     "end": "0x2C2D",
-     "bytes": "3f fd ff ff ff ff ff ff 00 00 00 f6 00 00 70 00 58 00 70 58 00 00 ff ff ff 00 00 0b 54 00 5a 00 00 00 05 1d 04 18"
+     "where": "0x2C74 to 0x2CBB",
+     "status": "Working data",
+     "note": "Memory pointers and engine values.",
+     "count": 10,
+     "bytes": "0f 02 01 00 18 14 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 00 01 05"
     },
     {
-     "start": "0x2C74",
-     "end": "0x2C7B",
-     "bytes": "0f 02 01 00 18 14 00 02"
-    },
-    {
-     "start": "0x2C9E",
-     "end": "0x2C9E",
-     "bytes": "0c"
-    },
-    {
-     "start": "0x2CB8",
-     "end": "0x2CBB",
-     "bytes": "14 00 01 05"
-    },
-    {
-     "start": "0x2E3A",
-     "end": "0x2E3F",
+     "where": "0x2E3A to 0x2E3F",
+     "status": "Purpose known",
+     "note": "Bit fields used by quest and rumour code.",
+     "count": 5,
      "bytes": "4a 80 25 7f 00 0c"
     },
     {
-     "start": "0x2E54",
-     "end": "0x2E70",
+     "where": "0x2E54 to 0x2E70",
+     "status": "Purpose known",
+     "note": "Judge law selection: some values are picked at random from 1 to 9 and compared with law card records.",
+     "count": 19,
      "bytes": "05 00 00 00 0b 00 00 00 00 00 01 02 06 02 00 00 21 97 58 48 a1 48 7b 76 57 7c 4c 11 66"
     },
     {
-     "start": "0x2FC0",
-     "end": "0x2FC1",
-     "bytes": "88 16"
+     "where": "0x2FC0 to 0x2FC3",
+     "status": "Unresolved",
+     "note": "Values read by many routines.",
+     "count": 2,
+     "bytes": "88 16 00 00"
+    },
+    {
+     "where": "Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14",
+     "status": "Purpose known",
+     "note": "A community tool calls these job mastery markers. Not checked.",
+     "count": 168,
+     "bytes": ""
+    },
+    {
+     "where": "Unit records: 0xFC, 0xFD, 0xFE, 0xFF",
+     "status": "Purpose known",
+     "note": "Movement data read by battle animation code.",
+     "count": 76,
+     "bytes": ""
+    },
+    {
+     "where": "Unit records: 0x104",
+     "status": "Purpose known",
+     "note": "Unit state. A community tool reads 0xFF as ready.",
+     "count": 24,
+     "bytes": ""
+    },
+    {
+     "where": "Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x106, 0x107",
+     "status": "Unresolved",
+     "note": "No confirmed meaning. 0xFB counts 0 to 5 across the six main units.",
+     "count": 27,
+     "bytes": ""
+    },
+    {
+     "where": "Quest list: 0x02",
+     "status": "Purpose known",
+     "note": "Information fee status, per the Japanese address list.",
+     "count": 62,
+     "bytes": ""
+    },
+    {
+     "where": "Quest list: 0x06, 0x07",
+     "status": "Unresolved",
+     "note": "The same list also marks these unknown.",
+     "count": 74,
+     "bytes": ""
+    },
+    {
+     "where": "World map: 0x07, 0x08, 0x09",
+     "status": "Purpose known",
+     "note": "Includes the four buried treasure slots named by the Japanese address list. Values not decoded.",
+     "count": 58,
+     "bytes": ""
+    },
+    {
+     "where": "Monster bank: 0x04",
+     "status": "Unresolved",
+     "note": "One pen byte with no known use.",
+     "count": 2,
+     "bytes": ""
+    },
+    {
+     "where": "0x0036",
+     "status": "Unresolved",
+     "note": "No lead.",
+     "count": 1,
+     "bytes": "14"
     }
    ]
   }

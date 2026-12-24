@@ -261,6 +261,23 @@ def missions(buf, rom):
             "count": sum(m["cleared"] for m in listed) + extra}
 
 
+REWARDS = 0x528256  # 63 entries of 12 bytes: index, item id, type, 8 skill levels needed
+
+
+def clan_rewards(buf, rom):
+    """Items the clan receives on reaching skill levels, and which have been given."""
+    mask = int.from_bytes(buf[0x2C08:0x2C10], "little")
+    levels = [buf[0x21B6 + 2 * i] for i in range(8)]
+    out = []
+    for i in range(63):
+        e = rom.b[REWARDS + 12 * i:][:12]
+        need = {rom.name(ABILITY_NAMES, CLAN_SKILLS + k): v for k, v in enumerate(e[4:]) if v}
+        out.append({"item": rom.item(struct.unpack_from("<H", e, 1)[0])["name"], "needs": need,
+                    "qualified": all(a >= b for a, b in zip(levels, e[4:])),
+                    "received": bool(mask >> i & 1)})
+    return out
+
+
 def decode(buf, rom):
     inventory = []
     for o in range(0x1940, 0x1F1C, 4):
@@ -290,6 +307,8 @@ def decode(buf, rom):
         "clan_skills": [{"name": rom.name(ABILITY_NAMES, CLAN_SKILLS + i),
                          "level": buf[0x21B6 + 2 * i], "exp": buf[0x21B7 + 2 * i]} for i in range(8)],
         "missions": missions(buf, rom),
+        "clan_rewards": clan_rewards(buf, rom),
+        "battles": u16(buf, 0x1F6C),
         "law_cards": [rom.law_card(u16(buf, o)) for o in range(0x1F3C, 0x1F64, 2) if u16(buf, o)],
         "units": [x for x in (unit(buf, i, rom) for i in range(24)) if x],
         "inventory": inventory,
@@ -316,10 +335,42 @@ RECORDS = [  # label, start, count, size, fields read
 ]
 SINGLES = [  # other ranges that are understood
     (0x0000, 0x0032), (0x0052, 0x0066), (0x0074, 0x0078), (0x1940, 0x1F30), (0x1F3C, 0x1F68),
+    (0x1F6C, 0x1F6E), (0x2C08, 0x2C10),
     (0x21A0, 0x21C6), (0x2FBA, 0x2FC0),
 ]
 POINTERS = (0x25C8, 0x28CC)  # RAM addresses the game rebuilds: identified, holds no progress
 END = 0x2FC4                 # end of an ordinary save
+
+
+WORKING = "Working data"      # identified as the game's own bookkeeping
+PARTIAL = "Purpose known"     # what it is for is known, the values are not decoded
+UNKNOWN = "Unresolved"
+
+BLOCKS = [  # start, end, status, note
+    (0x0032, 0x0036, WORKING, "Save header. The save routine writes a constant here."),
+    (0x0072, 0x0074, PARTIAL, "Set from the save menu and checked when loading."),
+    (0x1F68, 0x1F70, PARTIAL, "Small game-state values: a counter capped at 99, a table index, and a number worked out from the date."),
+    (0x1F70, 0x2030, PARTIAL, "Event flags. Mission bits are decoded. Flags from 0x200 are referenced by mission records, apparently as unlock conditions; low flags include battle milestones."),
+    (0x2030, 0x20D0, PARTIAL, "Event variables, one byte each, read and written by number."),
+    (0x20D0, 0x20E8, WORKING, "A structure the game engine works in."),
+    (0x2155, 0x21A0, PARTIAL, "Working values used by interface code (inferred from which code touches them)."),
+    (0x21C6, 0x21C8, PARTIAL, "A loop position left by code that walks event flags."),
+    (0x2C10, 0x2C30, UNKNOWN, "Status bits and short values. Code reads them, purpose not traced."),
+    (0x2C74, 0x2CBC, WORKING, "Memory pointers and engine values."),
+    (0x2E3A, 0x2E40, PARTIAL, "Bit fields used by quest and rumour code."),
+    (0x2E54, 0x2E71, PARTIAL, "Judge law selection: some values are picked at random from 1 to 9 and compared with law card records."),
+    (0x2FC0, 0x2FC4, UNKNOWN, "Values read by many routines."),
+]
+FIELDS = [  # record, offsets, status, note
+    ("Unit records", range(0x0C, 0x15), PARTIAL, "A community tool calls these job mastery markers. Not checked."),
+    ("Unit records", range(0xFC, 0x100), PARTIAL, "Movement data read by battle animation code."),
+    ("Unit records", [0x104], PARTIAL, "Unit state. A community tool reads 0xFF as ready."),
+    ("Unit records", [0x16, 0x17, 0x3D, 0xFB, 0x106, 0x107], UNKNOWN, "No confirmed meaning. 0xFB counts 0 to 5 across the six main units."),
+    ("Quest list", [2], PARTIAL, "Information fee status, per the Japanese address list."),
+    ("Quest list", [6, 7], UNKNOWN, "The same list also marks these unknown."),
+    ("World map", range(3, 12), PARTIAL, "Includes the four buried treasure slots named by the Japanese address list. Values not decoded."),
+    ("Monster bank", range(16), UNKNOWN, "One pen byte with no known use."),
+]
 
 
 def undecoded(buf, rom):
@@ -343,41 +394,45 @@ def undecoded(buf, rom):
             for a in job["abilities"]:
                 known[0x80 + i * 0x108 + 0x40 + a["index"]] = 1
 
-    # Cleared-mission bits are decoded one bit at a time.
+    # Mission bits are decoded one bit at a time.
+    state = missions(buf, rom)
     decoded_bits = {0x36} | {m + 0x2FF for m in rom.mission_list()}
-    decoded_bits |= {m["id"] + 0x2FF for m in missions(buf, rom)["uncounted"]}
+    decoded_bits |= {m["id"] + 0x2FF for m in state["uncounted"]}
     masks = Counter()
     for n in decoded_bits:
         masks[FLAGS + (n >> 3)] |= 1 << (n & 7)
 
-    in_records, regions, other_flags = {}, [], 0
+    left, other_flags = [], 0
     for o in range(END):
         value = buf[o] & ~masks[o] & 0xFF
         if known[o] or not value:
             continue
-        if o in record_of:
-            label, offset = record_of[o]
-            in_records.setdefault(label, {}).setdefault(offset, 0)
-            in_records[label][offset] += 1
-            continue
-        if FLAGS <= o < 0x2000:
+        left.append(o)
+        if FLAGS <= o < 0x2030:
             other_flags += bin(value).count("1")
-        if regions and o - regions[-1][1] <= 16:
-            regions[-1][1] = o + 1
-        else:
-            regions.append([o, o + 1])
 
-    total = sum(1 for o in range(END) if buf[o])
-    left = sum(sum(v.values()) for v in in_records.values())
-    left += sum(1 for a, b in regions for o in range(a, b)
-                if not known[o] and buf[o] & ~masks[o] & 0xFF)
-    return {
-        "nonzero_bytes": total, "unexplained_bytes": left, "other_flags_set": other_flags,
-        "within_records": [{"record": label, "offsets": [f"0x{o:02X}" for o in sorted(v)],
-                            "bytes": sum(v.values())} for label, v in in_records.items()],
-        "regions": [{"start": f"0x{a:04X}", "end": f"0x{b - 1:04X}", "bytes": buf[a:b].hex(" ")}
-                    for a, b in regions],
-    }
+    entries, seen = [], set()
+    for a, b, status, note in BLOCKS:
+        hit = [o for o in left if a <= o < b and o not in record_of]
+        if hit:
+            seen.update(hit)
+            entries.append({"where": f"0x{a:04X} to 0x{b - 1:04X}", "status": status, "note": note,
+                            "count": len(hit), "bytes": buf[a:b].hex(" ")})
+    for label, offsets, status, note in FIELDS:
+        hit = [o for o in left if o in record_of and record_of[o][0] == label
+               and record_of[o][1] in offsets and o not in seen]
+        if hit:
+            seen.update(hit)
+            used = sorted({record_of[o][1] for o in hit})
+            entries.append({"where": f"{label}: " + ", ".join(f"0x{x:02X}" for x in used),
+                            "status": status, "note": note, "count": len(hit), "bytes": ""})
+    rest = [o for o in left if o not in seen]
+    if rest:
+        entries.append({"where": ", ".join(f"0x{o:04X}" for o in rest), "status": UNKNOWN,
+                        "note": "No lead.", "count": len(rest),
+                        "bytes": " ".join(f"{buf[o]:02x}" for o in rest)})
+    return {"nonzero_bytes": sum(1 for o in range(END) if buf[o]), "unexplained_bytes": len(left),
+            "other_flags_set": other_flags, "entries": entries}
 
 
 def main():

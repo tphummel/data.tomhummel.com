@@ -117,6 +117,15 @@ def uncounted(doc, d):
     doc.table(["ID", "Mission"], rows, numeric=(0,))
 
 
+def rewards(doc, d):
+    got = [r for r in d["clan_rewards"] if r["received"]]
+    doc.heading(3, f"Clan skill rewards ({len(got)} of {len(d['clan_rewards'])} received)", "clan-rewards")
+    doc.para("Items the clan is given for reaching skill levels.")
+    doc.table(["Item", "Needs", "Received"],
+              [[r["item"], ", ".join(f"{k} {v}" for k, v in r["needs"].items()),
+                "yes" if r["received"] else "no"] for r in d["clan_rewards"]])
+
+
 def laws(doc, d):
     doc.heading(2, f"Law cards ({len(d['law_cards'])} of 20 slots)", "law-cards")
     doc.table(["Card", "Kind"], [[c["name"], c["kind"]] for c in d["law_cards"]])
@@ -130,6 +139,8 @@ def career(doc, d):
     listed = d["missions"]["listed"]
     doc.table(["Achievement", "Total"], [
         ["Missions cleared", f"{d['missions']['count']} ({sum(m['cleared'] for m in listed)} of the {len(listed)} listed, plus {d['missions']['special_case']})"],
+        ["Battles fought (inferred)", d["battles"]],
+        ["Clan skill rewards received", f"{sum(r['received'] for r in d['clan_rewards'])} of {len(d['clan_rewards'])}"],
         ["Knockouts dealt by the clan", f"{sum(u['knockouts'] for u in units):,}"],
         ["Abilities mastered across all units", mastered],
         ["Different pieces of equipment held", f"{len(gear)} of 361"],
@@ -305,29 +316,24 @@ def save_file(doc, save):
     c = save["copy"]
     doc.heading(2, "Not yet decoded", "not-decoded")
     done = u["nonzero_bytes"] - u["unexplained_bytes"]
+    by = Counter()
+    for e in u["entries"]:
+        by[e["status"]] += e["count"]
     doc.para(f"Of the {u['nonzero_bytes']:,} non-zero bytes in the save, {done:,} "
-             f"({done / u['nonzero_bytes']:.0%}) are accounted for and {u['unexplained_bytes']:,} are not. "
-             "Zero bytes are not counted, so a field that happens to be zero would not show here.")
-    doc.heading(3, "Open questions", "open-questions")
-    doc.table(["Question", "Where to look"], [
-        ["What do the other event flags record (story progress, unlocks, treasures)?",
-         f"{u['other_flags_set']} other bits set in 0x1F70 to 0x1FFF"],
-        ["Which targets does the special knockout counter count?", "Battle flag 4, tested by the knockout code"],
-        ["What other per-unit history is there?", "Unread bytes of each unit record, mostly filled for the six units played most"],
-        ["What is the world map record flag?", "First byte of each map record"],
-        ["What else does a quest entry hold?", "Bytes 2 and 4 to 7 of each entry"],
-        ["What do the remaining regions hold?", "The table of regions below"],
-    ])
-    doc.heading(3, "Unread bytes inside known records", "unread-records")
-    doc.table(["Record", "Non-zero unread bytes", "Offsets within the record"],
-              [[r["record"], r["bytes"], ", ".join(r["offsets"])] for r in u["within_records"]],
-              numeric=(1,))
-    doc.heading(3, "Unexplained regions", "unread-regions")
-    doc.para("Each run of bytes is shown in full. A run can include zeros and a few decoded values "
-             "where they sit close to unknown ones.")
-    doc.both("```\n" + "\n".join(f"{r['start']}-{r['end']}\n  {r['bytes']}" for r in u["regions"]) + "\n```\n",
-             "".join(f"<details><summary>{r['start']} to {r['end']}</summary><pre>{r['bytes']}</pre></details>"
-                     for r in u["regions"]))
+             f"({done / u['nonzero_bytes']:.0%}) are decoded. The other {u['unexplained_bytes']:,} are "
+             "listed below with what is known about each. Zero bytes are not counted.")
+    doc.table(["Status", "Bytes", "Meaning"], [
+        ["Working data", by["Working data"], "The game's own bookkeeping, not a record of play"],
+        ["Purpose known", by["Purpose known"], "What it is for is known; the values are not decoded"],
+        ["Unresolved", by["Unresolved"], "No confirmed meaning"],
+    ], numeric=(1,))
+    doc.table(["Where", "Status", "Bytes", "What is known"],
+              [[e["where"], e["status"], e["count"], e["note"]] for e in u["entries"]], numeric=(2,))
+    doc.para(f"{u['other_flags_set']} set event flags are still unnamed.")
+    raw = [e for e in u["entries"] if e["bytes"]]
+    doc.both("```\n" + "\n".join(f"{e['where']}\n  {e['bytes']}" for e in raw) + "\n```\n",
+             "".join(f"<details><summary>Raw bytes: {e['where']}</summary><pre>{e['bytes']}</pre></details>"
+                     for e in raw))
     doc.heading(2, "Inside the save file", "save-file")
     doc.table(["Header sector", "Sector chain", "Write counter", "Checksum"],
               [[c["sector"], ", ".join(map(str, c["chain"])), c["counter"],
@@ -381,7 +387,7 @@ def main():
     doc = Doc()
     hero(doc, d)
     nav_at = len(doc.html)
-    for section in (career, clan, roster, units, world, missions, uncounted, quests, laws, armory, collections):
+    for section in (career, clan, rewards, roster, units, world, missions, uncounted, quests, laws, armory, collections):
         section(doc, d)
     save_file(doc, save)
 

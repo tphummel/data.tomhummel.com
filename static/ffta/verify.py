@@ -42,6 +42,8 @@ def main():
     got = decode.missions(buf, rom)["count"]
     check("cleared-mission flags add up to the game's counter", got == d["missions_cleared"],
           f"flags {got}, counter {d['missions_cleared']}")
+    check("clan rewards received are exactly the ones the skill levels qualify for",
+          all(r["received"] == r["qualified"] for r in d["clan_rewards"]))
     cards = d["law_cards"] + [rom.law_card(i) for i in range(1, 177)]
     check("every law card id resolves to a name",
           all(c["name"] not in ("", "-") and "?" not in c["name"] and "dummy" not in c["name"] for c in cards))

@@ -18,6 +18,8 @@
 | Achievement | Total |
 |---|---|
 | Missions cleared | 191 (190 of the 300 listed, plus 1) |
+| Battles fought (inferred) | 212 |
+| Clan skill rewards received | 60 of 63 |
 | Knockouts dealt by the clan | 889 |
 | Abilities mastered across all units | 280 |
 | Different pieces of equipment held | 275 of 361 |
@@ -66,6 +68,76 @@ Clan level 51, with 50 experience toward the next. The eight clan skills:
 | Gather | 40 | 30 |
 | Negotiate | 46 | 0 |
 | Track | 46 | 90 |
+
+### Clan skill rewards (60 of 63 received)
+
+Items the clan is given for reaching skill levels.
+
+| Item | Needs | Received |
+|---|---|---|
+| Maximillian | Combat 30, Magic 30, Smithing 30, Craft 30, Appraise 30, Gather 30, Negotiate 30, Track 30 | yes |
+| Dragon Mail | Combat 15, Magic 15, Smithing 15, Craft 15, Appraise 15, Gather 15, Negotiate 15, Track 15 | yes |
+| Mirror Mail | Combat 5, Magic 5, Smithing 5, Craft 5, Appraise 5, Gather 5, Negotiate 5, Track 5 | yes |
+| Excalibur | Combat 20, Magic 20 | yes |
+| Arch Sword | Combat 10, Magic 10 | yes |
+| Dream Watcher | Magic 50 | yes |
+| Zanmato | Smithing 50 | no |
+| Ribbon | Craft 50 | no |
+| Sage Robe | Magic 45 | yes |
+| Caligula | Craft 45 | no |
+| Tiara | Track 45 | yes |
+| Cactus Stick | Magic 40 | yes |
+| Eclipse | Smithing 40 | yes |
+| La Seraphica | Appraise 40 | yes |
+| Greaseburst | Gather 40 | yes |
+| Madu | Negotiate 40 | yes |
+| Max's Oathbow | Track 40 | yes |
+| Barette | Craft 35 | yes |
+| Manganese | Gather 35 | yes |
+| Stardust Rod | Magic 30 | yes |
+| Vajra | Smithing 30 | yes |
+| Cachusha | Craft 30 | yes |
+| Bone Armlets | Appraise 30 | yes |
+| Cinquedea | Negotiate 30 | yes |
+| Wygar | Track 30 | yes |
+| Trident | Combat 25 | yes |
+| Thor Rod | Magic 25 | yes |
+| Blood Strings | Craft 25 | yes |
+| Longbarrel | Appraise 25 | yes |
+| Tiger Fangs | Gather 25 | yes |
+| Orichalcum | Negotiate 25 | yes |
+| Kain's Lance | Combat 20 | yes |
+| Nosada | Smithing 20 | yes |
+| Angel Ring | Craft 20 | yes |
+| Aegis Shield | Appraise 20 | yes |
+| White Fangs | Gather 20 | yes |
+| Colichemarde | Negotiate 20 | yes |
+| Ninja Gear | Track 20 | yes |
+| Venus Blade | Combat 15 | yes |
+| Black Robe | Magic 15 | yes |
+| El Cid Sword | Smithing 15 | yes |
+| Heal Chime | Craft 15 | yes |
+| Giot Gun | Appraise 15 | yes |
+| Ether | Gather 15 | yes |
+| Diamond Helm | Negotiate 15 | yes |
+| Hades Bow | Track 15 | yes |
+| Thief Armlets | Appraise 12 | yes |
+| Restorer | Combat 10 | yes |
+| Spring Staff | Magic 10 | yes |
+| Petalchaser | Smithing 10 | yes |
+| Ruby Earring | Craft 10 | yes |
+| Cureall | Gather 10 | yes |
+| Cross Helm | Negotiate 10 | yes |
+| Thief Hat | Track 10 | yes |
+| X-Potion | Appraise 7 | yes |
+| Blood Sword | Combat 5 | yes |
+| White Robe | Magic 5 | yes |
+| Hardedge | Smithing 5 | yes |
+| Scarab | Craft 5 | yes |
+| Phoenix Down | Gather 5 | yes |
+| Yoichi Bow | Track 5 | yes |
+| Holy Water | Combat 3 | yes |
+| Hi-Potion | Appraise 3 | yes |
 
 ## Roster
 
@@ -1633,69 +1705,70 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 
 ## Not yet decoded
 
-Of the 3,666 non-zero bytes in the save, 3,013 (82%) are accounted for and 653 are not. Zero bytes are not counted, so a field that happens to be zero would not show here.
+Of the 3,666 non-zero bytes in the save, 3,022 (82%) are decoded. The other 644 are listed below with what is known about each. Zero bytes are not counted.
 
-### Open questions
-
-| Question | Where to look |
-|---|---|
-| What do the other event flags record (story progress, unlocks, treasures)? | 108 other bits set in 0x1F70 to 0x1FFF |
-| Which targets does the special knockout counter count? | Battle flag 4, tested by the knockout code |
-| What other per-unit history is there? | Unread bytes of each unit record, mostly filled for the six units played most |
-| What is the world map record flag? | First byte of each map record |
-| What else does a quest entry hold? | Bytes 2 and 4 to 7 of each entry |
-| What do the remaining regions hold? | The table of regions below |
-
-### Unread bytes inside known records
-
-| Record | Non-zero unread bytes | Offsets within the record |
+| Status | Bytes | Meaning |
 |---|---|---|
-| Unit records | 295 | 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14, 0x16, 0x17, 0x3D, 0xFB, 0xFC, 0xFD, 0xFE, 0xFF, 0x104, 0x106, 0x107 |
-| Quest list | 136 | 0x02, 0x06, 0x07 |
-| World map | 58 | 0x07, 0x08, 0x09 |
-| Monster bank | 2 | 0x04 |
+| Working data | 25 | The game's own bookkeeping, not a record of play |
+| Purpose known | 498 | What it is for is known; the values are not decoded |
+| Unresolved | 121 | No confirmed meaning |
 
-### Unexplained regions
+| Where | Status | Bytes | What is known |
+|---|---|---|---|
+| 0x0032 to 0x0035 | Working data | 1 | Save header. The save routine writes a constant here. |
+| 0x0072 to 0x0073 | Purpose known | 1 | Set from the save menu and checked when loading. |
+| 0x1F68 to 0x1F6F | Purpose known | 3 | Small game-state values: a counter capped at 99, a table index, and a number worked out from the date. |
+| 0x1F70 to 0x202F | Purpose known | 40 | Event flags. Mission bits are decoded. Flags from 0x200 are referenced by mission records, apparently as unlock conditions; low flags include battle milestones. |
+| 0x2030 to 0x20CF | Purpose known | 25 | Event variables, one byte each, read and written by number. |
+| 0x20D0 to 0x20E7 | Working data | 14 | A structure the game engine works in. |
+| 0x2155 to 0x219F | Purpose known | 16 | Working values used by interface code (inferred from which code touches them). |
+| 0x21C6 to 0x21C7 | Purpose known | 1 | A loop position left by code that walks event flags. |
+| 0x2C10 to 0x2C2F | Unresolved | 15 | Status bits and short values. Code reads them, purpose not traced. |
+| 0x2C74 to 0x2CBB | Working data | 10 | Memory pointers and engine values. |
+| 0x2E3A to 0x2E3F | Purpose known | 5 | Bit fields used by quest and rumour code. |
+| 0x2E54 to 0x2E70 | Purpose known | 19 | Judge law selection: some values are picked at random from 1 to 9 and compared with law card records. |
+| 0x2FC0 to 0x2FC3 | Unresolved | 2 | Values read by many routines. |
+| Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14 | Purpose known | 168 | A community tool calls these job mastery markers. Not checked. |
+| Unit records: 0xFC, 0xFD, 0xFE, 0xFF | Purpose known | 76 | Movement data read by battle animation code. |
+| Unit records: 0x104 | Purpose known | 24 | Unit state. A community tool reads 0xFF as ready. |
+| Unit records: 0x16, 0x17, 0x3D, 0xFB, 0x106, 0x107 | Unresolved | 27 | No confirmed meaning. 0xFB counts 0 to 5 across the six main units. |
+| Quest list: 0x02 | Purpose known | 62 | Information fee status, per the Japanese address list. |
+| Quest list: 0x06, 0x07 | Unresolved | 74 | The same list also marks these unknown. |
+| World map: 0x07, 0x08, 0x09 | Purpose known | 58 | Includes the four buried treasure slots named by the Japanese address list. Values not decoded. |
+| Monster bank: 0x04 | Unresolved | 2 | One pen byte with no known use. |
+| 0x0036 | Unresolved | 1 | No lead. |
 
-Each run of bytes is shown in full. A run can include zeros and a few decoded values where they sit close to unknown ones.
+158 set event flags are still unnamed.
 
 ```
-0x0032-0x0036
-  01 00 00 00 14
-0x0072-0x0072
-  01
-0x1F69-0x1F79
-  05 06 0e d4 00 00 00 ea ef ff df f7 7f 48 10 08 08
-0x1FB0-0x1FBD
-  ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03
-0x1FD3-0x1FD3
-  fd
-0x2001-0x2064
-  a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04
-0x20B0-0x20B2
-  16 00 02
-0x20D0-0x20E7
+0x0032 to 0x0035
+  01 00 00 00
+0x0072 to 0x0073
+  01 00
+0x1F68 to 0x1F6F
+  00 05 06 0e d4 00 00 00
+0x1F70 to 0x202F
+  ea ef ff df f7 7f 48 10 08 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e 00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00
+0x2030 to 0x20CF
+  00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 16 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x20D0 to 0x20E7
   18 24 00 02 80 00 00 02 00 00 00 00 01 00 ee 01 00 04 02 00 01 01 ff ff
-0x2168-0x2177
-  a9 17 0c 11 26 68 b8 08 e7 00 d6 00 00 00 03 07
-0x2190-0x219E
-  1e 1e a9 00 00 00 00 00 00 00 00 00 00 00 85
-0x21C6-0x21C6
-  12
-0x2C08-0x2C2D
-  3f fd ff ff ff ff ff ff 00 00 00 f6 00 00 70 00 58 00 70 58 00 00 ff ff ff 00 00 0b 54 00 5a 00 00 00 05 1d 04 18
-0x2C74-0x2C7B
-  0f 02 01 00 18 14 00 02
-0x2C9E-0x2C9E
-  0c
-0x2CB8-0x2CBB
-  14 00 01 05
-0x2E3A-0x2E3F
+0x2155 to 0x219F
+  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 a9 17 0c 11 26 68 b8 08 e7 00 d6 00 00 00 03 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1e 1e a9 00 00 00 00 00 00 00 00 00 00 00 85 00
+0x21C6 to 0x21C7
+  12 00
+0x2C10 to 0x2C2F
+  00 00 00 f6 00 00 70 00 58 00 70 58 00 00 ff ff ff 00 00 0b 54 00 5a 00 00 00 05 1d 04 18 00 00
+0x2C74 to 0x2CBB
+  0f 02 01 00 18 14 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 00 01 05
+0x2E3A to 0x2E3F
   4a 80 25 7f 00 0c
-0x2E54-0x2E70
+0x2E54 to 0x2E70
   05 00 00 00 0b 00 00 00 00 00 01 02 06 02 00 00 21 97 58 48 a1 48 7b 76 57 7c 4c 11 66
-0x2FC0-0x2FC1
-  88 16
+0x2FC0 to 0x2FC3
+  88 16 00 00
+0x0036
+  14
 ```
 
 ## Inside the save file
@@ -1784,6 +1857,10 @@ Community notes did not cover missions, law cards or clan skills. These were set
 | `0x038628` and after | Adds and removes law cards | 20 two-byte slots at `0x1F3C`. |
 | `0x0CB4E0` | Names a law card | Name table entry `ID + 625` for IDs up to 85, otherwise `ID + 540`. |
 | `0x0CCA3C` | Reads a law card record | IDs above 85 use the record of `ID - 85`: the antilaw of the same law. |
+| `0x046930` | Clan skill rewards | 63 entries at `0x528256` list an item and the skill levels it needs; a 64-bit mask at `0x2C08` records those given. |
+| `0x124F40` | Battle set-up | Adds one to the counter at `0x1F6C`, and sets flags at 10 and 20. |
+| `0x0C95A8`, `0x0C95C0` | Event variables | One byte per variable from `0x2030`. |
+| `0x0CC0F0` | Law selection | Picks values at random from 1 to 9 into `0x2E5E` onward. |
 | `0x046200` to `0x04681E` | Draws the clan screen | Eight level and experience byte pairs starting at `0x21B6`. |
 | `0x0A2670` and `0x132AEA` | Combat knockouts | The attacker's unit byte `0xF1` goes up by one, stopping at 255. `0xF2` also goes up when the target lacks battle flag 4. |
 | `0x1317C4` | An attack formula | Returns ten times the unit's `0xF1`, capped at 999, so the count also feeds battle maths. |
@@ -1803,6 +1880,7 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 | Save checksum | Pass |
 | Cleared-mission flags against the game's counter | 191 and 191 |
 | Every law card ID resolves to a name | Pass |
+| Clan rewards marked as given against the skill levels each needs | All 63 agree, which also fixes the order of the skills |
 | Inventory "equipped" counts against the gear on all 19 units | Exact match |
 | Map positions across the 30 areas | Each of 1 to 30 exactly once |
 | Quest item rewards | The Crusite Alloy quest rewards Crusite Alloy |
@@ -1811,11 +1889,11 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 ### Confidence
 
-- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts. Cross-checked above, or read from the game's own code.
-- **Reasonable:** clan skill levels (the bytes come from the game's code; matching them to names assumes they are stored in the order of the game's skill name table), quest list, monster bank.
-- **Inferred:** the missions done outside the counted list (same flag rule, `ID + 0x2FF`), and the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
+- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards. Cross-checked above, or read from the game's own code.
+- **Reasonable:** quest list, monster bank.
+- **Inferred:** that `0x1F6C` counts battles (it is added to during battle set-up), the missions done outside the counted list (same flag rule, `ID + 0x2FF`), and the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
-- **Not established:** what the second knockout counter's targets have in common, the map record flag, most remaining event flags, and everything listed under "Not yet decoded".
+- **Not established:** what the second knockout counter's targets have in common, the map record flag, most remaining event flags, and everything listed under "Not yet decoded". Each entry there carries a status and what is known.
 
 Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.
 

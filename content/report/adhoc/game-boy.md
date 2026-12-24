@@ -19,9 +19,11 @@ Final Fantasy Tactics Advance. [Open the full FFTA report](/ffta/) for every tab
 | Play time | 95:07:34 |
 | In-game date | Madmoon 15 |
 | Missions cleared | 191 |
+| Battles fought (inferred) | 212 |
 | Knockouts dealt | 889 |
 | Gil | 1,582,070 |
 | Clan level | 51 |
+| Clan skill rewards | 60 of 63 |
 | Units | 19 |
 | Abilities mastered | 280 |
 | Equipment held | 275 of 361 kinds |
@@ -41,11 +43,13 @@ A unit's knockout count stops at 255, so Marche was three short of the limit. Ca
 
 The save also keeps traces of a last battle: Marche, Montblanc and Liza had taken 10 turns, Gilbert 8, and Galor and Benton 7.
 
+The three clan rewards never received are Zanmato, Ribbon and Caligula: they need Smithing or Craft higher than the clan reached.
+
 Babus, the Runeseeker, has all six job abilities mastered: Explode, Stillness, Quarter, Demi, Counter and Weapon Def+.
 
 ### What is decoded
 
-- **Clan:** name, level, experience and all eight skill levels.
+- **Clan:** name, level, experience, all eight skill levels and the rewards they earned.
 - **Units:** job, secondary job, turns and grid position from battle, level, experience, judge points, stats, equipment, command sets, ability progress, knockouts and cards.
 - **Missions:** which of the 300 listed missions are cleared, plus 27 outside the count, such as the prologue's Snowball Fight.
 - **Collections:** every inventory item, mission items, law cards and the monster bank.
@@ -53,13 +57,19 @@ Babus, the Runeseeker, has all six job abilities mastered: Explode, Stillness, Q
 
 ### What is not yet decoded
 
-About four fifths of the non-zero bytes in the save are accounted for. The [report lists every remaining byte](/ffta/#not-decoded).
+About four fifths of the non-zero bytes in the save are decoded. The [report lists every remaining byte](/ffta/#not-decoded) with what is known about it. Of the 644 left:
 
-- **Event flags:** only the mission flags are read. The rest may record story progress, unlocks or treasures.
-- **Unit records:** more per-unit data, mostly filled in for the six units I played most.
-- **Special knockouts:** a second counter includes some knockouts, but I don't know which kind of target it counts.
-- **World map:** each area record has a flag of unknown meaning.
-- **Quest list:** several bytes in each entry.
-- **Other regions:** a number of stretches with no known purpose.
+| Status | Bytes | What it means |
+|---|---|---|
+| Purpose known | 498 | I know what it is for, but not what each value says. |
+| Unresolved | 121 | No confirmed meaning. |
+| Working data | 25 | The game's own bookkeeping, not a record of play. |
+
+The largest open items:
+
+- **Unit records:** job mastery markers, movement data and a few single bytes.
+- **Quest list:** two unknown bytes and a fee status in each entry.
+- **World map:** the buried treasure slots.
+- **Event flags:** 158 set flags have no names. Some appear to be mission unlock conditions.
 
 The file's quicksave is left out on purpose. The save holds no real-world dates that I've found.
