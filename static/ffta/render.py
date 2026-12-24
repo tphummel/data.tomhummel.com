@@ -500,6 +500,9 @@ def build(save, appendix=None):
     d, own = save["latest"], appendix is not None
     doc = Doc()
     hero(doc, d)
+    if own:
+        doc.both("Have a save of your own? [Build a report from it](tool/index.html).\n",
+                 '<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>')
     nav_at = len(doc.html)
     for section in ([screens, resume] if own else []) + [career, clan, rewards, roster, units, world]:
         section(doc, d)

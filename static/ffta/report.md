@@ -13,6 +13,8 @@
 | Distinct items | 282 |
 | Areas placed | 30/30 |
 
+Have a save of your own? [Build a report from it](tool/index.html).
+
 ## From the game
 
 ![A battle against the Bloodthirsters, paused mid-fight in the quicksave. Liza's turn.](screens/battle.png)
