@@ -2,7 +2,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["markdown"]
 # ///
-"""Build index.html and report.md from data/save.json and METHODOLOGY.md.
+"""Build index.html and report.md from data/save.json, screens/ and METHODOLOGY.md.
 
 Usage: uv run render.py
 """

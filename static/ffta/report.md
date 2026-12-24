@@ -1817,6 +1817,18 @@ The file also holds a quicksave, a snapshot of a battle in progress. None of the
 
 ## Appendix: files and methodology
 
+### How the work went
+
+Each stage started from what the one before could not answer.
+
+1. **Community notes.** Published save tools and RAM maps gave the file layout, units, inventory, date and play time.
+2. **ROM tables.** The game's own tables turned ID numbers into names and item statistics.
+3. **The game's code.** Disassembly settled missions, law cards, clan skills and rewards, and most battle counters.
+4. **Every remaining byte.** Each undecoded byte was given a status.
+5. **Running the game.** An emulator checked the results against the screens, decoded several more values and exposed one wrong name.
+
+The work was done with Claude Code, from a cartridge dump.
+
 ### Supporting files
 
 All paths are relative to `static/ffta/`.
@@ -1833,6 +1845,8 @@ All paths are relative to `static/ffta/`.
 | `emu.c` | A small driver for the mGBA emulator: presses buttons, takes screenshots, reads and changes memory. |
 | `screens/`, `screens.py` | The five screenshots, and the script that captures them from the save. |
 | `input/screen.json` | Values read from the game's own screens, which `verify.py` compares with the decoding. |
+| `experiments.py`, `data/experiments.json` | Repeats the emulator experiments, and the results it got. |
+| `romtools.py` | Finds call sites, constant flag numbers and the unit field getter in the ROM. |
 | `disasm.py` | Disassembles a range of the ROM, to check the code references below. |
 | `xref.py` | Lists the ROM instructions that touch a given save offset, to find routines worth reading. |
 | `METHODOLOGY.md` | The source of this appendix. |
@@ -1858,11 +1872,20 @@ cc -O2 emu.c -o emu -lmgba
 uv run screens.py --rom /path/to/ffta.gba --emu ./emu
 ```
 
+To repeat the emulator experiments:
+
+```
+uv run experiments.py --rom /path/to/ffta.gba --emu ./emu
+```
+
 To investigate an undecoded offset, list the code that touches it, then read that code:
 
 ```
 uv run xref.py /path/to/ffta.gba 1f6c 2c08-2c10
 uv run disasm.py /path/to/ffta.gba 124f40 124f60
+uv run romtools.py /path/to/ffta.gba callers c9574
+uv run romtools.py /path/to/ffta.gba flags
+uv run romtools.py /path/to/ffta.gba fields
 ```
 
 ### Sources
@@ -1875,12 +1898,21 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 | [Data Crystal RAM map](https://datacrystal.tcrf.net/wiki/Final_Fantasy_Tactics_Advance/RAM_map) | read 2026-12-23 | Date, play time, mission item list |
 | [Japanese address list](http://arc.syoutikubai.com/code/code-gba01/gba-final_fantasy_tactics_advance02.html) | read 2026-12-23 | Map record layout and position diagram, quest record layout |
 
+| Tool | Version | Used for |
+|---|---|---|
+| [mGBA](https://mgba.io) library | 0.10.2 (Ubuntu package) | Running the game through `emu.c` |
+| [Capstone](https://www.capstone-engine.org) | installed by `uv` | Disassembly in `disasm.py` |
+| [Hugo](https://gohugo.io) | the site's own | Publishing this folder under `/ffta/` |
+
 ### How the save was read
 
 1. The file is 16 sectors of 4 KiB. A header starting `FFTEX000` names the four sectors that make up one 16 KiB save copy. There are two copies: a normal save and a quicksave.
-2. The normal save is reported. The quicksave is ignored.
-3. Offsets within a copy match the game's working memory from address `0x02000000`, so published memory addresses can be used directly as file offsets.
-4. IDs are turned into names through the ROM's pointer tables and custom character encoding.
+2. The normal save is reported. The quicksave is ignored, apart from supplying the battle screenshot.
+3. Each sector header holds a write counter at `0x08`, a CRC-32 at `0x0C`, the copy type at `0x10` (2 is a quicksave) and the four sector numbers at `0x12`. The checksum covers the first `0x2FC4` bytes of a normal save, or `0x3CA8` of a quicksave, with `0x0C` to `0x0F` and `0x12` to `0x16` zeroed.
+4. Offsets within a copy match the game's working memory from address `0x02000000`, so published memory addresses can be used directly as file offsets.
+5. IDs are turned into names through the ROM's pointer tables and custom character encoding.
+
+**Text.** `0xA6` to `0xAF` are digits, `0xB0` to `0xC9` capitals and `0xCA` to `0xE3` lower case. `0x80` prefixes an ordinary character, `0x81` wide punctuation and `0x40` a control code. A string that begins `0x01` uses single bytes, each stored one higher than its code.
 
 | Offset | Content |
 |---|---|
@@ -1901,6 +1933,55 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 | `0x2CC1` | World map, 30 records of 12 bytes |
 | `0x2E78` | Monster bank, 20 pens of 16 bytes |
 | `0x2FBA` | Month, day, play time |
+
+### Record layouts
+
+Offsets are from the start of each record. Fields not listed are undecoded.
+
+**Unit** (`0x108` bytes, 24 slots from `0x0080`)
+
+| Offset | Content |
+|---|---|
+| `0x00` | Name number (in running memory, a pointer to the name) |
+| `0x04`, `0x05`, `0x06` | Story identity, sprite (per ffta-tool), race |
+| `0x07`, `0x08` | Job, secondary job |
+| `0x09`, `0x0A` | Level, experience |
+| `0x18` to `0x27` | HP, max HP, MP, max MP, weapon attack and defence, magic power and resistance (two bytes each) |
+| `0x2A` | Five equipment item IDs |
+| `0x35`, `0x36` | Command sets |
+| `0x3A`, `0x3B`, `0x3C` | Reaction, support, combo |
+| `0x40` + ability index | Top bit: mastered. Low seven bits: AP divided by ten |
+| `0xD2`, `0xD6` | Speed, judge points |
+| `0xF1`, `0xF2` | Knockouts, special knockouts |
+| `0xF6`, `0xF7`, `0xF8` | Last battle tile X and Y, facing |
+| `0xFE`, `0xFF` | Jump; minus (Jump + 1), probably the largest drop |
+| `0x101` | Turns taken |
+| `0x102`, `0x103` | Red cards, yellow cards |
+| `0x106` | Name table: 0 recruit, 1 story, 2 player |
+
+**Other records in the save**
+
+| Record | Fields |
+|---|---|
+| Inventory (4 bytes) | item ID (two bytes), quantity, number equipped |
+| Quest (16 bytes) | `0x0` mission ID in the low 9 bits, `0x3` days left (`0xFF` none), `0x8` and `0xA` item rewards, `0xC` and `0xE` law card rewards |
+| Map area (12 bytes, in area-name order) | `0x0` flag (3 = freed), `0x2` position from 1 to 30 |
+| Monster pen (16 bytes) | `0x0` name ID, `0x5` level, `0x7` affection, `0x8` to `0xF` six stats of 10 bits each |
+
+**ROM tables** (file offsets in the US release)
+
+| Offset | Table | Fields used |
+|---|---|---|
+| `0x521A14` | Jobs, 52 bytes each | `0x0` name, `0x4` race, `0x10` command set, `0x28` Move, `0x2A` Evade, `0x2E` and `0x2F` ability range |
+| `0x51D1A0` | Items, 32 bytes each | `0x0` name, `0x4` buy, `0x6` sell, `0x8` type, `0x10` to `0x17` attack, defence, power, resistance, speed, evade, move, jump, `0x1D` teaching group |
+| `0x51BB6C` onward | Abilities by race, 8 bytes each | `0x0` name, `0x6` kind, `0x7` AP cost divided by ten |
+| `0x520080` | Gear teaching groups, 20 bytes | count, then (job, ability index) pairs |
+| `0x526680`, `0x5567F0`, `0x55A64C` | Name, ability name and mission name pointers | |
+| `0x5680DC`, `0x5516D0` | Recruit and story character name pointers | |
+| `0x529EE4` | Missions the game counts, ending `0xFFFF` | |
+| `0x528256` | Clan rewards, 12 bytes each | `0x1` item, `0x4` to `0xB` skill levels needed |
+| `0x528E1C` | Seven law sets of 20 card IDs | |
+| `0x528F34` | Law records, 16 bytes each | `0x1` recommended partner |
 
 ### Reading the game's own code
 
@@ -1925,6 +2006,8 @@ Community notes did not cover missions, law cards or clan skills. These were set
 | `0x09308A` | Start of a unit's turn | Restores 5 MP, up to the maximum, then adds one to `0x101`, stopping at 255. |
 | `0x1245DC` | Battle placement | Copies a start tile from the map data to `0xF6` and `0xF7`, then sets a facing in `0xF8`. |
 | `0x134A84` | Judge penalty | Clears judge points, then adds a yellow card (`0x103`) or a red card (`0x102`, which also starts a jail sentence). Each stops at 9. |
+| `0x0C7EA4` | Reads a unit field by number | A table of 69 entries at `0x0C7EC0` gives the offset behind each number; useful for following code that uses fields. |
+| `0x0CA1BC` | Finds a unit's name | Byte `0x106` selects the player's name, the recruit table or the story table. |
 | `0x51BA88` | Ability table pointers | Includes race 20, the Runeseeker, whose abilities name Babus's six mastered skills. |
 
 The cleared-mission flags, including the special case, give 191, which is the game's own counter.
@@ -1933,7 +2016,7 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 ### Running the game
 
-The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.
+The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. `experiments.py` repeats the measurable ones. The values in `input/screen.json` were read from screenshots by eye, except the mission report, which was classified by pixel brightness. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.
 
 | Experiment | Result |
 |---|---|
@@ -1945,6 +2028,34 @@ The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the R
 | View every unit's page | Jump is byte `0xFE`; Move and Evade are job bytes 40 and 42 plus equipment |
 | Follow the name pointers in memory | Byte `0x106` picks the name table: recruit, story or player |
 | Remove each of one unit's five items | Bytes `0x0C` to `0x14` did not change |
+| Raise each of 24 non-zero bytes from `0x2E3A` to `0x2E71` by one | The Law screen did not change |
+| Raise `0x1F68` to `0x1F6B` by one | Only `0x1F6A` changed the Law screen; an out-of-range set corrupts it |
+| Open the job-change screen | Nothing on it corresponds to the nine bytes at `0x0C` |
+| Compare memory after loading with the file | Differences are name pointers, a few header bytes, the seconds and short runs near `0x2C10` and `0x2F38` |
+
+### Leads for the open items
+
+For anyone who picks this up again. Values are from this save.
+
+| Item | What is known |
+|---|---|
+| Unit `0x0C` to `0x14` | Nine bytes, all 1 for every unit but Liza. ffta-tool calls them job mastery markers. |
+| Unit `0x16`, `0x17` | Non-zero only for Elmon: 19 and 1. |
+| Unit `0x3D` | 5 for Shara and Littlevili, 6 for Nina, otherwise 0. |
+| Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. Possibly deployment order. |
+| Unit `0xFC`, `0xFD` | `0xFC` is 1 except Nina (3). `0xFD` is mostly 2, 3 for both Snipers, 1 for Babus. Likely movement type and leap distance. |
+| Unit `0x104` | 255 for everyone outside the six main units. |
+| Unit `0xF2` | Counts knockouts of targets lacking battle flag 4 (at `0xE8` in battle memory). What that flag marks is unknown. |
+| Quest bytes `0x6`, `0x7` | Non-zero in all 63 entries; the Japanese list also calls them unknown. |
+| Event flags | `0x200` upward appear in mission records as conditions. `romtools.py flags` lists the numbers code passes as constants. |
+
+### Not tried
+
+- Visiting a pub to compare the quest list on screen.
+- Playing turns of the paused battle and watching counters change.
+- Moving to other areas, or letting days pass, and comparing memory.
+- Dumping the cartridge again after playing, to see which bytes move.
+- Comparing knockouts, ability points and the armory with their screens.
 
 ### How the undecoded bytes were classified
 
@@ -1965,6 +2076,7 @@ These statuses are judgements and are weaker than the decoded values. Most have 
 | Save checksum | Pass |
 | Cleared-mission flags against the game's counter | 191 and 191 |
 | Mission report on screen, all 300 entries | Exact match |
+| Law cards and mission items held, on screen | 15 and 64 |
 | Name, job, cards, Move, Jump and Evade on screen, all 19 units | Exact match |
 | Gil, date, clan level, skills, freed areas, laws in force on screen | Exact match |
 | Every law card ID resolves to a name | Pass |
@@ -1977,7 +2089,7 @@ These statuses are judgements and are weaker than the decoded values. Most have 
 
 ### Confidence
 
-- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards. Cross-checked above, or read from the game's own code.
+- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards, laws in force, freed areas, Move, Jump and Evade. Cross-checked above, or read from the game's own code.
 - **Reasonable:** quest list, monster bank.
 - **Inferred:** that `0x1F6C` counts battles (it is added to during battle set-up), and the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.

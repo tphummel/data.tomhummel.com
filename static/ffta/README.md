@@ -13,7 +13,8 @@ uv run render.py                                          # -> index.html, repor
 uv run verify.py --rom /path/to/ffta.gba                  # consistency checks
 ```
 
-`emu.c` drives the mGBA emulator, for checking values against the running
+`experiments.py` repeats the emulator experiments and `romtools.py` searches the
+ROM's code. `emu.c` drives the mGBA emulator, for checking values against the running
 game; build and usage notes are at the top of the file. What the game showed is
 in `input/screen.json`. `screens.py` uses the driver to capture the five
 images in `screens/`.

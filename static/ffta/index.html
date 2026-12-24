@@ -277,6 +277,16 @@ svg .num{font-weight:700;font-size:11px}
 <div class="scroll"><table class=""><thead><tr><th class=n>Header sector</th><th>Sector chain</th><th class=n>Write counter</th><th>Checksum</th></tr></thead><tbody><tr><td class=n>9</td><td>9, 8, 7, 6</td><td class=n>307</td><td>ok</td></tr></tbody></table></div>
 <p>The file also holds a quicksave, a snapshot of a battle in progress. None of the data in this report comes from it; only the battle screenshot does.</p>
 <section id="appendix"><h2>Appendix: files and methodology</h2>
+<h3>How the work went</h3>
+<p>Each stage started from what the one before could not answer.</p>
+<ol>
+<li><strong>Community notes.</strong> Published save tools and RAM maps gave the file layout, units, inventory, date and play time.</li>
+<li><strong>ROM tables.</strong> The game's own tables turned ID numbers into names and item statistics.</li>
+<li><strong>The game's code.</strong> Disassembly settled missions, law cards, clan skills and rewards, and most battle counters.</li>
+<li><strong>Every remaining byte.</strong> Each undecoded byte was given a status.</li>
+<li><strong>Running the game.</strong> An emulator checked the results against the screens, decoded several more values and exposed one wrong name.</li>
+</ol>
+<p>The work was done with Claude Code, from a cartridge dump.</p>
 <h3>Supporting files</h3>
 <p>All paths are relative to <code>static/ffta/</code>.</p>
 <table>
@@ -328,6 +338,14 @@ svg .num{font-weight:700;font-size:11px}
 <td>Values read from the game's own screens, which <code>verify.py</code> compares with the decoding.</td>
 </tr>
 <tr>
+<td><code>experiments.py</code>, <code>data/experiments.json</code></td>
+<td>Repeats the emulator experiments, and the results it got.</td>
+</tr>
+<tr>
+<td><code>romtools.py</code></td>
+<td>Finds call sites, constant flag numbers and the unit field getter in the ROM.</td>
+</tr>
+<tr>
 <td><code>disasm.py</code></td>
 <td>Disassembles a range of the ROM, to check the code references below.</td>
 </tr>
@@ -359,9 +377,15 @@ uv run verify.py --rom /path/to/ffta.gba
 <pre><code>cc -O2 emu.c -o emu -lmgba
 uv run screens.py --rom /path/to/ffta.gba --emu ./emu
 </code></pre>
+<p>To repeat the emulator experiments:</p>
+<pre><code>uv run experiments.py --rom /path/to/ffta.gba --emu ./emu
+</code></pre>
 <p>To investigate an undecoded offset, list the code that touches it, then read that code:</p>
 <pre><code>uv run xref.py /path/to/ffta.gba 1f6c 2c08-2c10
 uv run disasm.py /path/to/ffta.gba 124f40 124f60
+uv run romtools.py /path/to/ffta.gba callers c9574
+uv run romtools.py /path/to/ffta.gba flags
+uv run romtools.py /path/to/ffta.gba fields
 </code></pre>
 <h3>Sources</h3>
 <table>
@@ -400,13 +424,41 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 </tr>
 </tbody>
 </table>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Version</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://mgba.io">mGBA</a> library</td>
+<td>0.10.2 (Ubuntu package)</td>
+<td>Running the game through <code>emu.c</code></td>
+</tr>
+<tr>
+<td><a href="https://www.capstone-engine.org">Capstone</a></td>
+<td>installed by <code>uv</code></td>
+<td>Disassembly in <code>disasm.py</code></td>
+</tr>
+<tr>
+<td><a href="https://gohugo.io">Hugo</a></td>
+<td>the site's own</td>
+<td>Publishing this folder under <code>/ffta/</code></td>
+</tr>
+</tbody>
+</table>
 <h3>How the save was read</h3>
 <ol>
 <li>The file is 16 sectors of 4 KiB. A header starting <code>FFTEX000</code> names the four sectors that make up one 16 KiB save copy. There are two copies: a normal save and a quicksave.</li>
-<li>The normal save is reported. The quicksave is ignored.</li>
+<li>The normal save is reported. The quicksave is ignored, apart from supplying the battle screenshot.</li>
+<li>Each sector header holds a write counter at <code>0x08</code>, a CRC-32 at <code>0x0C</code>, the copy type at <code>0x10</code> (2 is a quicksave) and the four sector numbers at <code>0x12</code>. The checksum covers the first <code>0x2FC4</code> bytes of a normal save, or <code>0x3CA8</code> of a quicksave, with <code>0x0C</code> to <code>0x0F</code> and <code>0x12</code> to <code>0x16</code> zeroed.</li>
 <li>Offsets within a copy match the game's working memory from address <code>0x02000000</code>, so published memory addresses can be used directly as file offsets.</li>
 <li>IDs are turned into names through the ROM's pointer tables and custom character encoding.</li>
 </ol>
+<p><strong>Text.</strong> <code>0xA6</code> to <code>0xAF</code> are digits, <code>0xB0</code> to <code>0xC9</code> capitals and <code>0xCA</code> to <code>0xE3</code> lower case. <code>0x80</code> prefixes an ordinary character, <code>0x81</code> wide punctuation and <code>0x40</code> a control code. A string that begins <code>0x01</code> uses single bytes, each stored one higher than its code.</p>
 <table>
 <thead>
 <tr>
@@ -482,6 +534,172 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 <tr>
 <td><code>0x2FBA</code></td>
 <td>Month, day, play time</td>
+</tr>
+</tbody>
+</table>
+<h3>Record layouts</h3>
+<p>Offsets are from the start of each record. Fields not listed are undecoded.</p>
+<p><strong>Unit</strong> (<code>0x108</code> bytes, 24 slots from <code>0x0080</code>)</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x00</code></td>
+<td>Name number (in running memory, a pointer to the name)</td>
+</tr>
+<tr>
+<td><code>0x04</code>, <code>0x05</code>, <code>0x06</code></td>
+<td>Story identity, sprite (per ffta-tool), race</td>
+</tr>
+<tr>
+<td><code>0x07</code>, <code>0x08</code></td>
+<td>Job, secondary job</td>
+</tr>
+<tr>
+<td><code>0x09</code>, <code>0x0A</code></td>
+<td>Level, experience</td>
+</tr>
+<tr>
+<td><code>0x18</code> to <code>0x27</code></td>
+<td>HP, max HP, MP, max MP, weapon attack and defence, magic power and resistance (two bytes each)</td>
+</tr>
+<tr>
+<td><code>0x2A</code></td>
+<td>Five equipment item IDs</td>
+</tr>
+<tr>
+<td><code>0x35</code>, <code>0x36</code></td>
+<td>Command sets</td>
+</tr>
+<tr>
+<td><code>0x3A</code>, <code>0x3B</code>, <code>0x3C</code></td>
+<td>Reaction, support, combo</td>
+</tr>
+<tr>
+<td><code>0x40</code> + ability index</td>
+<td>Top bit: mastered. Low seven bits: AP divided by ten</td>
+</tr>
+<tr>
+<td><code>0xD2</code>, <code>0xD6</code></td>
+<td>Speed, judge points</td>
+</tr>
+<tr>
+<td><code>0xF1</code>, <code>0xF2</code></td>
+<td>Knockouts, special knockouts</td>
+</tr>
+<tr>
+<td><code>0xF6</code>, <code>0xF7</code>, <code>0xF8</code></td>
+<td>Last battle tile X and Y, facing</td>
+</tr>
+<tr>
+<td><code>0xFE</code>, <code>0xFF</code></td>
+<td>Jump; minus (Jump + 1), probably the largest drop</td>
+</tr>
+<tr>
+<td><code>0x101</code></td>
+<td>Turns taken</td>
+</tr>
+<tr>
+<td><code>0x102</code>, <code>0x103</code></td>
+<td>Red cards, yellow cards</td>
+</tr>
+<tr>
+<td><code>0x106</code></td>
+<td>Name table: 0 recruit, 1 story, 2 player</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Other records in the save</strong></p>
+<table>
+<thead>
+<tr>
+<th>Record</th>
+<th>Fields</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inventory (4 bytes)</td>
+<td>item ID (two bytes), quantity, number equipped</td>
+</tr>
+<tr>
+<td>Quest (16 bytes)</td>
+<td><code>0x0</code> mission ID in the low 9 bits, <code>0x3</code> days left (<code>0xFF</code> none), <code>0x8</code> and <code>0xA</code> item rewards, <code>0xC</code> and <code>0xE</code> law card rewards</td>
+</tr>
+<tr>
+<td>Map area (12 bytes, in area-name order)</td>
+<td><code>0x0</code> flag (3 = freed), <code>0x2</code> position from 1 to 30</td>
+</tr>
+<tr>
+<td>Monster pen (16 bytes)</td>
+<td><code>0x0</code> name ID, <code>0x5</code> level, <code>0x7</code> affection, <code>0x8</code> to <code>0xF</code> six stats of 10 bits each</td>
+</tr>
+</tbody>
+</table>
+<p><strong>ROM tables</strong> (file offsets in the US release)</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Table</th>
+<th>Fields used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x521A14</code></td>
+<td>Jobs, 52 bytes each</td>
+<td><code>0x0</code> name, <code>0x4</code> race, <code>0x10</code> command set, <code>0x28</code> Move, <code>0x2A</code> Evade, <code>0x2E</code> and <code>0x2F</code> ability range</td>
+</tr>
+<tr>
+<td><code>0x51D1A0</code></td>
+<td>Items, 32 bytes each</td>
+<td><code>0x0</code> name, <code>0x4</code> buy, <code>0x6</code> sell, <code>0x8</code> type, <code>0x10</code> to <code>0x17</code> attack, defence, power, resistance, speed, evade, move, jump, <code>0x1D</code> teaching group</td>
+</tr>
+<tr>
+<td><code>0x51BB6C</code> onward</td>
+<td>Abilities by race, 8 bytes each</td>
+<td><code>0x0</code> name, <code>0x6</code> kind, <code>0x7</code> AP cost divided by ten</td>
+</tr>
+<tr>
+<td><code>0x520080</code></td>
+<td>Gear teaching groups, 20 bytes</td>
+<td>count, then (job, ability index) pairs</td>
+</tr>
+<tr>
+<td><code>0x526680</code>, <code>0x5567F0</code>, <code>0x55A64C</code></td>
+<td>Name, ability name and mission name pointers</td>
+<td></td>
+</tr>
+<tr>
+<td><code>0x5680DC</code>, <code>0x5516D0</code></td>
+<td>Recruit and story character name pointers</td>
+<td></td>
+</tr>
+<tr>
+<td><code>0x529EE4</code></td>
+<td>Missions the game counts, ending <code>0xFFFF</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>0x528256</code></td>
+<td>Clan rewards, 12 bytes each</td>
+<td><code>0x1</code> item, <code>0x4</code> to <code>0xB</code> skill levels needed</td>
+</tr>
+<tr>
+<td><code>0x528E1C</code></td>
+<td>Seven law sets of 20 card IDs</td>
+<td></td>
+</tr>
+<tr>
+<td><code>0x528F34</code></td>
+<td>Law records, 16 bytes each</td>
+<td><code>0x1</code> recommended partner</td>
 </tr>
 </tbody>
 </table>
@@ -582,6 +800,16 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 <td>Clears judge points, then adds a yellow card (<code>0x103</code>) or a red card (<code>0x102</code>, which also starts a jail sentence). Each stops at 9.</td>
 </tr>
 <tr>
+<td><code>0x0C7EA4</code></td>
+<td>Reads a unit field by number</td>
+<td>A table of 69 entries at <code>0x0C7EC0</code> gives the offset behind each number; useful for following code that uses fields.</td>
+</tr>
+<tr>
+<td><code>0x0CA1BC</code></td>
+<td>Finds a unit's name</td>
+<td>Byte <code>0x106</code> selects the player's name, the recruit table or the story table.</td>
+</tr>
+<tr>
 <td><code>0x51BA88</code></td>
 <td>Ability table pointers</td>
 <td>Includes race 20, the Runeseeker, whose abilities name Babus's six mastered skills.</td>
@@ -591,7 +819,7 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 <p>The cleared-mission flags, including the special case, give 191, which is the game's own counter.</p>
 <p>The antilaw label (<code>Anti: Swords</code>) is this report's wording for card IDs 86 to 170. The game draws those cards with the law's name.</p>
 <h3>Running the game</h3>
-<p>The save was loaded into mGBA 0.10.2 through <code>emu.c</code>, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.</p>
+<p>The save was loaded into mGBA 0.10.2 through <code>emu.c</code>, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. <code>experiments.py</code> repeats the measurable ones. The values in <code>input/screen.json</code> were read from screenshots by eye, except the mission report, which was classified by pixel brightness. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.</p>
 <table>
 <thead>
 <tr>
@@ -632,8 +860,80 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 <td>Remove each of one unit's five items</td>
 <td>Bytes <code>0x0C</code> to <code>0x14</code> did not change</td>
 </tr>
+<tr>
+<td>Raise each of 24 non-zero bytes from <code>0x2E3A</code> to <code>0x2E71</code> by one</td>
+<td>The Law screen did not change</td>
+</tr>
+<tr>
+<td>Raise <code>0x1F68</code> to <code>0x1F6B</code> by one</td>
+<td>Only <code>0x1F6A</code> changed the Law screen; an out-of-range set corrupts it</td>
+</tr>
+<tr>
+<td>Open the job-change screen</td>
+<td>Nothing on it corresponds to the nine bytes at <code>0x0C</code></td>
+</tr>
+<tr>
+<td>Compare memory after loading with the file</td>
+<td>Differences are name pointers, a few header bytes, the seconds and short runs near <code>0x2C10</code> and <code>0x2F38</code></td>
+</tr>
 </tbody>
 </table>
+<h3>Leads for the open items</h3>
+<p>For anyone who picks this up again. Values are from this save.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What is known</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unit <code>0x0C</code> to <code>0x14</code></td>
+<td>Nine bytes, all 1 for every unit but Liza. ffta-tool calls them job mastery markers.</td>
+</tr>
+<tr>
+<td>Unit <code>0x16</code>, <code>0x17</code></td>
+<td>Non-zero only for Elmon: 19 and 1.</td>
+</tr>
+<tr>
+<td>Unit <code>0x3D</code></td>
+<td>5 for Shara and Littlevili, 6 for Nina, otherwise 0.</td>
+</tr>
+<tr>
+<td>Unit <code>0xFB</code></td>
+<td>0 to 5 across the six main units in slot order; 10 for Ritz. Possibly deployment order.</td>
+</tr>
+<tr>
+<td>Unit <code>0xFC</code>, <code>0xFD</code></td>
+<td><code>0xFC</code> is 1 except Nina (3). <code>0xFD</code> is mostly 2, 3 for both Snipers, 1 for Babus. Likely movement type and leap distance.</td>
+</tr>
+<tr>
+<td>Unit <code>0x104</code></td>
+<td>255 for everyone outside the six main units.</td>
+</tr>
+<tr>
+<td>Unit <code>0xF2</code></td>
+<td>Counts knockouts of targets lacking battle flag 4 (at <code>0xE8</code> in battle memory). What that flag marks is unknown.</td>
+</tr>
+<tr>
+<td>Quest bytes <code>0x6</code>, <code>0x7</code></td>
+<td>Non-zero in all 63 entries; the Japanese list also calls them unknown.</td>
+</tr>
+<tr>
+<td>Event flags</td>
+<td><code>0x200</code> upward appear in mission records as conditions. <code>romtools.py flags</code> lists the numbers code passes as constants.</td>
+</tr>
+</tbody>
+</table>
+<h3>Not tried</h3>
+<ul>
+<li>Visiting a pub to compare the quest list on screen.</li>
+<li>Playing turns of the paused battle and watching counters change.</li>
+<li>Moving to other areas, or letting days pass, and comparing memory.</li>
+<li>Dumping the cartridge again after playing, to see which bytes move.</li>
+<li>Comparing knockouts, ability points and the armory with their screens.</li>
+</ul>
 <h3>How the undecoded bytes were classified</h3>
 <p>Every non-zero byte that no decoded field accounts for is listed under "Not yet decoded" with one of three statuses. For each, <code>xref.py</code> found the instructions touching the offset, and a sample of those routines was read with <code>disasm.py</code>. Not every reference was followed.</p>
 <table>
@@ -681,6 +981,10 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 <td>Exact match</td>
 </tr>
 <tr>
+<td>Law cards and mission items held, on screen</td>
+<td>15 and 64</td>
+</tr>
+<tr>
 <td>Name, job, cards, Move, Jump and Evade on screen, all 19 units</td>
 <td>Exact match</td>
 </tr>
@@ -720,7 +1024,7 @@ uv run disasm.py /path/to/ffta.gba 124f40 124f60
 </table>
 <h3>Confidence</h3>
 <ul>
-<li><strong>Solid:</strong> gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards. Cross-checked above, or read from the game's own code.</li>
+<li><strong>Solid:</strong> gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards, laws in force, freed areas, Move, Jump and Evade. Cross-checked above, or read from the game's own code.</li>
 <li><strong>Reasonable:</strong> quest list, monster bank.</li>
 <li><strong>Inferred:</strong> that <code>0x1F6C</code> counts battles (it is added to during battle set-up), and the missions done outside the counted list (same flag rule, <code>ID + 0x2FF</code>).</li>
 <li><strong>A disagreement with a source:</strong> <a href="https://github.com/izaac/ffta-tool">ffta-tool</a> treats <code>0xF1</code> onward as a job-menu cache, but the game code uses <code>0xF1</code> and <code>0xF2</code> as knockout counters. It calls <code>0x101</code> a jail sentence, but the game code counts turns with it.</li>

@@ -33,7 +33,7 @@ ITEM_TYPES = ["None", "Sword", "Blade", "Saber", "Knight Sword", "Great Sword", 
               "Knife", "Rapier", "Katana", "Staff", "Rod", "Mace", "Bow", "Great Bow", "Spear",
               "Instrument", "Knuckles", "Soul", "Gun", "Shield", "Helmet", "Ribbon", "Hat", "Armor",
               "Clothing", "Robe", "Shoes", "Armlets", "Accessory", "Consumable"]
-STORY_NAMES = 0x5516D0  # pointers; each string is 0x01, then every code plus one
+STORY_NAMES = 0x5516D0  # name pointers for story characters
 LAW_SETS = 0x528E1C     # 7 sets of 20 law card ids
 LAW_RECORDS = 0x528F34  # 16 bytes per law; +1 is the law recommended alongside it
 ROYAL_VALLEY = 26       # the mission the game counts by a separate rule
@@ -148,11 +148,6 @@ class Rom:
                     ["attack", "defense", "power", "resistance", "speed", "evade", "move", "jump"])},
                 "teaches": teaches}
 
-    def story_name(self, index):
-        p = struct.unpack_from("<I", self.b, STORY_NAMES + 4 * index)[0] - 0x08000000
-        raw = self.b[p + 1:p + 24]
-        return text(bytes(c - 1 for c in raw[:raw.index(0)]))
-
     def law_card(self, card):
         """Name of a law card, using the same id arithmetic as the game."""
         name = self.name(NAMES, card + (625 if card <= LAWS else 540))
@@ -181,7 +176,7 @@ def unit(b, index, rom):
     if u[0x106] == 2:
         name = text(b[0x1F1C:0x1F30])
     else:
-        name = rom.story_name(name_id) if u[0x106] == 1 else rom.name(RECRUITS, name_id)
+        name = rom.name(STORY_NAMES, name_id) if u[0x106] == 1 else rom.name(RECRUITS, name_id)
     job = rom.job(u[7])
     jobs, set_names = [], {}
     # Story-only races have a single job, which the unit is already in.

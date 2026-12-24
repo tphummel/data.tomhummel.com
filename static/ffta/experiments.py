@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Repeat the emulator experiments in METHODOLOGY.md and record what happened.
+
+Usage: uv run experiments.py --rom GAME.gba --emu ./emu   (build emu first, see emu.c)
+
+Works on temporary copies of the ROM and save. Writes data/experiments.json.
+Takes a few minutes.
+"""
+import argparse
+import json
+import shutil
+import struct
+import subprocess
+import tempfile
+from pathlib import Path
+
+import decode
+from screens import BOOT
+
+HERE = Path(__file__).parent
+LOAD = BOOT + ["tap DOWN 6 30", "tap A 6 300", "tap A 6 400", "run 800"]  # to the world map
+LAW = "tap L 6 90"
+REPORT = ["restore map.st", "tap START 6 90", "tap DOWN 6 30", "tap A 6 120", "tap DOWN 6 20", "tap A 6 150"]
+UNIT_PAGE = ["restore map.st", "tap START 6 90", "tap A 6 150", "tap A 6 90"]
+LIZA = 5  # unit slot, counted from 0; three pages right of the first unit shown
+
+
+class Emulator:
+    def __init__(self, emu, rom):
+        self.emu = Path(emu).resolve()
+        self.dir = Path(tempfile.mkdtemp())
+        shutil.copyfile(rom, self.dir / "game.gba")
+        shutil.copyfile(HERE / "input/ffta.sav", self.dir / "play.sav")
+
+    def run(self, commands):
+        script = "".join(c + "\n" for c in commands).encode()
+        subprocess.run([str(self.emu), "game.gba", "play.sav"], input=script, cwd=self.dir,
+                       check=True, timeout=900)
+
+    def read(self, name):
+        return (self.dir / name).read_bytes()
+
+
+def pixels(ppm):
+    return ppm.split(b"\n", 3)[3]
+
+
+def cleared_on_screen(pages):
+    """Report entries drawn with a white number (cleared) rather than a grey one."""
+    done = []
+    for page, ppm in enumerate(pages):
+        px = pixels(ppm)
+        for row, cy in enumerate((84, 116, 148)):
+            for col, cx in enumerate((39, 71, 103, 135, 167, 199)):
+                n = page * 18 + row * 6 + col + 1
+                white = sum(min(px[(y * 240 + x) * 3:(y * 240 + x) * 3 + 3]) > 225
+                            for y in range(cy - 5, cy + 6) for x in range(cx - 10, cx + 11))
+                if n <= 300 and white > 20:
+                    done.append(n)
+    return done
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--rom", required=True)
+    ap.add_argument("--emu", required=True)
+    args = ap.parse_args()
+    e = Emulator(args.emu, args.rom)
+    save = decode.ordinary_save((HERE / "input/ffta.sav").read_bytes())["buf"]
+    out = {}
+
+    e.run(LOAD + ["state map.st", "dump map.ram"])
+    ram = e.read("map.ram")
+    out["bytes_that_differ_after_loading"] = [f"0x{o:04X}" for o in range(0x2FC4) if ram[o] != save[o]]
+
+    # Where each unit's name pointer leads, against the table byte 0x106 picks.
+    rom = Path(args.rom).read_bytes()
+    pointers = []
+    for i in range(24):
+        at = 0x80 + i * 0x108
+        if save[at + 9]:
+            p = struct.unpack_from("<I", ram, at)[0]
+            kind, index = save[at + 0x106], struct.unpack_from("<H", save, at)[0]
+            table = {0: decode.RECRUITS, 1: decode.STORY_NAMES}.get(kind)
+            want = 0x02001F1C if table is None else struct.unpack_from("<I", rom, table + 4 * index)[0]
+            pointers.append({"slot": i + 1, "byte_0x106": kind, "pointer": f"0x{p:08X}", "matches": p == want})
+    out["name_pointers"] = pointers
+
+    pages = REPORT[:]
+    for n in range(17):
+        pages += [f"shot r{n}.ppm", "tap R 6 60"]
+    e.run(pages)
+    out["mission_report_cleared"] = cleared_on_screen([e.read(f"r{n}.ppm") for n in range(17)])
+
+    def changes(offsets):
+        """Which bytes, raised by one, alter the Law screen."""
+        cmds = ["restore map.st", LAW, "shot base.ppm"]
+        for o in offsets:
+            cmds += ["restore map.st", f"poke {0x02000000 + o:x} {(ram[o] + 1) & 255:x}", LAW, f"shot p{o}.ppm"]
+        e.run(cmds)
+        return [f"0x{o:04X}" for o in offsets if e.read(f"p{o}.ppm") != e.read("base.ppm")]
+
+    block = [o for o in range(0x2E3A, 0x2E72) if ram[o]]
+    out["law_screen_poke_0x2E3A_block"] = {"tried": len(block), "changed": changes(block)}
+    out["law_screen_poke_date_bytes"] = {"tried": 4, "changed": changes([0x1F68, 0x1F69, 0x1F6A, 0x1F6B])}
+
+    cmds = []
+    for s in range(7):
+        cmds += ["restore map.st", f"poke 2001f6a {s:x}", LAW, f"shot set{s}.ppm"]
+    e.run(cmds)
+    out["distinct_law_screens_for_sets_0_to_6"] = len({e.read(f"set{s}.ppm") for s in range(7)})
+
+    # Take off each of Liza's items and watch bytes 0x0C to 0x14.
+    base = UNIT_PAGE + ["tap RIGHT 6 40", "tap RIGHT 6 40", "tap RIGHT 6 60", "tap A 6 90"]
+    cmds = []
+    for item in range(5):
+        cmds += base + ["tap DOWN 6 20"] * item + ["tap L 6 90", f"dump item{item}.ram"]
+    e.run(cmds)
+    at = 0x80 + LIZA * 0x108
+    out["remove_equipment"] = [
+        {"item": n + 1, "removed": e.read(f"item{n}.ram")[at + 0x2A:at + 0x34] != save[at + 0x2A:at + 0x34],
+         "bytes_0x0C_to_0x14": e.read(f"item{n}.ram")[at + 0x0C:at + 0x15].hex(" ")} for n in range(5)]
+    out["bytes_0x0C_to_0x14_in_save"] = save[at + 0x0C:at + 0x15].hex(" ")
+
+    shutil.rmtree(e.dir)
+    (HERE / "data/experiments.json").write_text(json.dumps(out, indent=1) + "\n")
+    print("wrote data/experiments.json")
+
+
+if __name__ == "__main__":
+    main()
