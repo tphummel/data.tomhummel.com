@@ -105,9 +105,9 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 - **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts. Cross-checked above, or read from the game's own code.
 - **Reasonable:** clan skill levels (the bytes come from the game's code; matching them to names assumes they are stored in the order of the game's skill name table), quest list, monster bank.
-- **Inferred:** the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
+- **Inferred:** the missions done outside the counted list (same flag rule, `ID + 0x2FF`), and the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
-- **Not established:** what the second knockout counter's targets have in common, the map record flag, most event flags, and everything listed under "Not yet decoded".
+- **Not established:** what the second knockout counter's targets have in common, the map record flag, most remaining event flags, and everything listed under "Not yet decoded".
 
 Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.
 

@@ -252,7 +252,12 @@ def missions(buf, rom):
               for m in rom.mission_list()]
     # The game adds one more if flag 0x36 is set or mission 0x17F is on the quest list.
     extra = flag(buf, 0x36) or any(q["id"] == 0x17F for q in quests(buf, rom))
+    # The same flag rule also covers missions the game leaves out of its count.
+    counted = {m["id"] for m in listed}
+    others = [{"id": m, "name": rom.name(MISSION_NAMES, m)}
+              for m in range(1, 406) if m not in counted and flag(buf, m + 0x2FF)]
     return {"listed": listed, "special_case": int(extra),
+            "uncounted": [m for m in others if m["name"] not in ("", "-", "dummy")],
             "count": sum(m["cleared"] for m in listed) + extra}
 
 
@@ -340,6 +345,7 @@ def undecoded(buf, rom):
 
     # Cleared-mission bits are decoded one bit at a time.
     decoded_bits = {0x36} | {m + 0x2FF for m in rom.mission_list()}
+    decoded_bits |= {m["id"] + 0x2FF for m in missions(buf, rom)["uncounted"]}
     masks = Counter()
     for n in decoded_bits:
         masks[FLAGS + (n >> 3)] |= 1 << (n & 7)

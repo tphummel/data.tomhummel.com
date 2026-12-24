@@ -962,6 +962,40 @@ Some of these may not be obtainable in a normal single-player game. The decoder 
 | 314 | Fashion World |
 | 315 | Fashion Hoopla |
 
+### Outside the count (27)
+
+Also flagged as done, but not among the missions the game counts: story scenes, area events and the like. Reading these flags as completion is an inference from the rule used for counted missions. Some names end abruptly; that is how the game's table stores them.
+
+| ID | Mission |
+|---|---|
+| 1 | Snowball Fight |
+| 2 | Another World |
+| 316 | First Mission |
+| 317 | Marche's  |
+| 318 | I'm Ezel! |
+| 319 | MonBro |
+| 320 | Bounty |
+| 321 | Llednar |
+| 322 | Into  |
+| 323 | Where's  |
+| 325 | Cid's Message |
+| 328 | Sauce Recipe |
+| 337 | Help Giza! |
+| 339 | Help Uladon! |
+| 341 | Help Lutia! |
+| 343 | Help Ulei! |
+| 344 | Help Aisen! |
+| 345 | Help Roda! |
+| 346 | Help Eluut! |
+| 347 | Help Nargai! |
+| 348 | Help Salika! |
+| 350 | Help Gotor! |
+| 351 | Help Ozmon! |
+| 359 | Encounter |
+| 378 | Left Behind |
+| 379 | With Babus |
+| 380 | Mortal Snow |
+
 ## Quest list
 
 The 63 entries in the clan's quest list at the time of saving, with their rewards and days left before they expire.
@@ -1599,13 +1633,13 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 
 ## Not yet decoded
 
-Of the 3,666 non-zero bytes in the save, 3,006 (82%) are accounted for and 660 are not. Zero bytes are not counted, so a field that happens to be zero would not show here.
+Of the 3,666 non-zero bytes in the save, 3,013 (82%) are accounted for and 653 are not. Zero bytes are not counted, so a field that happens to be zero would not show here.
 
 ### Open questions
 
 | Question | Where to look |
 |---|---|
-| What do the other event flags record (story progress, unlocks, treasures)? | 135 other bits set in 0x1F70 to 0x1FFF |
+| What do the other event flags record (story progress, unlocks, treasures)? | 108 other bits set in 0x1F70 to 0x1FFF |
 | Which targets does the special knockout counter count? | Battle flag 4, tested by the knockout code |
 | What other per-unit history is there? | Unread bytes of each unit record, mostly filled for the six units played most |
 | What is the world map record flag? | First byte of each map record |
@@ -1634,10 +1668,10 @@ Each run of bytes is shown in full. A run can include zeros and a few decoded va
   05 06 0e d4 00 00 00 ea ef ff df f7 7f 48 10 08 08
 0x1FB0-0x1FBD
   ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03
-0x1FD0-0x1FD3
-  ff ff ff fd
-0x1FF7-0x2064
-  f8 97 00 d5 6f 40 00 00 0e 00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04
+0x1FD3-0x1FD3
+  fd
+0x2001-0x2064
+  a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04
 0x20B0-0x20B2
   16 00 02
 0x20D0-0x20E7
@@ -1779,9 +1813,9 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 - **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts. Cross-checked above, or read from the game's own code.
 - **Reasonable:** clan skill levels (the bytes come from the game's code; matching them to names assumes they are stored in the order of the game's skill name table), quest list, monster bank.
-- **Inferred:** the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
+- **Inferred:** the missions done outside the counted list (same flag rule, `ID + 0x2FF`), and the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
-- **Not established:** what the second knockout counter's targets have in common, the map record flag, most event flags, and everything listed under "Not yet decoded".
+- **Not established:** what the second knockout counter's targets have in common, the map record flag, most remaining event flags, and everything listed under "Not yet decoded".
 
 Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.
 

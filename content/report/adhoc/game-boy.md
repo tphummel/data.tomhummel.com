@@ -47,7 +47,7 @@ Babus, the Runeseeker, has all six job abilities mastered: Explode, Stillness, Q
 
 - **Clan:** name, level, experience and all eight skill levels.
 - **Units:** job, secondary job, turns and grid position from battle, level, experience, judge points, stats, equipment, command sets, ability progress, knockouts and cards.
-- **Missions:** which of the 300 listed missions are cleared.
+- **Missions:** which of the 300 listed missions are cleared, plus 27 outside the count, such as the prologue's Snowball Fight.
 - **Collections:** every inventory item, mission items, law cards and the monster bank.
 - **World:** where each area sits on the map, the quest list, and the date and play time.
 

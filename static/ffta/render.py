@@ -107,6 +107,16 @@ def missions(doc, d):
         doc.table(["ID", "Mission"], rows, numeric=(0,))
 
 
+def uncounted(doc, d):
+    rows = [[m["id"], m["name"]] for m in d["missions"]["uncounted"]]
+    doc.heading(3, f"Outside the count ({len(rows)})", "missions-uncounted")
+    doc.para("Also flagged as done, but not among the missions the game counts: story scenes, "
+             "area events and the like. Reading these flags as completion is an inference from the "
+             "rule used for counted missions. Some names end abruptly; that is how the game's table "
+             "stores them.")
+    doc.table(["ID", "Mission"], rows, numeric=(0,))
+
+
 def laws(doc, d):
     doc.heading(2, f"Law cards ({len(d['law_cards'])} of 20 slots)", "law-cards")
     doc.table(["Card", "Kind"], [[c["name"], c["kind"]] for c in d["law_cards"]])
@@ -371,7 +381,7 @@ def main():
     doc = Doc()
     hero(doc, d)
     nav_at = len(doc.html)
-    for section in (career, clan, roster, units, world, missions, quests, laws, armory, collections):
+    for section in (career, clan, roster, units, world, missions, uncounted, quests, laws, armory, collections):
         section(doc, d)
     save_file(doc, save)
 

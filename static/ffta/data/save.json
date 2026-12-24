@@ -1567,6 +1567,116 @@
     }
    ],
    "special_case": 1,
+   "uncounted": [
+    {
+     "id": 1,
+     "name": "Snowball Fight"
+    },
+    {
+     "id": 2,
+     "name": "Another World"
+    },
+    {
+     "id": 316,
+     "name": "First Mission"
+    },
+    {
+     "id": 317,
+     "name": "Marche's "
+    },
+    {
+     "id": 318,
+     "name": "I'm Ezel!"
+    },
+    {
+     "id": 319,
+     "name": "MonBro"
+    },
+    {
+     "id": 320,
+     "name": "Bounty"
+    },
+    {
+     "id": 321,
+     "name": "Llednar"
+    },
+    {
+     "id": 322,
+     "name": "Into "
+    },
+    {
+     "id": 323,
+     "name": "Where's "
+    },
+    {
+     "id": 325,
+     "name": "Cid's Message"
+    },
+    {
+     "id": 328,
+     "name": "Sauce Recipe"
+    },
+    {
+     "id": 337,
+     "name": "Help Giza!"
+    },
+    {
+     "id": 339,
+     "name": "Help Uladon!"
+    },
+    {
+     "id": 341,
+     "name": "Help Lutia!"
+    },
+    {
+     "id": 343,
+     "name": "Help Ulei!"
+    },
+    {
+     "id": 344,
+     "name": "Help Aisen!"
+    },
+    {
+     "id": 345,
+     "name": "Help Roda!"
+    },
+    {
+     "id": 346,
+     "name": "Help Eluut!"
+    },
+    {
+     "id": 347,
+     "name": "Help Nargai!"
+    },
+    {
+     "id": 348,
+     "name": "Help Salika!"
+    },
+    {
+     "id": 350,
+     "name": "Help Gotor!"
+    },
+    {
+     "id": 351,
+     "name": "Help Ozmon!"
+    },
+    {
+     "id": 359,
+     "name": "Encounter"
+    },
+    {
+     "id": 378,
+     "name": "Left Behind"
+    },
+    {
+     "id": 379,
+     "name": "With Babus"
+    },
+    {
+     "id": 380,
+     "name": "Mortal Snow"
+    }
+   ],
    "count": 191
   },
   "law_cards": [
@@ -27167,8 +27277,8 @@
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 660,
-   "other_flags_set": 135,
+   "unexplained_bytes": 653,
+   "other_flags_set": 108,
    "within_records": [
     {
      "record": "Unit records",
@@ -27244,14 +27354,14 @@
      "bytes": "ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03"
     },
     {
-     "start": "0x1FD0",
+     "start": "0x1FD3",
      "end": "0x1FD3",
-     "bytes": "ff ff ff fd"
+     "bytes": "fd"
     },
     {
-     "start": "0x1FF7",
+     "start": "0x2001",
      "end": "0x2064",
-     "bytes": "f8 97 00 d5 6f 40 00 00 0e 00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04"
+     "bytes": "a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04"
     },
     {
      "start": "0x20B0",
