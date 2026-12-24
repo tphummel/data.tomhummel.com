@@ -1,0 +1,428 @@
+{
+ "kinds": {
+  "progress": "Progress, decoded in this report",
+  "check": "Text markers and checksums",
+  "copy": "Identical second copy of the above",
+  "state": "Named, but not progress (camera, pose, animation, sound)",
+  "unknown": "Not identified"
+ },
+ "totals": {
+  "progress": 1599,
+  "check": 296,
+  "copy": 2711,
+  "state": 851,
+  "unknown": 0
+ },
+ "regions": [
+  {
+   "name": "File B: collected items",
+   "kind": "progress",
+   "bytes": 235
+  },
+  {
+   "name": "File A: visited map squares",
+   "kind": "progress",
+   "bytes": 227
+  },
+  {
+   "name": "File A: blocks broken for good",
+   "kind": "progress",
+   "bytes": 211
+  },
+  {
+   "name": "File A: collected items",
+   "kind": "progress",
+   "bytes": 211
+  },
+  {
+   "name": "File B: visited map squares",
+   "kind": "progress",
+   "bytes": 210
+  },
+  {
+   "name": "File B: blocks broken for good",
+   "kind": "progress",
+   "bytes": 180
+  },
+  {
+   "name": "File A: hatches",
+   "kind": "progress",
+   "bytes": 70
+  },
+  {
+   "name": "File B: hatches",
+   "kind": "progress",
+   "bytes": 58
+  },
+  {
+   "name": "File C: blocks broken for good",
+   "kind": "progress",
+   "bytes": 26
+  },
+  {
+   "name": "File A: clock, best and boss times",
+   "kind": "progress",
+   "bytes": 20
+  },
+  {
+   "name": "File C: visited map squares",
+   "kind": "progress",
+   "bytes": 17
+  },
+  {
+   "name": "File A: equipment",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "File B: equipment",
+   "kind": "progress",
+   "bytes": 13
+  },
+  {
+   "name": "File A: block and item counts",
+   "kind": "progress",
+   "bytes": 12
+  },
+  {
+   "name": "File B: clock, best and boss times",
+   "kind": "progress",
+   "bytes": 11
+  },
+  {
+   "name": "File C: collected items",
+   "kind": "progress",
+   "bytes": 11
+  },
+  {
+   "name": "File B: block and item counts",
+   "kind": "progress",
+   "bytes": 10
+  },
+  {
+   "name": "File C: equipment",
+   "kind": "progress",
+   "bytes": 8
+  },
+  {
+   "name": "File A: story flags",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "File C: hatches",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "File B: story flags",
+   "kind": "progress",
+   "bytes": 5
+  },
+  {
+   "name": "Shared options: Fusion link and time attack",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "File C: clock, best and boss times",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "File C: story flags",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "File A: cleared, intro, language",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "Shared options: gallery and difficulties cleared",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File A: area and room",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File A: map position",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File B: cleared, intro, language",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File B: area and room",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File B: map position",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File C: cleared, intro, language",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File C: map position",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File C: block and item counts",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File A: difficulty",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File B: difficulty",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File C: area and room",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Setting: last file used",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Setting: language",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File A: text marker",
+   "kind": "check",
+   "bytes": 48
+  },
+  {
+   "name": "File B: text marker",
+   "kind": "check",
+   "bytes": 48
+  },
+  {
+   "name": "File C: text marker",
+   "kind": "check",
+   "bytes": 48
+  },
+  {
+   "name": "Shared options: version text",
+   "kind": "check",
+   "bytes": 20
+  },
+  {
+   "name": "Setting, last file used: checksum and text",
+   "kind": "check",
+   "bytes": 20
+  },
+  {
+   "name": "Setting, language: checksum and text",
+   "kind": "check",
+   "bytes": 20
+  },
+  {
+   "name": "Setting, last file used: end text",
+   "kind": "check",
+   "bytes": 16
+  },
+  {
+   "name": "Setting, language: end text",
+   "kind": "check",
+   "bytes": 16
+  },
+  {
+   "name": "Memory test text",
+   "kind": "check",
+   "bytes": 16
+  },
+  {
+   "name": "File C: checksum",
+   "kind": "check",
+   "bytes": 14
+  },
+  {
+   "name": "Shared options: checksum",
+   "kind": "check",
+   "bytes": 8
+  },
+  {
+   "name": "File A: checksum",
+   "kind": "check",
+   "bytes": 8
+  },
+  {
+   "name": "File B: checksum",
+   "kind": "check",
+   "bytes": 8
+  },
+  {
+   "name": "Shared options: marker",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Shared options: region and marker",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Setting, last file used: marker",
+   "kind": "check",
+   "bytes": 1
+  },
+  {
+   "name": "Setting, language: marker",
+   "kind": "check",
+   "bytes": 1
+  },
+  {
+   "name": "Second copies",
+   "kind": "copy",
+   "bytes": 2711
+  },
+  {
+   "name": "File C: Samus pose, weapons and effects",
+   "kind": "state",
+   "bytes": 269
+  },
+  {
+   "name": "File B: Samus pose, weapons and effects",
+   "kind": "state",
+   "bytes": 267
+  },
+  {
+   "name": "File A: Samus pose, weapons and effects",
+   "kind": "state",
+   "bytes": 266
+  },
+  {
+   "name": "File C: camera and background scroll",
+   "kind": "state",
+   "bytes": 8
+  },
+  {
+   "name": "File A: camera and background scroll",
+   "kind": "state",
+   "bytes": 6
+  },
+  {
+   "name": "File B: camera and background scroll",
+   "kind": "state",
+   "bytes": 6
+  },
+  {
+   "name": "File B: music",
+   "kind": "state",
+   "bytes": 3
+  },
+  {
+   "name": "File A: hazard and timer state",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "File A: music",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "File A: cutscene flags",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "File B: hazard and timer state",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "File B: cutscene flags",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "File C: hazard and timer state",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "File C: music",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "File C: cutscene flags",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "Shared options: write counter",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File A: has been saved",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File A: last door",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File A: which mother ship door",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File B: has been saved",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File B: last door",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File C: has been saved",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File C: last door",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Setting, last file used: write counter",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Setting, language: write counter",
+   "kind": "state",
+   "bytes": 1
+  }
+ ]
+}

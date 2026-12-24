@@ -1,0 +1,4255 @@
+{
+ "game": "Metroid: Zero Mission (USA)",
+ "source": "zero-mission.sav",
+ "sha256": "2bcddda69f78ecd10b6daa2333bcb2e6abffc4784c39d10c3441e9f71fb2430f",
+ "options": {
+  "checksum_ok": true,
+  "gallery_pictures": [
+   0
+  ],
+  "cleared_difficulties": [
+   "Normal"
+  ],
+  "time_attack_unlocked": true,
+  "fusion_link_pictures": 0
+ },
+ "last_file": "C",
+ "slots": [
+  {
+   "slot": "A",
+   "used": true,
+   "copies_ok": {
+    "main": true,
+    "backup": true
+   },
+   "copies_identical": true,
+   "difficulty": "Normal",
+   "language": "English",
+   "time": {
+    "text": "4:09:02",
+    "frames": 896575
+   },
+   "cleared_on": [
+    "Normal"
+   ],
+   "time_attack_file": false,
+   "area": "Chozodia",
+   "room": 61,
+   "map_position": [
+    17,
+    2
+   ],
+   "maximum": {
+    "energy": 599,
+    "missile": 130,
+    "superMissile": 12,
+    "powerBomb": 4
+   },
+   "current": {
+    "energy": 599,
+    "missile": 130,
+    "superMissile": 12,
+    "powerBomb": 4
+   },
+   "tanks": {
+    "energy": 5,
+    "missile": 26,
+    "superMissile": 6,
+    "powerBomb": 2
+   },
+   "abilities": 14,
+   "percentage": 53,
+   "beams": [
+    {
+     "name": "Long Beam",
+     "on": true
+    },
+    {
+     "name": "Ice Beam",
+     "on": true
+    },
+    {
+     "name": "Wave Beam",
+     "on": true
+    },
+    {
+     "name": "Plasma Beam",
+     "on": true
+    },
+    {
+     "name": "Charge Beam",
+     "on": true
+    },
+    {
+     "name": "Bombs",
+     "on": true
+    }
+   ],
+   "suit_items": [
+    {
+     "name": "Morph Ball",
+     "on": true
+    },
+    {
+     "name": "Power Grip",
+     "on": true
+    },
+    {
+     "name": "Hi-Jump",
+     "on": true
+    },
+    {
+     "name": "Speed Booster",
+     "on": true
+    },
+    {
+     "name": "Space Jump",
+     "on": true
+    },
+    {
+     "name": "Screw Attack",
+     "on": true
+    },
+    {
+     "name": "Varia Suit",
+     "on": true
+    },
+    {
+     "name": "Gravity Suit",
+     "on": true
+    }
+   ],
+   "suit": "Fully powered",
+   "areas": [
+    {
+     "name": "Brinstar",
+     "items": [
+      {
+       "room": 0,
+       "type": "ability",
+       "x": 12,
+       "y": 27
+      },
+      {
+       "room": 5,
+       "type": "ability",
+       "x": 8,
+       "y": 7
+      },
+      {
+       "room": 12,
+       "type": "missile",
+       "x": 54,
+       "y": 6
+      },
+      {
+       "room": 19,
+       "type": "energy",
+       "x": 39,
+       "y": 6
+      },
+      {
+       "room": 25,
+       "type": "ability",
+       "x": 23,
+       "y": 6
+      },
+      {
+       "room": 25,
+       "type": "missile",
+       "x": 11,
+       "y": 5
+      },
+      {
+       "room": 12,
+       "type": "ability",
+       "x": 19,
+       "y": 8
+      },
+      {
+       "room": 29,
+       "type": "missile",
+       "x": 4,
+       "y": 10
+      },
+      {
+       "room": 21,
+       "type": "missile",
+       "x": 39,
+       "y": 5
+      },
+      {
+       "room": 27,
+       "type": "ability",
+       "x": 8,
+       "y": 6
+      },
+      {
+       "room": 23,
+       "type": "energy",
+       "x": 18,
+       "y": 16
+      },
+      {
+       "room": 19,
+       "type": "missile",
+       "x": 11,
+       "y": 10
+      },
+      {
+       "room": 15,
+       "type": "missile",
+       "x": 4,
+       "y": 6
+      },
+      {
+       "room": 14,
+       "type": "missile",
+       "x": 14,
+       "y": 23
+      }
+     ],
+     "tanks": {
+      "energy": 2,
+      "missile": 7,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 10,
+      "superMissile": 1,
+      "powerBomb": 0
+     },
+     "map_tiles": 156,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "000fc000",
+      "000b1ffe",
+      "3ffffdc2",
+      "2780150f",
+      "3f8017c0",
+      "381e1400",
+      "3ffffc00",
+      "30223400",
+      "003e1400",
+      "00001400",
+      "007ff400",
+      "00400400",
+      "01e00400",
+      "00000fff",
+      "00000020",
+      "00000020",
+      "000001e0",
+      "00000040",
+      "000000e0",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 71,
+     "blocks": [
+      {
+       "room": 3,
+       "x": 7,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 8,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 9,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 10,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 10,
+       "y": 28
+      },
+      {
+       "room": 3,
+       "x": 8,
+       "y": 28
+      },
+      {
+       "room": 3,
+       "x": 11,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 12,
+       "y": 56
+      },
+      {
+       "room": 35,
+       "x": 8,
+       "y": 15
+      },
+      {
+       "room": 35,
+       "x": 10,
+       "y": 15
+      },
+      {
+       "room": 35,
+       "x": 14,
+       "y": 9
+      },
+      {
+       "room": 35,
+       "x": 4,
+       "y": 7
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 5
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 9
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 7
+      },
+      {
+       "room": 19,
+       "x": 11,
+       "y": 9
+      },
+      {
+       "room": 19,
+       "x": 56,
+       "y": 7
+      },
+      {
+       "room": 19,
+       "x": 56,
+       "y": 5
+      },
+      {
+       "room": 19,
+       "x": 56,
+       "y": 3
+      },
+      {
+       "room": 19,
+       "x": 68,
+       "y": 5
+      },
+      {
+       "room": 19,
+       "x": 68,
+       "y": 7
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 3
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 10
+      },
+      {
+       "room": 25,
+       "x": 22,
+       "y": 9
+      },
+      {
+       "room": 25,
+       "x": 21,
+       "y": 9
+      },
+      {
+       "room": 25,
+       "x": 11,
+       "y": 8
+      },
+      {
+       "room": 25,
+       "x": 7,
+       "y": 6
+      },
+      {
+       "room": 1,
+       "x": 12,
+       "y": 19
+      },
+      {
+       "room": 1,
+       "x": 10,
+       "y": 19
+      },
+      {
+       "room": 1,
+       "x": 11,
+       "y": 19
+      },
+      {
+       "room": 28,
+       "x": 35,
+       "y": 10
+      },
+      {
+       "room": 28,
+       "x": 34,
+       "y": 9
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Kraid",
+     "items": [
+      {
+       "room": 1,
+       "type": "missile",
+       "x": 24,
+       "y": 4
+      },
+      {
+       "room": 4,
+       "type": "energy",
+       "x": 22,
+       "y": 6
+      },
+      {
+       "room": 2,
+       "type": "missile",
+       "x": 9,
+       "y": 33
+      },
+      {
+       "room": 26,
+       "type": "missile",
+       "x": 7,
+       "y": 10
+      },
+      {
+       "room": 33,
+       "type": "ability",
+       "x": 12,
+       "y": 6
+      },
+      {
+       "room": 34,
+       "type": "ability",
+       "x": 6,
+       "y": 6
+      },
+      {
+       "room": 17,
+       "type": "missile",
+       "x": 2,
+       "y": 4
+      }
+     ],
+     "tanks": {
+      "energy": 1,
+      "missile": 4,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 2,
+      "missile": 9,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "map_tiles": 126,
+     "map_rows": [
+      "00000000",
+      "0000f800",
+      "0000f800",
+      "0000ff80",
+      "0000b200",
+      "00008238",
+      "0000ff38",
+      "0000bff8",
+      "00000228",
+      "0003ffc8",
+      "0001f3c8",
+      "00010fe8",
+      "00013ff8",
+      "00013fe0",
+      "0001fcf0",
+      "00007f00",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 74,
+     "blocks": [
+      {
+       "room": 2,
+       "x": 10,
+       "y": 60
+      },
+      {
+       "room": 6,
+       "x": 9,
+       "y": 6
+      },
+      {
+       "room": 6,
+       "x": 7,
+       "y": 6
+      },
+      {
+       "room": 6,
+       "x": 5,
+       "y": 6
+      },
+      {
+       "room": 6,
+       "x": 5,
+       "y": 18
+      },
+      {
+       "room": 6,
+       "x": 8,
+       "y": 18
+      },
+      {
+       "room": 5,
+       "x": 16,
+       "y": 15
+      },
+      {
+       "room": 5,
+       "x": 17,
+       "y": 15
+      },
+      {
+       "room": 5,
+       "x": 16,
+       "y": 16
+      },
+      {
+       "room": 5,
+       "x": 17,
+       "y": 16
+      },
+      {
+       "room": 12,
+       "x": 6,
+       "y": 6
+      },
+      {
+       "room": 8,
+       "x": 64,
+       "y": 5
+      },
+      {
+       "room": 8,
+       "x": 63,
+       "y": 5
+      },
+      {
+       "room": 25,
+       "x": 5,
+       "y": 7
+      },
+      {
+       "room": 25,
+       "x": 25,
+       "y": 13
+      },
+      {
+       "room": 25,
+       "x": 27,
+       "y": 13
+      },
+      {
+       "room": 25,
+       "x": 16,
+       "y": 15
+      },
+      {
+       "room": 25,
+       "x": 15,
+       "y": 15
+      },
+      {
+       "room": 15,
+       "x": 13,
+       "y": 6
+      },
+      {
+       "room": 15,
+       "x": 13,
+       "y": 4
+      },
+      {
+       "room": 15,
+       "x": 10,
+       "y": 3
+      },
+      {
+       "room": 15,
+       "x": 7,
+       "y": 14
+      },
+      {
+       "room": 30,
+       "x": 4,
+       "y": 39
+      },
+      {
+       "room": 30,
+       "x": 5,
+       "y": 38
+      },
+      {
+       "room": 30,
+       "x": 4,
+       "y": 38
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Norfair",
+     "items": [
+      {
+       "room": 3,
+       "type": "missile",
+       "x": 72,
+       "y": 4
+      },
+      {
+       "room": 1,
+       "type": "missile",
+       "x": 65,
+       "y": 4
+      },
+      {
+       "room": 8,
+       "type": "ability",
+       "x": 22,
+       "y": 6
+      },
+      {
+       "room": 13,
+       "type": "ability",
+       "x": 9,
+       "y": 7
+      },
+      {
+       "room": 5,
+       "type": "missile",
+       "x": 14,
+       "y": 79
+      },
+      {
+       "room": 4,
+       "type": "missile",
+       "x": 74,
+       "y": 9
+      },
+      {
+       "room": 10,
+       "type": "missile",
+       "x": 11,
+       "y": 4
+      },
+      {
+       "room": 27,
+       "type": "ability",
+       "x": 8,
+       "y": 6
+      },
+      {
+       "room": 28,
+       "type": "missile",
+       "x": 54,
+       "y": 4
+      },
+      {
+       "room": 5,
+       "type": "missile",
+       "x": 8,
+       "y": 111
+      },
+      {
+       "room": 18,
+       "type": "ability",
+       "x": 7,
+       "y": 6
+      },
+      {
+       "room": 17,
+       "type": "missile",
+       "x": 17,
+       "y": 4
+      },
+      {
+       "room": 32,
+       "type": "superMissile",
+       "x": 45,
+       "y": 3
+      },
+      {
+       "room": 37,
+       "type": "missile",
+       "x": 21,
+       "y": 3
+      }
+     ],
+     "tanks": {
+      "energy": 0,
+      "missile": 9,
+      "superMissile": 1,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 1,
+      "missile": 13,
+      "superMissile": 2,
+      "powerBomb": 1
+     },
+     "map_tiles": 193,
+     "map_rows": [
+      "00000000",
+      "007f0000",
+      "0079f0f0",
+      "007fc020",
+      "007f4020",
+      "007fffe0",
+      "007fffe0",
+      "0041fbc0",
+      "007fffe0",
+      "007ffff0",
+      "007e03e0",
+      "007fffe0",
+      "007fbe20",
+      "001fbe00",
+      "001ffe00",
+      "00078000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 89,
+     "blocks": [
+      {
+       "room": 0,
+       "x": 12,
+       "y": 20
+      },
+      {
+       "room": 5,
+       "x": 7,
+       "y": 107
+      },
+      {
+       "room": 14,
+       "x": 39,
+       "y": 13
+      },
+      {
+       "room": 14,
+       "x": 31,
+       "y": 13
+      },
+      {
+       "room": 14,
+       "x": 46,
+       "y": 15
+      },
+      {
+       "room": 23,
+       "x": 11,
+       "y": 20
+      },
+      {
+       "room": 23,
+       "x": 12,
+       "y": 22
+      },
+      {
+       "room": 23,
+       "x": 11,
+       "y": 22
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Ridley",
+     "items": [
+      {
+       "room": 19,
+       "type": "superMissile",
+       "x": 7,
+       "y": 21
+      },
+      {
+       "room": 4,
+       "type": "energy",
+       "x": 6,
+       "y": 8
+      },
+      {
+       "room": 6,
+       "type": "missile",
+       "x": 8,
+       "y": 33
+      },
+      {
+       "room": 18,
+       "type": "missile",
+       "x": 72,
+       "y": 6
+      },
+      {
+       "room": 10,
+       "type": "missile",
+       "x": 15,
+       "y": 15
+      },
+      {
+       "room": 9,
+       "type": "missile",
+       "x": 9,
+       "y": 4
+      },
+      {
+       "room": 22,
+       "type": "superMissile",
+       "x": 8,
+       "y": 16
+      },
+      {
+       "room": 13,
+       "type": "ability",
+       "x": 22,
+       "y": 8
+      },
+      {
+       "room": 13,
+       "type": "energy",
+       "x": 8,
+       "y": 7
+      }
+     ],
+     "tanks": {
+      "energy": 2,
+      "missile": 4,
+      "superMissile": 2,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 13,
+      "superMissile": 3,
+      "powerBomb": 0
+     },
+     "map_tiles": 99,
+     "map_rows": [
+      "0003f000",
+      "0000b600",
+      "0007be00",
+      "001ffff0",
+      "00100090",
+      "001ffef8",
+      "00181790",
+      "001ffff0",
+      "001ffff0",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 49,
+     "blocks": [
+      {
+       "room": 2,
+       "x": 7,
+       "y": 27
+      },
+      {
+       "room": 16,
+       "x": 16,
+       "y": 10
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Tourian",
+     "items": [],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 0,
+      "missile": 1,
+      "superMissile": 0,
+      "powerBomb": 1
+     },
+     "map_tiles": 62,
+     "map_rows": [
+      "001e0000",
+      "007c0000",
+      "00140000",
+      "00f40000",
+      "00f40000",
+      "00140000",
+      "3ff40000",
+      "3c040000",
+      "20040000",
+      "20040000",
+      "20140000",
+      "3ffc0000",
+      "18000000",
+      "18000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 25,
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Crateria",
+     "items": [
+      {
+       "room": 14,
+       "type": "ability",
+       "x": 26,
+       "y": 9
+      },
+      {
+       "room": 14,
+       "type": "missile",
+       "x": 8,
+       "y": 10
+      },
+      {
+       "room": 12,
+       "type": "ability",
+       "x": 7,
+       "y": 10
+      },
+      {
+       "room": 7,
+       "type": "missile",
+       "x": 3,
+       "y": 27
+      }
+     ],
+     "tanks": {
+      "energy": 0,
+      "missile": 2,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 0,
+      "missile": 3,
+      "superMissile": 1,
+      "powerBomb": 1
+     },
+     "map_tiles": 76,
+     "map_rows": [
+      "00000000",
+      "00000400",
+      "00000400",
+      "0003e400",
+      "001ffc00",
+      "001f8c00",
+      "0007d600",
+      "007ffff0",
+      "007e8010",
+      "0003c010",
+      "00000010",
+      "00000010",
+      "00000018",
+      "00000008",
+      "0000003c",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 12,
+     "blocks": [
+      {
+       "room": 6,
+       "x": 17,
+       "y": 6
+      },
+      {
+       "room": 7,
+       "x": 10,
+       "y": 3
+      },
+      {
+       "room": 7,
+       "x": 3,
+       "y": 28
+      },
+      {
+       "room": 8,
+       "x": 8,
+       "y": 37
+      },
+      {
+       "room": 15,
+       "x": 18,
+       "y": 11
+      },
+      {
+       "room": 15,
+       "x": 12,
+       "y": 10
+      },
+      {
+       "room": 1,
+       "x": 48,
+       "y": 7
+      },
+      {
+       "room": 1,
+       "x": 48,
+       "y": 5
+      }
+     ],
+     "map_downloaded": false
+    },
+    {
+     "name": "Chozodia",
+     "items": [
+      {
+       "room": 90,
+       "type": "superMissile",
+       "x": 56,
+       "y": 40
+      },
+      {
+       "room": 73,
+       "type": "superMissile",
+       "x": 9,
+       "y": 6
+      },
+      {
+       "room": 14,
+       "type": "superMissile",
+       "x": 13,
+       "y": 5
+      },
+      {
+       "room": 47,
+       "type": "powerBomb",
+       "x": 9,
+       "y": 17
+      },
+      {
+       "room": 49,
+       "type": "powerBomb",
+       "x": 10,
+       "y": 7
+      }
+     ],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 3,
+      "powerBomb": 2
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 1,
+      "superMissile": 8,
+      "powerBomb": 6
+     },
+     "map_tiles": 244,
+     "map_rows": [
+      "00000000",
+      "00008000",
+      "0003c000",
+      "0001e000",
+      "001de0c0",
+      "01ffefc0",
+      "01ffeb00",
+      "01ffebfc",
+      "07fc0f24",
+      "043fe8fc",
+      "047aef80",
+      "067bcff8",
+      "06184f7e",
+      "03e0470c",
+      "3cbf47fe",
+      "3f4f4092",
+      "01f8409e",
+      "00007fc0",
+      "000003ce",
+      "0000027e",
+      "000003fe",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 65,
+     "blocks": [
+      {
+       "room": 73,
+       "x": 10,
+       "y": 6
+      },
+      {
+       "room": 73,
+       "x": 8,
+       "y": 6
+      },
+      {
+       "room": 14,
+       "x": 12,
+       "y": 12
+      },
+      {
+       "room": 49,
+       "x": 9,
+       "y": 12
+      },
+      {
+       "room": 49,
+       "x": 11,
+       "y": 12
+      },
+      {
+       "room": 49,
+       "x": 8,
+       "y": 12
+      },
+      {
+       "room": 49,
+       "x": 12,
+       "y": 12
+      },
+      {
+       "room": 49,
+       "x": 7,
+       "y": 12
+      },
+      {
+       "room": 49,
+       "x": 13,
+       "y": 12
+      },
+      {
+       "room": 49,
+       "x": 6,
+       "y": 12
+      },
+      {
+       "room": 49,
+       "x": 9,
+       "y": 11
+      },
+      {
+       "room": 49,
+       "x": 11,
+       "y": 11
+      },
+      {
+       "room": 49,
+       "x": 8,
+       "y": 11
+      },
+      {
+       "room": 49,
+       "x": 12,
+       "y": 11
+      },
+      {
+       "room": 49,
+       "x": 7,
+       "y": 11
+      },
+      {
+       "room": 49,
+       "x": 13,
+       "y": 11
+      },
+      {
+       "room": 49,
+       "x": 6,
+       "y": 11
+      }
+     ],
+     "map_downloaded": true
+    }
+   ],
+   "events": [
+    {
+     "id": 1,
+     "name": "EASY",
+     "set": false
+    },
+    {
+     "id": 2,
+     "name": "HARD",
+     "set": false
+    },
+    {
+     "id": 3,
+     "name": "ENTER_NORFAIR_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 4,
+     "name": "EXIT_KRAID_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 5,
+     "name": "ENTER_RIDLEY_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 6,
+     "name": "ENTER_MOTHERSHIP_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 7,
+     "name": "ENTER_TOURIAN_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 8,
+     "name": "STATUE_LONG_BEAM_GRABBED",
+     "set": true
+    },
+    {
+     "id": 9,
+     "name": "STATUE_BOMBS_GRABBED",
+     "set": true
+    },
+    {
+     "id": 10,
+     "name": "STATUE_ICE_BEAM_GRABBED",
+     "set": true
+    },
+    {
+     "id": 11,
+     "name": "STATUE_SPEEDBOOSTER_GRABBED",
+     "set": true
+    },
+    {
+     "id": 12,
+     "name": "STATUE_HIGH_JUMP_GRABBED",
+     "set": true
+    },
+    {
+     "id": 13,
+     "name": "STATUE_VARIA_SUIT_GRABBED",
+     "set": true
+    },
+    {
+     "id": 14,
+     "name": "STATUE_WAVE_BEAM_GRABBED",
+     "set": true
+    },
+    {
+     "id": 15,
+     "name": "STATUE_SCREW_ATTACK_GRABBED",
+     "set": true
+    },
+    {
+     "id": 16,
+     "name": "POWER_GRIP_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 17,
+     "name": "CHOZO_PILLAR_FULLY_EXTENDED",
+     "set": true
+    },
+    {
+     "id": 18,
+     "name": "HIGH_JUMP_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 19,
+     "name": "VARIA_SUIT_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 20,
+     "name": "CHARGE_BEAM_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 21,
+     "name": "SCREW_ATTACK_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 22,
+     "name": "SPACE_JUMP_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 23,
+     "name": "GRAVITY_SUIT_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 24,
+     "name": "PLASMA_BEAM_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 25,
+     "name": "DEOREM_ENCOUNTERED_AT_FIRST_LOCATION_OR_KILLED",
+     "set": true
+    },
+    {
+     "id": 26,
+     "name": "DEOREM_ENCOUNTERED_AT_SECOND_LOCATION_OR_KILLED",
+     "set": true
+    },
+    {
+     "id": 27,
+     "name": "DEOREM_KILLED_AT_SECOND_LOCATION",
+     "set": false
+    },
+    {
+     "id": 28,
+     "name": "ACID_WORM_KILLED",
+     "set": true
+    },
+    {
+     "id": 29,
+     "name": "KRAID_GADORA_KILLED",
+     "set": true
+    },
+    {
+     "id": 30,
+     "name": "KRAID_KILLED",
+     "set": true
+    },
+    {
+     "id": 31,
+     "name": "KRAID_ELEVATOR_STATUE_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 32,
+     "name": "CATERPILLAR_KILLED",
+     "set": true
+    },
+    {
+     "id": 33,
+     "name": "IMAGO_TUNNEL_DISCOVERED",
+     "set": true
+    },
+    {
+     "id": 34,
+     "name": "IMAGO_COCOON_KILLED",
+     "set": true
+    },
+    {
+     "id": 35,
+     "name": "IMAGO_KILLED",
+     "set": true
+    },
+    {
+     "id": 36,
+     "name": "RIDLEY_GADORA_KILLED",
+     "set": true
+    },
+    {
+     "id": 37,
+     "name": "RIDLEY_KILLED",
+     "set": true
+    },
+    {
+     "id": 38,
+     "name": "RIDLEY_ELEVATOR_STATUE_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 39,
+     "name": "MOTHER_BRAIN_KILLED",
+     "set": true
+    },
+    {
+     "id": 40,
+     "name": "CROCOMIRE_KILLED",
+     "set": false
+    },
+    {
+     "id": 41,
+     "name": "REPEL_MACHINE_KILLED",
+     "set": false
+    },
+    {
+     "id": 42,
+     "name": "VIEWED_STATUE_ROOM",
+     "set": true
+    },
+    {
+     "id": 43,
+     "name": "LONG_BEAM_DESSGEEGA_KILLED",
+     "set": true
+    },
+    {
+     "id": 44,
+     "name": "THREE_HIVES_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 45,
+     "name": "BUGS_KILLED",
+     "set": true
+    },
+    {
+     "id": 46,
+     "name": "ZIPLINES_ACTIVATED",
+     "set": true
+    },
+    {
+     "id": 47,
+     "name": "PLANT_DESTROYED_LAVA",
+     "set": true
+    },
+    {
+     "id": 48,
+     "name": "PLANT_DESTROYED_POST_VARIA",
+     "set": false
+    },
+    {
+     "id": 49,
+     "name": "PLANT_DESTROYED_VARIA2",
+     "set": true
+    },
+    {
+     "id": 50,
+     "name": "PLANT_DESTROYED_VARIA3",
+     "set": true
+    },
+    {
+     "id": 51,
+     "name": "PLANT_DESTROYED_VARIA1",
+     "set": true
+    },
+    {
+     "id": 52,
+     "name": "KRAID_BARISTUTES_KILLED",
+     "set": true
+    },
+    {
+     "id": 53,
+     "name": "KRAID_STATUE_OPENED",
+     "set": true
+    },
+    {
+     "id": 54,
+     "name": "RIDLEY_STATUE_OPENED",
+     "set": true
+    },
+    {
+     "id": 55,
+     "name": "FIRST_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 56,
+     "name": "THIRD_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 57,
+     "name": "FIFTH_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 58,
+     "name": "SECOND_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 59,
+     "name": "SIXTH_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 60,
+     "name": "FOURTH_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 61,
+     "name": "ZEBETITE_ONE_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 62,
+     "name": "ZEBETITE_TWO_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 63,
+     "name": "ZEBETITE_THREE_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 64,
+     "name": "ZEBETITE_FOUR_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 65,
+     "name": "ESCAPED_ZEBES",
+     "set": true
+    },
+    {
+     "id": 66,
+     "name": "MARKER_BETWEEN_ZEBES_AND_MOTHERSHIP",
+     "set": false
+    },
+    {
+     "id": 67,
+     "name": "FULLY_POWERED_SUIT_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 68,
+     "name": "SKIPPED_VARIA_SUIT",
+     "set": false
+    },
+    {
+     "id": 69,
+     "name": "CHOZOBLOCK",
+     "set": false
+    },
+    {
+     "id": 70,
+     "name": "POWER_BOMB_STOLEN",
+     "set": true
+    },
+    {
+     "id": 71,
+     "name": "SPACE_PIRATE_WITH_POWER_BOMB_ONE",
+     "set": true
+    },
+    {
+     "id": 72,
+     "name": "SPACE_PIRATE_WITH_POWER_BOMB_TWO",
+     "set": true
+    },
+    {
+     "id": 73,
+     "name": "GLASS_TUBE_BROKEN",
+     "set": false
+    },
+    {
+     "id": 74,
+     "name": "MECHA_RIDLEY_KILLED",
+     "set": false
+    },
+    {
+     "id": 75,
+     "name": "ESCAPED_CHOZODIA",
+     "set": false
+    },
+    {
+     "id": 76,
+     "name": "AKI",
+     "set": false
+    },
+    {
+     "id": 77,
+     "name": "BOMBATE",
+     "set": false
+    },
+    {
+     "id": 78,
+     "name": "END_UNUSED",
+     "set": false
+    }
+   ],
+   "boss_times": [
+    {
+     "boss": "Kraid",
+     "time": "1:23:35"
+    },
+    {
+     "boss": "Mother Brain",
+     "time": "3:41:38"
+    },
+    {
+     "boss": "Ruins Test",
+     "time": "3:57:52"
+    }
+   ],
+   "best_times": [
+    {
+     "category": "any%",
+     "language": "English or European",
+     "difficulty": "Normal",
+     "time": "4:14:09"
+    }
+   ]
+  },
+  {
+   "slot": "B",
+   "used": true,
+   "copies_ok": {
+    "main": true,
+    "backup": true
+   },
+   "copies_identical": true,
+   "difficulty": "Normal",
+   "language": "English",
+   "time": {
+    "text": "3:21:21",
+    "frames": 724862
+   },
+   "cleared_on": [],
+   "time_attack_file": false,
+   "area": "Chozodia",
+   "room": 75,
+   "map_position": [
+    1,
+    12
+   ],
+   "maximum": {
+    "energy": 999,
+    "missile": 155,
+    "superMissile": 10,
+    "powerBomb": 0
+   },
+   "current": {
+    "energy": 999,
+    "missile": 99,
+    "superMissile": 1,
+    "powerBomb": 0
+   },
+   "tanks": {
+    "energy": 9,
+    "missile": 31,
+    "superMissile": 5,
+    "powerBomb": 0
+   },
+   "abilities": 14,
+   "percentage": 59,
+   "beams": [
+    {
+     "name": "Long Beam",
+     "on": true
+    },
+    {
+     "name": "Ice Beam",
+     "on": false
+    },
+    {
+     "name": "Wave Beam",
+     "on": false
+    },
+    {
+     "name": "Plasma Beam",
+     "on": false
+    },
+    {
+     "name": "Charge Beam",
+     "on": true
+    },
+    {
+     "name": "Bombs",
+     "on": false
+    }
+   ],
+   "suit_items": [
+    {
+     "name": "Morph Ball",
+     "on": false
+    },
+    {
+     "name": "Power Grip",
+     "on": true
+    },
+    {
+     "name": "Hi-Jump",
+     "on": false
+    },
+    {
+     "name": "Speed Booster",
+     "on": false
+    },
+    {
+     "name": "Space Jump",
+     "on": false
+    },
+    {
+     "name": "Screw Attack",
+     "on": false
+    },
+    {
+     "name": "Varia Suit",
+     "on": false
+    },
+    {
+     "name": "Gravity Suit",
+     "on": false
+    }
+   ],
+   "suit": "Suitless",
+   "areas": [
+    {
+     "name": "Brinstar",
+     "items": [
+      {
+       "room": 0,
+       "type": "ability",
+       "x": 12,
+       "y": 27
+      },
+      {
+       "room": 5,
+       "type": "ability",
+       "x": 8,
+       "y": 6
+      },
+      {
+       "room": 12,
+       "type": "missile",
+       "x": 54,
+       "y": 6
+      },
+      {
+       "room": 12,
+       "type": "ability",
+       "x": 20,
+       "y": 9
+      },
+      {
+       "room": 19,
+       "type": "energy",
+       "x": 39,
+       "y": 6
+      },
+      {
+       "room": 25,
+       "type": "ability",
+       "x": 23,
+       "y": 7
+      },
+      {
+       "room": 25,
+       "type": "missile",
+       "x": 11,
+       "y": 5
+      },
+      {
+       "room": 29,
+       "type": "missile",
+       "x": 4,
+       "y": 10
+      },
+      {
+       "room": 21,
+       "type": "missile",
+       "x": 39,
+       "y": 5
+      },
+      {
+       "room": 14,
+       "type": "missile",
+       "x": 14,
+       "y": 23
+      },
+      {
+       "room": 19,
+       "type": "missile",
+       "x": 11,
+       "y": 10
+      },
+      {
+       "room": 27,
+       "type": "ability",
+       "x": 8,
+       "y": 7
+      },
+      {
+       "room": 23,
+       "type": "energy",
+       "x": 18,
+       "y": 16
+      },
+      {
+       "room": 15,
+       "type": "missile",
+       "x": 4,
+       "y": 6
+      },
+      {
+       "room": 2,
+       "type": "energy",
+       "x": 28,
+       "y": 2
+      }
+     ],
+     "tanks": {
+      "energy": 3,
+      "missile": 7,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 10,
+      "superMissile": 1,
+      "powerBomb": 0
+     },
+     "map_tiles": 157,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "000fc000",
+      "000b1ffe",
+      "3ffffdc2",
+      "2780150f",
+      "3f8017c0",
+      "381e1400",
+      "3ffffc00",
+      "30223400",
+      "003e1400",
+      "00001400",
+      "007ff400",
+      "00400400",
+      "01e00404",
+      "00000fff",
+      "00000020",
+      "00000020",
+      "000001e0",
+      "00000040",
+      "000000e0",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 73,
+     "blocks": [
+      {
+       "room": 3,
+       "x": 7,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 8,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 9,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 10,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 10,
+       "y": 28
+      },
+      {
+       "room": 3,
+       "x": 8,
+       "y": 28
+      },
+      {
+       "room": 3,
+       "x": 11,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 12,
+       "y": 56
+      },
+      {
+       "room": 35,
+       "x": 8,
+       "y": 15
+      },
+      {
+       "room": 35,
+       "x": 14,
+       "y": 9
+      },
+      {
+       "room": 35,
+       "x": 10,
+       "y": 15
+      },
+      {
+       "room": 35,
+       "x": 4,
+       "y": 7
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 7
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 9
+      },
+      {
+       "room": 19,
+       "x": 11,
+       "y": 9
+      },
+      {
+       "room": 19,
+       "x": 56,
+       "y": 5
+      },
+      {
+       "room": 19,
+       "x": 56,
+       "y": 7
+      },
+      {
+       "room": 19,
+       "x": 68,
+       "y": 7
+      },
+      {
+       "room": 19,
+       "x": 68,
+       "y": 5
+      },
+      {
+       "room": 19,
+       "x": 68,
+       "y": 3
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 3
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 5
+      },
+      {
+       "room": 19,
+       "x": 10,
+       "y": 10
+      },
+      {
+       "room": 25,
+       "x": 22,
+       "y": 9
+      },
+      {
+       "room": 25,
+       "x": 21,
+       "y": 9
+      },
+      {
+       "room": 25,
+       "x": 11,
+       "y": 8
+      },
+      {
+       "room": 25,
+       "x": 7,
+       "y": 6
+      },
+      {
+       "room": 1,
+       "x": 11,
+       "y": 19
+      },
+      {
+       "room": 1,
+       "x": 10,
+       "y": 19
+      },
+      {
+       "room": 1,
+       "x": 9,
+       "y": 19
+      },
+      {
+       "room": 1,
+       "x": 7,
+       "y": 19
+      },
+      {
+       "room": 1,
+       "x": 8,
+       "y": 19
+      },
+      {
+       "room": 1,
+       "x": 6,
+       "y": 19
+      },
+      {
+       "room": 1,
+       "x": 12,
+       "y": 19
+      },
+      {
+       "room": 28,
+       "x": 35,
+       "y": 10
+      },
+      {
+       "room": 28,
+       "x": 34,
+       "y": 9
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Kraid",
+     "items": [
+      {
+       "room": 1,
+       "type": "missile",
+       "x": 24,
+       "y": 4
+      },
+      {
+       "room": 2,
+       "type": "missile",
+       "x": 9,
+       "y": 33
+      },
+      {
+       "room": 4,
+       "type": "energy",
+       "x": 22,
+       "y": 6
+      },
+      {
+       "room": 38,
+       "type": "missile",
+       "x": 5,
+       "y": 4
+      },
+      {
+       "room": 33,
+       "type": "ability",
+       "x": 12,
+       "y": 6
+      },
+      {
+       "room": 34,
+       "type": "ability",
+       "x": 7,
+       "y": 7
+      },
+      {
+       "room": 17,
+       "type": "missile",
+       "x": 2,
+       "y": 4
+      },
+      {
+       "room": 26,
+       "type": "missile",
+       "x": 7,
+       "y": 10
+      },
+      {
+       "room": 9,
+       "type": "energy",
+       "x": 60,
+       "y": 9
+      }
+     ],
+     "tanks": {
+      "energy": 2,
+      "missile": 5,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 2,
+      "missile": 9,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "map_tiles": 127,
+     "map_rows": [
+      "00000000",
+      "0000f800",
+      "0000f800",
+      "0000ff80",
+      "0000ba00",
+      "00008238",
+      "0000ff38",
+      "0000bff8",
+      "00000238",
+      "0003ffc8",
+      "0001f3c8",
+      "00010fe8",
+      "00013ff8",
+      "00013fe0",
+      "0001fce0",
+      "00007f00",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 76,
+     "blocks": [
+      {
+       "room": 2,
+       "x": 10,
+       "y": 60
+      },
+      {
+       "room": 6,
+       "x": 9,
+       "y": 6
+      },
+      {
+       "room": 6,
+       "x": 7,
+       "y": 6
+      },
+      {
+       "room": 6,
+       "x": 5,
+       "y": 6
+      },
+      {
+       "room": 6,
+       "x": 5,
+       "y": 18
+      },
+      {
+       "room": 6,
+       "x": 8,
+       "y": 18
+      },
+      {
+       "room": 5,
+       "x": 17,
+       "y": 15
+      },
+      {
+       "room": 5,
+       "x": 16,
+       "y": 15
+      },
+      {
+       "room": 5,
+       "x": 16,
+       "y": 16
+      },
+      {
+       "room": 5,
+       "x": 17,
+       "y": 16
+      },
+      {
+       "room": 5,
+       "x": 3,
+       "y": 17
+      },
+      {
+       "room": 38,
+       "x": 12,
+       "y": 6
+      },
+      {
+       "room": 8,
+       "x": 64,
+       "y": 5
+      },
+      {
+       "room": 8,
+       "x": 63,
+       "y": 5
+      },
+      {
+       "room": 15,
+       "x": 7,
+       "y": 14
+      },
+      {
+       "room": 25,
+       "x": 5,
+       "y": 7
+      },
+      {
+       "room": 25,
+       "x": 25,
+       "y": 13
+      },
+      {
+       "room": 25,
+       "x": 27,
+       "y": 13
+      },
+      {
+       "room": 30,
+       "x": 4,
+       "y": 39
+      },
+      {
+       "room": 30,
+       "x": 5,
+       "y": 38
+      },
+      {
+       "room": 30,
+       "x": 4,
+       "y": 38
+      },
+      {
+       "room": 12,
+       "x": 6,
+       "y": 6
+      },
+      {
+       "room": 28,
+       "x": 4,
+       "y": 17
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Norfair",
+     "items": [
+      {
+       "room": 1,
+       "type": "missile",
+       "x": 65,
+       "y": 4
+      },
+      {
+       "room": 3,
+       "type": "missile",
+       "x": 72,
+       "y": 4
+      },
+      {
+       "room": 8,
+       "type": "ability",
+       "x": 22,
+       "y": 7
+      },
+      {
+       "room": 47,
+       "type": "missile",
+       "x": 24,
+       "y": 3
+      },
+      {
+       "room": 13,
+       "type": "ability",
+       "x": 9,
+       "y": 7
+      },
+      {
+       "room": 5,
+       "type": "missile",
+       "x": 14,
+       "y": 79
+      },
+      {
+       "room": 4,
+       "type": "missile",
+       "x": 74,
+       "y": 9
+      },
+      {
+       "room": 10,
+       "type": "missile",
+       "x": 11,
+       "y": 4
+      },
+      {
+       "room": 28,
+       "type": "missile",
+       "x": 54,
+       "y": 4
+      },
+      {
+       "room": 28,
+       "type": "missile",
+       "x": 28,
+       "y": 3
+      },
+      {
+       "room": 27,
+       "type": "ability",
+       "x": 8,
+       "y": 7
+      },
+      {
+       "room": 42,
+       "type": "energy",
+       "x": 33,
+       "y": 5
+      },
+      {
+       "room": 5,
+       "type": "missile",
+       "x": 8,
+       "y": 111
+      },
+      {
+       "room": 18,
+       "type": "ability",
+       "x": 8,
+       "y": 7
+      },
+      {
+       "room": 17,
+       "type": "missile",
+       "x": 17,
+       "y": 4
+      },
+      {
+       "room": 37,
+       "type": "missile",
+       "x": 21,
+       "y": 3
+      },
+      {
+       "room": 38,
+       "type": "superMissile",
+       "x": 5,
+       "y": 6
+      },
+      {
+       "room": 32,
+       "type": "superMissile",
+       "x": 45,
+       "y": 3
+      },
+      {
+       "room": 32,
+       "type": "missile",
+       "x": 4,
+       "y": 5
+      }
+     ],
+     "tanks": {
+      "energy": 1,
+      "missile": 12,
+      "superMissile": 2,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 1,
+      "missile": 13,
+      "superMissile": 2,
+      "powerBomb": 1
+     },
+     "map_tiles": 194,
+     "map_rows": [
+      "00000000",
+      "007f0000",
+      "0079f0f0",
+      "007fc020",
+      "007f4020",
+      "007fffe0",
+      "007fffe0",
+      "0041fbc0",
+      "007fffe0",
+      "007ffff0",
+      "007f83a0",
+      "007fffe0",
+      "007fbe20",
+      "001fbe00",
+      "001ffe00",
+      "00078000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 93,
+     "blocks": [
+      {
+       "room": 0,
+       "x": 12,
+       "y": 20
+      },
+      {
+       "room": 0,
+       "x": 6,
+       "y": 20
+      },
+      {
+       "room": 5,
+       "x": 7,
+       "y": 107
+      },
+      {
+       "room": 14,
+       "x": 39,
+       "y": 13
+      },
+      {
+       "room": 14,
+       "x": 46,
+       "y": 15
+      },
+      {
+       "room": 14,
+       "x": 31,
+       "y": 13
+      },
+      {
+       "room": 23,
+       "x": 11,
+       "y": 20
+      },
+      {
+       "room": 23,
+       "x": 12,
+       "y": 22
+      },
+      {
+       "room": 23,
+       "x": 11,
+       "y": 22
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Ridley",
+     "items": [
+      {
+       "room": 19,
+       "type": "superMissile",
+       "x": 7,
+       "y": 21
+      },
+      {
+       "room": 4,
+       "type": "energy",
+       "x": 6,
+       "y": 8
+      },
+      {
+       "room": 6,
+       "type": "missile",
+       "x": 8,
+       "y": 33
+      },
+      {
+       "room": 18,
+       "type": "missile",
+       "x": 72,
+       "y": 6
+      },
+      {
+       "room": 10,
+       "type": "missile",
+       "x": 15,
+       "y": 15
+      },
+      {
+       "room": 10,
+       "type": "superMissile",
+       "x": 27,
+       "y": 6
+      },
+      {
+       "room": 13,
+       "type": "ability",
+       "x": 22,
+       "y": 8
+      },
+      {
+       "room": 13,
+       "type": "energy",
+       "x": 8,
+       "y": 7
+      },
+      {
+       "room": 14,
+       "type": "energy",
+       "x": 27,
+       "y": 9
+      },
+      {
+       "room": 16,
+       "type": "missile",
+       "x": 54,
+       "y": 6
+      },
+      {
+       "room": 9,
+       "type": "missile",
+       "x": 9,
+       "y": 4
+      },
+      {
+       "room": 17,
+       "type": "missile",
+       "x": 28,
+       "y": 20
+      },
+      {
+       "room": 22,
+       "type": "superMissile",
+       "x": 8,
+       "y": 16
+      }
+     ],
+     "tanks": {
+      "energy": 3,
+      "missile": 6,
+      "superMissile": 3,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 13,
+      "superMissile": 3,
+      "powerBomb": 0
+     },
+     "map_tiles": 107,
+     "map_rows": [
+      "0003f000",
+      "0000be00",
+      "000fbe00",
+      "001ffff0",
+      "00106090",
+      "001ffef8",
+      "001f9790",
+      "001ffff0",
+      "001ffff0",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 48,
+     "blocks": [
+      {
+       "room": 2,
+       "x": 7,
+       "y": 27
+      },
+      {
+       "room": 16,
+       "x": 16,
+       "y": 10
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Tourian",
+     "items": [],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 0,
+      "missile": 1,
+      "superMissile": 0,
+      "powerBomb": 1
+     },
+     "map_tiles": 62,
+     "map_rows": [
+      "001e0000",
+      "007c0000",
+      "00140000",
+      "00f40000",
+      "00f40000",
+      "00140000",
+      "3ff40000",
+      "3c040000",
+      "20040000",
+      "20040000",
+      "20140000",
+      "3ffc0000",
+      "18000000",
+      "18000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 24,
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Crateria",
+     "items": [
+      {
+       "room": 14,
+       "type": "ability",
+       "x": 26,
+       "y": 9
+      },
+      {
+       "room": 14,
+       "type": "missile",
+       "x": 8,
+       "y": 10
+      },
+      {
+       "room": 12,
+       "type": "ability",
+       "x": 7,
+       "y": 9
+      }
+     ],
+     "tanks": {
+      "energy": 0,
+      "missile": 1,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 0,
+      "missile": 3,
+      "superMissile": 1,
+      "powerBomb": 1
+     },
+     "map_tiles": 66,
+     "map_rows": [
+      "00000000",
+      "00000400",
+      "00000400",
+      "0003e400",
+      "0007fc00",
+      "001f8c00",
+      "0007de00",
+      "0007fff0",
+      "00008050",
+      "0003c010",
+      "00000010",
+      "00000010",
+      "00000018",
+      "00000008",
+      "0000003c",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 12,
+     "blocks": [
+      {
+       "room": 6,
+       "x": 17,
+       "y": 6
+      },
+      {
+       "room": 7,
+       "x": 10,
+       "y": 3
+      },
+      {
+       "room": 8,
+       "x": 8,
+       "y": 37
+      },
+      {
+       "room": 15,
+       "x": 12,
+       "y": 10
+      },
+      {
+       "room": 15,
+       "x": 18,
+       "y": 11
+      },
+      {
+       "room": 1,
+       "x": 48,
+       "y": 7
+      },
+      {
+       "room": 1,
+       "x": 48,
+       "y": 5
+      }
+     ],
+     "map_downloaded": false
+    },
+    {
+     "name": "Chozodia",
+     "items": [],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 1,
+      "superMissile": 8,
+      "powerBomb": 6
+     },
+     "map_tiles": 131,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00600000",
+      "01e00000",
+      "07f00000",
+      "043fe000",
+      "047a6000",
+      "067a4000",
+      "06184006",
+      "03e0400c",
+      "3cbf40fe",
+      "3f4f4092",
+      "01f8409e",
+      "00007ec0",
+      "000002ce",
+      "000002fe",
+      "000003fe",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 32,
+     "blocks": [],
+     "map_downloaded": true
+    }
+   ],
+   "events": [
+    {
+     "id": 1,
+     "name": "EASY",
+     "set": false
+    },
+    {
+     "id": 2,
+     "name": "HARD",
+     "set": false
+    },
+    {
+     "id": 3,
+     "name": "ENTER_NORFAIR_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 4,
+     "name": "EXIT_KRAID_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 5,
+     "name": "ENTER_RIDLEY_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 6,
+     "name": "ENTER_MOTHERSHIP_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 7,
+     "name": "ENTER_TOURIAN_DEMO_PLAYED",
+     "set": true
+    },
+    {
+     "id": 8,
+     "name": "STATUE_LONG_BEAM_GRABBED",
+     "set": true
+    },
+    {
+     "id": 9,
+     "name": "STATUE_BOMBS_GRABBED",
+     "set": true
+    },
+    {
+     "id": 10,
+     "name": "STATUE_ICE_BEAM_GRABBED",
+     "set": true
+    },
+    {
+     "id": 11,
+     "name": "STATUE_SPEEDBOOSTER_GRABBED",
+     "set": true
+    },
+    {
+     "id": 12,
+     "name": "STATUE_HIGH_JUMP_GRABBED",
+     "set": true
+    },
+    {
+     "id": 13,
+     "name": "STATUE_VARIA_SUIT_GRABBED",
+     "set": true
+    },
+    {
+     "id": 14,
+     "name": "STATUE_WAVE_BEAM_GRABBED",
+     "set": true
+    },
+    {
+     "id": 15,
+     "name": "STATUE_SCREW_ATTACK_GRABBED",
+     "set": true
+    },
+    {
+     "id": 16,
+     "name": "POWER_GRIP_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 17,
+     "name": "CHOZO_PILLAR_FULLY_EXTENDED",
+     "set": true
+    },
+    {
+     "id": 18,
+     "name": "HIGH_JUMP_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 19,
+     "name": "VARIA_SUIT_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 20,
+     "name": "CHARGE_BEAM_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 21,
+     "name": "SCREW_ATTACK_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 22,
+     "name": "SPACE_JUMP_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 23,
+     "name": "GRAVITY_SUIT_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 24,
+     "name": "PLASMA_BEAM_OBTAINED",
+     "set": true
+    },
+    {
+     "id": 25,
+     "name": "DEOREM_ENCOUNTERED_AT_FIRST_LOCATION_OR_KILLED",
+     "set": true
+    },
+    {
+     "id": 26,
+     "name": "DEOREM_ENCOUNTERED_AT_SECOND_LOCATION_OR_KILLED",
+     "set": true
+    },
+    {
+     "id": 27,
+     "name": "DEOREM_KILLED_AT_SECOND_LOCATION",
+     "set": false
+    },
+    {
+     "id": 28,
+     "name": "ACID_WORM_KILLED",
+     "set": true
+    },
+    {
+     "id": 29,
+     "name": "KRAID_GADORA_KILLED",
+     "set": true
+    },
+    {
+     "id": 30,
+     "name": "KRAID_KILLED",
+     "set": true
+    },
+    {
+     "id": 31,
+     "name": "KRAID_ELEVATOR_STATUE_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 32,
+     "name": "CATERPILLAR_KILLED",
+     "set": true
+    },
+    {
+     "id": 33,
+     "name": "IMAGO_TUNNEL_DISCOVERED",
+     "set": true
+    },
+    {
+     "id": 34,
+     "name": "IMAGO_COCOON_KILLED",
+     "set": true
+    },
+    {
+     "id": 35,
+     "name": "IMAGO_KILLED",
+     "set": true
+    },
+    {
+     "id": 36,
+     "name": "RIDLEY_GADORA_KILLED",
+     "set": true
+    },
+    {
+     "id": 37,
+     "name": "RIDLEY_KILLED",
+     "set": true
+    },
+    {
+     "id": 38,
+     "name": "RIDLEY_ELEVATOR_STATUE_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 39,
+     "name": "MOTHER_BRAIN_KILLED",
+     "set": true
+    },
+    {
+     "id": 40,
+     "name": "CROCOMIRE_KILLED",
+     "set": false
+    },
+    {
+     "id": 41,
+     "name": "REPEL_MACHINE_KILLED",
+     "set": false
+    },
+    {
+     "id": 42,
+     "name": "VIEWED_STATUE_ROOM",
+     "set": true
+    },
+    {
+     "id": 43,
+     "name": "LONG_BEAM_DESSGEEGA_KILLED",
+     "set": true
+    },
+    {
+     "id": 44,
+     "name": "THREE_HIVES_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 45,
+     "name": "BUGS_KILLED",
+     "set": true
+    },
+    {
+     "id": 46,
+     "name": "ZIPLINES_ACTIVATED",
+     "set": true
+    },
+    {
+     "id": 47,
+     "name": "PLANT_DESTROYED_LAVA",
+     "set": true
+    },
+    {
+     "id": 48,
+     "name": "PLANT_DESTROYED_POST_VARIA",
+     "set": false
+    },
+    {
+     "id": 49,
+     "name": "PLANT_DESTROYED_VARIA2",
+     "set": true
+    },
+    {
+     "id": 50,
+     "name": "PLANT_DESTROYED_VARIA3",
+     "set": true
+    },
+    {
+     "id": 51,
+     "name": "PLANT_DESTROYED_VARIA1",
+     "set": true
+    },
+    {
+     "id": 52,
+     "name": "KRAID_BARISTUTES_KILLED",
+     "set": true
+    },
+    {
+     "id": 53,
+     "name": "KRAID_STATUE_OPENED",
+     "set": true
+    },
+    {
+     "id": 54,
+     "name": "RIDLEY_STATUE_OPENED",
+     "set": true
+    },
+    {
+     "id": 55,
+     "name": "FIRST_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 56,
+     "name": "THIRD_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 57,
+     "name": "FIFTH_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 58,
+     "name": "SECOND_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 59,
+     "name": "SIXTH_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 60,
+     "name": "FOURTH_METROID_ROOM_CLEARED",
+     "set": true
+    },
+    {
+     "id": 61,
+     "name": "ZEBETITE_ONE_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 62,
+     "name": "ZEBETITE_TWO_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 63,
+     "name": "ZEBETITE_THREE_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 64,
+     "name": "ZEBETITE_FOUR_DESTROYED",
+     "set": true
+    },
+    {
+     "id": 65,
+     "name": "ESCAPED_ZEBES",
+     "set": true
+    },
+    {
+     "id": 66,
+     "name": "MARKER_BETWEEN_ZEBES_AND_MOTHERSHIP",
+     "set": false
+    },
+    {
+     "id": 67,
+     "name": "FULLY_POWERED_SUIT_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 68,
+     "name": "SKIPPED_VARIA_SUIT",
+     "set": false
+    },
+    {
+     "id": 69,
+     "name": "CHOZOBLOCK",
+     "set": false
+    },
+    {
+     "id": 70,
+     "name": "POWER_BOMB_STOLEN",
+     "set": true
+    },
+    {
+     "id": 71,
+     "name": "SPACE_PIRATE_WITH_POWER_BOMB_ONE",
+     "set": false
+    },
+    {
+     "id": 72,
+     "name": "SPACE_PIRATE_WITH_POWER_BOMB_TWO",
+     "set": false
+    },
+    {
+     "id": 73,
+     "name": "GLASS_TUBE_BROKEN",
+     "set": false
+    },
+    {
+     "id": 74,
+     "name": "MECHA_RIDLEY_KILLED",
+     "set": false
+    },
+    {
+     "id": 75,
+     "name": "ESCAPED_CHOZODIA",
+     "set": false
+    },
+    {
+     "id": 76,
+     "name": "AKI",
+     "set": false
+    },
+    {
+     "id": 77,
+     "name": "BOMBATE",
+     "set": false
+    },
+    {
+     "id": 78,
+     "name": "END_UNUSED",
+     "set": false
+    }
+   ],
+   "boss_times": [
+    {
+     "boss": "Kraid",
+     "time": "0:56:51"
+    },
+    {
+     "boss": "Mother Brain",
+     "time": "3:09:40"
+    }
+   ],
+   "best_times": []
+  },
+  {
+   "slot": "C",
+   "used": true,
+   "copies_ok": {
+    "main": true,
+    "backup": true
+   },
+   "copies_identical": false,
+   "difficulty": "Easy",
+   "language": "English",
+   "time": {
+    "text": "0:28:17",
+    "frames": 101882
+   },
+   "cleared_on": [],
+   "time_attack_file": false,
+   "area": "Brinstar",
+   "room": 34,
+   "map_position": [
+    13,
+    9
+   ],
+   "maximum": {
+    "energy": 99,
+    "missile": 5,
+    "superMissile": 0,
+    "powerBomb": 0
+   },
+   "current": {
+    "energy": 85,
+    "missile": 1,
+    "superMissile": 0,
+    "powerBomb": 0
+   },
+   "tanks": {
+    "energy": 0,
+    "missile": 1,
+    "superMissile": 0,
+    "powerBomb": 0
+   },
+   "abilities": 2,
+   "percentage": 3,
+   "beams": [
+    {
+     "name": "Long Beam",
+     "on": true
+    }
+   ],
+   "suit_items": [
+    {
+     "name": "Morph Ball",
+     "on": true
+    }
+   ],
+   "suit": "Power Suit",
+   "areas": [
+    {
+     "name": "Brinstar",
+     "items": [
+      {
+       "room": 0,
+       "type": "ability",
+       "x": 12,
+       "y": 27
+      },
+      {
+       "room": 5,
+       "type": "ability",
+       "x": 7,
+       "y": 6
+      },
+      {
+       "room": 12,
+       "type": "missile",
+       "x": 54,
+       "y": 6
+      }
+     ],
+     "tanks": {
+      "energy": 0,
+      "missile": 1,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 10,
+      "superMissile": 1,
+      "powerBomb": 0
+     },
+     "map_tiles": 51,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "000007f8",
+      "000005c0",
+      "00000500",
+      "000007c0",
+      "00000400",
+      "00001c00",
+      "00003400",
+      "00001400",
+      "00001400",
+      "0003f400",
+      "00000400",
+      "00000400",
+      "00000fff",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 23,
+     "blocks": [
+      {
+       "room": 3,
+       "x": 7,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 8,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 9,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 10,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 10,
+       "y": 28
+      },
+      {
+       "room": 3,
+       "x": 8,
+       "y": 28
+      },
+      {
+       "room": 3,
+       "x": 11,
+       "y": 56
+      },
+      {
+       "room": 3,
+       "x": 12,
+       "y": 56
+      },
+      {
+       "room": 35,
+       "x": 8,
+       "y": 15
+      },
+      {
+       "room": 35,
+       "x": 14,
+       "y": 9
+      },
+      {
+       "room": 35,
+       "x": 4,
+       "y": 7
+      },
+      {
+       "room": 35,
+       "x": 10,
+       "y": 15
+      }
+     ],
+     "map_downloaded": false
+    },
+    {
+     "name": "Kraid",
+     "items": [],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 2,
+      "missile": 9,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 0,
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Norfair",
+     "items": [],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 1,
+      "missile": 13,
+      "superMissile": 2,
+      "powerBomb": 1
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 0,
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Ridley",
+     "items": [],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 13,
+      "superMissile": 3,
+      "powerBomb": 0
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 0,
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Tourian",
+     "items": [],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 0,
+      "missile": 1,
+      "superMissile": 0,
+      "powerBomb": 1
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 0,
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Crateria",
+     "items": [],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 0,
+      "missile": 3,
+      "superMissile": 1,
+      "powerBomb": 1
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 0,
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Chozodia",
+     "items": [],
+     "tanks": {
+      "energy": 0,
+      "missile": 0,
+      "superMissile": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 1,
+      "superMissile": 8,
+      "powerBomb": 6
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "hatches_opened": 0,
+     "blocks": [],
+     "map_downloaded": false
+    }
+   ],
+   "events": [
+    {
+     "id": 1,
+     "name": "EASY",
+     "set": true
+    },
+    {
+     "id": 2,
+     "name": "HARD",
+     "set": false
+    },
+    {
+     "id": 3,
+     "name": "ENTER_NORFAIR_DEMO_PLAYED",
+     "set": false
+    },
+    {
+     "id": 4,
+     "name": "EXIT_KRAID_DEMO_PLAYED",
+     "set": false
+    },
+    {
+     "id": 5,
+     "name": "ENTER_RIDLEY_DEMO_PLAYED",
+     "set": false
+    },
+    {
+     "id": 6,
+     "name": "ENTER_MOTHERSHIP_DEMO_PLAYED",
+     "set": false
+    },
+    {
+     "id": 7,
+     "name": "ENTER_TOURIAN_DEMO_PLAYED",
+     "set": false
+    },
+    {
+     "id": 8,
+     "name": "STATUE_LONG_BEAM_GRABBED",
+     "set": true
+    },
+    {
+     "id": 9,
+     "name": "STATUE_BOMBS_GRABBED",
+     "set": true
+    },
+    {
+     "id": 10,
+     "name": "STATUE_ICE_BEAM_GRABBED",
+     "set": false
+    },
+    {
+     "id": 11,
+     "name": "STATUE_SPEEDBOOSTER_GRABBED",
+     "set": false
+    },
+    {
+     "id": 12,
+     "name": "STATUE_HIGH_JUMP_GRABBED",
+     "set": false
+    },
+    {
+     "id": 13,
+     "name": "STATUE_VARIA_SUIT_GRABBED",
+     "set": false
+    },
+    {
+     "id": 14,
+     "name": "STATUE_WAVE_BEAM_GRABBED",
+     "set": false
+    },
+    {
+     "id": 15,
+     "name": "STATUE_SCREW_ATTACK_GRABBED",
+     "set": false
+    },
+    {
+     "id": 16,
+     "name": "POWER_GRIP_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 17,
+     "name": "CHOZO_PILLAR_FULLY_EXTENDED",
+     "set": false
+    },
+    {
+     "id": 18,
+     "name": "HIGH_JUMP_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 19,
+     "name": "VARIA_SUIT_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 20,
+     "name": "CHARGE_BEAM_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 21,
+     "name": "SCREW_ATTACK_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 22,
+     "name": "SPACE_JUMP_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 23,
+     "name": "GRAVITY_SUIT_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 24,
+     "name": "PLASMA_BEAM_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 25,
+     "name": "DEOREM_ENCOUNTERED_AT_FIRST_LOCATION_OR_KILLED",
+     "set": true
+    },
+    {
+     "id": 26,
+     "name": "DEOREM_ENCOUNTERED_AT_SECOND_LOCATION_OR_KILLED",
+     "set": false
+    },
+    {
+     "id": 27,
+     "name": "DEOREM_KILLED_AT_SECOND_LOCATION",
+     "set": false
+    },
+    {
+     "id": 28,
+     "name": "ACID_WORM_KILLED",
+     "set": false
+    },
+    {
+     "id": 29,
+     "name": "KRAID_GADORA_KILLED",
+     "set": false
+    },
+    {
+     "id": 30,
+     "name": "KRAID_KILLED",
+     "set": false
+    },
+    {
+     "id": 31,
+     "name": "KRAID_ELEVATOR_STATUE_DESTROYED",
+     "set": false
+    },
+    {
+     "id": 32,
+     "name": "CATERPILLAR_KILLED",
+     "set": false
+    },
+    {
+     "id": 33,
+     "name": "IMAGO_TUNNEL_DISCOVERED",
+     "set": false
+    },
+    {
+     "id": 34,
+     "name": "IMAGO_COCOON_KILLED",
+     "set": false
+    },
+    {
+     "id": 35,
+     "name": "IMAGO_KILLED",
+     "set": false
+    },
+    {
+     "id": 36,
+     "name": "RIDLEY_GADORA_KILLED",
+     "set": false
+    },
+    {
+     "id": 37,
+     "name": "RIDLEY_KILLED",
+     "set": false
+    },
+    {
+     "id": 38,
+     "name": "RIDLEY_ELEVATOR_STATUE_DESTROYED",
+     "set": false
+    },
+    {
+     "id": 39,
+     "name": "MOTHER_BRAIN_KILLED",
+     "set": false
+    },
+    {
+     "id": 40,
+     "name": "CROCOMIRE_KILLED",
+     "set": false
+    },
+    {
+     "id": 41,
+     "name": "REPEL_MACHINE_KILLED",
+     "set": false
+    },
+    {
+     "id": 42,
+     "name": "VIEWED_STATUE_ROOM",
+     "set": true
+    },
+    {
+     "id": 43,
+     "name": "LONG_BEAM_DESSGEEGA_KILLED",
+     "set": true
+    },
+    {
+     "id": 44,
+     "name": "THREE_HIVES_DESTROYED",
+     "set": false
+    },
+    {
+     "id": 45,
+     "name": "BUGS_KILLED",
+     "set": false
+    },
+    {
+     "id": 46,
+     "name": "ZIPLINES_ACTIVATED",
+     "set": false
+    },
+    {
+     "id": 47,
+     "name": "PLANT_DESTROYED_LAVA",
+     "set": false
+    },
+    {
+     "id": 48,
+     "name": "PLANT_DESTROYED_POST_VARIA",
+     "set": false
+    },
+    {
+     "id": 49,
+     "name": "PLANT_DESTROYED_VARIA2",
+     "set": false
+    },
+    {
+     "id": 50,
+     "name": "PLANT_DESTROYED_VARIA3",
+     "set": false
+    },
+    {
+     "id": 51,
+     "name": "PLANT_DESTROYED_VARIA1",
+     "set": false
+    },
+    {
+     "id": 52,
+     "name": "KRAID_BARISTUTES_KILLED",
+     "set": false
+    },
+    {
+     "id": 53,
+     "name": "KRAID_STATUE_OPENED",
+     "set": false
+    },
+    {
+     "id": 54,
+     "name": "RIDLEY_STATUE_OPENED",
+     "set": false
+    },
+    {
+     "id": 55,
+     "name": "FIRST_METROID_ROOM_CLEARED",
+     "set": false
+    },
+    {
+     "id": 56,
+     "name": "THIRD_METROID_ROOM_CLEARED",
+     "set": false
+    },
+    {
+     "id": 57,
+     "name": "FIFTH_METROID_ROOM_CLEARED",
+     "set": false
+    },
+    {
+     "id": 58,
+     "name": "SECOND_METROID_ROOM_CLEARED",
+     "set": false
+    },
+    {
+     "id": 59,
+     "name": "SIXTH_METROID_ROOM_CLEARED",
+     "set": false
+    },
+    {
+     "id": 60,
+     "name": "FOURTH_METROID_ROOM_CLEARED",
+     "set": false
+    },
+    {
+     "id": 61,
+     "name": "ZEBETITE_ONE_DESTROYED",
+     "set": false
+    },
+    {
+     "id": 62,
+     "name": "ZEBETITE_TWO_DESTROYED",
+     "set": false
+    },
+    {
+     "id": 63,
+     "name": "ZEBETITE_THREE_DESTROYED",
+     "set": false
+    },
+    {
+     "id": 64,
+     "name": "ZEBETITE_FOUR_DESTROYED",
+     "set": false
+    },
+    {
+     "id": 65,
+     "name": "ESCAPED_ZEBES",
+     "set": false
+    },
+    {
+     "id": 66,
+     "name": "MARKER_BETWEEN_ZEBES_AND_MOTHERSHIP",
+     "set": false
+    },
+    {
+     "id": 67,
+     "name": "FULLY_POWERED_SUIT_OBTAINED",
+     "set": false
+    },
+    {
+     "id": 68,
+     "name": "SKIPPED_VARIA_SUIT",
+     "set": false
+    },
+    {
+     "id": 69,
+     "name": "CHOZOBLOCK",
+     "set": false
+    },
+    {
+     "id": 70,
+     "name": "POWER_BOMB_STOLEN",
+     "set": false
+    },
+    {
+     "id": 71,
+     "name": "SPACE_PIRATE_WITH_POWER_BOMB_ONE",
+     "set": false
+    },
+    {
+     "id": 72,
+     "name": "SPACE_PIRATE_WITH_POWER_BOMB_TWO",
+     "set": false
+    },
+    {
+     "id": 73,
+     "name": "GLASS_TUBE_BROKEN",
+     "set": false
+    },
+    {
+     "id": 74,
+     "name": "MECHA_RIDLEY_KILLED",
+     "set": false
+    },
+    {
+     "id": 75,
+     "name": "ESCAPED_CHOZODIA",
+     "set": false
+    },
+    {
+     "id": 76,
+     "name": "AKI",
+     "set": false
+    },
+    {
+     "id": 77,
+     "name": "BOMBATE",
+     "set": false
+    },
+    {
+     "id": 78,
+     "name": "END_UNUSED",
+     "set": false
+    }
+   ],
+   "boss_times": [],
+   "best_times": []
+  }
+ ]
+}

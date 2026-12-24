@@ -8,6 +8,12 @@ Data decoded from my Game Boy save files.
 
 <!--more-->
 
+## Metroid: Zero Mission
+
+Three save files. The furthest is cleared on Normal in 4 hours 14 minutes, with 53% of the items.
+
+The [full Zero Mission report](/metroid-zero-mission/) covers each file's equipment, items, visited map and story progress.
+
 ## FFTA
 
 Final Fantasy Tactics Advance: 95 hours of play, every story mission cleared, 191 missions in all, 19 units and 1,582,070 gil.
