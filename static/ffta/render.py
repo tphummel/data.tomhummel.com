@@ -140,6 +140,16 @@ def career(doc, d):
                for u in fought], numeric=(1, 2, 3, 4))
 
 
+    last = [u for u in units if u["turns"]]
+    if last:
+        doc.heading(3, "Last battle", "last-battle")
+        doc.para("What the save still holds from a fight: turns each unit had taken and the grid tile "
+                 "last recorded for it. That this is the most recent battle is an inference from how "
+                 "small the turn counts are.")
+        doc.table(["Unit", "Turns", "Tile (X, Y)"],
+                  [[u["name"], u["turns"], f"{u['tile'][0]}, {u['tile'][1]}"] for u in last], numeric=(1,))
+
+
 def roster(doc, d):
     doc.heading(2, "Roster")
     rows = []

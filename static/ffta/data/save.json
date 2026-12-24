@@ -1686,6 +1686,13 @@
     "knockouts_special": 5,
     "red_cards": 0,
     "yellow_cards": 3,
+    "secondary_job": "Thief",
+    "turns": 10,
+    "tile": [
+     5,
+     3
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Soldier",
@@ -2888,6 +2895,13 @@
     "knockouts_special": 12,
     "red_cards": 1,
     "yellow_cards": 1,
+    "secondary_job": "Time Mage",
+    "turns": 10,
+    "tile": [
+     5,
+     2
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Animist",
@@ -3658,6 +3672,13 @@
     "knockouts_special": 8,
     "red_cards": 3,
     "yellow_cards": 3,
+    "secondary_job": "Defender",
+    "turns": 7,
+    "tile": [
+     7,
+     3
+    ],
+    "facing": 1,
     "jobs": [
      {
       "job": "Warrior",
@@ -4344,6 +4365,13 @@
     "knockouts_special": 12,
     "red_cards": 2,
     "yellow_cards": 6,
+    "secondary_job": "White Mage",
+    "turns": 7,
+    "tile": [
+     7,
+     4
+    ],
+    "facing": 1,
     "jobs": [
      {
       "job": "White Mage",
@@ -5171,6 +5199,13 @@
     "knockouts_special": 9,
     "red_cards": 1,
     "yellow_cards": 7,
+    "secondary_job": "Thief",
+    "turns": 8,
+    "tile": [
+     6,
+     4
+    ],
+    "facing": 1,
     "jobs": [
      {
       "job": "Soldier",
@@ -6373,6 +6408,13 @@
     "knockouts_special": 9,
     "red_cards": 0,
     "yellow_cards": 4,
+    "secondary_job": "Sniper",
+    "turns": 10,
+    "tile": [
+     5,
+     5
+    ],
+    "facing": 2,
     "jobs": [
      {
       "job": "Fencer",
@@ -7127,6 +7169,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     12,
+     4
+    ],
+    "facing": 1,
     "jobs": [
      {
       "job": "Runeseeker",
@@ -7222,6 +7271,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     10,
+     6
+    ],
+    "facing": 3,
     "jobs": [
      {
       "job": "Fencer",
@@ -7976,6 +8032,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     8,
+     3
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Fencer",
@@ -8730,6 +8793,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     0,
+     0
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Soldier",
@@ -9931,6 +10001,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     0,
+     0
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Fencer",
@@ -10685,6 +10762,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     0,
+     0
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Warrior",
@@ -11370,6 +11454,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     0,
+     0
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Fencer",
@@ -12124,6 +12215,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     0,
+     0
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Warrior",
@@ -12809,6 +12907,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     0,
+     0
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Animist",
@@ -13579,6 +13684,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     0,
+     0
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Fencer",
@@ -14333,6 +14445,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     0,
+     0
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "White Mage",
@@ -15159,6 +15278,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     12,
+     2
+    ],
+    "facing": 1,
     "jobs": [
      {
       "job": "Fencer",
@@ -15913,6 +16039,13 @@
     "knockouts_special": 0,
     "red_cards": 0,
     "yellow_cards": 0,
+    "secondary_job": null,
+    "turns": 0,
+    "tile": [
+     0,
+     0
+    ],
+    "facing": 0,
     "jobs": [
      {
       "job": "Soldier",
@@ -27034,14 +27167,12 @@
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 745,
+   "unexplained_bytes": 660,
    "other_flags_set": 135,
    "within_records": [
     {
      "record": "Unit records",
      "offsets": [
-      "0x05",
-      "0x08",
       "0x0C",
       "0x0D",
       "0x0E",
@@ -27053,24 +27184,17 @@
       "0x14",
       "0x16",
       "0x17",
-      "0x34",
       "0x3D",
-      "0xF6",
-      "0xF7",
-      "0xF8",
-      "0xF9",
-      "0xFA",
       "0xFB",
       "0xFC",
       "0xFD",
       "0xFE",
       "0xFF",
-      "0x101",
       "0x104",
       "0x106",
       "0x107"
      ],
-     "bytes": 380
+     "bytes": 295
     },
     {
      "record": "Quest list",

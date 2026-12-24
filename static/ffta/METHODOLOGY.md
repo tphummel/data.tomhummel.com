@@ -79,6 +79,8 @@ Community notes did not cover missions, law cards or clan skills. These were set
 | `0x046200` to `0x04681E` | Draws the clan screen | Eight level and experience byte pairs starting at `0x21B6`. |
 | `0x0A2670` and `0x132AEA` | Combat knockouts | The attacker's unit byte `0xF1` goes up by one, stopping at 255. `0xF2` also goes up when the target lacks battle flag 4. |
 | `0x1317C4` | An attack formula | Returns ten times the unit's `0xF1`, capped at 999, so the count also feeds battle maths. |
+| `0x09308A` | Start of a unit's turn | Restores 5 MP, up to the maximum, then adds one to `0x101`, stopping at 255. |
+| `0x1245DC` | Battle placement | Copies a start tile from the map data to `0xF6` and `0xF7`, then sets a facing in `0xF8`. |
 | `0x134A84` | Judge penalty | Clears judge points, then adds a yellow card (`0x103`) or a red card (`0x102`, which also starts a jail sentence). Each stops at 9. |
 | `0x51BA88` | Ability table pointers | Includes race 20, the Runeseeker, whose abilities name Babus's six mastered skills. |
 
@@ -104,7 +106,7 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 - **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts. Cross-checked above, or read from the game's own code.
 - **Reasonable:** clan skill levels (the bytes come from the game's code; matching them to names assumes they are stored in the order of the game's skill name table), quest list, monster bank.
 - **Inferred:** the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
-- **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, which does not fit these units, so that byte is left undecoded.
+- **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
 - **Not established:** what the second knockout counter's targets have in common, the map record flag, most event flags, and everything listed under "Not yet decoded".
 
 Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.

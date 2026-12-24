@@ -39,12 +39,14 @@ Final Fantasy Tactics Advance. [Open the full FFTA report](/ffta/) for every tab
 
 A unit's knockout count stops at 255, so Marche was three short of the limit. Card counts stop at 9. All three counters are confirmed from the game's code.
 
+The save also keeps traces of a last battle: Marche, Montblanc and Liza had taken 10 turns, Gilbert 8, and Galor and Benton 7.
+
 Babus, the Runeseeker, has all six job abilities mastered: Explode, Stillness, Quarter, Demi, Counter and Weapon Def+.
 
 ### What is decoded
 
 - **Clan:** name, level, experience and all eight skill levels.
-- **Units:** job, level, experience, judge points, stats, equipment, command sets, ability progress, knockouts and cards.
+- **Units:** job, secondary job, turns and grid position from battle, level, experience, judge points, stats, equipment, command sets, ability progress, knockouts and cards.
 - **Missions:** which of the 300 listed missions are cleared.
 - **Collections:** every inventory item, mission items, law cards and the monster bank.
 - **World:** where each area sits on the map, the quest list, and the date and play time.

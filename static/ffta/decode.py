@@ -203,6 +203,9 @@ def unit(b, index, rom):
         # Battle history. Knockouts stop counting at 255.
         "knockouts": u[0xF1], "knockouts_special": u[0xF2],
         "red_cards": u[0x102], "yellow_cards": u[0x103],
+        "secondary_job": rom.job(u[8])["name"] if u[8] else None,
+        # Left over from battle: turns taken, and the grid tile last recorded.
+        "turns": u[0x101], "tile": [u[0xF6], u[0xF7]], "facing": u[0xF8],
         "jobs": jobs, "raw_record": u.hex(),
     }
 
@@ -296,7 +299,7 @@ def decode(buf, rom):
 
 
 # Byte ranges, within each repeating record, that the decoder reads.
-UNIT_FIELDS = [(0, 2), (4, 5), (6, 8), (9, 11), (0x18, 0x34), (0x35, 0x37), (0x3A, 0x3D),
+UNIT_FIELDS = [(0, 2), (4, 11), (0x34, 0x35), (0xF6, 0xFB), (0x101, 0x102), (0x18, 0x34), (0x35, 0x37), (0x3A, 0x3D),
                (0xD2, 0xD4), (0xD6, 0xD7),
                (0xF1, 0xF3), (0x102, 0x104)]
 RECORDS = [  # label, start, count, size, fields read

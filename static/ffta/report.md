@@ -39,6 +39,19 @@ Knockouts and cards are both confirmed from the game's code. Knockout counts sto
 | Benton | 114 | 12 | 6 | 2 |
 | Montblanc | 104 | 12 | 1 | 1 |
 
+### Last battle
+
+What the save still holds from a fight: turns each unit had taken and the grid tile last recorded for it. That this is the most recent battle is an inference from how small the turn counts are.
+
+| Unit | Turns | Tile (X, Y) |
+|---|---|---|
+| Marche | 10 | 5, 3 |
+| Montblanc | 10 | 5, 2 |
+| Galor | 7 | 7, 3 |
+| Benton | 7 | 7, 4 |
+| Gilbert | 8 | 6, 4 |
+| Liza | 10 | 5, 5 |
+
 ## Clan
 
 Clan level 51, with 50 experience toward the next. The eight clan skills:
@@ -1586,7 +1599,7 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 
 ## Not yet decoded
 
-Of the 3,666 non-zero bytes in the save, 2,921 (80%) are accounted for and 745 are not. Zero bytes are not counted, so a field that happens to be zero would not show here.
+Of the 3,666 non-zero bytes in the save, 3,006 (82%) are accounted for and 660 are not. Zero bytes are not counted, so a field that happens to be zero would not show here.
 
 ### Open questions
 
@@ -1603,7 +1616,7 @@ Of the 3,666 non-zero bytes in the save, 2,921 (80%) are accounted for and 745 a
 
 | Record | Non-zero unread bytes | Offsets within the record |
 |---|---|---|
-| Unit records | 380 | 0x05, 0x08, 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14, 0x16, 0x17, 0x34, 0x3D, 0xF6, 0xF7, 0xF8, 0xF9, 0xFA, 0xFB, 0xFC, 0xFD, 0xFE, 0xFF, 0x101, 0x104, 0x106, 0x107 |
+| Unit records | 295 | 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14, 0x16, 0x17, 0x3D, 0xFB, 0xFC, 0xFD, 0xFE, 0xFF, 0x104, 0x106, 0x107 |
 | Quest list | 136 | 0x02, 0x06, 0x07 |
 | World map | 58 | 0x07, 0x08, 0x09 |
 | Monster bank | 2 | 0x04 |
@@ -1740,6 +1753,8 @@ Community notes did not cover missions, law cards or clan skills. These were set
 | `0x046200` to `0x04681E` | Draws the clan screen | Eight level and experience byte pairs starting at `0x21B6`. |
 | `0x0A2670` and `0x132AEA` | Combat knockouts | The attacker's unit byte `0xF1` goes up by one, stopping at 255. `0xF2` also goes up when the target lacks battle flag 4. |
 | `0x1317C4` | An attack formula | Returns ten times the unit's `0xF1`, capped at 999, so the count also feeds battle maths. |
+| `0x09308A` | Start of a unit's turn | Restores 5 MP, up to the maximum, then adds one to `0x101`, stopping at 255. |
+| `0x1245DC` | Battle placement | Copies a start tile from the map data to `0xF6` and `0xF7`, then sets a facing in `0xF8`. |
 | `0x134A84` | Judge penalty | Clears judge points, then adds a yellow card (`0x103`) or a red card (`0x102`, which also starts a jail sentence). Each stops at 9. |
 | `0x51BA88` | Ability table pointers | Includes race 20, the Runeseeker, whose abilities name Babus's six mastered skills. |
 
@@ -1765,7 +1780,7 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 - **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts. Cross-checked above, or read from the game's own code.
 - **Reasonable:** clan skill levels (the bytes come from the game's code; matching them to names assumes they are stored in the order of the game's skill name table), quest list, monster bank.
 - **Inferred:** the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
-- **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, which does not fit these units, so that byte is left undecoded.
+- **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
 - **Not established:** what the second knockout counter's targets have in common, the map record flag, most event flags, and everything listed under "Not yet decoded".
 
 Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.
