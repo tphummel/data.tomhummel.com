@@ -63,7 +63,7 @@ def main():
 
     ok = True
     for f in save["files"]:
-        derived = unlocks(f["clears"], f["vermilion_password"], f["championship_clear_count"])
+        derived = unlocks(f["clears"], f["vermilion_flag"], f["championship_clear_count"])
         ok &= (derived["count"], derived["queen_open"], derived["championship_open"]) \
             == (f["extra_machines"], f["queen_open"], f["championship_open"])
     check("stored unlocks follow from the clears by the game's rules", ok)

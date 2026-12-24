@@ -44,9 +44,9 @@ EXTRAS = ["Sly Joker", "The Stingray", "Silver Thunder", "Falcon Mk-II", "Fighti
 
 
 def extras(f):
-    """The extra machines a file can pick. An accepted password adds Jet Vermilion by itself."""
+    """The extra machines a file can pick. The Jet Vermilion flag adds it whatever the count."""
     have = EXTRAS[:f["extra_machines"]]
-    return have + ["Jet Vermilion"] if f["vermilion_password"] and f["extra_machines"] < 6 else have
+    return have + ["Jet Vermilion"] if f["vermilion_flag"] and f["extra_machines"] < 6 else have
 
 
 def hero(doc, d):
@@ -109,7 +109,7 @@ def ghost(doc, d, replay):
     held, frames = g["frames_held"], g["frames"]
     boost = g["l_and_r_together"]
     doc.para(f"{frames:,} frames were recorded, including the countdown and a little after the finish. The brake "
-             f"(B) was never touched. L and R together, which boosts, were held {boost['presses']} separate times.")
+             f"(B) was never touched. L and R together, the boost control, were held {boost['presses']} separate times.")
     doc.table(["Button", "Frames held", "Share"],
               [[k, f"{v:,}", f"{v / frames:.0%}"] for k, v in held.items()], numeric=(1, 2))
 
@@ -198,14 +198,15 @@ def rankings(doc, d):
 
 def save_file(doc, d):
     doc.heading(2, "What is in the save", "save-file")
-    doc.para(f"The game has written this save {d['save_counter']} times, counting modulo 256. The last file "
-             f"selected was number {d['last_file_selected']}. Nothing in it records a date or a play time.")
+    last = next(f["name"] for f in d["files"] if f["slot"] == d["last_file_selected"])
+    doc.para(f"The save counter reads {d['save_counter']}. It goes up as the game saves and wraps around at 256, "
+             f"so it is not a total. The last file selected was {last}. Nothing decoded records a date or a play time.")
     doc.para("Almost every byte that is not zero or filler is explained. These are not:")
     b = d["files"][0]
     doc.table(["Where", "Value", "Note"], [
         ["BIGTOM, +0x10", b["unknown_0x10"], f"Reads as the name {b['unknown_0x10_as_name']}"],
         ["BIGTOM, +0x2F", b["unknown_0x2f"], "0 for TOM2010"],
-        ["Ghost, +0x0E", d["ghost"]["unknown_0x0e"], "Half matches the default ghost"]])
+        ["Ghost, +0x0E", d["ghost"]["unknown_0x0e"], "First two bytes match the default ghost"]])
 
 
 def left(doc, d):

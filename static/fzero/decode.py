@@ -30,8 +30,8 @@ SERIES = [
                (2, "Fire Field", "Land Mine"), (17, "Fire Field", "Warrior")]),
     ("Championship", [(20, "Synobazz", "Championship")]),
 ]
-# One byte per frame: the GBA's keys, without Select and Start, shifted two bits
-# down above A and B.
+# One byte per frame. A and B are the low two bits, as in the GBA's key register.
+# Select and Start are left out, so the other six keys sit two bits lower.
 BUTTONS = {"A": 1, "B": 2, "Right": 4, "Left": 8, "Up": 16, "Down": 32, "R": 64, "L": 128}
 
 
@@ -57,12 +57,14 @@ def table(data, times, laps, names=None, lap_names=None):
     return courses
 
 
-# Extra machines in the order the game adds them. A file's count says how many it has.
+# Extra machines in the order the game adds them. A file's count says how many of
+# these it has, from the start of the list. Jet Vermilion also has its own flag.
 EXTRAS = ["Sly Joker", "The Stingray", "Silver Thunder", "Falcon Mk-II", "Fighting Comet", "Jet Vermilion"]
 
 
-def unlocks(clears, password, championships):
-    """What the game's routine at ROM 0x22B0C derives from a file's Grand Prix clears."""
+def unlocks(clears, vermilion, championships):
+    """What the game's routine at ROM 0x22B0C derives from a file's clears, its Jet
+    Vermilion flag and its Championship clear count."""
     got = {s: {c for m in clears.values() for c in m[s]} for s in ("Pawn", "Knight", "Bishop", "Queen")}
     first_three = [got[s] for s in ("Pawn", "Knight", "Bishop")]
     conditions = [
@@ -74,7 +76,7 @@ def unlocks(clears, password, championships):
     ]
     count = sum(met for _, met in conditions)
     every_machine = all("Master" in m[s] for name, m in clears.items() if name != "Jet Vermilion" for s in got)
-    if count == 5 and (password or every_machine or championships >= 255):
+    if count == 5 and (vermilion or every_machine or championships >= 255):
         count = 6
     return {"conditions": conditions, "count": count,
             "queen_open": all(g & {"Expert", "Master"} for g in first_three),
@@ -92,7 +94,7 @@ def file_block(data, i):
     reached = u16(data, at + 0x18)
     return {
         "slot": i + 1, "name": name(data, NAMES + 6 * i),
-        "extra_machines": flags & 31, "vermilion_password": bool(flags & 32),
+        "extra_machines": flags & 31, "vermilion_flag": bool(flags & 32),
         "conditions": unlocks(clears, flags & 32, data[at + 0x2E])["conditions"],
         "queen_open": bool(flags & 64), "championship_open": bool(flags & 128),
         "circuits_reached": {s: [k + 1 for k in range(4) if reached >> (4 * n + k) & 1]

@@ -43,7 +43,7 @@ The car's position through all five laps. Lap 2, the fastest, is in pink.
 
 ### What was pressed
 
-6,933 frames were recorded, including the countdown and a little after the finish. The brake (B) was never touched. L and R together, which boosts, were held 4 separate times.
+6,933 frames were recorded, including the countdown and a little after the finish. The brake (B) was never touched. L and R together, the boost control, were held 4 separate times.
 
 | Button | Frames held | Share |
 |---|---|---|
@@ -490,7 +490,7 @@ All the tables: each file's own, then the Mixed Rankings, which also hold other 
 
 ## What is in the save
 
-The game has written this save 48 times, counting modulo 256. The last file selected was number 2. Nothing in it records a date or a play time.
+The save counter reads 48. It goes up as the game saves and wraps around at 256, so it is not a total. The last file selected was TOM2010. Nothing decoded records a date or a play time.
 
 Almost every byte that is not zero or filler is explained. These are not:
 
@@ -498,7 +498,7 @@ Almost every byte that is not zero or filler is explained. These are not:
 |---|---|---|
 | BIGTOM, +0x10 | f4db4a500401 | Reads as the name TOM2010 |
 | BIGTOM, +0x2F | 1 | 0 for TOM2010 |
-| Ghost, +0x0E | 14053f336fb9 | Half matches the default ghost |
+| Ghost, +0x0E | 14053f336fb9 | First two bytes match the default ghost |
 
 ## What is left
 
@@ -537,14 +537,14 @@ The game ROM is not in the repository.
 
 1. **Community notes.** A save editor gave the block checksums, file fields, ranking tables and machine numbers.
 2. **The game's screens.** All 21 ranking tables, the machine lists, class menus and options were opened in mGBA 0.10.2 and compared with the decoding.
-3. **The game's code.** Disassembly gave the record format, the race-mode digit and the layout of the save blocks.
+3. **The game's code.** Disassembly gave the record format, the race-mode digit, the layout of the save blocks and the unlock rules.
 4. **The ghost.** The part the editor does not cover turned out to be a recording of the best Championship run. Replaying it in the game confirmed the decoding frame by frame.
 
 The work was done with Claude Code, from a cartridge dump.
 
 ### Layout
 
-The 32 KiB save is two identical 16 KiB copies. Each block starts with `1`, a magic word and two checksums: the sum of the block's 32-bit words after the first 16 bytes, and the count of those words that are not zero.
+The 32 KiB save is two identical 16 KiB copies. It holds five blocks and a closing record. Each block starts with `1`, a magic word and two checksums: the sum of the block's 32-bit words after the first 16 bytes, and the count of those words that are not zero.
 
 | Offset | Size | Content |
 |---|---|---|
@@ -559,7 +559,7 @@ Offsets inside a file's block:
 |---|---|
 | `0x10` | Six bytes, unexplained |
 | `0x16` | Options: controller type, spare machines, music |
-| `0x17` | Extra machines (bits 0 to 4), Jet Vermilion password accepted (bit 5), Queen open (bit 6), Championship open (bit 7) |
+| `0x17` | Extra machines (bits 0 to 4), Jet Vermilion earned, by its password or the longer routes (bit 5), Queen open (bit 6), Championship open (bit 7) |
 | `0x18` | Circuits 1 to 4 reached in each series, one bit each |
 | `0x1A` | Grand Prix clears: two bytes per machine, four bits per series, one per class |
 | `0x2E`, `0x2F` | Championship clear count, one unexplained byte |
@@ -594,19 +594,19 @@ Addresses are file offsets; `uv run ../ffta/disasm.py GAME.gba START END` prints
 | `0x26AE8`, table `0x5153E` | The low half of a record byte comes from the race mode |
 | `0x44044` to `0x44250` | Accessors for the fields in a file's block |
 | `0x22B0C` | Works out extra machines, Queen, Championship and Jet Vermilion from the clears |
-| `0x46300` to `0x46500` | The password screen: an accepted password sets bit 5 |
+| `0x46300` to `0x46500` | The password screen: an accepted password sets bit 5, as `0x22B0C` can too |
 | `0x15DFC` to `0x16500` | With bit 5 set, the machine list wraps backwards to Jet Vermilion |
 | `0x2B5638` | The default ghost: MEGAN, 1'57"65 |
 
 ### Replaying the ghost
 
-Championship, Time Attack offers to race the Champion Ghost, and Champion Replay shows it. `emulate.py` runs the replay, which draws the pressed buttons on screen, and reads the car's position and lap totals from memory (`0x02012D60`, offsets `0x00`, `0x04` and `0x58`). The buttons on screen match the stored bytes, at one fixed alignment, in every sampled frame.
+In the Championship menu, Time Attack offers a race against the Champion Ghost, and Champion Replay plays it back. `emulate.py` runs the replay, which draws the pressed buttons on screen, and reads the car's position and lap totals from memory (`0x02012D60`, offsets `0x00`, `0x04` and `0x58`). The buttons on screen match the stored bytes, at one fixed alignment, in every sampled frame.
 
 The racing line plots those positions. Its units are the game's own, and no track outline is drawn.
 
 ### Jet Vermilion
 
-The password screen opens by pressing L, R, Start, R, L, Select on the Grand Prix machine screen. It does not open for BIGTOM. With bit 5 cleared in a scratch copy, it opens, and entering the password for the name BIGTOM set bit 5 again and changed nothing else apart from the save counter and checksums. The password was made with a reimplementation of the community generator's algorithm.
+The password screen opens by pressing L, R, Start, R, L, Select on the Grand Prix machine screen. It does not open for BIGTOM. With bit 5 cleared in a scratch copy, it opens, and entering the password for the name BIGTOM set bit 5 again. The only other changes were to the last file selected, the save counter and checksums. The password was made with a reimplementation of the community generator's algorithm.
 
 The machine still did not appear while scrolling forwards. The code shows that the list wraps backwards to it, and the game confirms this on the unmodified save.
 
@@ -631,7 +631,8 @@ The machine still did not appear while scrolling forwards. The code shows that t
 
 - **Six bytes at `0x10` of a file's block.** In BIGTOM's block they spell the name TOM2010. Creating a new file on a scratch copy did not write anything like it.
 - **Byte `0x2F`** is 1 for BIGTOM and 0 for TOM2010.
-- **Ghost bytes `0x0E` to `0x13`.** The first two are the same as in the default ghost. Changing three of them in memory before the replay did not change its lap times.
+- **Link mode** is read as 2 from the game's own handling of the digit. No link race was run to test it.
+- **Ghost bytes `0x0E` to `0x13`.** The first two are the same as in the default ghost. Changing three of them in memory before the replay did not change the first four lap totals.
 
 Exchange Rankings, on the Championship rankings menu, is a link-cable transfer. It waits for another player and has no table of its own that was found in the save.
 

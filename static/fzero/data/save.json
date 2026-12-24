@@ -4,7 +4,7 @@
    "slot": 1,
    "name": "BIGTOM",
    "extra_machines": 3,
-   "vermilion_password": true,
+   "vermilion_flag": true,
    "conditions": [
     [
      "Standard or better in Pawn, Knight and Bishop",
@@ -1347,7 +1347,7 @@
    "slot": 2,
    "name": "TOM2010",
    "extra_machines": 0,
-   "vermilion_password": false,
+   "vermilion_flag": false,
    "conditions": [
     [
      "Standard or better in Pawn, Knight and Bishop",

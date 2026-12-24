@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Put every byte of the save into one class, and list the ones with no meaning.
+"""Sort the non-zero bytes of the save into classes, and list the unexplained ones.
 
 Usage: uv run bytemap.py
 """
@@ -13,7 +13,7 @@ UNEXPLAINED = "unexplained"
 
 
 def classify(data):
-    """A label for each offset of the first copy."""
+    """A label for each offset of the first copy, or None where nothing is mapped."""
     label = [None] * COPY
 
     def mark(start, length, kind):
