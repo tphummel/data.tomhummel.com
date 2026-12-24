@@ -1,0 +1,3323 @@
+{
+ "files": [
+  {
+   "slot": 1,
+   "name": "BIGTOM",
+   "extra_machines": 3,
+   "flag_bit5": true,
+   "queen_open": true,
+   "championship_open": true,
+   "circuits_reached": {
+    "Pawn": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Knight": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Bishop": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Queen": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "clears": {
+    "Hot Violet": {
+     "Pawn": [
+      "Beginner",
+      "Expert"
+     ],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Fire Ball": {
+     "Pawn": [
+      "Standard"
+     ],
+     "Knight": [
+      "Beginner"
+     ],
+     "Bishop": [],
+     "Queen": []
+    },
+    "J.B. Crystal": {
+     "Pawn": [],
+     "Knight": [
+      "Beginner",
+      "Standard"
+     ],
+     "Bishop": [
+      "Beginner",
+      "Standard"
+     ],
+     "Queen": []
+    },
+    "Wind Walker": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Sly Joker": {
+     "Pawn": [
+      "Master"
+     ],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "The Stingray": {
+     "Pawn": [],
+     "Knight": [
+      "Expert"
+     ],
+     "Bishop": [
+      "Expert"
+     ],
+     "Queen": [
+      "Beginner"
+     ]
+    },
+    "Silver Thunder": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Falcon Mk-II": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Fighting Comet": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Jet Vermilion": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    }
+   },
+   "options": {
+    "spare_machines": 5,
+    "controller_type": 1,
+    "music": true
+   },
+   "championship_clear_count": 0,
+   "unknown_0x2f": 1,
+   "unknown_0x10": "f4db4a500401",
+   "unknown_0x10_as_name": "TOM2010",
+   "courses": [
+    {
+     "series": "Pawn",
+     "number": 1,
+     "area": "Bianca City",
+     "circuit": "Stretch",
+     "best_lap": {
+      "time": 2363,
+      "machine": "Jet Vermilion",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 12802,
+       "machine": "Jet Vermilion",
+       "mode": "Training"
+      },
+      {
+       "time": 12895,
+       "machine": "Jet Vermilion",
+       "mode": "Training"
+      },
+      {
+       "time": 12952,
+       "machine": "Jet Vermilion",
+       "mode": "Training"
+      },
+      {
+       "time": 12982,
+       "machine": "Jet Vermilion",
+       "mode": "Training"
+      },
+      {
+       "time": 13012,
+       "machine": "Jet Vermilion",
+       "mode": "Training"
+      },
+      {
+       "time": 13032,
+       "machine": "Jet Vermilion",
+       "mode": "Training"
+      },
+      {
+       "time": 13095,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13100,
+       "machine": "Jet Vermilion",
+       "mode": "Training"
+      },
+      {
+       "time": 13147,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13155,
+       "machine": "The Stingray",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Pawn",
+     "number": 2,
+     "area": "Stark Farm",
+     "circuit": "First",
+     "best_lap": {
+      "time": 2678,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 13996,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14031,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14097,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14204,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14252,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14258,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14277,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14283,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14287,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14313,
+       "machine": "The Stingray",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Pawn",
+     "number": 3,
+     "area": "Empyrean Colony",
+     "circuit": "Dash",
+     "best_lap": {
+      "time": 2587,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 13928,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13938,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14020,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14082,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14089,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14099,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14138,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14204,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14240,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14247,
+       "machine": "The Stingray",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Pawn",
+     "number": 4,
+     "area": "Stark Farm",
+     "circuit": "Second",
+     "best_lap": {
+      "time": 2644,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 13745,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13837,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13885,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13902,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13953,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13960,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14000,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14034,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14478,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14931,
+       "machine": "Sly Joker",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Pawn",
+     "number": 5,
+     "area": "Cloud Carpet",
+     "circuit": "Long Jump",
+     "best_lap": {
+      "time": 2467,
+      "machine": "Wind Walker",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 14195,
+       "machine": "Wind Walker",
+       "mode": "Training"
+      },
+      {
+       "time": 14243,
+       "machine": "Wind Walker",
+       "mode": "Training"
+      },
+      {
+       "time": 14314,
+       "machine": "Wind Walker",
+       "mode": "Training"
+      },
+      {
+       "time": 14317,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14422,
+       "machine": "Wind Walker",
+       "mode": "Training"
+      },
+      {
+       "time": 14675,
+       "machine": "Wind Walker",
+       "mode": "Training"
+      },
+      {
+       "time": 15190,
+       "machine": "Wind Walker",
+       "mode": "Training"
+      },
+      {
+       "time": 15268,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 15552,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 15612,
+       "machine": "The Stingray",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 1,
+     "area": "Tenth Zone East",
+     "circuit": "Snake",
+     "best_lap": {
+      "time": 2415,
+      "machine": "Jet Vermilion",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 12831,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12879,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13001,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13088,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13145,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13166,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 13170,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13251,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13270,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13345,
+       "machine": "The Stingray",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 2,
+     "area": "Beacon Port",
+     "circuit": "Crossroad",
+     "best_lap": {
+      "time": 2974,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 15965,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16070,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 16091,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16099,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16153,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16204,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 16258,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16376,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16535,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16550,
+       "machine": "The Stingray",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 3,
+     "area": "Synobazz",
+     "circuit": "Explosive",
+     "best_lap": {
+      "time": 3216,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 16897,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 17008,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 17010,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 17130,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 17233,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 17427,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 17613,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 17629,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 18319,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 18437,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 4,
+     "area": "Ancient Mesa",
+     "circuit": "Split",
+     "best_lap": {
+      "time": 2783,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 14879,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 15286,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 15994,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 16348,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 16462,
+       "machine": "Sly Joker",
+       "mode": "Link"
+      },
+      {
+       "time": 16889,
+       "machine": "Fire Ball",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 5,
+     "area": "Stark Farm",
+     "circuit": "Third",
+     "best_lap": {
+      "time": 2349,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 12282,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12348,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12401,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12439,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12458,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12579,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12815,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13328,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 13395,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14155,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Bishop",
+     "number": 1,
+     "area": "Bianca City",
+     "circuit": "Tightrope",
+     "best_lap": {
+      "time": 2181,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 11811,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11850,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11863,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11864,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11877,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11917,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11959,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11967,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11997,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12037,
+       "machine": "The Stingray",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Bishop",
+     "number": 2,
+     "area": "Ancient Mesa",
+     "circuit": "Skating",
+     "best_lap": {
+      "time": 2299,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 12446,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12460,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12538,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12548,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12566,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12598,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12620,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12633,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12825,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13018,
+       "machine": "The Stingray",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Bishop",
+     "number": 3,
+     "area": "Crater Land",
+     "circuit": "Skid Zone",
+     "best_lap": {
+      "time": 2128,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 10960,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10983,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11218,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11281,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11286,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11509,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12051,
+       "machine": "Sly Joker",
+       "mode": "Link"
+      },
+      {
+       "time": 12149,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12531,
+       "machine": "Sly Joker",
+       "mode": "Link"
+      },
+      {
+       "time": 12688,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Bishop",
+     "number": 4,
+     "area": "Cloud Carpet",
+     "circuit": "Icarus",
+     "best_lap": {
+      "time": 2640,
+      "machine": "The Stingray",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 14418,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 16516,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 16986,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Bishop",
+     "number": 5,
+     "area": "Bianca City",
+     "circuit": "Ultimate",
+     "best_lap": {
+      "time": 2407,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 12929,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13382,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13676,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 13889,
+       "machine": "Sly Joker",
+       "mode": "Link"
+      },
+      {
+       "time": 13912,
+       "machine": "J.B. Crystal",
+       "mode": "Training"
+      },
+      {
+       "time": 14002,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 14023,
+       "machine": "Sly Joker",
+       "mode": "Training"
+      },
+      {
+       "time": 14237,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 14506,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Queen",
+     "number": 1,
+     "area": "Crater Land",
+     "circuit": "Loop",
+     "best_lap": {
+      "time": 1925,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 10060,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10237,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10250,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10297,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10331,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10335,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10340,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10390,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10541,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 10729,
+       "machine": "The Stingray",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Queen",
+     "number": 2,
+     "area": "Tenth Zone East",
+     "circuit": "Plummet",
+     "best_lap": {
+      "time": 3083,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 16279,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16388,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16434,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16508,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16656,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 16981,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 17049,
+       "machine": "The Stingray",
+       "mode": "Link"
+      },
+      {
+       "time": 17161,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 18556,
+       "machine": "Sly Joker",
+       "mode": "Link"
+      }
+     ]
+    },
+    {
+     "series": "Queen",
+     "number": 3,
+     "area": "Empyrean Colony",
+     "circuit": "Twist",
+     "best_lap": {
+      "time": 2221,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 11887,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 11981,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12040,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12053,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12148,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12280,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 12878,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14009,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14350,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 14980,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Queen",
+     "number": 4,
+     "area": "Fire Field",
+     "circuit": "Land Mine",
+     "best_lap": {
+      "time": 2757,
+      "machine": "The Stingray",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 14883,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 15076,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 15439,
+       "machine": "The Stingray",
+       "mode": "Training"
+      },
+      {
+       "time": 15685,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 16552,
+       "machine": "Sly Joker",
+       "mode": "Link"
+      }
+     ]
+    },
+    {
+     "series": "Queen",
+     "number": 5,
+     "area": "Fire Field",
+     "circuit": "Warrior",
+     "best_lap": {
+      "time": 2595,
+      "machine": "The Stingray",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 13803,
+       "machine": "Sly Joker",
+       "mode": "Link"
+      },
+      {
+       "time": 13909,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Championship",
+     "number": 1,
+     "area": "Synobazz",
+     "circuit": "Championship",
+     "best_lap": {
+      "time": 2001,
+      "machine": "The Stingray",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 10735,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 10861,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 11000,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 11012,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 11105,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 11111,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 11115,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 11135,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 11163,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 11177,
+       "machine": "The Stingray",
+       "mode": "Grand Prix"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slot": 2,
+   "name": "TOM2010",
+   "extra_machines": 0,
+   "flag_bit5": false,
+   "queen_open": false,
+   "championship_open": false,
+   "circuits_reached": {
+    "Pawn": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Knight": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Bishop": [],
+    "Queen": []
+   },
+   "clears": {
+    "Hot Violet": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Fire Ball": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "J.B. Crystal": {
+     "Pawn": [
+      "Beginner",
+      "Standard",
+      "Expert"
+     ],
+     "Knight": [
+      "Beginner"
+     ],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Wind Walker": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Sly Joker": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "The Stingray": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Silver Thunder": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Falcon Mk-II": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Fighting Comet": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    },
+    "Jet Vermilion": {
+     "Pawn": [],
+     "Knight": [],
+     "Bishop": [],
+     "Queen": []
+    }
+   },
+   "options": {
+    "spare_machines": 5,
+    "controller_type": 1,
+    "music": true
+   },
+   "championship_clear_count": 0,
+   "unknown_0x2f": 0,
+   "unknown_0x10": "000000000000",
+   "unknown_0x10_as_name": "",
+   "courses": [
+    {
+     "series": "Pawn",
+     "number": 1,
+     "area": "Bianca City",
+     "circuit": "Stretch",
+     "best_lap": {
+      "time": 2604,
+      "machine": "J.B. Crystal",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 13758,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 13823,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 13893,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 14067,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 14110,
+       "machine": "Fire Ball",
+       "mode": "Training"
+      }
+     ]
+    },
+    {
+     "series": "Pawn",
+     "number": 2,
+     "area": "Stark Farm",
+     "circuit": "First",
+     "best_lap": {
+      "time": 2843,
+      "machine": "J.B. Crystal",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 14964,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 14989,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 15648,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Pawn",
+     "number": 3,
+     "area": "Empyrean Colony",
+     "circuit": "Dash",
+     "best_lap": {
+      "time": 2653,
+      "machine": "J.B. Crystal",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 14841,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 14898,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 15135,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Pawn",
+     "number": 4,
+     "area": "Stark Farm",
+     "circuit": "Second",
+     "best_lap": {
+      "time": 2903,
+      "machine": "J.B. Crystal",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 15045,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 15173,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 15415,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Pawn",
+     "number": 5,
+     "area": "Cloud Carpet",
+     "circuit": "Long Jump",
+     "best_lap": {
+      "time": 2761,
+      "machine": "J.B. Crystal",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 14361,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 14455,
+       "machine": "J.B. Crystal",
+       "mode": "Training"
+      },
+      {
+       "time": 15000,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      },
+      {
+       "time": 15451,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 1,
+     "area": "Tenth Zone East",
+     "circuit": "Snake",
+     "best_lap": {
+      "time": 2507,
+      "machine": "J.B. Crystal",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 13552,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 2,
+     "area": "Beacon Port",
+     "circuit": "Crossroad",
+     "best_lap": {
+      "time": 3217,
+      "machine": "J.B. Crystal",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 17035,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 3,
+     "area": "Synobazz",
+     "circuit": "Explosive",
+     "best_lap": {
+      "time": 3461,
+      "machine": "J.B. Crystal",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 17838,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 4,
+     "area": "Ancient Mesa",
+     "circuit": "Split",
+     "best_lap": {
+      "time": 2974,
+      "machine": "J.B. Crystal",
+      "mode": "Grand Prix"
+     },
+     "times": [
+      {
+       "time": 15810,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Knight",
+     "number": 5,
+     "area": "Stark Farm",
+     "circuit": "Third",
+     "best_lap": {
+      "time": 2455,
+      "machine": "J.B. Crystal",
+      "mode": "Training"
+     },
+     "times": [
+      {
+       "time": 12781,
+       "machine": "J.B. Crystal",
+       "mode": "Training"
+      },
+      {
+       "time": 13022,
+       "machine": "J.B. Crystal",
+       "mode": "Training"
+      },
+      {
+       "time": 13354,
+       "machine": "J.B. Crystal",
+       "mode": "Training"
+      },
+      {
+       "time": 13623,
+       "machine": "Hot Violet",
+       "mode": "Training"
+      },
+      {
+       "time": 14512,
+       "machine": "J.B. Crystal",
+       "mode": "Grand Prix"
+      }
+     ]
+    },
+    {
+     "series": "Bishop",
+     "number": 1,
+     "area": "Bianca City",
+     "circuit": "Tightrope",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Bishop",
+     "number": 2,
+     "area": "Ancient Mesa",
+     "circuit": "Skating",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Bishop",
+     "number": 3,
+     "area": "Crater Land",
+     "circuit": "Skid Zone",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Bishop",
+     "number": 4,
+     "area": "Cloud Carpet",
+     "circuit": "Icarus",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Bishop",
+     "number": 5,
+     "area": "Bianca City",
+     "circuit": "Ultimate",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Queen",
+     "number": 1,
+     "area": "Crater Land",
+     "circuit": "Loop",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Queen",
+     "number": 2,
+     "area": "Tenth Zone East",
+     "circuit": "Plummet",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Queen",
+     "number": 3,
+     "area": "Empyrean Colony",
+     "circuit": "Twist",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Queen",
+     "number": 4,
+     "area": "Fire Field",
+     "circuit": "Land Mine",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Queen",
+     "number": 5,
+     "area": "Fire Field",
+     "circuit": "Warrior",
+     "best_lap": null,
+     "times": []
+    },
+    {
+     "series": "Championship",
+     "number": 1,
+     "area": "Synobazz",
+     "circuit": "Championship",
+     "best_lap": null,
+     "times": []
+    }
+   ]
+  }
+ ],
+ "last_file_selected": 2,
+ "save_counter": 48,
+ "mixed": [
+  {
+   "series": "Pawn",
+   "number": 1,
+   "area": "Bianca City",
+   "circuit": "Stretch",
+   "best_lap": {
+    "time": 2363,
+    "machine": "Jet Vermilion",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 12802,
+     "machine": "Jet Vermilion",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12895,
+     "machine": "Jet Vermilion",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12952,
+     "machine": "Jet Vermilion",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12982,
+     "machine": "Jet Vermilion",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13012,
+     "machine": "Jet Vermilion",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13032,
+     "machine": "Jet Vermilion",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13095,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13100,
+     "machine": "Jet Vermilion",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13147,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13155,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Pawn",
+   "number": 2,
+   "area": "Stark Farm",
+   "circuit": "First",
+   "best_lap": {
+    "time": 2678,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 13996,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14031,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14097,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14204,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14252,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14258,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14277,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14283,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14287,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14313,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Pawn",
+   "number": 3,
+   "area": "Empyrean Colony",
+   "circuit": "Dash",
+   "best_lap": {
+    "time": 2587,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 13928,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13938,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14020,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14082,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14089,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14099,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14138,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14204,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14240,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14247,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Pawn",
+   "number": 4,
+   "area": "Stark Farm",
+   "circuit": "Second",
+   "best_lap": {
+    "time": 2644,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 13745,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13837,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13885,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13902,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13953,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13960,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14000,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14034,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14478,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14931,
+     "machine": "Sly Joker",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Pawn",
+   "number": 5,
+   "area": "Cloud Carpet",
+   "circuit": "Long Jump",
+   "best_lap": {
+    "time": 2467,
+    "machine": "Wind Walker",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 14195,
+     "machine": "Wind Walker",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14243,
+     "machine": "Wind Walker",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14314,
+     "machine": "Wind Walker",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14317,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14361,
+     "machine": "J.B. Crystal",
+     "mode": "Grand Prix",
+     "name": "TOM2010"
+    },
+    {
+     "time": 14422,
+     "machine": "Wind Walker",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14455,
+     "machine": "J.B. Crystal",
+     "mode": "Training",
+     "name": "TOM2010"
+    },
+    {
+     "time": 14675,
+     "machine": "Wind Walker",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14984,
+     "machine": "Wind Walker",
+     "mode": "Link",
+     "name": "GUEST 2"
+    },
+    {
+     "time": 15000,
+     "machine": "J.B. Crystal",
+     "mode": "Grand Prix",
+     "name": "TOM2010"
+    }
+   ]
+  },
+  {
+   "series": "Knight",
+   "number": 1,
+   "area": "Tenth Zone East",
+   "circuit": "Snake",
+   "best_lap": {
+    "time": 2415,
+    "machine": "Jet Vermilion",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 12831,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12879,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13001,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13088,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13145,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13166,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13170,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13251,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13270,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13345,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Knight",
+   "number": 2,
+   "area": "Beacon Port",
+   "circuit": "Crossroad",
+   "best_lap": {
+    "time": 2974,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 15965,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16070,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16091,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16099,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16153,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16204,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16258,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16376,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16535,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16550,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Knight",
+   "number": 3,
+   "area": "Synobazz",
+   "circuit": "Explosive",
+   "best_lap": {
+    "time": 3216,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 16897,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17008,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17010,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17130,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17233,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17427,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17613,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17629,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17838,
+     "machine": "J.B. Crystal",
+     "mode": "Grand Prix",
+     "name": "TOM2010"
+    },
+    {
+     "time": 18319,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Knight",
+   "number": 4,
+   "area": "Ancient Mesa",
+   "circuit": "Split",
+   "best_lap": {
+    "time": 2783,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 14879,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 15286,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 15290,
+     "machine": "Sly Joker",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 15591,
+     "machine": "The Stingray",
+     "mode": "Link",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 15810,
+     "machine": "J.B. Crystal",
+     "mode": "Grand Prix",
+     "name": "TOM2010"
+    },
+    {
+     "time": 15994,
+     "machine": "J.B. Crystal",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16348,
+     "machine": "J.B. Crystal",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16402,
+     "machine": "Wind Walker",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 16462,
+     "machine": "Sly Joker",
+     "mode": "Link",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16611,
+     "machine": "Wind Walker",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    }
+   ]
+  },
+  {
+   "series": "Knight",
+   "number": 5,
+   "area": "Stark Farm",
+   "circuit": "Third",
+   "best_lap": {
+    "time": 2349,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 12282,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12348,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12401,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12439,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12458,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12579,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12781,
+     "machine": "J.B. Crystal",
+     "mode": "Training",
+     "name": "TOM2010"
+    },
+    {
+     "time": 12815,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13022,
+     "machine": "J.B. Crystal",
+     "mode": "Training",
+     "name": "TOM2010"
+    },
+    {
+     "time": 13328,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Bishop",
+   "number": 1,
+   "area": "Bianca City",
+   "circuit": "Tightrope",
+   "best_lap": {
+    "time": 2181,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 11811,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11850,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11863,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11864,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11877,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11917,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11959,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11967,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11997,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12019,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    }
+   ]
+  },
+  {
+   "series": "Bishop",
+   "number": 2,
+   "area": "Ancient Mesa",
+   "circuit": "Skating",
+   "best_lap": {
+    "time": 2299,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 12446,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12460,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12538,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12548,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12566,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12598,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12620,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12633,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12825,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13018,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Bishop",
+   "number": 3,
+   "area": "Crater Land",
+   "circuit": "Skid Zone",
+   "best_lap": {
+    "time": 2128,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 10960,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10983,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11218,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11281,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11286,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11509,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11650,
+     "machine": "The Stingray",
+     "mode": "Link",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 11719,
+     "machine": "The Stingray",
+     "mode": "Link",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 11806,
+     "machine": "Sly Joker",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 12051,
+     "machine": "Sly Joker",
+     "mode": "Link",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Bishop",
+   "number": 4,
+   "area": "Cloud Carpet",
+   "circuit": "Icarus",
+   "best_lap": {
+    "time": 2640,
+    "machine": "The Stingray",
+    "mode": "Grand Prix",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 14418,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16516,
+     "machine": "J.B. Crystal",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16986,
+     "machine": "J.B. Crystal",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Bishop",
+   "number": 5,
+   "area": "Bianca City",
+   "circuit": "Ultimate",
+   "best_lap": {
+    "time": 2407,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 12708,
+     "machine": "Wind Walker",
+     "mode": "Grand Prix",
+     "name": "GUEST 2"
+    },
+    {
+     "time": 12929,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13105,
+     "machine": "Wind Walker",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 13118,
+     "machine": "Wind Walker",
+     "mode": "Link",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 13133,
+     "machine": "Wind Walker",
+     "mode": "Link",
+     "name": "GUEST 2"
+    },
+    {
+     "time": 13156,
+     "machine": "Wind Walker",
+     "mode": "Grand Prix",
+     "name": "GUEST 3"
+    },
+    {
+     "time": 13211,
+     "machine": "Wind Walker",
+     "mode": "Link",
+     "name": "GUEST 3"
+    },
+    {
+     "time": 13359,
+     "machine": "Wind Walker",
+     "mode": "Link",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 13382,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13605,
+     "machine": "Sly Joker",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    }
+   ]
+  },
+  {
+   "series": "Queen",
+   "number": 1,
+   "area": "Crater Land",
+   "circuit": "Loop",
+   "best_lap": {
+    "time": 1925,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 10060,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10237,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10250,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10297,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10331,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10335,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10340,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10390,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10541,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10729,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Queen",
+   "number": 2,
+   "area": "Tenth Zone East",
+   "circuit": "Plummet",
+   "best_lap": {
+    "time": 3083,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 16279,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16388,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16419,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 16434,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16508,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16656,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16896,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 16981,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17049,
+     "machine": "The Stingray",
+     "mode": "Link",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 17161,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Queen",
+   "number": 3,
+   "area": "Empyrean Colony",
+   "circuit": "Twist",
+   "best_lap": {
+    "time": 2221,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 11887,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11981,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12040,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12053,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12148,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12280,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 12878,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14009,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14350,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 14980,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Queen",
+   "number": 4,
+   "area": "Fire Field",
+   "circuit": "Land Mine",
+   "best_lap": {
+    "time": 2757,
+    "machine": "The Stingray",
+    "mode": "Training",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 14883,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 15076,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 15268,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 15361,
+     "machine": "The Stingray",
+     "mode": "Link",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 15439,
+     "machine": "The Stingray",
+     "mode": "Training",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 15629,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 15644,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 15685,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 16329,
+     "machine": "Wind Walker",
+     "mode": "Link",
+     "name": "GUEST 2"
+    },
+    {
+     "time": 16552,
+     "machine": "Sly Joker",
+     "mode": "Link",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Queen",
+   "number": 5,
+   "area": "Fire Field",
+   "circuit": "Warrior",
+   "best_lap": {
+    "time": 2463,
+    "machine": "The Stingray",
+    "mode": "Link",
+    "name": "GUEST 1"
+   },
+   "times": [
+    {
+     "time": 13296,
+     "machine": "The Stingray",
+     "mode": "Link",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 13456,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 13632,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 13803,
+     "machine": "Sly Joker",
+     "mode": "Link",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 13870,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "GUEST 1"
+    },
+    {
+     "time": 13909,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    }
+   ]
+  },
+  {
+   "series": "Championship",
+   "number": 1,
+   "area": "Synobazz",
+   "circuit": "Championship",
+   "best_lap": {
+    "time": 2001,
+    "machine": "The Stingray",
+    "mode": "Grand Prix",
+    "name": "BIGTOM"
+   },
+   "times": [
+    {
+     "time": 10735,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 10861,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11000,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11012,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11105,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11111,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11115,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11135,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11163,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    },
+    {
+     "time": 11177,
+     "machine": "The Stingray",
+     "mode": "Grand Prix",
+     "name": "BIGTOM"
+    }
+   ]
+  }
+ ],
+ "ghost": {
+  "time": 10735,
+  "name": "BIGTOM",
+  "machine": "The Stingray",
+  "best_lap": 2001,
+  "unknown_0x0e": "14053f336fb9",
+  "stream_offset": 4950,
+  "frames": 6933,
+  "frames_held": {
+   "A": 5359,
+   "B": 0,
+   "Right": 2486,
+   "Left": 1230,
+   "Up": 0,
+   "Down": 692,
+   "R": 1670,
+   "L": 896
+  },
+  "l_and_r_together": {
+   "frames": 47,
+   "presses": 4
+  },
+  "distinct_values": {
+   "0x00": 262,
+   "0x01": 2520,
+   "0x04": 99,
+   "0x05": 646,
+   "0x08": 22,
+   "0x09": 175,
+   "0x20": 38,
+   "0x21": 282,
+   "0x24": 24,
+   "0x25": 146,
+   "0x28": 49,
+   "0x29": 151,
+   "0x40": 15,
+   "0x41": 62,
+   "0x44": 692,
+   "0x45": 852,
+   "0x61": 1,
+   "0x64": 1,
+   "0x80": 3,
+   "0x81": 13,
+   "0x88": 359,
+   "0x89": 474,
+   "0xc1": 21,
+   "0xc4": 10,
+   "0xc5": 16
+  }
+ }
+}
