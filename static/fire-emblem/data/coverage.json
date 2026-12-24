@@ -1,0 +1,274 @@
+{
+ "kinds": {
+  "progress": "Progress, decoded in this report",
+  "check": "Text markers, block table and checksums",
+  "suspend": "Suspended battle: only its chapter, turn and clock are read",
+  "state": "Named, but not progress (options, cursor, link play)",
+  "leftover": "Left over: the game no longer treats it as valid",
+  "unknown": "Not identified"
+ },
+ "totals": {
+  "progress": 3055,
+  "check": 107,
+  "suspend": 5191,
+  "state": 172,
+  "leftover": 0,
+  "unknown": 2
+ },
+ "unknown_offsets": [
+  "0x73B4",
+  "0x73B5"
+ ],
+ "regions": [
+  {
+   "name": "File 1: units",
+   "kind": "progress",
+   "bytes": 574
+  },
+  {
+   "name": "File 2: units",
+   "kind": "progress",
+   "bytes": 536
+  },
+  {
+   "name": "File 2: battle records",
+   "kind": "progress",
+   "bytes": 359
+  },
+  {
+   "name": "File 1: battle records",
+   "kind": "progress",
+   "bytes": 345
+  },
+  {
+   "name": "Link arena teams",
+   "kind": "progress",
+   "bytes": 238
+  },
+  {
+   "name": "File 3: units",
+   "kind": "progress",
+   "bytes": 194
+  },
+  {
+   "name": "File 3: battle records",
+   "kind": "progress",
+   "bytes": 169
+  },
+  {
+   "name": "File 1: chapter log",
+   "kind": "progress",
+   "bytes": 137
+  },
+  {
+   "name": "File 2: chapter log",
+   "kind": "progress",
+   "bytes": 137
+  },
+  {
+   "name": "File 2: convoy",
+   "kind": "progress",
+   "bytes": 122
+  },
+  {
+   "name": "File 1: convoy",
+   "kind": "progress",
+   "bytes": 94
+  },
+  {
+   "name": "Ranking tables",
+   "kind": "progress",
+   "bytes": 30
+  },
+  {
+   "name": "File 2: clock, gold, chapter, route",
+   "kind": "progress",
+   "bytes": 19
+  },
+  {
+   "name": "File 1: clock, gold, chapter, route",
+   "kind": "progress",
+   "bytes": 16
+  },
+  {
+   "name": "File 3: clock, gold, chapter, route",
+   "kind": "progress",
+   "bytes": 16
+  },
+  {
+   "name": "File 3: chapter log",
+   "kind": "progress",
+   "bytes": 16
+  },
+  {
+   "name": "Header: characters met",
+   "kind": "progress",
+   "bytes": 7
+  },
+  {
+   "name": "File 2: story and chest flags",
+   "kind": "progress",
+   "bytes": 7
+  },
+  {
+   "name": "Sound room tracks",
+   "kind": "progress",
+   "bytes": 7
+  },
+  {
+   "name": "File 1: story and chest flags",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "Header: support conversations seen",
+   "kind": "progress",
+   "bytes": 5
+  },
+  {
+   "name": "File 3: tactician name",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "File 1: tactician name",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 1: funds total",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 2: tactician name",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 2: funds total",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 3: funds total",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Header: games cleared",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Header: finished playthroughs",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File 3: story and chest flags",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Block table",
+   "kind": "check",
+   "bytes": 85
+  },
+  {
+   "name": "Header: name and magic numbers",
+   "kind": "check",
+   "bytes": 12
+  },
+  {
+   "name": "Memory test text",
+   "kind": "check",
+   "bytes": 4
+  },
+  {
+   "name": "Header: checksum",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Ranking tables: marker",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Sound room: marker",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Suspended battle, copy 1",
+   "kind": "suspend",
+   "bytes": 2640
+  },
+  {
+   "name": "Suspended battle, copy 2",
+   "kind": "suspend",
+   "bytes": 2551
+  },
+  {
+   "name": "Link arena score table and settings",
+   "kind": "state",
+   "bytes": 86
+  },
+  {
+   "name": "Bonus item list",
+   "kind": "state",
+   "bytes": 36
+  },
+  {
+   "name": "File 1: running ranks and options",
+   "kind": "state",
+   "bytes": 11
+  },
+  {
+   "name": "File 2: running ranks and options",
+   "kind": "state",
+   "bytes": 10
+  },
+  {
+   "name": "Link arena settings",
+   "kind": "state",
+   "bytes": 9
+  },
+  {
+   "name": "File 3: running ranks and options",
+   "kind": "state",
+   "bytes": 8
+  },
+  {
+   "name": "File 1: profile and menu state",
+   "kind": "state",
+   "bytes": 3
+  },
+  {
+   "name": "File 2: profile and menu state",
+   "kind": "state",
+   "bytes": 3
+  },
+  {
+   "name": "File 3: profile and menu state",
+   "kind": "state",
+   "bytes": 3
+  },
+  {
+   "name": "Header: last file and suspend used",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "Header: link and ending flags",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Not identified",
+   "kind": "unknown",
+   "bytes": 2
+  }
+ ]
+}

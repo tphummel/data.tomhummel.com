@@ -1,0 +1,9376 @@
+{
+ "game": "Fire Emblem",
+ "source": "fire-emblem.sav",
+ "sha256": "d5c0df315748b6961d04bfa1732420cd47efc011cfcd18cf5ab7418c0cce5490",
+ "shared": {
+  "support_percent": 2,
+  "checksum_ok": true,
+  "game_completed": true,
+  "clear_modes": [
+   "Lyn's tale",
+   "Eliwood after Lyn, Normal"
+  ],
+  "playthroughs_cleared": 1,
+  "support_log": [
+   {
+    "a": "Eliwood",
+    "b": "Hector",
+    "level": "B"
+   },
+   {
+    "a": "Hector",
+    "b": "Lyn",
+    "level": "C"
+   },
+   {
+    "a": "Hector",
+    "b": "Oswin",
+    "level": "C"
+   },
+   {
+    "a": "Hector",
+    "b": "Matthew",
+    "level": "C"
+   },
+   {
+    "a": "Lyn",
+    "b": "Wil",
+    "level": "C"
+   },
+   {
+    "a": "Wil",
+    "b": "Rebecca",
+    "level": "C"
+   }
+  ],
+  "support_pairs": 115,
+  "characters_known": [
+   "Eliwood",
+   "Hector",
+   "Lyn",
+   "Raven",
+   "Guy",
+   "Karel",
+   "Dorcas",
+   "Bartre",
+   "Oswin",
+   "Wil",
+   "Rebecca",
+   "Louise",
+   "Lucius",
+   "Serra",
+   "Erk",
+   "Nino",
+   "Pent",
+   "Canas",
+   "Kent",
+   "Sain",
+   "Lowen",
+   "Marcus",
+   "Priscilla",
+   "Rath",
+   "Florina",
+   "Fiora",
+   "Hawkeye",
+   "Matthew",
+   "Ninian",
+   "Nils",
+   "Athos",
+   "Merlinus",
+   "Wallace",
+   "Lyn",
+   "Wil",
+   "Kent",
+   "Sain",
+   "Florina",
+   "Rath",
+   "Dart",
+   "Isadora"
+  ],
+  "last_slot": 3
+ },
+ "slots": [
+  {
+   "slot": 1,
+   "used": true,
+   "time": {
+    "seconds": 112235,
+    "text": "31:10:35"
+   },
+   "gold": 72,
+   "chapter_id": 46,
+   "chapter": "Final Chapter: Light",
+   "turn": 0,
+   "route": "Eliwood",
+   "hector": false,
+   "difficulty": "Normal",
+   "completed": false,
+   "preparing": true,
+   "playthrough": 1,
+   "settings": {
+    "Animation": "2",
+    "Game speed": "Fast",
+    "Text speed": "Fast",
+    "Terrain window": "On",
+    "Unit window": "Panel",
+    "Combat preview": "Strategic",
+    "Show objective": "On",
+    "Subtitle help": "On",
+    "Auto cursor": "Off",
+    "Auto end turns": "Off",
+    "Music": "On",
+    "Sound effects": "On",
+    "Window colour": "1"
+   },
+   "tactician": "Tom",
+   "total_gold": 128604,
+   "birth_month": "July",
+   "blood_type": "A",
+   "gender": "male",
+   "tactician_stars": 69,
+   "units": [
+    {
+     "id": 1,
+     "name": "Eliwood",
+     "class_id": 7,
+     "class": "Knight Lord",
+     "level": 3,
+     "exp": 69,
+     "hp": 38,
+     "pow": 15,
+     "skl": 15,
+     "spd": 14,
+     "def": 12,
+     "res": 3,
+     "lck": 19,
+     "con": 11,
+     "mov": 7,
+     "con_bonus": 2,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 9,
+       "name": "Rapier",
+       "uses": 38,
+       "max_uses": 40
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 1,
+       "max_uses": 3
+      },
+      {
+       "id": 132,
+       "name": "Durandal",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 195
+      },
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 57
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 153,
+       "level": "C"
+      },
+      {
+       "with": "Lyn",
+       "points": 58,
+       "level": ""
+      },
+      {
+       "with": "Ninian",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Marcus",
+       "points": 49,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      8,
+      19
+     ]
+    },
+    {
+     "id": 38,
+     "name": "Nils",
+     "class_id": 65,
+     "class": "Bard",
+     "level": 10,
+     "exp": 6,
+     "hp": 22,
+     "pow": 1,
+     "skl": 0,
+     "spd": 20,
+     "def": 6,
+     "res": 9,
+     "lck": 18,
+     "con": 3,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 125,
+       "name": "Ninis's Grace",
+       "uses": 13,
+       "max_uses": 15
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 126,
+       "name": "Thor's Ire",
+       "uses": 15,
+       "max_uses": 15
+      }
+     ],
+     "weapon_ranks": [],
+     "supports": [],
+     "position": [
+      7,
+      20
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Hector",
+     "class_id": 9,
+     "class": "Great Lord",
+     "level": 4,
+     "exp": 66,
+     "hp": 35,
+     "pow": 15,
+     "skl": 11,
+     "spd": 15,
+     "def": 16,
+     "res": 10,
+     "lck": 6,
+     "con": 15,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 37,
+       "max_uses": 46
+      },
+      {
+       "id": 133,
+       "name": "Armads",
+       "uses": 25,
+       "max_uses": 25
+      },
+      {
+       "id": 130,
+       "name": "Emblem axe",
+       "uses": 60,
+       "max_uses": 60
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 43
+      },
+      {
+       "weapon": "Axe",
+       "rank": "A",
+       "points": 221
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 153,
+       "level": "C"
+      },
+      {
+       "with": "Lyn",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 85,
+       "level": "C"
+      },
+      {
+       "with": "Matthew",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 7,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 22,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      9,
+      20
+     ]
+    },
+    {
+     "id": 45,
+     "name": "Lyn",
+     "class_id": 8,
+     "class": "Blade Lord",
+     "level": 2,
+     "exp": 16,
+     "hp": 26,
+     "pow": 14,
+     "skl": 21,
+     "spd": 21,
+     "def": 10,
+     "res": 11,
+     "lck": 13,
+     "con": 6,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 4,
+       "name": "Silver sword",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 45,
+       "name": "Steel bow",
+       "uses": 27,
+       "max_uses": 30
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 140,
+       "name": "Sol Katti",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 188
+      },
+      {
+       "weapon": "Bow",
+       "rank": "D",
+       "points": 34
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 58,
+       "level": ""
+      },
+      {
+       "with": "Hector",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 76,
+       "level": ""
+      },
+      {
+       "with": "Rath",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Kent",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Wil",
+       "points": 74,
+       "level": ""
+      },
+      {
+       "with": "Wallace",
+       "points": 15,
+       "level": ""
+      }
+     ],
+     "position": [
+      9,
+      19
+     ]
+    },
+    {
+     "id": 39,
+     "name": "Athos",
+     "class_id": 66,
+     "class": "Archsage",
+     "level": 20,
+     "exp": null,
+     "hp": 40,
+     "pow": 30,
+     "skl": 24,
+     "spd": 20,
+     "def": 20,
+     "res": 28,
+     "lck": 25,
+     "con": 9,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [
+      "pow",
+      "def"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 60,
+       "name": "Forblaze",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 134,
+       "name": "Aureola",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 75,
+       "name": "Mend",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 84,
+       "name": "Rescue",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Anima",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Light",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Dark",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [],
+     "position": [
+      8,
+      20
+     ]
+    },
+    {
+     "id": 26,
+     "name": "Marcus",
+     "class_id": 42,
+     "class": "Paladin",
+     "level": 20,
+     "exp": null,
+     "hp": 44,
+     "pow": 21,
+     "skl": 23,
+     "spd": 18,
+     "def": 12,
+     "res": 17,
+     "lck": 12,
+     "con": 11,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 23,
+       "name": "Silver lance",
+       "uses": 10,
+       "max_uses": 20
+      },
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 13,
+       "max_uses": 20
+      },
+      {
+       "id": 4,
+       "name": "Silver sword",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 250
+      },
+      {
+       "weapon": "Lance",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Axe",
+       "rank": "A",
+       "points": 197
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 49,
+       "level": ""
+      },
+      {
+       "with": "Merlinus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Isadora",
+       "points": 27,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 20,
+       "level": ""
+      }
+     ],
+     "position": [
+      6,
+      21
+     ]
+    },
+    {
+     "id": 34,
+     "name": "Hawkeye",
+     "class_id": 59,
+     "class": "Berserker",
+     "level": 20,
+     "exp": null,
+     "hp": 60,
+     "pow": 24,
+     "skl": 20,
+     "spd": 16,
+     "def": 16,
+     "res": 15,
+     "lck": 19,
+     "con": 16,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [
+      "hp"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 4,
+       "max_uses": 20
+      },
+      {
+       "id": 42,
+       "name": "Swordreaver",
+       "uses": 13,
+       "max_uses": 15
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 1,
+       "max_uses": 3
+      },
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ninian",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Pent",
+       "points": 32,
+       "level": ""
+      },
+      {
+       "with": "Louise",
+       "points": 26,
+       "level": ""
+      }
+     ],
+     "position": [
+      10,
+      21
+     ]
+    },
+    {
+     "id": 21,
+     "name": "Pent",
+     "class_id": 34,
+     "class": "Sage",
+     "level": 17,
+     "exp": 36,
+     "hp": 37,
+     "pow": 23,
+     "skl": 24,
+     "spd": 22,
+     "def": 15,
+     "res": 20,
+     "lck": 18,
+     "con": 8,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 76,
+       "name": "Recover",
+       "uses": 13,
+       "max_uses": 15
+      },
+      {
+       "id": 75,
+       "name": "Mend",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 59,
+       "name": "Fimbulvetr",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 79,
+       "name": "Restore",
+       "uses": 10,
+       "max_uses": 10
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "A",
+       "points": 250
+      },
+      {
+       "weapon": "Anima",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Louise",
+       "points": 241,
+       "level": "A"
+      },
+      {
+       "with": "Erk",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Canas",
+       "points": 33,
+       "level": ""
+      },
+      {
+       "with": "Hawkeye",
+       "points": 32,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      7,
+      22
+     ]
+    },
+    {
+     "id": 8,
+     "name": "Dorcas",
+     "class_id": 19,
+     "class": "Warrior",
+     "level": 7,
+     "exp": 7,
+     "hp": 44,
+     "pow": 14,
+     "skl": 13,
+     "spd": 10,
+     "def": 12,
+     "res": 4,
+     "lck": 9,
+     "con": 16,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 9,
+       "max_uses": 20
+      },
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 89,
+       "name": "Dragon axe",
+       "uses": 40,
+       "max_uses": 40
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Bow",
+       "rank": "E",
+       "points": 4
+      }
+     ],
+     "supports": [
+      {
+       "with": "Bartre",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Geitz",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 34,
+       "level": ""
+      },
+      {
+       "with": "Vaida",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      6,
+      23
+     ]
+    },
+    {
+     "id": 11,
+     "name": "Oswin",
+     "class_id": 22,
+     "class": "General",
+     "level": 20,
+     "exp": null,
+     "hp": 55,
+     "pow": 27,
+     "skl": 16,
+     "spd": 21,
+     "def": 28,
+     "res": 12,
+     "lck": 12,
+     "con": 16,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 23,
+       "name": "Silver lance",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 138,
+       "name": "Emblem seal",
+       "uses": 1,
+       "max_uses": 1
+      },
+      {
+       "id": 31,
+       "name": "Iron axe",
+       "uses": 11,
+       "max_uses": 45
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Axe",
+       "rank": "C",
+       "points": 84
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 85,
+       "level": "C"
+      },
+      {
+       "with": "Matthew",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Priscilla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dorcas",
+       "points": 34,
+       "level": ""
+      }
+     ],
+     "position": [
+      8,
+      21
+     ]
+    },
+    {
+     "id": 22,
+     "name": "Canas",
+     "class_id": 38,
+     "class": "Druid",
+     "level": 7,
+     "exp": 9,
+     "hp": 31,
+     "pow": 14,
+     "skl": 12,
+     "spd": 15,
+     "def": 10,
+     "res": 15,
+     "lck": 8,
+     "con": 8,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 74,
+       "name": "Heal",
+       "uses": 24,
+       "max_uses": 30
+      },
+      {
+       "id": 70,
+       "name": "Nosferatu",
+       "uses": 19,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 1,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "E",
+       "points": 29
+      },
+      {
+       "weapon": "Dark",
+       "rank": "A",
+       "points": 224
+      }
+     ],
+     "supports": [
+      {
+       "with": "Pent",
+       "points": 33,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Renault",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Bartre",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vaida",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      9,
+      22
+     ]
+    },
+    {
+     "id": 17,
+     "name": "Serra",
+     "class_id": 31,
+     "class": "Bishop",
+     "level": 4,
+     "exp": 32,
+     "hp": 27,
+     "pow": 9,
+     "skl": 13,
+     "spd": 15,
+     "def": 4,
+     "res": 12,
+     "lck": 14,
+     "con": 5,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 75,
+       "name": "Mend",
+       "uses": 15,
+       "max_uses": 20
+      },
+      {
+       "id": 76,
+       "name": "Recover",
+       "uses": 13,
+       "max_uses": 15
+      },
+      {
+       "id": 63,
+       "name": "Shine",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 79,
+       "name": "Restore",
+       "uses": 10,
+       "max_uses": 10
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Light",
+       "rank": "D",
+       "points": 36
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 22,
+       "level": ""
+      },
+      {
+       "with": "Matthew",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Lucius",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Erk",
+       "points": 8,
+       "level": ""
+      }
+     ],
+     "position": [
+      8,
+      23
+     ]
+    },
+    {
+     "id": 14,
+     "name": "Rebecca",
+     "class_id": 27,
+     "class": "Sniper",
+     "level": 10,
+     "exp": 12,
+     "hp": 31,
+     "pow": 15,
+     "skl": 19,
+     "spd": 19,
+     "def": 13,
+     "res": 10,
+     "lck": 14,
+     "con": 6,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 2,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 51,
+       "name": "Longbow",
+       "uses": 17,
+       "max_uses": 20
+      },
+      {
+       "id": 46,
+       "name": "Silver bow",
+       "uses": 6,
+       "max_uses": 20
+      },
+      {
+       "id": 46,
+       "name": "Silver bow",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 46,
+       "name": "Silver bow",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "A",
+       "points": 214
+      }
+     ],
+     "supports": [
+      {
+       "with": "Wil",
+       "points": 99,
+       "level": "C"
+      },
+      {
+       "with": "Lowen",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dart",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Louise",
+       "points": 24,
+       "level": ""
+      },
+      {
+       "with": "Raven",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 46,
+     "name": "Wil",
+     "class_id": 26,
+     "class": "Sniper",
+     "level": 4,
+     "exp": 5,
+     "hp": 38,
+     "pow": 16,
+     "skl": 18,
+     "spd": 18,
+     "def": 13,
+     "res": 9,
+     "lck": 13,
+     "con": 9,
+     "mov": 6,
+     "con_bonus": 2,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 51,
+       "name": "Longbow",
+       "uses": 13,
+       "max_uses": 20
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 46,
+       "name": "Silver bow",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 46,
+       "name": "Silver bow",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "A",
+       "points": 236
+      }
+     ],
+     "supports": [
+      {
+       "with": "Lyn",
+       "points": 74,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 99,
+       "level": "C"
+      },
+      {
+       "with": "Rath",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dart",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Wallace",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Raven",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 52,
+     "name": "Isadora",
+     "class_id": 43,
+     "class": "Paladin",
+     "level": 8,
+     "exp": 57,
+     "hp": 35,
+     "pow": 14,
+     "skl": 12,
+     "spd": 21,
+     "def": 9,
+     "res": 9,
+     "lck": 13,
+     "con": 6,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Dark",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 29,
+       "max_uses": 46
+      },
+      {
+       "id": 149,
+       "name": "Short spear",
+       "uses": 17,
+       "max_uses": 18
+      },
+      {
+       "id": 4,
+       "name": "Silver sword",
+       "uses": 14,
+       "max_uses": 20
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 1,
+       "max_uses": 3
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 243
+      },
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 140
+      },
+      {
+       "weapon": "Axe",
+       "rank": "D",
+       "points": 31
+      }
+     ],
+     "supports": [
+      {
+       "with": "Legault",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Marcus",
+       "points": 27,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 40,
+       "level": ""
+      },
+      {
+       "with": "Geitz",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Renault",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 15,
+     "name": "Louise",
+     "class_id": 27,
+     "class": "Sniper",
+     "level": 12,
+     "exp": 17,
+     "hp": 34,
+     "pow": 15,
+     "skl": 17,
+     "spd": 21,
+     "def": 10,
+     "res": 16,
+     "lck": 19,
+     "con": 6,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 51,
+       "name": "Longbow",
+       "uses": 19,
+       "max_uses": 20
+      },
+      {
+       "id": 46,
+       "name": "Silver bow",
+       "uses": 14,
+       "max_uses": 20
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 136,
+       "name": "Afa's Drops",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "A",
+       "points": 237
+      }
+     ],
+     "supports": [
+      {
+       "with": "Pent",
+       "points": 241,
+       "level": "A"
+      },
+      {
+       "with": "Erk",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Hawkeye",
+       "points": 26,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 24,
+       "level": ""
+      },
+      {
+       "with": "Guy",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Heath",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 35,
+     "name": "Matthew",
+     "class_id": 60,
+     "class": "Thief",
+     "level": 2,
+     "exp": 49,
+     "hp": 18,
+     "pow": 4,
+     "skl": 4,
+     "spd": 11,
+     "def": 3,
+     "res": 0,
+     "lck": 2,
+     "con": 7,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 120,
+       "name": "Chest key",
+       "uses": 5,
+       "max_uses": 5
+      },
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 36,
+       "max_uses": 46
+      },
+      {
+       "id": 106,
+       "name": "Lockpick",
+       "uses": 13,
+       "max_uses": 15
+      },
+      {
+       "id": 106,
+       "name": "Lockpick",
+       "uses": 4,
+       "max_uses": 15
+      },
+      {
+       "id": 120,
+       "name": "Chest key",
+       "uses": 2,
+       "max_uses": 5
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 34
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Jaffar",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Guy",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Legault",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 30,
+     "name": "Fiora",
+     "class_id": 50,
+     "class": "Peg Knight",
+     "level": 7,
+     "exp": 36,
+     "hp": 21,
+     "pow": 8,
+     "skl": 11,
+     "spd": 13,
+     "def": 6,
+     "res": 7,
+     "lck": 6,
+     "con": 5,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 1,
+       "max_uses": 3
+      },
+      {
+       "id": 123,
+       "name": "Iron rune",
+       "uses": null,
+       "max_uses": null
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 17,
+       "max_uses": 20
+      },
+      {
+       "id": 149,
+       "name": "Short spear",
+       "uses": 18,
+       "max_uses": 18
+      },
+      {
+       "id": 111,
+       "name": "Torch",
+       "uses": 4,
+       "max_uses": 5
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "C",
+       "points": 77
+      }
+     ],
+     "supports": [
+      {
+       "with": "Farina",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Eliwood",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Kent",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Pent",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Geitz",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 49,
+     "name": "Florina",
+     "class_id": 50,
+     "class": "Peg Knight",
+     "level": 3,
+     "exp": 63,
+     "hp": 18,
+     "pow": 6,
+     "skl": 8,
+     "spd": 9,
+     "def": 4,
+     "res": 5,
+     "lck": 8,
+     "con": 4,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 110,
+       "name": "Antitoxin",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 120,
+       "name": "Chest key",
+       "uses": 3,
+       "max_uses": 5
+      },
+      {
+       "id": 105,
+       "name": "Door key",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 38
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 7,
+       "level": ""
+      },
+      {
+       "with": "Lyn",
+       "points": 76,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Ninian",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 48,
+     "name": "Sain",
+     "class_id": 40,
+     "class": "Cavalier",
+     "level": 5,
+     "exp": 0,
+     "hp": 22,
+     "pow": 9,
+     "skl": 5,
+     "spd": 8,
+     "def": 7,
+     "res": 0,
+     "lck": 5,
+     "con": 9,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 31
+      },
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 38
+      }
+     ],
+     "supports": [
+      {
+       "with": "Kent",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Priscilla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Louise",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Isadora",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 19,
+     "name": "Erk",
+     "class_id": 32,
+     "class": "Mage",
+     "level": 1,
+     "exp": 71,
+     "hp": 17,
+     "pow": 5,
+     "skl": 6,
+     "spd": 7,
+     "def": 2,
+     "res": 4,
+     "lck": 5,
+     "con": 5,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 56,
+       "name": "Thunder",
+       "uses": 31,
+       "max_uses": 35
+      },
+      {
+       "id": 56,
+       "name": "Thunder",
+       "uses": 35,
+       "max_uses": 35
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Anima",
+       "rank": "D",
+       "points": 36
+      }
+     ],
+     "supports": [
+      {
+       "with": "Louise",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Pent",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Priscilla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 8,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 37,
+     "name": "Ninian",
+     "class_id": 64,
+     "class": "Dancer",
+     "level": 1,
+     "exp": 0,
+     "hp": 14,
+     "pow": 0,
+     "skl": 0,
+     "spd": 12,
+     "def": 5,
+     "res": 4,
+     "lck": 10,
+     "con": 4,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Hawkeye",
+       "points": 15,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 40,
+     "name": "Merlinus",
+     "class_id": 89,
+     "class": "Transporter",
+     "level": 2,
+     "exp": null,
+     "hp": 39,
+     "pow": 0,
+     "skl": 16,
+     "spd": 20,
+     "def": 7,
+     "res": 2,
+     "lck": 28,
+     "con": 25,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Dark",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [],
+     "supports": [
+      {
+       "with": "Marcus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vaida",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 47,
+     "name": "Kent",
+     "class_id": 42,
+     "class": "Paladin",
+     "level": 5,
+     "exp": 80,
+     "hp": 35,
+     "pow": 12,
+     "skl": 11,
+     "spd": 12,
+     "def": 12,
+     "res": 6,
+     "lck": 6,
+     "con": 11,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 22,
+       "name": "Steel lance",
+       "uses": 27,
+       "max_uses": 30
+      },
+      {
+       "id": 3,
+       "name": "Steel sword",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 14,
+       "name": "Armorslayer",
+       "uses": 5,
+       "max_uses": 18
+      },
+      {
+       "id": 32,
+       "name": "Steel axe",
+       "uses": 21,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 202
+      },
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 169
+      },
+      {
+       "weapon": "Axe",
+       "rank": "D",
+       "points": 37
+      }
+     ],
+     "supports": [
+      {
+       "with": "Lyn",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Wallace",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Heath",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 27,
+     "name": "Priscilla",
+     "class_id": 44,
+     "class": "Troubadour",
+     "level": 5,
+     "exp": 36,
+     "hp": 17,
+     "pow": 8,
+     "skl": 8,
+     "spd": 10,
+     "def": 4,
+     "res": 6,
+     "lck": 9,
+     "con": 4,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 75,
+       "name": "Mend",
+       "uses": 2,
+       "max_uses": 20
+      },
+      {
+       "id": 87,
+       "name": "Unlock",
+       "uses": 9,
+       "max_uses": 10
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "B",
+       "points": 130
+      }
+     ],
+     "supports": [
+      {
+       "with": "Raven",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Lucius",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Erk",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Heath",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Guy",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 25,
+     "name": "Lowen",
+     "class_id": 40,
+     "class": "Cavalier",
+     "level": 4,
+     "exp": 49,
+     "hp": 25,
+     "pow": 8,
+     "skl": 6,
+     "spd": 8,
+     "def": 11,
+     "res": 2,
+     "lck": 3,
+     "con": 10,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 30,
+       "max_uses": 46
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 19,
+       "max_uses": 20
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 121,
+       "name": "Mine",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 51
+      },
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 32
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Marcus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Isadora",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 9,
+     "name": "Bartre",
+     "class_id": 18,
+     "class": "Fighter",
+     "level": 2,
+     "exp": 97,
+     "hp": 29,
+     "pow": 9,
+     "skl": 5,
+     "spd": 3,
+     "def": 4,
+     "res": 0,
+     "lck": 4,
+     "con": 13,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 40,
+       "name": "Hand axe",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 31,
+       "name": "Iron axe",
+       "uses": 41,
+       "max_uses": 45
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "D",
+       "points": 42
+      }
+     ],
+     "supports": [
+      {
+       "with": "Dorcas",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Raven",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Canas",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Karla",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Renault",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 51,
+     "name": "Dart",
+     "class_id": 58,
+     "class": "Pirate",
+     "level": 8,
+     "exp": 12,
+     "hp": 34,
+     "pow": 12,
+     "skl": 8,
+     "spd": 8,
+     "def": 6,
+     "res": 1,
+     "lck": 3,
+     "con": 10,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 32,
+       "name": "Steel axe",
+       "uses": 29,
+       "max_uses": 30
+      },
+      {
+       "id": 40,
+       "name": "Hand axe",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 111,
+       "name": "Torch",
+       "uses": 3,
+       "max_uses": 5
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "B",
+       "points": 129
+      }
+     ],
+     "supports": [
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Wil",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Geitz",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Karel",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    }
+   ],
+   "convoy": [
+    {
+     "id": 75,
+     "name": "Mend",
+     "uses": 14,
+     "max_uses": 20
+    },
+    {
+     "id": 79,
+     "name": "Restore",
+     "uses": 5,
+     "max_uses": 10
+    },
+    {
+     "id": 79,
+     "name": "Restore",
+     "uses": 10,
+     "max_uses": 10
+    },
+    {
+     "id": 79,
+     "name": "Restore",
+     "uses": 10,
+     "max_uses": 10
+    },
+    {
+     "id": 80,
+     "name": "Silence",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 107,
+     "name": "Vulnerary",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 111,
+     "name": "Torch",
+     "uses": 3,
+     "max_uses": 5
+    },
+    {
+     "id": 114,
+     "name": "Silver card",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 115,
+     "name": "White gem",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 44,
+     "name": "Iron bow",
+     "uses": 9,
+     "max_uses": 45
+    },
+    {
+     "id": 44,
+     "name": "Iron bow",
+     "uses": 28,
+     "max_uses": 45
+    },
+    {
+     "id": 46,
+     "name": "Silver bow",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 51,
+     "name": "Longbow",
+     "uses": 2,
+     "max_uses": 20
+    },
+    {
+     "id": 20,
+     "name": "Iron lance",
+     "uses": 31,
+     "max_uses": 45
+    },
+    {
+     "id": 21,
+     "name": "Slim lance",
+     "uses": 27,
+     "max_uses": 30
+    },
+    {
+     "id": 23,
+     "name": "Silver lance",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 149,
+     "name": "Short spear",
+     "uses": 9,
+     "max_uses": 18
+    },
+    {
+     "id": 68,
+     "name": "Flux",
+     "uses": 24,
+     "max_uses": 45
+    },
+    {
+     "id": 68,
+     "name": "Flux",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 68,
+     "name": "Flux",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 1,
+     "name": "Iron sword",
+     "uses": 42,
+     "max_uses": 46
+    },
+    {
+     "id": 3,
+     "name": "Steel sword",
+     "uses": 28,
+     "max_uses": 30
+    },
+    {
+     "id": 4,
+     "name": "Silver sword",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 4,
+     "name": "Silver sword",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 4,
+     "name": "Silver sword",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 57,
+     "name": "Elfire",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 64,
+     "name": "Divine",
+     "uses": 25,
+     "max_uses": 25
+    },
+    {
+     "id": 64,
+     "name": "Divine",
+     "uses": 25,
+     "max_uses": 25
+    },
+    {
+     "id": 57,
+     "name": "Elfire",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 69,
+     "name": "Luna",
+     "uses": 30,
+     "max_uses": 35
+    },
+    {
+     "id": 128,
+     "name": "Emblem blade",
+     "uses": 60,
+     "max_uses": 60
+    },
+    {
+     "id": 153,
+     "name": "Wind sword",
+     "uses": 40,
+     "max_uses": 40
+    },
+    {
+     "id": 129,
+     "name": "Emblem lance",
+     "uses": 60,
+     "max_uses": 60
+    },
+    {
+     "id": 131,
+     "name": "Emblem bow",
+     "uses": 60,
+     "max_uses": 60
+    },
+    {
+     "id": 22,
+     "name": "Steel lance",
+     "uses": 3,
+     "max_uses": 30
+    },
+    {
+     "id": 4,
+     "name": "Silver sword",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 57,
+     "name": "Elfire",
+     "uses": 24,
+     "max_uses": 30
+    },
+    {
+     "id": 109,
+     "name": "Pure water",
+     "uses": 1,
+     "max_uses": 3
+    },
+    {
+     "id": 74,
+     "name": "Heal",
+     "uses": 22,
+     "max_uses": 30
+    },
+    {
+     "id": 62,
+     "name": "Lightning",
+     "uses": 31,
+     "max_uses": 35
+    },
+    {
+     "id": 4,
+     "name": "Silver sword",
+     "uses": 17,
+     "max_uses": 20
+    },
+    {
+     "id": 4,
+     "name": "Silver sword",
+     "uses": 18,
+     "max_uses": 20
+    },
+    {
+     "id": 36,
+     "name": "Killer axe",
+     "uses": 7,
+     "max_uses": 20
+    },
+    {
+     "id": 43,
+     "name": "Swordslayer",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 23,
+     "name": "Silver lance",
+     "uses": 16,
+     "max_uses": 20
+    },
+    {
+     "id": 107,
+     "name": "Vulnerary",
+     "uses": 2,
+     "max_uses": 3
+    },
+    {
+     "id": 79,
+     "name": "Restore",
+     "uses": 8,
+     "max_uses": 10
+    }
+   ],
+   "records": [
+    {
+     "id": 1,
+     "name": "Eliwood",
+     "times_fallen": 7,
+     "favour": 4181,
+     "turns_acted": 200,
+     "status_views": 27,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 20,
+     "squares_moved": 928,
+     "fell_cause": 0,
+     "exp_gained": 1304,
+     "kills": 33,
+     "battles": 72,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 2,
+     "name": "Hector",
+     "times_fallen": 4,
+     "favour": 4089,
+     "turns_acted": 200,
+     "status_views": 17,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 19,
+     "squares_moved": 794,
+     "fell_cause": 0,
+     "exp_gained": 1606,
+     "kills": 40,
+     "battles": 96,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 8,
+     "name": "Dorcas",
+     "times_fallen": 2,
+     "favour": 4025,
+     "turns_acted": 200,
+     "status_views": 21,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 19,
+     "squares_moved": 930,
+     "fell_cause": 0,
+     "exp_gained": 1314,
+     "kills": 29,
+     "battles": 103,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 9,
+     "name": "Bartre",
+     "times_fallen": 1,
+     "favour": 107,
+     "turns_acted": 28,
+     "status_views": 4,
+     "fell_where": 16,
+     "fell_turn": 3,
+     "deployments": 0,
+     "squares_moved": 84,
+     "fell_cause": 2,
+     "exp_gained": 97,
+     "kills": 2,
+     "battles": 8,
+     "killer": 62,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 11,
+     "name": "Oswin",
+     "times_fallen": 0,
+     "favour": 7506,
+     "turns_acted": 200,
+     "status_views": 29,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 20,
+     "squares_moved": 895,
+     "fell_cause": 0,
+     "exp_gained": 2844,
+     "kills": 105,
+     "battles": 169,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 14,
+     "name": "Rebecca",
+     "times_fallen": 0,
+     "favour": 4501,
+     "turns_acted": 200,
+     "status_views": 31,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 19,
+     "squares_moved": 788,
+     "fell_cause": 0,
+     "exp_gained": 1923,
+     "kills": 36,
+     "battles": 114,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 15,
+     "name": "Louise",
+     "times_fallen": 0,
+     "favour": 993,
+     "turns_acted": 69,
+     "status_views": 9,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 3,
+     "squares_moved": 244,
+     "fell_cause": 0,
+     "exp_gained": 817,
+     "kills": 21,
+     "battles": 38,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 17,
+     "name": "Serra",
+     "times_fallen": 1,
+     "favour": 1614,
+     "turns_acted": 200,
+     "status_views": 23,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 16,
+     "squares_moved": 718,
+     "fell_cause": 0,
+     "exp_gained": 982,
+     "kills": 1,
+     "battles": 7,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 19,
+     "name": "Erk",
+     "times_fallen": 0,
+     "favour": 2,
+     "turns_acted": 19,
+     "status_views": 3,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 2,
+     "squares_moved": 49,
+     "fell_cause": 0,
+     "exp_gained": 71,
+     "kills": 1,
+     "battles": 5,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 21,
+     "name": "Pent",
+     "times_fallen": 7,
+     "favour": 3342,
+     "turns_acted": 156,
+     "status_views": 26,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 7,
+     "squares_moved": 442,
+     "fell_cause": 0,
+     "exp_gained": 1136,
+     "kills": 29,
+     "battles": 33,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 22,
+     "name": "Canas",
+     "times_fallen": 3,
+     "favour": 1962,
+     "turns_acted": 170,
+     "status_views": 18,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 11,
+     "squares_moved": 562,
+     "fell_cause": 0,
+     "exp_gained": 919,
+     "kills": 19,
+     "battles": 40,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 25,
+     "name": "Lowen",
+     "times_fallen": 1,
+     "favour": 327,
+     "turns_acted": 27,
+     "status_views": 3,
+     "fell_where": 15,
+     "fell_turn": 11,
+     "deployments": 0,
+     "squares_moved": 96,
+     "fell_cause": 2,
+     "exp_gained": 249,
+     "kills": 3,
+     "battles": 17,
+     "killer": 64,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 26,
+     "name": "Marcus",
+     "times_fallen": 5,
+     "favour": 7920,
+     "turns_acted": 200,
+     "status_views": 25,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 20,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 1900,
+     "kills": 183,
+     "battles": 247,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 27,
+     "name": "Priscilla",
+     "times_fallen": 1,
+     "favour": 183,
+     "turns_acted": 54,
+     "status_views": 1,
+     "fell_where": 26,
+     "fell_turn": 14,
+     "deployments": 4,
+     "squares_moved": 145,
+     "fell_cause": 2,
+     "exp_gained": 236,
+     "kills": 0,
+     "battles": 4,
+     "killer": 77,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 30,
+     "name": "Fiora",
+     "times_fallen": 1,
+     "favour": 4,
+     "turns_acted": 14,
+     "status_views": 6,
+     "fell_where": 42,
+     "fell_turn": 3,
+     "deployments": 2,
+     "squares_moved": 41,
+     "fell_cause": 2,
+     "exp_gained": 36,
+     "kills": 1,
+     "battles": 4,
+     "killer": 235,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 34,
+     "name": "Hawkeye",
+     "times_fallen": 5,
+     "favour": 3808,
+     "turns_acted": 178,
+     "status_views": 16,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 9,
+     "squares_moved": 523,
+     "fell_cause": 0,
+     "exp_gained": 1600,
+     "kills": 57,
+     "battles": 95,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 35,
+     "name": "Matthew",
+     "times_fallen": 2,
+     "favour": 4,
+     "turns_acted": 96,
+     "status_views": 5,
+     "fell_where": 44,
+     "fell_turn": 1,
+     "deployments": 9,
+     "squares_moved": 345,
+     "fell_cause": 2,
+     "exp_gained": 49,
+     "kills": 1,
+     "battles": 10,
+     "killer": 235,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 37,
+     "name": "Ninian",
+     "times_fallen": 2,
+     "favour": 1151,
+     "turns_acted": 115,
+     "status_views": 18,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 7,
+     "squares_moved": 292,
+     "fell_cause": 0,
+     "exp_gained": 460,
+     "kills": 0,
+     "battles": 10,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 38,
+     "name": "Nils",
+     "times_fallen": 3,
+     "favour": 215,
+     "turns_acted": 29,
+     "status_views": 3,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 62,
+     "fell_cause": 0,
+     "exp_gained": 122,
+     "kills": 0,
+     "battles": 2,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 39,
+     "name": "Athos",
+     "times_fallen": 2,
+     "favour": 170,
+     "turns_acted": 0,
+     "status_views": 1,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 0,
+     "fell_cause": 0,
+     "exp_gained": 0,
+     "kills": 0,
+     "battles": 0,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 40,
+     "name": "Merlinus",
+     "times_fallen": 5,
+     "favour": 714,
+     "turns_acted": 25,
+     "status_views": 2,
+     "fell_where": 39,
+     "fell_turn": 11,
+     "deployments": 19,
+     "squares_moved": 68,
+     "fell_cause": 2,
+     "exp_gained": 0,
+     "kills": 0,
+     "battles": 35,
+     "killer": 112,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 45,
+     "name": "Lyn",
+     "times_fallen": 2,
+     "favour": 2713,
+     "turns_acted": 200,
+     "status_views": 14,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 17,
+     "squares_moved": 719,
+     "fell_cause": 0,
+     "exp_gained": 969,
+     "kills": 29,
+     "battles": 45,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 46,
+     "name": "Wil",
+     "times_fallen": 0,
+     "favour": 3948,
+     "turns_acted": 200,
+     "status_views": 30,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 15,
+     "squares_moved": 583,
+     "fell_cause": 0,
+     "exp_gained": 1763,
+     "kills": 42,
+     "battles": 82,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 47,
+     "name": "Kent",
+     "times_fallen": 2,
+     "favour": 2545,
+     "turns_acted": 177,
+     "status_views": 17,
+     "fell_where": 37,
+     "fell_turn": 4,
+     "deployments": 13,
+     "squares_moved": 659,
+     "fell_cause": 2,
+     "exp_gained": 652,
+     "kills": 26,
+     "battles": 83,
+     "killer": 109,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 48,
+     "name": "Sain",
+     "times_fallen": 0,
+     "favour": 0,
+     "turns_acted": 22,
+     "status_views": 2,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 96,
+     "fell_cause": 0,
+     "exp_gained": 100,
+     "kills": 2,
+     "battles": 2,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 49,
+     "name": "Florina",
+     "times_fallen": 0,
+     "favour": 0,
+     "turns_acted": 25,
+     "status_views": 7,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 2,
+     "squares_moved": 119,
+     "fell_cause": 0,
+     "exp_gained": 63,
+     "kills": 1,
+     "battles": 4,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 51,
+     "name": "Dart",
+     "times_fallen": 1,
+     "favour": 4,
+     "turns_acted": 5,
+     "status_views": 1,
+     "fell_where": 23,
+     "fell_turn": 5,
+     "deployments": 0,
+     "squares_moved": 12,
+     "fell_cause": 2,
+     "exp_gained": 12,
+     "kills": 0,
+     "battles": 5,
+     "killer": 109,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 52,
+     "name": "Isadora",
+     "times_fallen": 1,
+     "favour": 582,
+     "turns_acted": 81,
+     "status_views": 7,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 5,
+     "squares_moved": 330,
+     "fell_cause": 0,
+     "exp_gained": 757,
+     "kills": 23,
+     "battles": 41,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    }
+   ],
+   "chapter_log": [
+    {
+     "chapter_id": 0,
+     "chapter": "Prologue: A Girl from the Plains",
+     "turns": 5,
+     "time": {
+      "seconds": 636,
+      "text": "0:10:36"
+     }
+    },
+    {
+     "chapter_id": 1,
+     "chapter": "Ch. 1: Footsteps of Fate",
+     "turns": 6,
+     "time": {
+      "seconds": 1338,
+      "text": "0:22:18"
+     }
+    },
+    {
+     "chapter_id": 2,
+     "chapter": "Ch. 2: Sword of Spirits",
+     "turns": 8,
+     "time": {
+      "seconds": 1068,
+      "text": "0:17:48"
+     }
+    },
+    {
+     "chapter_id": 3,
+     "chapter": "Ch. 3: Band of Mercenaries",
+     "turns": 6,
+     "time": {
+      "seconds": 1488,
+      "text": "0:24:48"
+     }
+    },
+    {
+     "chapter_id": 4,
+     "chapter": "Ch. 4: In Occupation's Shadow",
+     "turns": 8,
+     "time": {
+      "seconds": 1503,
+      "text": "0:25:03"
+     }
+    },
+    {
+     "chapter_id": 5,
+     "chapter": "Ch. 5: Beyond the Borders",
+     "turns": 6,
+     "time": {
+      "seconds": 1509,
+      "text": "0:25:09"
+     }
+    },
+    {
+     "chapter_id": 6,
+     "chapter": "Ch. 6: Blood of Pride",
+     "turns": 16,
+     "time": {
+      "seconds": 2628,
+      "text": "0:43:48"
+     }
+    },
+    {
+     "chapter_id": 7,
+     "chapter": "Ch. 7: Siblings Abroad",
+     "turns": 11,
+     "time": {
+      "seconds": 2661,
+      "text": "0:44:21"
+     }
+    },
+    {
+     "chapter_id": 9,
+     "chapter": "Ch. 8: Vortex of Strategy",
+     "turns": 10,
+     "time": {
+      "seconds": 1680,
+      "text": "0:28:00"
+     }
+    },
+    {
+     "chapter_id": 10,
+     "chapter": "Ch. 9: A Grim Reunion",
+     "turns": 26,
+     "time": {
+      "seconds": 2895,
+      "text": "0:48:15"
+     }
+    },
+    {
+     "chapter_id": 11,
+     "chapter": "Ch. 10: The Distant Plains",
+     "turns": 14,
+     "time": {
+      "seconds": 2598,
+      "text": "0:43:18"
+     }
+    },
+    {
+     "chapter_id": 12,
+     "chapter": "Ch. 11: Taking Leave",
+     "turns": 7,
+     "time": {
+      "seconds": 1275,
+      "text": "0:21:15"
+     }
+    },
+    {
+     "chapter_id": 14,
+     "chapter": "Ch. 12: Birds of a Feather",
+     "turns": 5,
+     "time": {
+      "seconds": 1341,
+      "text": "0:22:21"
+     }
+    },
+    {
+     "chapter_id": 15,
+     "chapter": "Ch. 13: In Search of Truth",
+     "turns": 13,
+     "time": {
+      "seconds": 2181,
+      "text": "0:36:21"
+     }
+    },
+    {
+     "chapter_id": 16,
+     "chapter": "Ch. 13x: The Peddler Merlinus",
+     "turns": 8,
+     "time": {
+      "seconds": 1404,
+      "text": "0:23:24"
+     }
+    },
+    {
+     "chapter_id": 17,
+     "chapter": "Ch. 14: False Friends",
+     "turns": 12,
+     "time": {
+      "seconds": 3153,
+      "text": "0:52:33"
+     }
+    },
+    {
+     "chapter_id": 19,
+     "chapter": "Ch. 15: Noble Lady of Caelin",
+     "turns": 16,
+     "time": {
+      "seconds": 3321,
+      "text": "0:55:21"
+     }
+    },
+    {
+     "chapter_id": 20,
+     "chapter": "Ch. 16: Whereabouts Unknown",
+     "turns": 19,
+     "time": {
+      "seconds": 3189,
+      "text": "0:53:09"
+     }
+    },
+    {
+     "chapter_id": 21,
+     "chapter": "Ch. 16x: The Port of Badon",
+     "turns": 7,
+     "time": {
+      "seconds": 612,
+      "text": "0:10:12"
+     }
+    },
+    {
+     "chapter_id": 22,
+     "chapter": "Ch. 17: Pirate Ship",
+     "turns": 12,
+     "time": {
+      "seconds": 2730,
+      "text": "0:45:30"
+     }
+    },
+    {
+     "chapter_id": 23,
+     "chapter": "Ch. 18: The Dread Isle",
+     "turns": 12,
+     "time": {
+      "seconds": 3072,
+      "text": "0:51:12"
+     }
+    },
+    {
+     "chapter_id": 24,
+     "chapter": "Ch. 18x: Imprisoner of Magic",
+     "turns": 9,
+     "time": {
+      "seconds": 1734,
+      "text": "0:28:54"
+     }
+    },
+    {
+     "chapter_id": 26,
+     "chapter": "Ch. 19: Dragon's Gate",
+     "turns": 17,
+     "time": {
+      "seconds": 4770,
+      "text": "1:19:30"
+     }
+    },
+    {
+     "chapter_id": 27,
+     "chapter": "Ch. 20: New Resolve",
+     "turns": 9,
+     "time": {
+      "seconds": 3084,
+      "text": "0:51:24"
+     }
+    },
+    {
+     "chapter_id": 28,
+     "chapter": "Ch. 21: Kinship's Bond",
+     "turns": 7,
+     "time": {
+      "seconds": 2532,
+      "text": "0:42:12"
+     }
+    },
+    {
+     "chapter_id": 29,
+     "chapter": "Ch. 22: Living Legend",
+     "turns": 6,
+     "time": {
+      "seconds": 1686,
+      "text": "0:28:06"
+     }
+    },
+    {
+     "chapter_id": 31,
+     "chapter": "Ch. 23: Four-Fanged Offense",
+     "turns": 12,
+     "time": {
+      "seconds": 4083,
+      "text": "1:08:03"
+     }
+    },
+    {
+     "chapter_id": 34,
+     "chapter": "Ch. 24: Unfulfilled Heart",
+     "turns": 12,
+     "time": {
+      "seconds": 3510,
+      "text": "0:58:30"
+     }
+    },
+    {
+     "chapter_id": 36,
+     "chapter": "Ch. 25: Pale Flower of Darkness",
+     "turns": 28,
+     "time": {
+      "seconds": 5109,
+      "text": "1:25:09"
+     }
+    },
+    {
+     "chapter_id": 37,
+     "chapter": "Ch. 26: Battle before Dawn",
+     "turns": 16,
+     "time": {
+      "seconds": 3309,
+      "text": "0:55:09"
+     }
+    },
+    {
+     "chapter_id": 39,
+     "chapter": "Ch. 27: Cog of Destiny",
+     "turns": 23,
+     "time": {
+      "seconds": 6828,
+      "text": "1:53:48"
+     }
+    },
+    {
+     "chapter_id": 40,
+     "chapter": "Ch. 28: Valorous Roland",
+     "turns": 22,
+     "time": {
+      "seconds": 3888,
+      "text": "1:04:48"
+     }
+    },
+    {
+     "chapter_id": 42,
+     "chapter": "Ch. 29: Sands of Time",
+     "turns": 12,
+     "time": {
+      "seconds": 4008,
+      "text": "1:06:48"
+     }
+    },
+    {
+     "chapter_id": 43,
+     "chapter": "Ch. 29x: Battle Preparations",
+     "turns": 6,
+     "time": {
+      "seconds": 1758,
+      "text": "0:29:18"
+     }
+    },
+    {
+     "chapter_id": 44,
+     "chapter": "Ch. 30: Victory or Death",
+     "turns": 26,
+     "time": {
+      "seconds": 7305,
+      "text": "2:01:45"
+     }
+    }
+   ],
+   "permanent_flags": [
+    5,
+    6,
+    7,
+    30,
+    34,
+    35,
+    36,
+    43,
+    48,
+    50,
+    53,
+    54,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "slot": 2,
+   "used": true,
+   "time": {
+    "seconds": 66405,
+    "text": "18:26:45"
+   },
+   "gold": 17995,
+   "chapter_id": 47,
+   "chapter": "Final Chapter: Light",
+   "turn": 4,
+   "route": "Eliwood",
+   "hector": false,
+   "difficulty": "Normal",
+   "completed": true,
+   "preparing": false,
+   "playthrough": 2,
+   "settings": {
+    "Animation": "Off",
+    "Game speed": "Fast",
+    "Text speed": "Fast",
+    "Terrain window": "On",
+    "Unit window": "Panel",
+    "Combat preview": "Strategic",
+    "Show objective": "On",
+    "Subtitle help": "On",
+    "Auto cursor": "Off",
+    "Auto end turns": "Off",
+    "Music": "On",
+    "Sound effects": "On",
+    "Window colour": "1"
+   },
+   "tactician": "Tom",
+   "total_gold": 313153,
+   "birth_month": "July",
+   "blood_type": "A",
+   "gender": "male",
+   "tactician_stars": 69,
+   "units": [
+    {
+     "id": 1,
+     "name": "Eliwood",
+     "class_id": 7,
+     "class": "Knight Lord",
+     "level": 17,
+     "exp": 90,
+     "hp": 60,
+     "pow": 24,
+     "skl": 26,
+     "spd": 21,
+     "def": 17,
+     "res": 20,
+     "lck": 26,
+     "con": 13,
+     "mov": 7,
+     "con_bonus": 4,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [
+      "skl",
+      "hp"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 132,
+       "name": "Durandal",
+       "uses": 5,
+       "max_uses": 20
+      },
+      {
+       "id": 20,
+       "name": "Iron lance",
+       "uses": 39,
+       "max_uses": 45
+      },
+      {
+       "id": 9,
+       "name": "Rapier",
+       "uses": 12,
+       "max_uses": 40
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 2,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 40
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 164,
+       "level": "B"
+      },
+      {
+       "with": "Lyn",
+       "points": 58,
+       "level": ""
+      },
+      {
+       "with": "Ninian",
+       "points": 80,
+       "level": ""
+      },
+      {
+       "with": "Marcus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 38,
+     "name": "Nils",
+     "class_id": 65,
+     "class": "Bard",
+     "level": 8,
+     "exp": 57,
+     "hp": 17,
+     "pow": 1,
+     "skl": 0,
+     "spd": 17,
+     "def": 5,
+     "res": 9,
+     "lck": 16,
+     "con": 3,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 125,
+       "name": "Ninis's Grace",
+       "uses": 13,
+       "max_uses": 15
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 110,
+       "name": "Antitoxin",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 135,
+       "name": "Earth seal",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [],
+     "supports": [],
+     "position": null
+    },
+    {
+     "id": 2,
+     "name": "Hector",
+     "class_id": 9,
+     "class": "Great Lord",
+     "level": 10,
+     "exp": 55,
+     "hp": 47,
+     "pow": 23,
+     "skl": 21,
+     "spd": 20,
+     "def": 19,
+     "res": 13,
+     "lck": 10,
+     "con": 15,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 133,
+       "name": "Armads",
+       "uses": 21,
+       "max_uses": 25
+      },
+      {
+       "id": 40,
+       "name": "Hand axe",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 146,
+       "name": "Basilikos",
+       "uses": 25,
+       "max_uses": 25
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 36
+      },
+      {
+       "weapon": "Axe",
+       "rank": "A",
+       "points": 250
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 164,
+       "level": "B"
+      },
+      {
+       "with": "Lyn",
+       "points": 84,
+       "level": "C"
+      },
+      {
+       "with": "Oswin",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Matthew",
+       "points": 93,
+       "level": "C"
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 34,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 45,
+     "name": "Lyn",
+     "class_id": 8,
+     "class": "Blade Lord",
+     "level": 14,
+     "exp": 91,
+     "hp": 51,
+     "pow": 18,
+     "skl": 26,
+     "spd": 30,
+     "def": 9,
+     "res": 13,
+     "lck": 16,
+     "con": 6,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 51,
+       "name": "Longbow",
+       "uses": 17,
+       "max_uses": 20
+      },
+      {
+       "id": 44,
+       "name": "Iron bow",
+       "uses": 32,
+       "max_uses": 45
+      },
+      {
+       "id": 140,
+       "name": "Sol Katti",
+       "uses": 28,
+       "max_uses": 30
+      },
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 6,
+       "max_uses": 46
+      },
+      {
+       "id": 67,
+       "name": "Luce",
+       "uses": 25,
+       "max_uses": 25
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Bow",
+       "rank": "D",
+       "points": 54
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 58,
+       "level": ""
+      },
+      {
+       "with": "Hector",
+       "points": 84,
+       "level": "C"
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rath",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Kent",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Wil",
+       "points": 117,
+       "level": "C"
+      },
+      {
+       "with": "Wallace",
+       "points": 15,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 39,
+     "name": "Athos",
+     "class_id": 66,
+     "class": "Archsage",
+     "level": 20,
+     "exp": null,
+     "hp": 40,
+     "pow": 30,
+     "skl": 24,
+     "spd": 20,
+     "def": 20,
+     "res": 28,
+     "lck": 25,
+     "con": 9,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [
+      "pow",
+      "def"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 73,
+       "name": "Gespenst",
+       "uses": 23,
+       "max_uses": 25
+      },
+      {
+       "id": 134,
+       "name": "Aureola",
+       "uses": 19,
+       "max_uses": 20
+      },
+      {
+       "id": 60,
+       "name": "Forblaze",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 127,
+       "name": "Set's Litany",
+       "uses": 15,
+       "max_uses": 15
+      },
+      {
+       "id": 144,
+       "name": "Regal blade",
+       "uses": 25,
+       "max_uses": 25
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Anima",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Light",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Dark",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [],
+     "position": null
+    },
+    {
+     "id": 46,
+     "name": "Wil",
+     "class_id": 26,
+     "class": "Sniper",
+     "level": 14,
+     "exp": 17,
+     "hp": 42,
+     "pow": 19,
+     "skl": 24,
+     "spd": 22,
+     "def": 14,
+     "res": 7,
+     "lck": 19,
+     "con": 7,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 46,
+       "name": "Silver bow",
+       "uses": 12,
+       "max_uses": 20
+      },
+      {
+       "id": 131,
+       "name": "Emblem bow",
+       "uses": 30,
+       "max_uses": 60
+      },
+      {
+       "id": 51,
+       "name": "Longbow",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 123,
+       "name": "Iron rune",
+       "uses": null,
+       "max_uses": null
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Lyn",
+       "points": 117,
+       "level": "C"
+      },
+      {
+       "with": "Rebecca",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rath",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dart",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Wallace",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Raven",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 22,
+     "name": "Canas",
+     "class_id": 38,
+     "class": "Druid",
+     "level": 16,
+     "exp": 6,
+     "hp": 38,
+     "pow": 16,
+     "skl": 15,
+     "spd": 14,
+     "def": 13,
+     "res": 21,
+     "lck": 14,
+     "con": 8,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 74,
+       "name": "Heal",
+       "uses": 14,
+       "max_uses": 30
+      },
+      {
+       "id": 68,
+       "name": "Flux",
+       "uses": 38,
+       "max_uses": 45
+      },
+      {
+       "id": 70,
+       "name": "Nosferatu",
+       "uses": 19,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 2,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "D",
+       "points": 33
+      },
+      {
+       "weapon": "Dark",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Pent",
+       "points": 45,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Renault",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Bartre",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vaida",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 17,
+     "name": "Serra",
+     "class_id": 29,
+     "class": "Cleric",
+     "level": 20,
+     "exp": null,
+     "hp": 25,
+     "pow": 12,
+     "skl": 9,
+     "spd": 14,
+     "def": 8,
+     "res": 18,
+     "lck": 19,
+     "con": 4,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 75,
+       "name": "Mend",
+       "uses": 3,
+       "max_uses": 20
+      },
+      {
+       "id": 79,
+       "name": "Restore",
+       "uses": 6,
+       "max_uses": 10
+      },
+      {
+       "id": 84,
+       "name": "Rescue",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 75,
+       "name": "Mend",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 34,
+       "level": ""
+      },
+      {
+       "with": "Matthew",
+       "points": 56,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lucius",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Erk",
+       "points": 2,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 34,
+     "name": "Hawkeye",
+     "class_id": 59,
+     "class": "Berserker",
+     "level": 19,
+     "exp": 88,
+     "hp": 58,
+     "pow": 23,
+     "skl": 21,
+     "spd": 17,
+     "def": 19,
+     "res": 15,
+     "lck": 22,
+     "con": 16,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 15,
+       "max_uses": 20
+      },
+      {
+       "id": 41,
+       "name": "Tomahawk",
+       "uses": 3,
+       "max_uses": 15
+      },
+      {
+       "id": 43,
+       "name": "Swordslayer",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 2,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ninian",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Pent",
+       "points": 44,
+       "level": ""
+      },
+      {
+       "with": "Louise",
+       "points": 50,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 15,
+     "name": "Louise",
+     "class_id": 27,
+     "class": "Sniper",
+     "level": 16,
+     "exp": 25,
+     "hp": 34,
+     "pow": 18,
+     "skl": 17,
+     "spd": 22,
+     "def": 10,
+     "res": 17,
+     "lck": 19,
+     "con": 6,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 51,
+       "name": "Longbow",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 147,
+       "name": "Rienfleche",
+       "uses": 21,
+       "max_uses": 25
+      },
+      {
+       "id": 46,
+       "name": "Silver bow",
+       "uses": 14,
+       "max_uses": 20
+      },
+      {
+       "id": 48,
+       "name": "Killer bow",
+       "uses": 15,
+       "max_uses": 20
+      },
+      {
+       "id": 44,
+       "name": "Iron bow",
+       "uses": 41,
+       "max_uses": 45
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Pent",
+       "points": 241,
+       "level": "A"
+      },
+      {
+       "with": "Erk",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Hawkeye",
+       "points": 50,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Guy",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Heath",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 21,
+     "name": "Pent",
+     "class_id": 34,
+     "class": "Sage",
+     "level": 20,
+     "exp": null,
+     "hp": 39,
+     "pow": 23,
+     "skl": 23,
+     "spd": 26,
+     "def": 17,
+     "res": 21,
+     "lck": 18,
+     "con": 8,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 77,
+       "name": "Physic",
+       "uses": 8,
+       "max_uses": 15
+      },
+      {
+       "id": 59,
+       "name": "Fimbulvetr",
+       "uses": 12,
+       "max_uses": 20
+      },
+      {
+       "id": 76,
+       "name": "Recover",
+       "uses": 12,
+       "max_uses": 15
+      },
+      {
+       "id": 138,
+       "name": "Emblem seal",
+       "uses": 1,
+       "max_uses": 1
+      },
+      {
+       "id": 145,
+       "name": "Rex Hasta",
+       "uses": 25,
+       "max_uses": 25
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "A",
+       "points": 211
+      },
+      {
+       "weapon": "Anima",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Louise",
+       "points": 241,
+       "level": "A"
+      },
+      {
+       "with": "Erk",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Canas",
+       "points": 45,
+       "level": ""
+      },
+      {
+       "with": "Hawkeye",
+       "points": 44,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 7,
+     "name": "Karel",
+     "class_id": 16,
+     "class": "Swordmaster",
+     "level": 16,
+     "exp": 9,
+     "hp": 34,
+     "pow": 18,
+     "skl": 28,
+     "spd": 22,
+     "def": 14,
+     "res": 14,
+     "lck": 16,
+     "con": 9,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 18,
+       "name": "Lancereaver",
+       "uses": 10,
+       "max_uses": 15
+      },
+      {
+       "id": 4,
+       "name": "Silver sword",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 61,
+       "name": "Excalibur",
+       "uses": 25,
+       "max_uses": 25
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 238
+      }
+     ],
+     "supports": [
+      {
+       "with": "Guy",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Geitz",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Karla",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Dart",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lucius",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 35,
+     "name": "Matthew",
+     "class_id": 60,
+     "class": "Thief",
+     "level": 20,
+     "exp": null,
+     "hp": 31,
+     "pow": 12,
+     "skl": 9,
+     "spd": 20,
+     "def": 4,
+     "res": 3,
+     "lck": 10,
+     "con": 7,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": true,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 25,
+       "max_uses": 46
+      },
+      {
+       "id": 106,
+       "name": "Lockpick",
+       "uses": 1,
+       "max_uses": 15
+      },
+      {
+       "id": 105,
+       "name": "Door key",
+       "uses": 1,
+       "max_uses": 1
+      },
+      {
+       "id": 105,
+       "name": "Door key",
+       "uses": 1,
+       "max_uses": 1
+      },
+      {
+       "id": 120,
+       "name": "Chest key",
+       "uses": 3,
+       "max_uses": 5
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 181
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 93,
+       "level": "C"
+      },
+      {
+       "with": "Jaffar",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Guy",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 56,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Legault",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 40,
+     "name": "Merlinus",
+     "class_id": 68,
+     "class": "Transporter",
+     "level": 18,
+     "exp": null,
+     "hp": 33,
+     "pow": 0,
+     "skl": 15,
+     "spd": 16,
+     "def": 9,
+     "res": 5,
+     "lck": 25,
+     "con": 25,
+     "mov": 0,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Dark",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [],
+     "supports": [
+      {
+       "with": "Marcus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vaida",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 37,
+     "name": "Ninian",
+     "class_id": 64,
+     "class": "Dancer",
+     "level": 1,
+     "exp": 0,
+     "hp": 14,
+     "pow": 0,
+     "skl": 0,
+     "spd": 12,
+     "def": 5,
+     "res": 4,
+     "lck": 10,
+     "con": 4,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 80,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Hawkeye",
+       "points": 15,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 52,
+     "name": "Isadora",
+     "class_id": 43,
+     "class": "Paladin",
+     "level": 8,
+     "exp": 1,
+     "hp": 34,
+     "pow": 13,
+     "skl": 16,
+     "spd": 20,
+     "def": 8,
+     "res": 6,
+     "lck": 13,
+     "con": 6,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Dark",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 149,
+       "name": "Short spear",
+       "uses": 10,
+       "max_uses": 18
+      },
+      {
+       "id": 31,
+       "name": "Iron axe",
+       "uses": 22,
+       "max_uses": 45
+      },
+      {
+       "id": 4,
+       "name": "Silver sword",
+       "uses": 1,
+       "max_uses": 20
+      },
+      {
+       "id": 149,
+       "name": "Short spear",
+       "uses": 18,
+       "max_uses": 18
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 211
+      },
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 153
+      },
+      {
+       "weapon": "Axe",
+       "rank": "D",
+       "points": 52
+      }
+     ],
+     "supports": [
+      {
+       "with": "Legault",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Marcus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 40,
+       "level": ""
+      },
+      {
+       "with": "Geitz",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Renault",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 9,
+     "name": "Bartre",
+     "class_id": 18,
+     "class": "Fighter",
+     "level": 6,
+     "exp": 74,
+     "hp": 33,
+     "pow": 13,
+     "skl": 7,
+     "spd": 5,
+     "def": 6,
+     "res": 1,
+     "lck": 7,
+     "con": 13,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 130,
+       "name": "Emblem axe",
+       "uses": 53,
+       "max_uses": 60
+      },
+      {
+       "id": 40,
+       "name": "Hand axe",
+       "uses": 14,
+       "max_uses": 20
+      },
+      {
+       "id": 37,
+       "name": "Halberd",
+       "uses": 17,
+       "max_uses": 18
+      },
+      {
+       "id": 31,
+       "name": "Iron axe",
+       "uses": 33,
+       "max_uses": 45
+      },
+      {
+       "id": 114,
+       "name": "Silver card",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "C",
+       "points": 73
+      }
+     ],
+     "supports": [
+      {
+       "with": "Dorcas",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Raven",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Canas",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Karla",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Renault",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 11,
+     "name": "Oswin",
+     "class_id": 20,
+     "class": "Knight",
+     "level": 14,
+     "exp": 2,
+     "hp": 33,
+     "pow": 15,
+     "skl": 11,
+     "spd": 6,
+     "def": 15,
+     "res": 3,
+     "lck": 4,
+     "con": 14,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 12,
+       "max_uses": 20
+      },
+      {
+       "id": 129,
+       "name": "Emblem lance",
+       "uses": 51,
+       "max_uses": 60
+      },
+      {
+       "id": 20,
+       "name": "Iron lance",
+       "uses": 34,
+       "max_uses": 45
+      },
+      {
+       "id": 120,
+       "name": "Chest key",
+       "uses": 5,
+       "max_uses": 5
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 168
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Matthew",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Priscilla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dorcas",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 49,
+     "name": "Florina",
+     "class_id": 50,
+     "class": "Peg Knight",
+     "level": 1,
+     "exp": 80,
+     "hp": 17,
+     "pow": 5,
+     "skl": 7,
+     "spd": 9,
+     "def": 4,
+     "res": 4,
+     "lck": 7,
+     "con": 4,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 19,
+       "max_uses": 20
+      },
+      {
+       "id": 21,
+       "name": "Slim lance",
+       "uses": 30,
+       "max_uses": 30
+      },
+      {
+       "id": 117,
+       "name": "Red gem",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 37
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lyn",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Ninian",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 48,
+     "name": "Sain",
+     "class_id": 40,
+     "class": "Cavalier",
+     "level": 4,
+     "exp": 81,
+     "hp": 22,
+     "pow": 10,
+     "skl": 4,
+     "spd": 6,
+     "def": 9,
+     "res": 1,
+     "lck": 5,
+     "con": 9,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 148,
+       "name": "Heavy spear",
+       "uses": 12,
+       "max_uses": 16
+      },
+      {
+       "id": 22,
+       "name": "Steel lance",
+       "uses": 24,
+       "max_uses": 30
+      },
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 46,
+       "max_uses": 46
+      },
+      {
+       "id": 27,
+       "name": "Horseslayer",
+       "uses": 16,
+       "max_uses": 16
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "E",
+       "points": 18
+      },
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 54
+      }
+     ],
+     "supports": [
+      {
+       "with": "Kent",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Priscilla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Louise",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Isadora",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 26,
+     "name": "Marcus",
+     "class_id": 42,
+     "class": "Paladin",
+     "level": 7,
+     "exp": 98,
+     "hp": 37,
+     "pow": 16,
+     "skl": 16,
+     "spd": 13,
+     "def": 12,
+     "res": 11,
+     "lck": 11,
+     "con": 11,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 23,
+       "name": "Silver lance",
+       "uses": 2,
+       "max_uses": 20
+      },
+      {
+       "id": 153,
+       "name": "Wind sword",
+       "uses": 40,
+       "max_uses": 40
+      },
+      {
+       "id": 22,
+       "name": "Steel lance",
+       "uses": 16,
+       "max_uses": 30
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 1,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 209
+      },
+      {
+       "weapon": "Lance",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Axe",
+       "rank": "B",
+       "points": 121
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Merlinus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Isadora",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 20,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 25,
+     "name": "Lowen",
+     "class_id": 40,
+     "class": "Cavalier",
+     "level": 6,
+     "exp": 75,
+     "hp": 27,
+     "pow": 8,
+     "skl": 6,
+     "spd": 7,
+     "def": 7,
+     "res": 1,
+     "lck": 4,
+     "con": 10,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 27,
+       "max_uses": 46
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 10,
+       "max_uses": 20
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 2,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 59
+      },
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 45
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Marcus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Isadora",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 14,
+     "name": "Rebecca",
+     "class_id": 25,
+     "class": "Archer",
+     "level": 3,
+     "exp": 32,
+     "hp": 18,
+     "pow": 5,
+     "skl": 5,
+     "spd": 7,
+     "def": 3,
+     "res": 2,
+     "lck": 6,
+     "con": 5,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 44,
+       "name": "Iron bow",
+       "uses": 31,
+       "max_uses": 45
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 5,
+       "name": "Iron blade",
+       "uses": 35,
+       "max_uses": 35
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "D",
+       "points": 49
+      }
+     ],
+     "supports": [
+      {
+       "with": "Wil",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dart",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Louise",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Raven",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 47,
+     "name": "Kent",
+     "class_id": 40,
+     "class": "Cavalier",
+     "level": 8,
+     "exp": 59,
+     "hp": 27,
+     "pow": 9,
+     "skl": 10,
+     "spd": 9,
+     "def": 6,
+     "res": 2,
+     "lck": 2,
+     "con": 9,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 3,
+       "name": "Steel sword",
+       "uses": 27,
+       "max_uses": 30
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "C",
+       "points": 83
+      },
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 44
+      }
+     ],
+     "supports": [
+      {
+       "with": "Lyn",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Wallace",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Heath",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 8,
+     "name": "Dorcas",
+     "class_id": 18,
+     "class": "Fighter",
+     "level": 6,
+     "exp": 56,
+     "hp": 33,
+     "pow": 9,
+     "skl": 10,
+     "spd": 6,
+     "def": 3,
+     "res": 0,
+     "lck": 5,
+     "con": 14,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 32,
+       "name": "Steel axe",
+       "uses": 28,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "C",
+       "points": 118
+      }
+     ],
+     "supports": [
+      {
+       "with": "Bartre",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Geitz",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vaida",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 44,
+     "name": "Wallace",
+     "class_id": 22,
+     "class": "General",
+     "level": 2,
+     "exp": 47,
+     "hp": 35,
+     "pow": 16,
+     "skl": 9,
+     "spd": 8,
+     "def": 17,
+     "res": 5,
+     "lck": 11,
+     "con": 15,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "A",
+       "points": 222
+      },
+      {
+       "weapon": "Axe",
+       "rank": "E",
+       "points": 15
+      }
+     ],
+     "supports": [
+      {
+       "with": "Lyn",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Renault",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Wil",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vaida",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Kent",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    },
+    {
+     "id": 20,
+     "name": "Nino",
+     "class_id": 33,
+     "class": "Mage",
+     "level": 5,
+     "exp": 0,
+     "hp": 19,
+     "pow": 7,
+     "skl": 8,
+     "spd": 11,
+     "def": 4,
+     "res": 7,
+     "lck": 10,
+     "con": 3,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 57,
+       "name": "Elfire",
+       "uses": 27,
+       "max_uses": 30
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Anima",
+       "rank": "C",
+       "points": 71
+      }
+     ],
+     "supports": [
+      {
+       "with": "Jaffar",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Erk",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Merlinus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Legault",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Canas",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    }
+   ],
+   "convoy": [
+    {
+     "id": 74,
+     "name": "Heal",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 74,
+     "name": "Heal",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 75,
+     "name": "Mend",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 75,
+     "name": "Mend",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 75,
+     "name": "Mend",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 79,
+     "name": "Restore",
+     "uses": 10,
+     "max_uses": 10
+    },
+    {
+     "id": 80,
+     "name": "Silence",
+     "uses": 3,
+     "max_uses": 3
+    },
+    {
+     "id": 87,
+     "name": "Unlock",
+     "uses": 10,
+     "max_uses": 10
+    },
+    {
+     "id": 20,
+     "name": "Iron lance",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 22,
+     "name": "Steel lance",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 22,
+     "name": "Steel lance",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 23,
+     "name": "Silver lance",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 23,
+     "name": "Silver lance",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 26,
+     "name": "Killer lance",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 26,
+     "name": "Killer lance",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 26,
+     "name": "Killer lance",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 28,
+     "name": "Javelin",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 28,
+     "name": "Javelin",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 28,
+     "name": "Javelin",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 30,
+     "name": "Axereaver",
+     "uses": 15,
+     "max_uses": 15
+    },
+    {
+     "id": 30,
+     "name": "Axereaver",
+     "uses": 15,
+     "max_uses": 15
+    },
+    {
+     "id": 30,
+     "name": "Axereaver",
+     "uses": 15,
+     "max_uses": 15
+    },
+    {
+     "id": 44,
+     "name": "Iron bow",
+     "uses": 27,
+     "max_uses": 45
+    },
+    {
+     "id": 44,
+     "name": "Iron bow",
+     "uses": 29,
+     "max_uses": 45
+    },
+    {
+     "id": 44,
+     "name": "Iron bow",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 45,
+     "name": "Steel bow",
+     "uses": 6,
+     "max_uses": 30
+    },
+    {
+     "id": 46,
+     "name": "Silver bow",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 48,
+     "name": "Killer bow",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 48,
+     "name": "Killer bow",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 50,
+     "name": "Short bow",
+     "uses": 5,
+     "max_uses": 22
+    },
+    {
+     "id": 100,
+     "name": "Knight crest",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 102,
+     "name": "Elysian whip",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 105,
+     "name": "Door key",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 111,
+     "name": "Torch",
+     "uses": 5,
+     "max_uses": 5
+    },
+    {
+     "id": 111,
+     "name": "Torch",
+     "uses": 5,
+     "max_uses": 5
+    },
+    {
+     "id": 31,
+     "name": "Iron axe",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 33,
+     "name": "Silver axe",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 33,
+     "name": "Silver axe",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 36,
+     "name": "Killer axe",
+     "uses": 8,
+     "max_uses": 20
+    },
+    {
+     "id": 38,
+     "name": "Hammer",
+     "uses": 9,
+     "max_uses": 20
+    },
+    {
+     "id": 40,
+     "name": "Hand axe",
+     "uses": 4,
+     "max_uses": 20
+    },
+    {
+     "id": 40,
+     "name": "Hand axe",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 42,
+     "name": "Swordreaver",
+     "uses": 15,
+     "max_uses": 15
+    },
+    {
+     "id": 89,
+     "name": "Dragon axe",
+     "uses": 8,
+     "max_uses": 40
+    },
+    {
+     "id": 68,
+     "name": "Flux",
+     "uses": 6,
+     "max_uses": 45
+    },
+    {
+     "id": 68,
+     "name": "Flux",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 68,
+     "name": "Flux",
+     "uses": 45,
+     "max_uses": 45
+    },
+    {
+     "id": 55,
+     "name": "Fire",
+     "uses": 40,
+     "max_uses": 40
+    },
+    {
+     "id": 56,
+     "name": "Thunder",
+     "uses": 35,
+     "max_uses": 35
+    },
+    {
+     "id": 63,
+     "name": "Shine",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 66,
+     "name": "Aura",
+     "uses": 20,
+     "max_uses": 20
+    },
+    {
+     "id": 62,
+     "name": "Lightning",
+     "uses": 35,
+     "max_uses": 35
+    },
+    {
+     "id": 40,
+     "name": "Hand axe",
+     "uses": 14,
+     "max_uses": 20
+    },
+    {
+     "id": 31,
+     "name": "Iron axe",
+     "uses": 14,
+     "max_uses": 45
+    },
+    {
+     "id": 42,
+     "name": "Swordreaver",
+     "uses": 15,
+     "max_uses": 15
+    },
+    {
+     "id": 64,
+     "name": "Divine",
+     "uses": 25,
+     "max_uses": 25
+    },
+    {
+     "id": 63,
+     "name": "Shine",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 57,
+     "name": "Elfire",
+     "uses": 30,
+     "max_uses": 30
+    },
+    {
+     "id": 104,
+     "name": "Chest key",
+     "uses": 1,
+     "max_uses": 1
+    },
+    {
+     "id": 56,
+     "name": "Thunder",
+     "uses": 6,
+     "max_uses": 35
+    },
+    {
+     "id": 1,
+     "name": "Iron sword",
+     "uses": 11,
+     "max_uses": 46
+    }
+   ],
+   "records": [
+    {
+     "id": 1,
+     "name": "Eliwood",
+     "times_fallen": 0,
+     "favour": 8122,
+     "turns_acted": 200,
+     "status_views": 23,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 20,
+     "squares_moved": 1000,
+     "fell_cause": 0,
+     "exp_gained": 3590,
+     "kills": 104,
+     "battles": 178,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 2,
+     "name": "Hector",
+     "times_fallen": 3,
+     "favour": 6272,
+     "turns_acted": 200,
+     "status_views": 22,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 20,
+     "squares_moved": 875,
+     "fell_cause": 0,
+     "exp_gained": 2855,
+     "kills": 68,
+     "battles": 123,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 7,
+     "name": "Karel",
+     "times_fallen": 1,
+     "favour": 1295,
+     "turns_acted": 93,
+     "status_views": 8,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 5,
+     "squares_moved": 309,
+     "fell_cause": 0,
+     "exp_gained": 809,
+     "kills": 19,
+     "battles": 43,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 8,
+     "name": "Dorcas",
+     "times_fallen": 1,
+     "favour": 4,
+     "turns_acted": 15,
+     "status_views": 1,
+     "fell_where": 14,
+     "fell_turn": 6,
+     "deployments": 0,
+     "squares_moved": 38,
+     "fell_cause": 2,
+     "exp_gained": 39,
+     "kills": 1,
+     "battles": 5,
+     "killer": 66,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 9,
+     "name": "Bartre",
+     "times_fallen": 2,
+     "favour": 1394,
+     "turns_acted": 144,
+     "status_views": 8,
+     "fell_where": 29,
+     "fell_turn": 2,
+     "deployments": 10,
+     "squares_moved": 417,
+     "fell_cause": 2,
+     "exp_gained": 474,
+     "kills": 9,
+     "battles": 39,
+     "killer": 84,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 11,
+     "name": "Oswin",
+     "times_fallen": 2,
+     "favour": 1361,
+     "turns_acted": 119,
+     "status_views": 10,
+     "fell_where": 26,
+     "fell_turn": 13,
+     "deployments": 7,
+     "squares_moved": 313,
+     "fell_cause": 2,
+     "exp_gained": 502,
+     "kills": 13,
+     "battles": 39,
+     "killer": 109,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 14,
+     "name": "Rebecca",
+     "times_fallen": 1,
+     "favour": 374,
+     "turns_acted": 34,
+     "status_views": 1,
+     "fell_where": 17,
+     "fell_turn": 8,
+     "deployments": 1,
+     "squares_moved": 105,
+     "fell_cause": 2,
+     "exp_gained": 232,
+     "kills": 4,
+     "battles": 18,
+     "killer": 228,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 15,
+     "name": "Louise",
+     "times_fallen": 4,
+     "favour": 2368,
+     "turns_acted": 120,
+     "status_views": 3,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 7,
+     "squares_moved": 399,
+     "fell_cause": 0,
+     "exp_gained": 1225,
+     "kills": 31,
+     "battles": 48,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 17,
+     "name": "Serra",
+     "times_fallen": 2,
+     "favour": 3286,
+     "turns_acted": 200,
+     "status_views": 12,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 19,
+     "squares_moved": 812,
+     "fell_cause": 0,
+     "exp_gained": 1632,
+     "kills": 0,
+     "battles": 19,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 20,
+     "name": "Nino",
+     "times_fallen": 1,
+     "favour": 4,
+     "turns_acted": 5,
+     "status_views": 1,
+     "fell_where": 37,
+     "fell_turn": 11,
+     "deployments": 0,
+     "squares_moved": 20,
+     "fell_cause": 2,
+     "exp_gained": 0,
+     "kills": 0,
+     "battles": 1,
+     "killer": 81,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 21,
+     "name": "Pent",
+     "times_fallen": 2,
+     "favour": 2898,
+     "turns_acted": 121,
+     "status_views": 10,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 7,
+     "squares_moved": 431,
+     "fell_cause": 0,
+     "exp_gained": 1400,
+     "kills": 45,
+     "battles": 57,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 22,
+     "name": "Canas",
+     "times_fallen": 5,
+     "favour": 5015,
+     "turns_acted": 200,
+     "status_views": 18,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 16,
+     "squares_moved": 763,
+     "fell_cause": 0,
+     "exp_gained": 2012,
+     "kills": 57,
+     "battles": 93,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 25,
+     "name": "Lowen",
+     "times_fallen": 1,
+     "favour": 783,
+     "turns_acted": 40,
+     "status_views": 1,
+     "fell_where": 17,
+     "fell_turn": 9,
+     "deployments": 1,
+     "squares_moved": 135,
+     "fell_cause": 2,
+     "exp_gained": 475,
+     "kills": 12,
+     "battles": 27,
+     "killer": 69,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 26,
+     "name": "Marcus",
+     "times_fallen": 2,
+     "favour": 1783,
+     "turns_acted": 94,
+     "status_views": 7,
+     "fell_where": 21,
+     "fell_turn": 19,
+     "deployments": 4,
+     "squares_moved": 353,
+     "fell_cause": 6,
+     "exp_gained": 698,
+     "kills": 37,
+     "battles": 53,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 34,
+     "name": "Hawkeye",
+     "times_fallen": 0,
+     "favour": 3118,
+     "turns_acted": 124,
+     "status_views": 10,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 9,
+     "squares_moved": 460,
+     "fell_cause": 0,
+     "exp_gained": 1588,
+     "kills": 45,
+     "battles": 59,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 35,
+     "name": "Matthew",
+     "times_fallen": 2,
+     "favour": 3987,
+     "turns_acted": 200,
+     "status_views": 19,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 18,
+     "squares_moved": 898,
+     "fell_cause": 0,
+     "exp_gained": 1606,
+     "kills": 45,
+     "battles": 90,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 37,
+     "name": "Ninian",
+     "times_fallen": 1,
+     "favour": 1174,
+     "turns_acted": 101,
+     "status_views": 2,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 7,
+     "squares_moved": 266,
+     "fell_cause": 0,
+     "exp_gained": 483,
+     "kills": 0,
+     "battles": 13,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 38,
+     "name": "Nils",
+     "times_fallen": 2,
+     "favour": 571,
+     "turns_acted": 41,
+     "status_views": 2,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 2,
+     "squares_moved": 115,
+     "fell_cause": 0,
+     "exp_gained": 274,
+     "kills": 0,
+     "battles": 14,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 39,
+     "name": "Athos",
+     "times_fallen": 2,
+     "favour": 154,
+     "turns_acted": 22,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 42,
+     "fell_cause": 0,
+     "exp_gained": 0,
+     "kills": 2,
+     "battles": 4,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 40,
+     "name": "Merlinus",
+     "times_fallen": 3,
+     "favour": 232,
+     "turns_acted": 0,
+     "status_views": 2,
+     "fell_where": 39,
+     "fell_turn": 8,
+     "deployments": 16,
+     "squares_moved": 0,
+     "fell_cause": 2,
+     "exp_gained": 0,
+     "kills": 0,
+     "battles": 25,
+     "killer": 112,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 45,
+     "name": "Lyn",
+     "times_fallen": 5,
+     "favour": 5260,
+     "turns_acted": 200,
+     "status_views": 11,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 18,
+     "squares_moved": 850,
+     "fell_cause": 0,
+     "exp_gained": 1817,
+     "kills": 68,
+     "battles": 122,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 46,
+     "name": "Wil",
+     "times_fallen": 1,
+     "favour": 6359,
+     "turns_acted": 200,
+     "status_views": 16,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 18,
+     "squares_moved": 854,
+     "fell_cause": 0,
+     "exp_gained": 2679,
+     "kills": 73,
+     "battles": 111,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 47,
+     "name": "Kent",
+     "times_fallen": 1,
+     "favour": 4,
+     "turns_acted": 5,
+     "status_views": 0,
+     "fell_where": 19,
+     "fell_turn": 5,
+     "deployments": 0,
+     "squares_moved": 26,
+     "fell_cause": 2,
+     "exp_gained": 28,
+     "kills": 0,
+     "battles": 6,
+     "killer": 106,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 48,
+     "name": "Sain",
+     "times_fallen": 1,
+     "favour": 28,
+     "turns_acted": 30,
+     "status_views": 3,
+     "fell_where": 22,
+     "fell_turn": 2,
+     "deployments": 2,
+     "squares_moved": 116,
+     "fell_cause": 2,
+     "exp_gained": 168,
+     "kills": 3,
+     "battles": 12,
+     "killer": 243,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 49,
+     "name": "Florina",
+     "times_fallen": 1,
+     "favour": 4,
+     "turns_acted": 5,
+     "status_views": 0,
+     "fell_where": 23,
+     "fell_turn": 1,
+     "deployments": 3,
+     "squares_moved": 23,
+     "fell_cause": 2,
+     "exp_gained": 0,
+     "kills": 0,
+     "battles": 1,
+     "killer": 109,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 52,
+     "name": "Isadora",
+     "times_fallen": 1,
+     "favour": 1787,
+     "turns_acted": 87,
+     "status_views": 8,
+     "fell_where": 39,
+     "fell_turn": 10,
+     "deployments": 6,
+     "squares_moved": 402,
+     "fell_cause": 2,
+     "exp_gained": 701,
+     "kills": 24,
+     "battles": 49,
+     "killer": 112,
+     "fell_in_skirmish": 0
+    }
+   ],
+   "chapter_log": [
+    {
+     "chapter_id": 0,
+     "chapter": "Prologue: A Girl from the Plains",
+     "turns": 5,
+     "time": {
+      "seconds": 159,
+      "text": "0:02:39"
+     }
+    },
+    {
+     "chapter_id": 1,
+     "chapter": "Ch. 1: Footsteps of Fate",
+     "turns": 6,
+     "time": {
+      "seconds": 414,
+      "text": "0:06:54"
+     }
+    },
+    {
+     "chapter_id": 2,
+     "chapter": "Ch. 2: Sword of Spirits",
+     "turns": 14,
+     "time": {
+      "seconds": 513,
+      "text": "0:08:33"
+     }
+    },
+    {
+     "chapter_id": 3,
+     "chapter": "Ch. 3: Band of Mercenaries",
+     "turns": 6,
+     "time": {
+      "seconds": 603,
+      "text": "0:10:03"
+     }
+    },
+    {
+     "chapter_id": 4,
+     "chapter": "Ch. 4: In Occupation's Shadow",
+     "turns": 8,
+     "time": {
+      "seconds": 999,
+      "text": "0:16:39"
+     }
+    },
+    {
+     "chapter_id": 5,
+     "chapter": "Ch. 5: Beyond the Borders",
+     "turns": 8,
+     "time": {
+      "seconds": 801,
+      "text": "0:13:21"
+     }
+    },
+    {
+     "chapter_id": 6,
+     "chapter": "Ch. 6: Blood of Pride",
+     "turns": 11,
+     "time": {
+      "seconds": 633,
+      "text": "0:10:33"
+     }
+    },
+    {
+     "chapter_id": 7,
+     "chapter": "Ch. 7: Siblings Abroad",
+     "turns": 10,
+     "time": {
+      "seconds": 918,
+      "text": "0:15:18"
+     }
+    },
+    {
+     "chapter_id": 8,
+     "chapter": "Ch. 7x: The Black Shadow",
+     "turns": 7,
+     "time": {
+      "seconds": 1032,
+      "text": "0:17:12"
+     }
+    },
+    {
+     "chapter_id": 9,
+     "chapter": "Ch. 8: Vortex of Strategy",
+     "turns": 10,
+     "time": {
+      "seconds": 1158,
+      "text": "0:19:18"
+     }
+    },
+    {
+     "chapter_id": 10,
+     "chapter": "Ch. 9: A Grim Reunion",
+     "turns": 15,
+     "time": {
+      "seconds": 2157,
+      "text": "0:35:57"
+     }
+    },
+    {
+     "chapter_id": 11,
+     "chapter": "Ch. 10: The Distant Plains",
+     "turns": 20,
+     "time": {
+      "seconds": 1611,
+      "text": "0:26:51"
+     }
+    },
+    {
+     "chapter_id": 12,
+     "chapter": "Ch. 11: Taking Leave",
+     "turns": 7,
+     "time": {
+      "seconds": 519,
+      "text": "0:08:39"
+     }
+    },
+    {
+     "chapter_id": 14,
+     "chapter": "Ch. 12: Birds of a Feather",
+     "turns": 8,
+     "time": {
+      "seconds": 816,
+      "text": "0:13:36"
+     }
+    },
+    {
+     "chapter_id": 15,
+     "chapter": "Ch. 13: In Search of Truth",
+     "turns": 16,
+     "time": {
+      "seconds": 1479,
+      "text": "0:24:39"
+     }
+    },
+    {
+     "chapter_id": 17,
+     "chapter": "Ch. 14: False Friends",
+     "turns": 13,
+     "time": {
+      "seconds": 2139,
+      "text": "0:35:39"
+     }
+    },
+    {
+     "chapter_id": 19,
+     "chapter": "Ch. 15: Noble Lady of Caelin",
+     "turns": 12,
+     "time": {
+      "seconds": 2031,
+      "text": "0:33:51"
+     }
+    },
+    {
+     "chapter_id": 20,
+     "chapter": "Ch. 16: Whereabouts Unknown",
+     "turns": 23,
+     "time": {
+      "seconds": 2937,
+      "text": "0:48:57"
+     }
+    },
+    {
+     "chapter_id": 21,
+     "chapter": "Ch. 16x: The Port of Badon",
+     "turns": 20,
+     "time": {
+      "seconds": 1851,
+      "text": "0:30:51"
+     }
+    },
+    {
+     "chapter_id": 22,
+     "chapter": "Ch. 17: Pirate Ship",
+     "turns": 12,
+     "time": {
+      "seconds": 2259,
+      "text": "0:37:39"
+     }
+    },
+    {
+     "chapter_id": 23,
+     "chapter": "Ch. 18: The Dread Isle",
+     "turns": 18,
+     "time": {
+      "seconds": 2409,
+      "text": "0:40:09"
+     }
+    },
+    {
+     "chapter_id": 26,
+     "chapter": "Ch. 19: Dragon's Gate",
+     "turns": 26,
+     "time": {
+      "seconds": 3612,
+      "text": "1:00:12"
+     }
+    },
+    {
+     "chapter_id": 27,
+     "chapter": "Ch. 20: New Resolve",
+     "turns": 9,
+     "time": {
+      "seconds": 2061,
+      "text": "0:34:21"
+     }
+    },
+    {
+     "chapter_id": 28,
+     "chapter": "Ch. 21: Kinship's Bond",
+     "turns": 6,
+     "time": {
+      "seconds": 1677,
+      "text": "0:27:57"
+     }
+    },
+    {
+     "chapter_id": 29,
+     "chapter": "Ch. 22: Living Legend",
+     "turns": 4,
+     "time": {
+      "seconds": 1836,
+      "text": "0:30:36"
+     }
+    },
+    {
+     "chapter_id": 32,
+     "chapter": "Ch. 23: Four-Fanged Offense",
+     "turns": 15,
+     "time": {
+      "seconds": 3351,
+      "text": "0:55:51"
+     }
+    },
+    {
+     "chapter_id": 34,
+     "chapter": "Ch. 24: Unfulfilled Heart",
+     "turns": 12,
+     "time": {
+      "seconds": 2559,
+      "text": "0:42:39"
+     }
+    },
+    {
+     "chapter_id": 35,
+     "chapter": "Ch. 25: Pale Flower of Darkness",
+     "turns": 18,
+     "time": {
+      "seconds": 3303,
+      "text": "0:55:03"
+     }
+    },
+    {
+     "chapter_id": 37,
+     "chapter": "Ch. 26: Battle before Dawn",
+     "turns": 16,
+     "time": {
+      "seconds": 2943,
+      "text": "0:49:03"
+     }
+    },
+    {
+     "chapter_id": 39,
+     "chapter": "Ch. 27: Cog of Destiny",
+     "turns": 19,
+     "time": {
+      "seconds": 4101,
+      "text": "1:08:21"
+     }
+    },
+    {
+     "chapter_id": 40,
+     "chapter": "Ch. 28: Valorous Roland",
+     "turns": 12,
+     "time": {
+      "seconds": 1377,
+      "text": "0:22:57"
+     }
+    },
+    {
+     "chapter_id": 42,
+     "chapter": "Ch. 29: Sands of Time",
+     "turns": 12,
+     "time": {
+      "seconds": 1935,
+      "text": "0:32:15"
+     }
+    },
+    {
+     "chapter_id": 43,
+     "chapter": "Ch. 29x: Battle Preparations",
+     "turns": 6,
+     "time": {
+      "seconds": 870,
+      "text": "0:14:30"
+     }
+    },
+    {
+     "chapter_id": 44,
+     "chapter": "Ch. 30: Victory or Death",
+     "turns": 21,
+     "time": {
+      "seconds": 3903,
+      "text": "1:05:03"
+     }
+    },
+    {
+     "chapter_id": 46,
+     "chapter": "Final Chapter: Light",
+     "turns": 11,
+     "time": {
+      "seconds": 2472,
+      "text": "0:41:12"
+     }
+    },
+    {
+     "chapter_id": 47,
+     "chapter": "Final Chapter: Light",
+     "turns": 4,
+     "time": {
+      "seconds": 639,
+      "text": "0:10:39"
+     }
+    }
+   ],
+   "permanent_flags": [
+    6,
+    11,
+    25,
+    29,
+    30,
+    34,
+    35,
+    36,
+    42,
+    43,
+    44,
+    45,
+    47,
+    48,
+    51,
+    53,
+    54,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    74,
+    75,
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "slot": 3,
+   "used": true,
+   "time": {
+    "seconds": 6379,
+    "text": "1:46:19"
+   },
+   "gold": 10000,
+   "chapter_id": 19,
+   "chapter": "Ch. 15: Noble Lady of Caelin",
+   "turn": 10,
+   "route": "Eliwood",
+   "hector": false,
+   "difficulty": "Normal",
+   "completed": false,
+   "preparing": false,
+   "playthrough": 3,
+   "settings": {
+    "Animation": "1",
+    "Game speed": "Normal",
+    "Text speed": "Normal",
+    "Terrain window": "On",
+    "Unit window": "Panel",
+    "Combat preview": "Strategic",
+    "Show objective": "On",
+    "Subtitle help": "On",
+    "Auto cursor": "On",
+    "Auto end turns": "On",
+    "Music": "On",
+    "Sound effects": "On",
+    "Window colour": "1"
+   },
+   "tactician": "Mark",
+   "total_gold": 25637,
+   "birth_month": "January",
+   "blood_type": "A",
+   "gender": "male",
+   "tactician_stars": 14,
+   "units": [
+    {
+     "id": 1,
+     "name": "Eliwood",
+     "class_id": 1,
+     "class": "Lord",
+     "level": 2,
+     "exp": 46,
+     "hp": 18,
+     "pow": 5,
+     "skl": 6,
+     "spd": 7,
+     "def": 6,
+     "res": 1,
+     "lck": 8,
+     "con": 7,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 9,
+       "name": "Rapier",
+       "uses": 33,
+       "max_uses": 40
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 121,
+       "name": "Mine",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "C",
+       "points": 93
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 78,
+       "level": ""
+      },
+      {
+       "with": "Lyn",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Ninian",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Marcus",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      12,
+      12
+     ]
+    },
+    {
+     "id": 26,
+     "name": "Marcus",
+     "class_id": 42,
+     "class": "Paladin",
+     "level": 4,
+     "exp": 84,
+     "hp": 31,
+     "pow": 17,
+     "skl": 16,
+     "spd": 12,
+     "def": 11,
+     "res": 8,
+     "lck": 10,
+     "con": 11,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 23,
+       "name": "Silver lance",
+       "uses": 16,
+       "max_uses": 20
+      },
+      {
+       "id": 3,
+       "name": "Steel sword",
+       "uses": 9,
+       "max_uses": 30
+      },
+      {
+       "id": 22,
+       "name": "Steel lance",
+       "uses": 9,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 219
+      },
+      {
+       "weapon": "Lance",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Axe",
+       "rank": "B",
+       "points": 121
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Merlinus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 29,
+       "level": ""
+      },
+      {
+       "with": "Isadora",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 20,
+       "level": ""
+      }
+     ],
+     "position": [
+      4,
+      7
+     ]
+    },
+    {
+     "id": 25,
+     "name": "Lowen",
+     "class_id": 40,
+     "class": "Cavalier",
+     "level": 5,
+     "exp": 27,
+     "hp": 25,
+     "pow": 8,
+     "skl": 6,
+     "spd": 8,
+     "def": 8,
+     "res": 2,
+     "lck": 4,
+     "con": 10,
+     "mov": 7,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 26,
+       "max_uses": 46
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 18,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 60
+      },
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 37
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Marcus",
+       "points": 29,
+       "level": ""
+      },
+      {
+       "with": "Isadora",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 17,
+       "level": ""
+      }
+     ],
+     "position": [
+      5,
+      8
+     ]
+    },
+    {
+     "id": 14,
+     "name": "Rebecca",
+     "class_id": 25,
+     "class": "Archer",
+     "level": 2,
+     "exp": 65,
+     "hp": 17,
+     "pow": 5,
+     "skl": 5,
+     "spd": 7,
+     "def": 3,
+     "res": 2,
+     "lck": 5,
+     "con": 5,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 44,
+       "name": "Iron bow",
+       "uses": 37,
+       "max_uses": 45
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "D",
+       "points": 43
+      }
+     ],
+     "supports": [
+      {
+       "with": "Wil",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 17,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dart",
+       "points": 35,
+       "level": ""
+      },
+      {
+       "with": "Louise",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Raven",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Nino",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      7,
+      9
+     ]
+    },
+    {
+     "id": 9,
+     "name": "Bartre",
+     "class_id": 18,
+     "class": "Fighter",
+     "level": 4,
+     "exp": 79,
+     "hp": 29,
+     "pow": 10,
+     "skl": 5,
+     "spd": 3,
+     "def": 6,
+     "res": 0,
+     "lck": 5,
+     "con": 13,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 31,
+       "name": "Iron axe",
+       "uses": 36,
+       "max_uses": 45
+      },
+      {
+       "id": 40,
+       "name": "Hand axe",
+       "uses": 17,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "D",
+       "points": 51
+      }
+     ],
+     "supports": [
+      {
+       "with": "Dorcas",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Raven",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Canas",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Karla",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Renault",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      13,
+      13
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Hector",
+     "class_id": 3,
+     "class": "Lord",
+     "level": 2,
+     "exp": 9,
+     "hp": 20,
+     "pow": 8,
+     "skl": 5,
+     "spd": 5,
+     "def": 9,
+     "res": 0,
+     "lck": 3,
+     "con": 13,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 141,
+       "name": "Wolf Beil",
+       "uses": 25,
+       "max_uses": 30
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "C",
+       "points": 82
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 78,
+       "level": ""
+      },
+      {
+       "with": "Lyn",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 24,
+       "level": ""
+      },
+      {
+       "with": "Matthew",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 5,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 18,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      12,
+      14
+     ]
+    },
+    {
+     "id": 35,
+     "name": "Matthew",
+     "class_id": 60,
+     "class": "Thief",
+     "level": 3,
+     "exp": 16,
+     "hp": 19,
+     "pow": 4,
+     "skl": 5,
+     "spd": 12,
+     "def": 3,
+     "res": 0,
+     "lck": 2,
+     "con": 7,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 1,
+       "name": "Iron sword",
+       "uses": 37,
+       "max_uses": 46
+      },
+      {
+       "id": 106,
+       "name": "Lockpick",
+       "uses": 15,
+       "max_uses": 15
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 43
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Jaffar",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Guy",
+       "points": 10,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Legault",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      26,
+      3
+     ]
+    },
+    {
+     "id": 11,
+     "name": "Oswin",
+     "class_id": 20,
+     "class": "Knight",
+     "level": 9,
+     "exp": 66,
+     "hp": 28,
+     "pow": 13,
+     "skl": 9,
+     "spd": 5,
+     "def": 13,
+     "res": 3,
+     "lck": 3,
+     "con": 14,
+     "mov": 4,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 20,
+       "name": "Iron lance",
+       "uses": 41,
+       "max_uses": 45
+      },
+      {
+       "id": 28,
+       "name": "Javelin",
+       "uses": 18,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "B",
+       "points": 131
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 24,
+       "level": ""
+      },
+      {
+       "with": "Matthew",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 11,
+       "level": ""
+      },
+      {
+       "with": "Priscilla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dorcas",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      9,
+      10
+     ]
+    },
+    {
+     "id": 17,
+     "name": "Serra",
+     "class_id": 29,
+     "class": "Cleric",
+     "level": 1,
+     "exp": 66,
+     "hp": 17,
+     "pow": 2,
+     "skl": 5,
+     "spd": 8,
+     "def": 2,
+     "res": 5,
+     "lck": 6,
+     "con": 4,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 74,
+       "name": "Heal",
+       "uses": 24,
+       "max_uses": 30
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "D",
+       "points": 43
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 18,
+       "level": ""
+      },
+      {
+       "with": "Matthew",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 11,
+       "level": ""
+      },
+      {
+       "with": "Lucius",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Erk",
+       "points": 2,
+       "level": ""
+      }
+     ],
+     "position": [
+      9,
+      6
+     ]
+    },
+    {
+     "id": 8,
+     "name": "Dorcas",
+     "class_id": 18,
+     "class": "Fighter",
+     "level": 3,
+     "exp": 53,
+     "hp": 30,
+     "pow": 7,
+     "skl": 7,
+     "spd": 6,
+     "def": 3,
+     "res": 0,
+     "lck": 3,
+     "con": 14,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Fire",
+     "maxed": [],
+     "fallen": true,
+     "benched": true,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 32,
+       "name": "Steel axe",
+       "uses": 27,
+       "max_uses": 30
+      },
+      {
+       "id": 91,
+       "name": "Energy ring",
+       "uses": 1,
+       "max_uses": 1
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "C",
+       "points": 85
+      }
+     ],
+     "supports": [
+      {
+       "with": "Bartre",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Geitz",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Oswin",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Vaida",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": null
+    }
+   ],
+   "convoy": [],
+   "records": [
+    {
+     "id": 1,
+     "name": "Eliwood",
+     "times_fallen": 0,
+     "favour": 8634,
+     "turns_acted": 43,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 128,
+     "fell_cause": 0,
+     "exp_gained": 146,
+     "kills": 4,
+     "battles": 5,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 2,
+     "name": "Hector",
+     "times_fallen": 1,
+     "favour": 8479,
+     "turns_acted": 26,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 83,
+     "fell_cause": 0,
+     "exp_gained": 109,
+     "kills": 3,
+     "battles": 8,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 8,
+     "name": "Dorcas",
+     "times_fallen": 1,
+     "favour": 8229,
+     "turns_acted": 17,
+     "status_views": 0,
+     "fell_where": 15,
+     "fell_turn": 8,
+     "deployments": 0,
+     "squares_moved": 72,
+     "fell_cause": 2,
+     "exp_gained": 53,
+     "kills": 1,
+     "battles": 9,
+     "killer": 66,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 9,
+     "name": "Bartre",
+     "times_fallen": 0,
+     "favour": 8811,
+     "turns_acted": 31,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 103,
+     "fell_cause": 0,
+     "exp_gained": 279,
+     "kills": 7,
+     "battles": 14,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 11,
+     "name": "Oswin",
+     "times_fallen": 0,
+     "favour": 8480,
+     "turns_acted": 26,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 80,
+     "fell_cause": 0,
+     "exp_gained": 66,
+     "kills": 2,
+     "battles": 7,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 14,
+     "name": "Rebecca",
+     "times_fallen": 1,
+     "favour": 8554,
+     "turns_acted": 42,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 103,
+     "fell_cause": 0,
+     "exp_gained": 165,
+     "kills": 4,
+     "battles": 9,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 17,
+     "name": "Serra",
+     "times_fallen": 0,
+     "favour": 8390,
+     "turns_acted": 21,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 66,
+     "fell_cause": 0,
+     "exp_gained": 66,
+     "kills": 0,
+     "battles": 0,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 25,
+     "name": "Lowen",
+     "times_fallen": 0,
+     "favour": 8921,
+     "turns_acted": 34,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 149,
+     "fell_cause": 0,
+     "exp_gained": 327,
+     "kills": 8,
+     "battles": 23,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 26,
+     "name": "Marcus",
+     "times_fallen": 0,
+     "favour": 9486,
+     "turns_acted": 32,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 1,
+     "squares_moved": 157,
+     "fell_cause": 0,
+     "exp_gained": 384,
+     "kills": 35,
+     "battles": 43,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 35,
+     "name": "Matthew",
+     "times_fallen": 1,
+     "favour": 8348,
+     "turns_acted": 14,
+     "status_views": 0,
+     "fell_where": 17,
+     "fell_turn": 1,
+     "deployments": 1,
+     "squares_moved": 46,
+     "fell_cause": 2,
+     "exp_gained": 116,
+     "kills": 1,
+     "battles": 10,
+     "killer": 106,
+     "fell_in_skirmish": 0
+    },
+    {
+     "id": 45,
+     "name": "Lyn",
+     "times_fallen": 1,
+     "favour": 8091,
+     "turns_acted": 0,
+     "status_views": 0,
+     "fell_where": 0,
+     "fell_turn": 0,
+     "deployments": 0,
+     "squares_moved": 0,
+     "fell_cause": 0,
+     "exp_gained": 0,
+     "kills": 0,
+     "battles": 0,
+     "killer": 0,
+     "fell_in_skirmish": 0
+    }
+   ],
+   "chapter_log": [
+    {
+     "chapter_id": 12,
+     "chapter": "Ch. 11: Taking Leave",
+     "turns": 6,
+     "time": {
+      "seconds": 1038,
+      "text": "0:17:18"
+     }
+    },
+    {
+     "chapter_id": 14,
+     "chapter": "Ch. 12: Birds of a Feather",
+     "turns": 7,
+     "time": {
+      "seconds": 1389,
+      "text": "0:23:09"
+     }
+    },
+    {
+     "chapter_id": 15,
+     "chapter": "Ch. 13: In Search of Truth",
+     "turns": 10,
+     "time": {
+      "seconds": 1263,
+      "text": "0:21:03"
+     }
+    },
+    {
+     "chapter_id": 17,
+     "chapter": "Ch. 14: False Friends",
+     "turns": 10,
+     "time": {
+      "seconds": 2013,
+      "text": "0:33:33"
+     }
+    }
+   ],
+   "permanent_flags": [
+    52
+   ]
+  }
+ ],
+ "suspends": [
+  {
+   "slot": 3,
+   "chapter": "Ch. 15: Noble Lady of Caelin",
+   "turn": 3,
+   "time": {
+    "seconds": 7301,
+    "text": "2:01:41"
+   },
+   "gold": 10000
+  }
+ ],
+ "rankings": [
+  {
+   "table": "Lyn's tale, Normal",
+   "overall": "B",
+   "tactics": "D",
+   "survival": "B",
+   "funds": "C",
+   "experience": "A",
+   "combat": "A",
+   "favourite": "Kent",
+   "chapters": 12,
+   "tactician_stars": 41,
+   "time": "4:34:42",
+   "gold": 24933,
+   "tactician": "Dana"
+  },
+  {
+   "table": "Eliwood, Normal",
+   "overall": "C",
+   "tactics": "C",
+   "survival": "E",
+   "funds": "D",
+   "experience": "E",
+   "combat": "A",
+   "favourite": "Eliwood",
+   "chapters": 24,
+   "tactician_stars": 69,
+   "time": "14:44:39",
+   "gold": 313153,
+   "tactician": "Tom"
+  }
+ ],
+ "sound_room": {
+  "percent": 97,
+  "open": 96,
+  "listed": 98,
+  "locked": [
+   {
+    "number": 79,
+    "name": "Shattered Life",
+    "secret": false,
+    "open": false
+   },
+   {
+    "number": 81,
+    "name": "Respite in Battle",
+    "secret": false,
+    "open": false
+   }
+  ],
+  "secret_locked": 2
+ },
+ "arena_teams": [
+  {
+   "name": "Tom",
+   "units": [
+    {
+     "id": 1,
+     "name": "Eliwood",
+     "class_id": 7,
+     "class": "Knight Lord",
+     "level": 17,
+     "exp": 90,
+     "hp": 60,
+     "pow": 24,
+     "skl": 26,
+     "spd": 21,
+     "def": 17,
+     "res": 20,
+     "lck": 26,
+     "con": 13,
+     "mov": 7,
+     "con_bonus": 4,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [
+      "skl",
+      "hp"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 132,
+       "name": "Durandal",
+       "uses": 5,
+       "max_uses": 20
+      },
+      {
+       "id": 20,
+       "name": "Iron lance",
+       "uses": 39,
+       "max_uses": 45
+      },
+      {
+       "id": 9,
+       "name": "Rapier",
+       "uses": 12,
+       "max_uses": 40
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 144,
+       "name": "Regal blade",
+       "uses": 25,
+       "max_uses": 25
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Lance",
+       "rank": "D",
+       "points": 40
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 164,
+       "level": "B"
+      },
+      {
+       "with": "Lyn",
+       "points": 58,
+       "level": ""
+      },
+      {
+       "with": "Ninian",
+       "points": 80,
+       "level": ""
+      },
+      {
+       "with": "Marcus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      32,
+      32
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Hector",
+     "class_id": 9,
+     "class": "Great Lord",
+     "level": 10,
+     "exp": 55,
+     "hp": 47,
+     "pow": 23,
+     "skl": 21,
+     "spd": 20,
+     "def": 19,
+     "res": 13,
+     "lck": 10,
+     "con": 15,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Thunder",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 133,
+       "name": "Armads",
+       "uses": 21,
+       "max_uses": 25
+      },
+      {
+       "id": 40,
+       "name": "Hand axe",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 3,
+       "max_uses": 3
+      },
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "D",
+       "points": 36
+      },
+      {
+       "weapon": "Axe",
+       "rank": "A",
+       "points": 250
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 164,
+       "level": "B"
+      },
+      {
+       "with": "Lyn",
+       "points": 84,
+       "level": "C"
+      },
+      {
+       "with": "Oswin",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Matthew",
+       "points": 93,
+       "level": "C"
+      },
+      {
+       "with": "Florina",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 34,
+       "level": ""
+      },
+      {
+       "with": "Farina",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      32,
+      32
+     ]
+    },
+    {
+     "id": 15,
+     "name": "Louise",
+     "class_id": 27,
+     "class": "Sniper",
+     "level": 16,
+     "exp": 25,
+     "hp": 34,
+     "pow": 18,
+     "skl": 17,
+     "spd": 22,
+     "def": 10,
+     "res": 17,
+     "lck": 19,
+     "con": 6,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Light",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 51,
+       "name": "Longbow",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 147,
+       "name": "Rienfleche",
+       "uses": 21,
+       "max_uses": 25
+      },
+      {
+       "id": 46,
+       "name": "Silver bow",
+       "uses": 14,
+       "max_uses": 20
+      },
+      {
+       "id": 48,
+       "name": "Killer bow",
+       "uses": 15,
+       "max_uses": 20
+      },
+      {
+       "id": 44,
+       "name": "Iron bow",
+       "uses": 41,
+       "max_uses": 45
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Bow",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Pent",
+       "points": 241,
+       "level": "A"
+      },
+      {
+       "with": "Erk",
+       "points": 20,
+       "level": ""
+      },
+      {
+       "with": "Hawkeye",
+       "points": 50,
+       "level": ""
+      },
+      {
+       "with": "Rebecca",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Guy",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Heath",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Sain",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      32,
+      32
+     ]
+    },
+    {
+     "id": 21,
+     "name": "Pent",
+     "class_id": 34,
+     "class": "Sage",
+     "level": 20,
+     "exp": null,
+     "hp": 39,
+     "pow": 23,
+     "skl": 23,
+     "spd": 26,
+     "def": 17,
+     "res": 21,
+     "lck": 18,
+     "con": 8,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [
+      "spd"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 77,
+       "name": "Physic",
+       "uses": 8,
+       "max_uses": 15
+      },
+      {
+       "id": 59,
+       "name": "Fimbulvetr",
+       "uses": 12,
+       "max_uses": 20
+      },
+      {
+       "id": 76,
+       "name": "Recover",
+       "uses": 12,
+       "max_uses": 15
+      },
+      {
+       "id": 57,
+       "name": "Elfire",
+       "uses": 30,
+       "max_uses": 30
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "A",
+       "points": 211
+      },
+      {
+       "weapon": "Anima",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Louise",
+       "points": 241,
+       "level": "A"
+      },
+      {
+       "with": "Erk",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Canas",
+       "points": 45,
+       "level": ""
+      },
+      {
+       "with": "Hawkeye",
+       "points": 44,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 10,
+       "level": ""
+      }
+     ],
+     "position": [
+      32,
+      32
+     ]
+    },
+    {
+     "id": 34,
+     "name": "Hawkeye",
+     "class_id": 59,
+     "class": "Berserker",
+     "level": 19,
+     "exp": 88,
+     "hp": 58,
+     "pow": 23,
+     "skl": 21,
+     "spd": 17,
+     "def": 19,
+     "res": 15,
+     "lck": 22,
+     "con": 16,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 15,
+       "max_uses": 20
+      },
+      {
+       "id": 41,
+       "name": "Tomahawk",
+       "uses": 3,
+       "max_uses": 15
+      },
+      {
+       "id": 43,
+       "name": "Swordslayer",
+       "uses": 18,
+       "max_uses": 20
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 2,
+       "max_uses": 3
+      },
+      {
+       "id": 146,
+       "name": "Basilikos",
+       "uses": 25,
+       "max_uses": 25
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ninian",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Pent",
+       "points": 44,
+       "level": ""
+      },
+      {
+       "with": "Louise",
+       "points": 50,
+       "level": ""
+      }
+     ],
+     "position": [
+      32,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Almost",
+   "units": [
+    {
+     "id": 26,
+     "name": "Marcus",
+     "class_id": 42,
+     "class": "Paladin",
+     "level": 20,
+     "exp": null,
+     "hp": 44,
+     "pow": 21,
+     "skl": 23,
+     "spd": 18,
+     "def": 12,
+     "res": 17,
+     "lck": 12,
+     "con": 11,
+     "mov": 8,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 23,
+       "name": "Silver lance",
+       "uses": 10,
+       "max_uses": 20
+      },
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 13,
+       "max_uses": 20
+      },
+      {
+       "id": 4,
+       "name": "Silver sword",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 107,
+       "name": "Vulnerary",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Sword",
+       "rank": "A",
+       "points": 250
+      },
+      {
+       "weapon": "Lance",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Axe",
+       "rank": "A",
+       "points": 197
+      }
+     ],
+     "supports": [
+      {
+       "with": "Eliwood",
+       "points": 49,
+       "level": ""
+      },
+      {
+       "with": "Merlinus",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Lowen",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Isadora",
+       "points": 27,
+       "level": ""
+      },
+      {
+       "with": "Harken",
+       "points": 20,
+       "level": ""
+      }
+     ],
+     "position": [
+      6,
+      21
+     ]
+    },
+    {
+     "id": 34,
+     "name": "Hawkeye",
+     "class_id": 59,
+     "class": "Berserker",
+     "level": 20,
+     "exp": null,
+     "hp": 60,
+     "pow": 24,
+     "skl": 20,
+     "spd": 16,
+     "def": 16,
+     "res": 15,
+     "lck": 19,
+     "con": 16,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Wind",
+     "maxed": [
+      "hp"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 4,
+       "max_uses": 20
+      },
+      {
+       "id": 42,
+       "name": "Swordreaver",
+       "uses": 13,
+       "max_uses": 15
+      },
+      {
+       "id": 108,
+       "name": "Elixir",
+       "uses": 1,
+       "max_uses": 3
+      },
+      {
+       "id": 33,
+       "name": "Silver axe",
+       "uses": 20,
+       "max_uses": 20
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Axe",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Ninian",
+       "points": 15,
+       "level": ""
+      },
+      {
+       "with": "Pent",
+       "points": 32,
+       "level": ""
+      },
+      {
+       "with": "Louise",
+       "points": 26,
+       "level": ""
+      }
+     ],
+     "position": [
+      10,
+      21
+     ]
+    },
+    {
+     "id": 11,
+     "name": "Oswin",
+     "class_id": 22,
+     "class": "General",
+     "level": 20,
+     "exp": null,
+     "hp": 55,
+     "pow": 27,
+     "skl": 16,
+     "spd": 21,
+     "def": 28,
+     "res": 12,
+     "lck": 12,
+     "con": 16,
+     "mov": 5,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 23,
+       "name": "Silver lance",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 31,
+       "name": "Iron axe",
+       "uses": 11,
+       "max_uses": 45
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Lance",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Axe",
+       "rank": "C",
+       "points": 84
+      }
+     ],
+     "supports": [
+      {
+       "with": "Hector",
+       "points": 85,
+       "level": "C"
+      },
+      {
+       "with": "Matthew",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Serra",
+       "points": 30,
+       "level": ""
+      },
+      {
+       "with": "Priscilla",
+       "points": 0,
+       "level": ""
+      },
+      {
+       "with": "Dorcas",
+       "points": 34,
+       "level": ""
+      }
+     ],
+     "position": [
+      8,
+      21
+     ]
+    },
+    {
+     "id": 39,
+     "name": "Athos",
+     "class_id": 66,
+     "class": "Archsage",
+     "level": 20,
+     "exp": null,
+     "hp": 40,
+     "pow": 30,
+     "skl": 24,
+     "spd": 20,
+     "def": 20,
+     "res": 28,
+     "lck": 25,
+     "con": 9,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Anima",
+     "maxed": [
+      "pow",
+      "def"
+     ],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 60,
+       "name": "Forblaze",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 134,
+       "name": "Aureola",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 75,
+       "name": "Mend",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 84,
+       "name": "Rescue",
+       "uses": 3,
+       "max_uses": 3
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Anima",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Light",
+       "rank": "S",
+       "points": 251
+      },
+      {
+       "weapon": "Dark",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [],
+     "position": [
+      8,
+      20
+     ]
+    },
+    {
+     "id": 21,
+     "name": "Pent",
+     "class_id": 34,
+     "class": "Sage",
+     "level": 17,
+     "exp": 36,
+     "hp": 37,
+     "pow": 23,
+     "skl": 24,
+     "spd": 22,
+     "def": 15,
+     "res": 20,
+     "lck": 18,
+     "con": 8,
+     "mov": 6,
+     "con_bonus": 0,
+     "mov_bonus": 0,
+     "affinity": "Ice",
+     "maxed": [],
+     "fallen": false,
+     "benched": false,
+     "growth_boost": false,
+     "items": [
+      {
+       "id": 76,
+       "name": "Recover",
+       "uses": 13,
+       "max_uses": 15
+      },
+      {
+       "id": 75,
+       "name": "Mend",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 59,
+       "name": "Fimbulvetr",
+       "uses": 20,
+       "max_uses": 20
+      },
+      {
+       "id": 79,
+       "name": "Restore",
+       "uses": 10,
+       "max_uses": 10
+      }
+     ],
+     "weapon_ranks": [
+      {
+       "weapon": "Staff",
+       "rank": "A",
+       "points": 250
+      },
+      {
+       "weapon": "Anima",
+       "rank": "S",
+       "points": 251
+      }
+     ],
+     "supports": [
+      {
+       "with": "Louise",
+       "points": 241,
+       "level": "A"
+      },
+      {
+       "with": "Erk",
+       "points": 25,
+       "level": ""
+      },
+      {
+       "with": "Canas",
+       "points": 33,
+       "level": ""
+      },
+      {
+       "with": "Hawkeye",
+       "points": 32,
+       "level": ""
+      },
+      {
+       "with": "Fiora",
+       "points": 0,
+       "level": ""
+      }
+     ],
+     "position": [
+      7,
+      22
+     ]
+    }
+   ]
+  }
+ ]
+}

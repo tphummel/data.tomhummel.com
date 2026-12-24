@@ -8,6 +8,12 @@ Data decoded from my Game Boy save files.
 
 <!--more-->
 
+## Fire Emblem
+
+Three save files. Eliwood's story is finished once, in 18 hours 26 minutes, and the longest file waits at the final chapter after 31 hours.
+
+The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, battle records and chapter log, plus the rankings and supports.
+
 ## Metroid: Zero Mission
 
 Three save files. The furthest is cleared on Normal in 4 hours 14 minutes, with 53% of the items.

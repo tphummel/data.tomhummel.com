@@ -1,0 +1,5308 @@
+{
+ "tracks": [
+  {
+   "song": 92,
+   "secret": false,
+   "name": "Opening: History Unveiled"
+  },
+  {
+   "song": 90,
+   "secret": false,
+   "name": "Fire Emblem Theme"
+  },
+  {
+   "song": 37,
+   "secret": false,
+   "name": "A Hint of Things to Come"
+  },
+  {
+   "song": 38,
+   "secret": false,
+   "name": "Road of Trials"
+  },
+  {
+   "song": 39,
+   "secret": false,
+   "name": "Destiny Enlaced by Fear"
+  },
+  {
+   "song": 48,
+   "secret": false,
+   "name": "Winds across the Plains"
+  },
+  {
+   "song": 1,
+   "secret": false,
+   "name": "Precious Things"
+  },
+  {
+   "song": 2,
+   "secret": false,
+   "name": "Companions"
+  },
+  {
+   "song": 3,
+   "secret": false,
+   "name": "Friendship and Adventure"
+  },
+  {
+   "song": 10,
+   "secret": false,
+   "name": "Distant Travels"
+  },
+  {
+   "song": 11,
+   "secret": false,
+   "name": "Inescapable Fate"
+  },
+  {
+   "song": 4,
+   "secret": false,
+   "name": "Dragon's Gate II"
+  },
+  {
+   "song": 9,
+   "secret": false,
+   "name": "Winning Road"
+  },
+  {
+   "song": 8,
+   "secret": false,
+   "name": "Binding Ties"
+  },
+  {
+   "song": 5,
+   "secret": false,
+   "name": "Scars of the Scouring"
+  },
+  {
+   "song": 6,
+   "secret": false,
+   "name": "Raise Your Spirits"
+  },
+  {
+   "song": 7,
+   "secret": false,
+   "name": "Shadow Approaches"
+  },
+  {
+   "song": 12,
+   "secret": false,
+   "name": "Enemies Appear"
+  },
+  {
+   "song": 13,
+   "secret": false,
+   "name": "The Messenger"
+  },
+  {
+   "song": 14,
+   "secret": false,
+   "name": "Darkness Comes"
+  },
+  {
+   "song": 16,
+   "secret": false,
+   "name": "Dragon's Gate I"
+  },
+  {
+   "song": 15,
+   "secret": false,
+   "name": "Nabata's Wandering Messenger"
+  },
+  {
+   "song": 17,
+   "secret": false,
+   "name": "Legendary Inheritance"
+  },
+  {
+   "song": 18,
+   "secret": false,
+   "name": "Raid!"
+  },
+  {
+   "song": 19,
+   "secret": false,
+   "name": "Messenger from the Darkness"
+  },
+  {
+   "song": 31,
+   "secret": false,
+   "name": "Strike"
+  },
+  {
+   "song": 32,
+   "secret": false,
+   "name": "Safeguard"
+  },
+  {
+   "song": 20,
+   "secret": false,
+   "name": "Victory Now!"
+  },
+  {
+   "song": 21,
+   "secret": false,
+   "name": "Rise to the Challenge"
+  },
+  {
+   "song": 22,
+   "secret": false,
+   "name": "Softly with Grace"
+  },
+  {
+   "song": 23,
+   "secret": false,
+   "name": "Everything into the Dark"
+  },
+  {
+   "song": 24,
+   "secret": false,
+   "name": "Campaign of Fire"
+  },
+  {
+   "song": 28,
+   "secret": false,
+   "name": "Blessing of the 8 Generals I"
+  },
+  {
+   "song": 25,
+   "secret": false,
+   "name": "Healing"
+  },
+  {
+   "song": 26,
+   "secret": false,
+   "name": "Curing"
+  },
+  {
+   "song": 29,
+   "secret": false,
+   "name": "Receive the Blessings of Water"
+  },
+  {
+   "song": 30,
+   "secret": false,
+   "name": "Ride the Wind"
+  },
+  {
+   "song": 27,
+   "secret": false,
+   "name": "To the Heights"
+  },
+  {
+   "song": 50,
+   "secret": false,
+   "name": "An Unexpected Caller"
+  },
+  {
+   "song": 51,
+   "secret": false,
+   "name": "When the Rush Comes"
+  },
+  {
+   "song": 34,
+   "secret": false,
+   "name": "Land of Swirling Sands"
+  },
+  {
+   "song": 78,
+   "secret": false,
+   "name": "Ships and Homes"
+  },
+  {
+   "song": 79,
+   "secret": false,
+   "name": "Silent Ground"
+  },
+  {
+   "song": 107,
+   "secret": false,
+   "name": "The Inn"
+  },
+  {
+   "song": 65,
+   "secret": false,
+   "name": "Going My Way"
+  },
+  {
+   "song": 66,
+   "secret": false,
+   "name": "Together, We Ride!"
+  },
+  {
+   "song": 67,
+   "secret": false,
+   "name": "A Knight's Oath"
+  },
+  {
+   "song": 68,
+   "secret": false,
+   "name": "Happiness Abounds"
+  },
+  {
+   "song": 76,
+   "secret": false,
+   "name": "Merlinus"
+  },
+  {
+   "song": 64,
+   "secret": false,
+   "name": "Final Farewell"
+  },
+  {
+   "song": 33,
+   "secret": false,
+   "name": "Requiem"
+  },
+  {
+   "song": 81,
+   "secret": false,
+   "name": "Recollection of a Petal"
+  },
+  {
+   "song": 52,
+   "secret": false,
+   "name": "The Cogs of Fate"
+  },
+  {
+   "song": 55,
+   "secret": false,
+   "name": "The Eight Generals"
+  },
+  {
+   "song": 60,
+   "secret": false,
+   "name": "The Archsage Athos"
+  },
+  {
+   "song": 93,
+   "secret": false,
+   "name": "Distant Utopia"
+  },
+  {
+   "song": 82,
+   "secret": false,
+   "name": "What Comes from Darkness"
+  },
+  {
+   "song": 80,
+   "secret": false,
+   "name": "Black Fang"
+  },
+  {
+   "song": 74,
+   "secret": false,
+   "name": "Calamity Bringer: Nergal's Theme"
+  },
+  {
+   "song": 59,
+   "secret": false,
+   "name": "Nergal's Wrath"
+  },
+  {
+   "song": 83,
+   "secret": false,
+   "name": "Stratagem"
+  },
+  {
+   "song": 35,
+   "secret": false,
+   "name": "The Kingdom of Bern"
+  },
+  {
+   "song": 36,
+   "secret": false,
+   "name": "Bern - A Mother's Wish"
+  },
+  {
+   "song": 53,
+   "secret": false,
+   "name": "Shocking Truth I"
+  },
+  {
+   "song": 54,
+   "secret": false,
+   "name": "Shocking Truth II"
+  },
+  {
+   "song": 56,
+   "secret": false,
+   "name": "Triumph"
+  },
+  {
+   "song": 57,
+   "secret": false,
+   "name": "Into the Shadow of Triumph"
+  },
+  {
+   "song": 69,
+   "secret": false,
+   "name": "Main Theme Arrangement"
+  },
+  {
+   "song": 110,
+   "secret": false,
+   "name": "Blessing of the 8 Generals II"
+  },
+  {
+   "song": 63,
+   "secret": false,
+   "name": "Girl of the Plains: Lyn's Theme"
+  },
+  {
+   "song": 84,
+   "secret": false,
+   "name": "Lyn's Desire"
+  },
+  {
+   "song": 75,
+   "secret": false,
+   "name": "Light to Tomorrow"
+  },
+  {
+   "song": 61,
+   "secret": false,
+   "name": "One Heart: Eliwood's Theme"
+  },
+  {
+   "song": 86,
+   "secret": false,
+   "name": "Eyes of Sorrow"
+  },
+  {
+   "song": 87,
+   "secret": false,
+   "name": "Unshakable Faith"
+  },
+  {
+   "song": 62,
+   "secret": false,
+   "name": "Loyalty: Hector's Theme"
+  },
+  {
+   "song": 88,
+   "secret": false,
+   "name": "The Grieving Heart"
+  },
+  {
+   "song": 58,
+   "secret": false,
+   "name": "Reminiscence"
+  },
+  {
+   "song": 104,
+   "secret": false,
+   "name": "Shattered Life"
+  },
+  {
+   "song": 105,
+   "secret": false,
+   "name": "Anguish"
+  },
+  {
+   "song": 106,
+   "secret": false,
+   "name": "Respite in Battle"
+  },
+  {
+   "song": 73,
+   "secret": false,
+   "name": "Prepare to Charge"
+  },
+  {
+   "song": 77,
+   "secret": false,
+   "name": "Armory"
+  },
+  {
+   "song": 70,
+   "secret": false,
+   "name": "Shop"
+  },
+  {
+   "song": 94,
+   "secret": false,
+   "name": "Fortune-Telling"
+  },
+  {
+   "song": 71,
+   "secret": false,
+   "name": "Arena Entrance"
+  },
+  {
+   "song": 72,
+   "secret": false,
+   "name": "Arena Battle"
+  },
+  {
+   "song": 45,
+   "secret": false,
+   "name": "Arena Victory"
+  },
+  {
+   "song": 46,
+   "secret": false,
+   "name": "Arena Tactics"
+  },
+  {
+   "song": 44,
+   "secret": false,
+   "name": "Within Sadness"
+  },
+  {
+   "song": 43,
+   "secret": false,
+   "name": "Game Over"
+  },
+  {
+   "song": 115,
+   "secret": false,
+   "name": "Legend of Athos"
+  },
+  {
+   "song": 41,
+   "secret": false,
+   "name": "Results"
+  },
+  {
+   "song": 42,
+   "secret": false,
+   "name": "Treasured Hope"
+  },
+  {
+   "song": 112,
+   "secret": true,
+   "name": "Beneath a New Light"
+  },
+  {
+   "song": 113,
+   "secret": true,
+   "name": "The Path to Greatness"
+  },
+  {
+   "song": 114,
+   "secret": true,
+   "name": "In the Name of Bern"
+  },
+  {
+   "song": 116,
+   "secret": true,
+   "name": "Avoided Fate"
+  },
+  {
+   "song": 117,
+   "secret": true,
+   "name": "Legend of the Dragon God"
+  },
+  {
+   "song": 118,
+   "secret": true,
+   "name": "Royal Palace of Silezha"
+  }
+ ],
+ "characters": {
+  "1": {
+   "name": "Eliwood",
+   "con": 0,
+   "affinity": 7,
+   "supports": [
+    2,
+    45,
+    37,
+    26,
+    25,
+    56,
+    30
+   ]
+  },
+  "2": {
+   "name": "Hector",
+   "con": 0,
+   "affinity": 2,
+   "supports": [
+    1,
+    45,
+    11,
+    35,
+    49,
+    17,
+    31
+   ]
+  },
+  "3": {
+   "name": "Lyn",
+   "con": 0,
+   "affinity": 3,
+   "supports": []
+  },
+  "4": {
+   "name": "Raven",
+   "con": -1,
+   "affinity": 4,
+   "supports": [
+    16,
+    27,
+    14,
+    46,
+    9
+   ]
+  },
+  "5": {
+   "name": "Geitz",
+   "con": 0,
+   "affinity": 2,
+   "supports": [
+    8,
+    7,
+    52,
+    30,
+    51
+   ]
+  },
+  "6": {
+   "name": "Guy",
+   "con": -3,
+   "affinity": 1,
+   "supports": [
+    35,
+    50,
+    7,
+    27,
+    15
+   ]
+  },
+  "7": {
+   "name": "Karel",
+   "con": 0,
+   "affinity": 6,
+   "supports": [
+    6,
+    5,
+    55,
+    51,
+    16
+   ]
+  },
+  "8": {
+   "name": "Dorcas",
+   "con": 3,
+   "affinity": 1,
+   "supports": [
+    9,
+    5,
+    11,
+    33,
+    31
+   ]
+  },
+  "9": {
+   "name": "Bartre",
+   "con": 2,
+   "affinity": 2,
+   "supports": [
+    8,
+    4,
+    22,
+    55,
+    18
+   ]
+  },
+  "10": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "11": {
+   "name": "Oswin",
+   "con": 1,
+   "affinity": 7,
+   "supports": [
+    2,
+    35,
+    17,
+    27,
+    8
+   ]
+  },
+  "12": {
+   "name": "Fargus",
+   "con": 2,
+   "affinity": 2,
+   "supports": []
+  },
+  "13": {
+   "name": "Wil",
+   "con": -1,
+   "affinity": 3,
+   "supports": []
+  },
+  "14": {
+   "name": "Rebecca",
+   "con": 0,
+   "affinity": 1,
+   "supports": [
+    46,
+    25,
+    48,
+    51,
+    15,
+    4,
+    20
+   ]
+  },
+  "15": {
+   "name": "Louise",
+   "con": 0,
+   "affinity": 6,
+   "supports": [
+    21,
+    19,
+    34,
+    14,
+    6,
+    32,
+    48
+   ]
+  },
+  "16": {
+   "name": "Lucius",
+   "con": 0,
+   "affinity": 6,
+   "supports": [
+    4,
+    27,
+    17,
+    18,
+    7
+   ]
+  },
+  "17": {
+   "name": "Serra",
+   "con": 0,
+   "affinity": 2,
+   "supports": [
+    2,
+    35,
+    49,
+    48,
+    11,
+    16,
+    19
+   ]
+  },
+  "18": {
+   "name": "Renault",
+   "con": 2,
+   "affinity": 7,
+   "supports": [
+    9,
+    52,
+    16,
+    44,
+    22
+   ]
+  },
+  "19": {
+   "name": "Erk",
+   "con": -1,
+   "affinity": 2,
+   "supports": [
+    15,
+    20,
+    21,
+    27,
+    17
+   ]
+  },
+  "20": {
+   "name": "Nino",
+   "con": 0,
+   "affinity": 1,
+   "supports": [
+    36,
+    19,
+    49,
+    40,
+    54,
+    22,
+    14
+   ]
+  },
+  "21": {
+   "name": "Pent",
+   "con": 1,
+   "affinity": 4,
+   "supports": [
+    15,
+    19,
+    22,
+    34,
+    30
+   ]
+  },
+  "22": {
+   "name": "Canas",
+   "con": 0,
+   "affinity": 7,
+   "supports": [
+    21,
+    20,
+    18,
+    9,
+    33
+   ]
+  },
+  "23": {
+   "name": "Kent",
+   "con": 0,
+   "affinity": 7,
+   "supports": []
+  },
+  "24": {
+   "name": "Sain",
+   "con": 0,
+   "affinity": 3,
+   "supports": []
+  },
+  "25": {
+   "name": "Lowen",
+   "con": 1,
+   "affinity": 1,
+   "supports": [
+    1,
+    26,
+    52,
+    56,
+    14
+   ]
+  },
+  "26": {
+   "name": "Marcus",
+   "con": 0,
+   "affinity": 4,
+   "supports": [
+    1,
+    40,
+    25,
+    52,
+    56
+   ]
+  },
+  "27": {
+   "name": "Priscilla",
+   "con": -1,
+   "affinity": 3,
+   "supports": [
+    4,
+    16,
+    19,
+    11,
+    48,
+    32,
+    6
+   ]
+  },
+  "28": {
+   "name": "Rath",
+   "con": 1,
+   "affinity": 5,
+   "supports": []
+  },
+  "29": {
+   "name": "Florina",
+   "con": -1,
+   "affinity": 6,
+   "supports": []
+  },
+  "30": {
+   "name": "Fiora",
+   "con": 0,
+   "affinity": 3,
+   "supports": [
+    31,
+    49,
+    1,
+    47,
+    48,
+    21,
+    5
+   ]
+  },
+  "31": {
+   "name": "Farina",
+   "con": 0,
+   "affinity": 7,
+   "supports": [
+    2,
+    49,
+    30,
+    47,
+    51,
+    55,
+    8
+   ]
+  },
+  "32": {
+   "name": "Heath",
+   "con": -1,
+   "affinity": 2,
+   "supports": [
+    33,
+    54,
+    15,
+    27,
+    47
+   ]
+  },
+  "33": {
+   "name": "Vaida",
+   "con": 2,
+   "affinity": 1,
+   "supports": [
+    32,
+    56,
+    55,
+    44,
+    22,
+    8,
+    40
+   ]
+  },
+  "34": {
+   "name": "Hawkeye",
+   "con": 3,
+   "affinity": 3,
+   "supports": [
+    37,
+    21,
+    15
+   ]
+  },
+  "35": {
+   "name": "Matthew",
+   "con": 1,
+   "affinity": 3,
+   "supports": [
+    2,
+    36,
+    6,
+    17,
+    11,
+    54
+   ]
+  },
+  "36": {
+   "name": "Jaffar",
+   "con": 2,
+   "affinity": 4,
+   "supports": [
+    20,
+    35,
+    54
+   ]
+  },
+  "37": {
+   "name": "Ninian",
+   "con": 0,
+   "affinity": 4,
+   "supports": [
+    1,
+    49,
+    34
+   ]
+  },
+  "38": {
+   "name": "Nils",
+   "con": 0,
+   "affinity": 4,
+   "supports": []
+  },
+  "39": {
+   "name": "Athos",
+   "con": 0,
+   "affinity": 7,
+   "supports": []
+  },
+  "40": {
+   "name": "Merlinus",
+   "con": 0,
+   "affinity": 5,
+   "supports": [
+    26,
+    20,
+    33
+   ]
+  },
+  "41": {
+   "name": "Nils",
+   "con": 0,
+   "affinity": 4,
+   "supports": []
+  },
+  "42": {
+   "name": "Uther",
+   "con": 1,
+   "affinity": 7,
+   "supports": []
+  },
+  "43": {
+   "name": "Vaida",
+   "con": 2,
+   "affinity": 1,
+   "supports": []
+  },
+  "44": {
+   "name": "Wallace",
+   "con": 0,
+   "affinity": 2,
+   "supports": [
+    45,
+    18,
+    46,
+    33,
+    47
+   ]
+  },
+  "45": {
+   "name": "Lyn",
+   "con": 0,
+   "affinity": 3,
+   "supports": [
+    1,
+    2,
+    49,
+    50,
+    47,
+    46,
+    44
+   ]
+  },
+  "46": {
+   "name": "Wil",
+   "con": -1,
+   "affinity": 3,
+   "supports": [
+    45,
+    14,
+    50,
+    51,
+    44,
+    4
+   ]
+  },
+  "47": {
+   "name": "Kent",
+   "con": 0,
+   "affinity": 7,
+   "supports": [
+    45,
+    48,
+    30,
+    31,
+    44,
+    32
+   ]
+  },
+  "48": {
+   "name": "Sain",
+   "con": 0,
+   "affinity": 3,
+   "supports": [
+    47,
+    30,
+    17,
+    14,
+    27,
+    15,
+    52
+   ]
+  },
+  "49": {
+   "name": "Florina",
+   "con": -1,
+   "affinity": 6,
+   "supports": [
+    2,
+    45,
+    31,
+    30,
+    37,
+    20,
+    17
+   ]
+  },
+  "50": {
+   "name": "Rath",
+   "con": 0,
+   "affinity": 5,
+   "supports": [
+    45,
+    46,
+    6
+   ]
+  },
+  "51": {
+   "name": "Dart",
+   "con": 0,
+   "affinity": 1,
+   "supports": [
+    31,
+    46,
+    5,
+    14,
+    7
+   ]
+  },
+  "52": {
+   "name": "Isadora",
+   "con": -3,
+   "affinity": 5,
+   "supports": [
+    54,
+    25,
+    26,
+    56,
+    5,
+    18,
+    48
+   ]
+  },
+  "53": {
+   "name": "Eleanora",
+   "con": 0,
+   "affinity": 5,
+   "supports": []
+  },
+  "54": {
+   "name": "Legault",
+   "con": 3,
+   "affinity": 4,
+   "supports": [
+    35,
+    20,
+    52,
+    36,
+    32
+   ]
+  },
+  "55": {
+   "name": "Karla",
+   "con": 0,
+   "affinity": 5,
+   "supports": [
+    7,
+    9,
+    31,
+    33
+   ]
+  },
+  "56": {
+   "name": "Harken",
+   "con": 1,
+   "affinity": 1,
+   "supports": [
+    1,
+    52,
+    25,
+    26,
+    33
+   ]
+  },
+  "57": {
+   "name": "Leila",
+   "con": 0,
+   "affinity": 3,
+   "supports": []
+  },
+  "58": {
+   "name": "Bramimond",
+   "con": 0,
+   "affinity": 5,
+   "supports": []
+  },
+  "59": {
+   "name": "Kishuna",
+   "con": 0,
+   "affinity": 5,
+   "supports": []
+  },
+  "60": {
+   "name": "Groznyi",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "61": {
+   "name": "Wire",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "62": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "63": {
+   "name": "Zagan",
+   "con": 3,
+   "affinity": 0,
+   "supports": []
+  },
+  "64": {
+   "name": "Boies",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "65": {
+   "name": "Puzon",
+   "con": 2,
+   "affinity": 0,
+   "supports": []
+  },
+  "66": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "67": {
+   "name": "Santals",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "68": {
+   "name": "Nergal",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "69": {
+   "name": "Erik",
+   "con": 1,
+   "affinity": 0,
+   "supports": []
+  },
+  "70": {
+   "name": "Sealen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "71": {
+   "name": "Bauker",
+   "con": 1,
+   "affinity": 0,
+   "supports": []
+  },
+  "72": {
+   "name": "Bernard",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "73": {
+   "name": "Damian",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "74": {
+   "name": "Zoldam",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "75": {
+   "name": "Uhai",
+   "con": 2,
+   "affinity": 0,
+   "supports": []
+  },
+  "76": {
+   "name": "Aion",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "77": {
+   "name": "Darin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "78": {
+   "name": "Cameron",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "79": {
+   "name": "Oleg",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "80": {
+   "name": "Eubans",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "81": {
+   "name": "Ursula",
+   "con": 1,
+   "affinity": 0,
+   "supports": []
+  },
+  "82": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "83": {
+   "name": "Paul",
+   "con": 0,
+   "affinity": 1,
+   "supports": [
+    84
+   ]
+  },
+  "84": {
+   "name": "Jasmine",
+   "con": 0,
+   "affinity": 2,
+   "supports": [
+    83
+   ]
+  },
+  "85": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "86": {
+   "name": "Jerme",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "87": {
+   "name": "Pascal",
+   "con": 1,
+   "affinity": 0,
+   "supports": []
+  },
+  "88": {
+   "name": "Kenneth",
+   "con": 3,
+   "affinity": 0,
+   "supports": []
+  },
+  "89": {
+   "name": "Jerme",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "90": {
+   "name": "Maxime",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "91": {
+   "name": "Sonia",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "92": {
+   "name": "Teodor",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "93": {
+   "name": "Georg",
+   "con": 2,
+   "affinity": 0,
+   "supports": []
+  },
+  "94": {
+   "name": "Kaim",
+   "con": 3,
+   "affinity": 0,
+   "supports": []
+  },
+  "95": {
+   "name": "Merc",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "96": {
+   "name": "Denning",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "97": {
+   "name": "Bern",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "98": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "99": {
+   "name": "Lloyd",
+   "con": 0,
+   "affinity": 7,
+   "supports": [
+    100
+   ]
+  },
+  "100": {
+   "name": "Linus",
+   "con": 4,
+   "affinity": 2,
+   "supports": [
+    99
+   ]
+  },
+  "101": {
+   "name": "Lloyd",
+   "con": 0,
+   "affinity": 7,
+   "supports": []
+  },
+  "102": {
+   "name": "Linus",
+   "con": 4,
+   "affinity": 2,
+   "supports": []
+  },
+  "103": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "104": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "105": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "106": {
+   "name": "Laus",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "107": {
+   "name": "Laus",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "108": {
+   "name": "Pirate",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "109": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "110": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "111": {
+   "name": "Ostia",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "112": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "113": {
+   "name": "Guardian",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "114": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "115": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "116": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "117": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "118": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "119": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "120": {
+   "name": "Laus",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "121": {
+   "name": "Laus",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "122": {
+   "name": "Zephiel",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "123": {
+   "name": "Elbert",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "124": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "125": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "126": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "127": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "128": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "129": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "130": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "131": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "132": {
+   "name": "Brendan",
+   "con": 2,
+   "affinity": 6,
+   "supports": []
+  },
+  "133": {
+   "name": "Limstella",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "134": {
+   "name": "Dragon",
+   "con": 0,
+   "affinity": 5,
+   "supports": []
+  },
+  "135": {
+   "name": "Batta",
+   "con": -2,
+   "affinity": 0,
+   "supports": []
+  },
+  "136": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "137": {
+   "name": "Zugu",
+   "con": -1,
+   "affinity": 0,
+   "supports": []
+  },
+  "138": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "139": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "140": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "141": {
+   "name": "Glass",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "142": {
+   "name": "Migal",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "143": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "144": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "145": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "146": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "147": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "148": {
+   "name": "Carjiga",
+   "con": 3,
+   "affinity": 0,
+   "supports": []
+  },
+  "149": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "150": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "151": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "152": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "153": {
+   "name": "Bug",
+   "con": 3,
+   "affinity": 0,
+   "supports": []
+  },
+  "154": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "155": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "156": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "157": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "158": {
+   "name": "Natalie",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "159": {
+   "name": "Bool",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "160": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "161": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "162": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "163": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "164": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "165": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "166": {
+   "name": "Heintz",
+   "con": 2,
+   "affinity": 0,
+   "supports": []
+  },
+  "167": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "168": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "169": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "170": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "171": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "172": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "173": {
+   "name": "Beyard",
+   "con": 1,
+   "affinity": 0,
+   "supports": []
+  },
+  "174": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "175": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "176": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "177": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "178": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "179": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "180": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "181": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "182": {
+   "name": "Yogi",
+   "con": -1,
+   "affinity": 0,
+   "supports": []
+  },
+  "183": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "184": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "185": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "186": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "187": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "188": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "189": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "190": {
+   "name": "Eagler",
+   "con": 1,
+   "affinity": 0,
+   "supports": []
+  },
+  "191": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "192": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "193": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "194": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "195": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "196": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "197": {
+   "name": "Lundgren",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "198": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "199": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "200": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "201": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "202": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "203": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "204": {
+   "name": "Caelin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "205": {
+   "name": "Tactician",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "206": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "207": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "208": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "209": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "210": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "211": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "212": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "213": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "214": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "215": {
+   "name": "Merc",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "216": {
+   "name": "Pirate",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "217": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "218": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "219": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "220": {
+   "name": "Citizen",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "221": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "222": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "223": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "224": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "225": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "226": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "227": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "228": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "229": {
+   "name": "Ostia",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "230": {
+   "name": "Rath's unit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "231": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "232": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "233": {
+   "name": "Bern",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "234": {
+   "name": "Guardian",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "235": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "236": {
+   "name": "Laus",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "237": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "238": {
+   "name": "Bandit",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "239": {
+   "name": "Bern",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "240": {
+   "name": "Guardian",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "241": {
+   "name": "Morph",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "242": {
+   "name": "Guardian",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "243": {
+   "name": "Black Fang",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "244": {
+   "name": "Lloyd",
+   "con": 0,
+   "affinity": 7,
+   "supports": [
+    245
+   ]
+  },
+  "245": {
+   "name": "Linus",
+   "con": 4,
+   "affinity": 2,
+   "supports": [
+    244
+   ]
+  },
+  "246": {
+   "name": "Brendan",
+   "con": 2,
+   "affinity": 6,
+   "supports": []
+  },
+  "247": {
+   "name": "Uhai",
+   "con": 3,
+   "affinity": 0,
+   "supports": []
+  },
+  "248": {
+   "name": "Ursula",
+   "con": 1,
+   "affinity": 0,
+   "supports": []
+  },
+  "249": {
+   "name": "Kenneth",
+   "con": 3,
+   "affinity": 0,
+   "supports": []
+  },
+  "250": {
+   "name": "Darin",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "251": {
+   "name": "Enemy",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "252": {
+   "name": "Wall",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  },
+  "253": {
+   "name": "Snag",
+   "con": 0,
+   "affinity": 0,
+   "supports": []
+  }
+ },
+ "classes": {
+  "1": {
+   "name": "Lord",
+   "con": 7,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "2": {
+   "name": "Lord",
+   "con": 5,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "3": {
+   "name": "Lord",
+   "con": 13,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "4": {
+   "name": "Knight Lord",
+   "con": 7,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "5": {
+   "name": "Blade Lord",
+   "con": 5,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "6": {
+   "name": "Great Lord",
+   "con": 13,
+   "mov": 4,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "7": {
+   "name": "Knight Lord",
+   "con": 9,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 27,
+    "skl": 26,
+    "spd": 24,
+    "def": 23,
+    "res": 25,
+    "con": 25
+   }
+  },
+  "8": {
+   "name": "Blade Lord",
+   "con": 6,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 24,
+    "skl": 29,
+    "spd": 30,
+    "def": 22,
+    "res": 22,
+    "con": 25
+   }
+  },
+  "9": {
+   "name": "Great Lord",
+   "con": 15,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 30,
+    "skl": 24,
+    "spd": 24,
+    "def": 29,
+    "res": 20,
+    "con": 25
+   }
+  },
+  "10": {
+   "name": "Mercenary",
+   "con": 9,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "11": {
+   "name": "Mercenary",
+   "con": 8,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "12": {
+   "name": "Hero",
+   "con": 10,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 25,
+    "skl": 30,
+    "spd": 26,
+    "def": 25,
+    "res": 22,
+    "con": 20
+   }
+  },
+  "13": {
+   "name": "Hero",
+   "con": 9,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 24,
+    "skl": 30,
+    "spd": 26,
+    "def": 24,
+    "res": 24,
+    "con": 25
+   }
+  },
+  "14": {
+   "name": "Myrmidon",
+   "con": 8,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "15": {
+   "name": "Myrmidon",
+   "con": 5,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "16": {
+   "name": "Swordmaster",
+   "con": 9,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 24,
+    "skl": 29,
+    "spd": 30,
+    "def": 22,
+    "res": 23,
+    "con": 25
+   }
+  },
+  "17": {
+   "name": "Swordmaster",
+   "con": 7,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 22,
+    "skl": 29,
+    "spd": 30,
+    "def": 22,
+    "res": 25,
+    "con": 25
+   }
+  },
+  "18": {
+   "name": "Fighter",
+   "con": 11,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "19": {
+   "name": "Warrior",
+   "con": 13,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 30,
+    "skl": 28,
+    "spd": 26,
+    "def": 26,
+    "res": 22,
+    "con": 20
+   }
+  },
+  "20": {
+   "name": "Knight",
+   "con": 13,
+   "mov": 4,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "21": {
+   "name": "Knight",
+   "con": 10,
+   "mov": 4,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "22": {
+   "name": "General",
+   "con": 15,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 29,
+    "skl": 27,
+    "spd": 24,
+    "def": 30,
+    "res": 25,
+    "con": 20
+   }
+  },
+  "23": {
+   "name": "General",
+   "con": 11,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 25,
+    "skl": 25,
+    "spd": 22,
+    "def": 30,
+    "res": 26,
+    "con": 20
+   }
+  },
+  "24": {
+   "name": "Archer",
+   "con": 7,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "25": {
+   "name": "Archer",
+   "con": 5,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "26": {
+   "name": "Sniper",
+   "con": 8,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 25,
+    "skl": 30,
+    "spd": 28,
+    "def": 25,
+    "res": 23,
+    "con": 20
+   }
+  },
+  "27": {
+   "name": "Sniper",
+   "con": 6,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 24,
+    "skl": 30,
+    "spd": 29,
+    "def": 24,
+    "res": 24,
+    "con": 20
+   }
+  },
+  "28": {
+   "name": "Monk",
+   "con": 6,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "29": {
+   "name": "Cleric",
+   "con": 4,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "30": {
+   "name": "Bishop",
+   "con": 7,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 25,
+    "skl": 26,
+    "spd": 24,
+    "def": 22,
+    "res": 30,
+    "con": 25
+   }
+  },
+  "31": {
+   "name": "Bishop",
+   "con": 5,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 25,
+    "skl": 25,
+    "spd": 26,
+    "def": 21,
+    "res": 30,
+    "con": 25
+   }
+  },
+  "32": {
+   "name": "Mage",
+   "con": 6,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "33": {
+   "name": "Mage",
+   "con": 3,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "34": {
+   "name": "Sage",
+   "con": 7,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 28,
+    "skl": 30,
+    "spd": 26,
+    "def": 21,
+    "res": 25,
+    "con": 20
+   }
+  },
+  "35": {
+   "name": "Sage",
+   "con": 4,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 30,
+    "skl": 28,
+    "spd": 26,
+    "def": 21,
+    "res": 25,
+    "con": 20
+   }
+  },
+  "36": {
+   "name": "Shaman",
+   "con": 7,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "37": {
+   "name": "Shaman",
+   "con": 3,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "38": {
+   "name": "Druid",
+   "con": 8,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 29,
+    "skl": 26,
+    "spd": 26,
+    "def": 21,
+    "res": 28,
+    "con": 20
+   }
+  },
+  "39": {
+   "name": "Druid",
+   "con": 4,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 29,
+    "skl": 26,
+    "spd": 26,
+    "def": 20,
+    "res": 29,
+    "con": 20
+   }
+  },
+  "40": {
+   "name": "Cavalier",
+   "con": 9,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "41": {
+   "name": "Cavalier",
+   "con": 9,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "42": {
+   "name": "Paladin",
+   "con": 11,
+   "mov": 8,
+   "caps": {
+    "hp": 60,
+    "pow": 25,
+    "skl": 26,
+    "spd": 24,
+    "def": 25,
+    "res": 25,
+    "con": 25
+   }
+  },
+  "43": {
+   "name": "Paladin",
+   "con": 9,
+   "mov": 8,
+   "caps": {
+    "hp": 60,
+    "pow": 23,
+    "skl": 27,
+    "spd": 25,
+    "def": 24,
+    "res": 26,
+    "con": 25
+   }
+  },
+  "44": {
+   "name": "Troubadour",
+   "con": 5,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "45": {
+   "name": "Valkyrie",
+   "con": 6,
+   "mov": 8,
+   "caps": {
+    "hp": 60,
+    "pow": 25,
+    "skl": 24,
+    "spd": 25,
+    "def": 24,
+    "res": 28,
+    "con": 25
+   }
+  },
+  "46": {
+   "name": "Nomad",
+   "con": 7,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "47": {
+   "name": "Nomad",
+   "con": 5,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "48": {
+   "name": "Nmd Trooper",
+   "con": 8,
+   "mov": 8,
+   "caps": {
+    "hp": 60,
+    "pow": 25,
+    "skl": 28,
+    "spd": 30,
+    "def": 24,
+    "res": 23,
+    "con": 20
+   }
+  },
+  "49": {
+   "name": "Nmd Trooper",
+   "con": 6,
+   "mov": 8,
+   "caps": {
+    "hp": 60,
+    "pow": 23,
+    "skl": 28,
+    "spd": 30,
+    "def": 22,
+    "res": 25,
+    "con": 20
+   }
+  },
+  "50": {
+   "name": "Peg Knight",
+   "con": 5,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "51": {
+   "name": "Falcoknight",
+   "con": 6,
+   "mov": 8,
+   "caps": {
+    "hp": 60,
+    "pow": 23,
+    "skl": 25,
+    "spd": 28,
+    "def": 23,
+    "res": 26,
+    "con": 25
+   }
+  },
+  "52": {
+   "name": "Wyvern Rider",
+   "con": 10,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "53": {
+   "name": "Wyvern Rider",
+   "con": 9,
+   "mov": 7,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "54": {
+   "name": "Wyvern Lord",
+   "con": 11,
+   "mov": 8,
+   "caps": {
+    "hp": 60,
+    "pow": 27,
+    "skl": 25,
+    "spd": 23,
+    "def": 28,
+    "res": 22,
+    "con": 25
+   }
+  },
+  "55": {
+   "name": "Wyvern Lord",
+   "con": 10,
+   "mov": 8,
+   "caps": {
+    "hp": 60,
+    "pow": 25,
+    "skl": 26,
+    "spd": 24,
+    "def": 27,
+    "res": 23,
+    "con": 25
+   }
+  },
+  "56": {
+   "name": "Soldier",
+   "con": 6,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "57": {
+   "name": "Brigand",
+   "con": 12,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "58": {
+   "name": "Pirate",
+   "con": 10,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "59": {
+   "name": "Berserker",
+   "con": 13,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 30,
+    "skl": 29,
+    "spd": 28,
+    "def": 23,
+    "res": 21,
+    "con": 20
+   }
+  },
+  "60": {
+   "name": "Thief",
+   "con": 6,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "61": {
+   "name": "Thief",
+   "con": 5,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "62": {
+   "name": "Assassin",
+   "con": 6,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 30,
+    "spd": 30,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "63": {
+   "name": "Civilian",
+   "con": 6,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "64": {
+   "name": "Dancer",
+   "con": 4,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 10,
+    "skl": 10,
+    "spd": 30,
+    "def": 24,
+    "res": 26,
+    "con": 20
+   }
+  },
+  "65": {
+   "name": "Bard",
+   "con": 3,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 10,
+    "skl": 10,
+    "spd": 30,
+    "def": 24,
+    "res": 26,
+    "con": 20
+   }
+  },
+  "66": {
+   "name": "Archsage",
+   "con": 9,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 30,
+    "skl": 30,
+    "spd": 25,
+    "def": 20,
+    "res": 30,
+    "con": 20
+   }
+  },
+  "67": {
+   "name": "Magic Seal",
+   "con": 7,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 28,
+    "skl": 30,
+    "spd": 25,
+    "def": 20,
+    "res": 25,
+    "con": 20
+   }
+  },
+  "68": {
+   "name": "Transporter",
+   "con": 25,
+   "mov": 0,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 25
+   }
+  },
+  "69": {
+   "name": "Dark Druid",
+   "con": 10,
+   "mov": 6,
+   "caps": {
+    "hp": 80,
+    "pow": 30,
+    "skl": 25,
+    "spd": 25,
+    "def": 30,
+    "res": 30,
+    "con": 25
+   }
+  },
+  "70": {
+   "name": "Fire Dragon",
+   "con": 25,
+   "mov": 8,
+   "caps": {
+    "hp": 127,
+    "pow": 30,
+    "skl": 30,
+    "spd": 30,
+    "def": 30,
+    "res": 30,
+    "con": 25
+   }
+  },
+  "71": {
+   "name": "Civilian",
+   "con": 7,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "72": {
+   "name": "Civilian",
+   "con": 25,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "73": {
+   "name": "Child",
+   "con": 25,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "74": {
+   "name": "Bramimond",
+   "con": 6,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 30,
+    "skl": 30,
+    "spd": 25,
+    "def": 20,
+    "res": 30,
+    "con": 20
+   }
+  },
+  "75": {
+   "name": "Peer",
+   "con": 8,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "76": {
+   "name": "Peer",
+   "con": 5,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "77": {
+   "name": "Prince",
+   "con": 7,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "78": {
+   "name": "Queen",
+   "con": 1,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "79": {
+   "name": "Civilian",
+   "con": 6,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "80": {
+   "name": "Corsair",
+   "con": 10,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "81": {
+   "name": "Prince",
+   "con": 1,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "82": {
+   "name": "Prince",
+   "con": 7,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "83": {
+   "name": "Prince",
+   "con": 7,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "84": {
+   "name": "Child",
+   "con": 25,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "85": {
+   "name": "Fire Dragon",
+   "con": 25,
+   "mov": 8,
+   "caps": {
+    "hp": 80,
+    "pow": 30,
+    "skl": 28,
+    "spd": 28,
+    "def": 30,
+    "res": 28,
+    "con": 25
+   }
+  },
+  "86": {
+   "name": "Warrior",
+   "con": 13,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 30,
+    "skl": 28,
+    "spd": 26,
+    "def": 26,
+    "res": 22,
+    "con": 20
+   }
+  },
+  "87": {
+   "name": "Child",
+   "con": 7,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "88": {
+   "name": "Child",
+   "con": 25,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 20
+   }
+  },
+  "89": {
+   "name": "Transporter",
+   "con": 25,
+   "mov": 5,
+   "caps": {
+    "hp": 60,
+    "pow": 20,
+    "skl": 20,
+    "spd": 20,
+    "def": 20,
+    "res": 20,
+    "con": 25
+   }
+  },
+  "90": {
+   "name": "Sage",
+   "con": 7,
+   "mov": 6,
+   "caps": {
+    "hp": 60,
+    "pow": 30,
+    "skl": 28,
+    "spd": 26,
+    "def": 30,
+    "res": 30,
+    "con": 20
+   }
+  },
+  "91": {
+   "name": "",
+   "con": 0,
+   "mov": 0,
+   "caps": {
+    "hp": 0,
+    "pow": 0,
+    "skl": 0,
+    "spd": 0,
+    "def": 0,
+    "res": 0,
+    "con": 0
+   }
+  },
+  "92": {
+   "name": "",
+   "con": 0,
+   "mov": 0,
+   "caps": {
+    "hp": 0,
+    "pow": 0,
+    "skl": 0,
+    "spd": 0,
+    "def": 0,
+    "res": 0,
+    "con": 0
+   }
+  },
+  "93": {
+   "name": "",
+   "con": 0,
+   "mov": 0,
+   "caps": {
+    "hp": 0,
+    "pow": 0,
+    "skl": 0,
+    "spd": 0,
+    "def": 0,
+    "res": 0,
+    "con": 0
+   }
+  },
+  "94": {
+   "name": "",
+   "con": 0,
+   "mov": 0,
+   "caps": {
+    "hp": 0,
+    "pow": 0,
+    "skl": 0,
+    "spd": 0,
+    "def": 0,
+    "res": 0,
+    "con": 0
+   }
+  },
+  "95": {
+   "name": "",
+   "con": 0,
+   "mov": 0,
+   "caps": {
+    "hp": 0,
+    "pow": 0,
+    "skl": 0,
+    "spd": 0,
+    "def": 0,
+    "res": 0,
+    "con": 0
+   }
+  },
+  "96": {
+   "name": "",
+   "con": 0,
+   "mov": 0,
+   "caps": {
+    "hp": 0,
+    "pow": 0,
+    "skl": 0,
+    "spd": 0,
+    "def": 0,
+    "res": 0,
+    "con": 0
+   }
+  },
+  "97": {
+   "name": "",
+   "con": 0,
+   "mov": 0,
+   "caps": {
+    "hp": 0,
+    "pow": 0,
+    "skl": 0,
+    "spd": 0,
+    "def": 0,
+    "res": 0,
+    "con": 0
+   }
+  },
+  "98": {
+   "name": "",
+   "con": 0,
+   "mov": 0,
+   "caps": {
+    "hp": 0,
+    "pow": 0,
+    "skl": 0,
+    "spd": 0,
+    "def": 0,
+    "res": 0,
+    "con": 0
+   }
+  },
+  "99": {
+   "name": "",
+   "con": 0,
+   "mov": 0,
+   "caps": {
+    "hp": 0,
+    "pow": 0,
+    "skl": 0,
+    "spd": 0,
+    "def": 0,
+    "res": 0,
+    "con": 0
+   }
+  }
+ },
+ "items": {
+  "1": {
+   "name": "Iron sword",
+   "type": 0,
+   "uses": 46,
+   "unbreakable": false
+  },
+  "2": {
+   "name": "Slim sword",
+   "type": 0,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "3": {
+   "name": "Steel sword",
+   "type": 0,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "4": {
+   "name": "Silver sword",
+   "type": 0,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "5": {
+   "name": "Iron blade",
+   "type": 0,
+   "uses": 35,
+   "unbreakable": false
+  },
+  "6": {
+   "name": "Steel blade",
+   "type": 0,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "7": {
+   "name": "Silver blade",
+   "type": 0,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "8": {
+   "name": "Poison sword",
+   "type": 0,
+   "uses": 40,
+   "unbreakable": false
+  },
+  "9": {
+   "name": "Rapier",
+   "type": 0,
+   "uses": 40,
+   "unbreakable": false
+  },
+  "10": {
+   "name": "Mani Katti",
+   "type": 0,
+   "uses": 45,
+   "unbreakable": false
+  },
+  "11": {
+   "name": "Brave sword",
+   "type": 0,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "12": {
+   "name": "Wo Dao",
+   "type": 0,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "13": {
+   "name": "Killing edge",
+   "type": 0,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "14": {
+   "name": "Armorslayer",
+   "type": 0,
+   "uses": 18,
+   "unbreakable": false
+  },
+  "15": {
+   "name": "Wyrmslayer",
+   "type": 0,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "16": {
+   "name": "Light Brand",
+   "type": 0,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "17": {
+   "name": "Runesword",
+   "type": 0,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "18": {
+   "name": "Lancereaver",
+   "type": 0,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "19": {
+   "name": "Longsword",
+   "type": 0,
+   "uses": 18,
+   "unbreakable": false
+  },
+  "20": {
+   "name": "Iron lance",
+   "type": 1,
+   "uses": 45,
+   "unbreakable": false
+  },
+  "21": {
+   "name": "Slim lance",
+   "type": 1,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "22": {
+   "name": "Steel lance",
+   "type": 1,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "23": {
+   "name": "Silver lance",
+   "type": 1,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "24": {
+   "name": "Poison lance",
+   "type": 1,
+   "uses": 40,
+   "unbreakable": false
+  },
+  "25": {
+   "name": "Brave lance",
+   "type": 1,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "26": {
+   "name": "Killer lance",
+   "type": 1,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "27": {
+   "name": "Horseslayer",
+   "type": 1,
+   "uses": 16,
+   "unbreakable": false
+  },
+  "28": {
+   "name": "Javelin",
+   "type": 1,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "29": {
+   "name": "Spear",
+   "type": 1,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "30": {
+   "name": "Axereaver",
+   "type": 1,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "31": {
+   "name": "Iron axe",
+   "type": 2,
+   "uses": 45,
+   "unbreakable": false
+  },
+  "32": {
+   "name": "Steel axe",
+   "type": 2,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "33": {
+   "name": "Silver axe",
+   "type": 2,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "34": {
+   "name": "Poison axe",
+   "type": 2,
+   "uses": 40,
+   "unbreakable": false
+  },
+  "35": {
+   "name": "Brave axe",
+   "type": 2,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "36": {
+   "name": "Killer axe",
+   "type": 2,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "37": {
+   "name": "Halberd",
+   "type": 2,
+   "uses": 18,
+   "unbreakable": false
+  },
+  "38": {
+   "name": "Hammer",
+   "type": 2,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "39": {
+   "name": "Devil axe",
+   "type": 2,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "40": {
+   "name": "Hand axe",
+   "type": 2,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "41": {
+   "name": "Tomahawk",
+   "type": 2,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "42": {
+   "name": "Swordreaver",
+   "type": 2,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "43": {
+   "name": "Swordslayer",
+   "type": 2,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "44": {
+   "name": "Iron bow",
+   "type": 3,
+   "uses": 45,
+   "unbreakable": false
+  },
+  "45": {
+   "name": "Steel bow",
+   "type": 3,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "46": {
+   "name": "Silver bow",
+   "type": 3,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "47": {
+   "name": "Poison bow",
+   "type": 3,
+   "uses": 40,
+   "unbreakable": false
+  },
+  "48": {
+   "name": "Killer bow",
+   "type": 3,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "49": {
+   "name": "Brave bow",
+   "type": 3,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "50": {
+   "name": "Short bow",
+   "type": 3,
+   "uses": 22,
+   "unbreakable": false
+  },
+  "51": {
+   "name": "Longbow",
+   "type": 3,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "52": {
+   "name": "Ballista",
+   "type": 3,
+   "uses": 5,
+   "unbreakable": false
+  },
+  "53": {
+   "name": "Iron ballista",
+   "type": 3,
+   "uses": 5,
+   "unbreakable": false
+  },
+  "54": {
+   "name": "Killer ballista",
+   "type": 3,
+   "uses": 5,
+   "unbreakable": false
+  },
+  "55": {
+   "name": "Fire",
+   "type": 5,
+   "uses": 40,
+   "unbreakable": false
+  },
+  "56": {
+   "name": "Thunder",
+   "type": 5,
+   "uses": 35,
+   "unbreakable": false
+  },
+  "57": {
+   "name": "Elfire",
+   "type": 5,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "58": {
+   "name": "Bolting",
+   "type": 5,
+   "uses": 5,
+   "unbreakable": false
+  },
+  "59": {
+   "name": "Fimbulvetr",
+   "type": 5,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "60": {
+   "name": "Forblaze",
+   "type": 5,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "61": {
+   "name": "Excalibur",
+   "type": 5,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "62": {
+   "name": "Lightning",
+   "type": 6,
+   "uses": 35,
+   "unbreakable": false
+  },
+  "63": {
+   "name": "Shine",
+   "type": 6,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "64": {
+   "name": "Divine",
+   "type": 6,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "65": {
+   "name": "Purge",
+   "type": 6,
+   "uses": 5,
+   "unbreakable": false
+  },
+  "66": {
+   "name": "Aura",
+   "type": 6,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "67": {
+   "name": "Luce",
+   "type": 6,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "68": {
+   "name": "Flux",
+   "type": 7,
+   "uses": 45,
+   "unbreakable": false
+  },
+  "69": {
+   "name": "Luna",
+   "type": 7,
+   "uses": 35,
+   "unbreakable": false
+  },
+  "70": {
+   "name": "Nosferatu",
+   "type": 7,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "71": {
+   "name": "Eclipse",
+   "type": 7,
+   "uses": 5,
+   "unbreakable": false
+  },
+  "72": {
+   "name": "Fenrir",
+   "type": 7,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "73": {
+   "name": "Gespenst",
+   "type": 7,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "74": {
+   "name": "Heal",
+   "type": 4,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "75": {
+   "name": "Mend",
+   "type": 4,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "76": {
+   "name": "Recover",
+   "type": 4,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "77": {
+   "name": "Physic",
+   "type": 4,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "78": {
+   "name": "Fortify",
+   "type": 4,
+   "uses": 8,
+   "unbreakable": false
+  },
+  "79": {
+   "name": "Restore",
+   "type": 4,
+   "uses": 10,
+   "unbreakable": false
+  },
+  "80": {
+   "name": "Silence",
+   "type": 4,
+   "uses": 3,
+   "unbreakable": false
+  },
+  "81": {
+   "name": "Sleep",
+   "type": 4,
+   "uses": 3,
+   "unbreakable": false
+  },
+  "82": {
+   "name": "Berserk",
+   "type": 4,
+   "uses": 3,
+   "unbreakable": false
+  },
+  "83": {
+   "name": "Warp",
+   "type": 4,
+   "uses": 5,
+   "unbreakable": false
+  },
+  "84": {
+   "name": "Rescue",
+   "type": 4,
+   "uses": 3,
+   "unbreakable": false
+  },
+  "85": {
+   "name": "Torch",
+   "type": 4,
+   "uses": 10,
+   "unbreakable": false
+  },
+  "86": {
+   "name": "Hammerne",
+   "type": 4,
+   "uses": 3,
+   "unbreakable": false
+  },
+  "87": {
+   "name": "Unlock",
+   "type": 4,
+   "uses": 10,
+   "unbreakable": false
+  },
+  "88": {
+   "name": "Barrier",
+   "type": 4,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "89": {
+   "name": "Dragon axe",
+   "type": 2,
+   "uses": 40,
+   "unbreakable": false
+  },
+  "90": {
+   "name": "Angelic robe",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "91": {
+   "name": "Energy ring",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "92": {
+   "name": "Secret book",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "93": {
+   "name": "Speedwings",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "94": {
+   "name": "Goddess icon",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "95": {
+   "name": "Dragonshield",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "96": {
+   "name": "Talisman",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "97": {
+   "name": "Boots",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "98": {
+   "name": "Body ring",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "99": {
+   "name": "Hero crest",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "100": {
+   "name": "Knight crest",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "101": {
+   "name": "Orion's bolt",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "102": {
+   "name": "Elysian whip",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "103": {
+   "name": "Guiding ring",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "104": {
+   "name": "Chest key",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "105": {
+   "name": "Door key",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "106": {
+   "name": "Lockpick",
+   "type": 9,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "107": {
+   "name": "Vulnerary",
+   "type": 9,
+   "uses": 3,
+   "unbreakable": false
+  },
+  "108": {
+   "name": "Elixir",
+   "type": 9,
+   "uses": 3,
+   "unbreakable": false
+  },
+  "109": {
+   "name": "Pure water",
+   "type": 9,
+   "uses": 3,
+   "unbreakable": false
+  },
+  "110": {
+   "name": "Antitoxin",
+   "type": 9,
+   "uses": 3,
+   "unbreakable": false
+  },
+  "111": {
+   "name": "Torch",
+   "type": 9,
+   "uses": 5,
+   "unbreakable": false
+  },
+  "112": {
+   "name": "Delphi shield",
+   "type": 9,
+   "uses": 0,
+   "unbreakable": true
+  },
+  "113": {
+   "name": "Member card",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "114": {
+   "name": "Silver card",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "115": {
+   "name": "White gem",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "116": {
+   "name": "Blue gem",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "117": {
+   "name": "Red gem",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "118": {
+   "name": "Gold",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "119": {
+   "name": "Spear",
+   "type": 1,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "120": {
+   "name": "Chest key",
+   "type": 9,
+   "uses": 5,
+   "unbreakable": false
+  },
+  "121": {
+   "name": "Mine",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "122": {
+   "name": "Light rune",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "123": {
+   "name": "Iron rune",
+   "type": 9,
+   "uses": 0,
+   "unbreakable": true
+  },
+  "124": {
+   "name": "Filla's Might",
+   "type": 12,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "125": {
+   "name": "Ninis's Grace",
+   "type": 12,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "126": {
+   "name": "Thor's Ire",
+   "type": 12,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "127": {
+   "name": "Set's Litany",
+   "type": 12,
+   "uses": 15,
+   "unbreakable": false
+  },
+  "128": {
+   "name": "Emblem blade",
+   "type": 0,
+   "uses": 60,
+   "unbreakable": false
+  },
+  "129": {
+   "name": "Emblem lance",
+   "type": 1,
+   "uses": 60,
+   "unbreakable": false
+  },
+  "130": {
+   "name": "Emblem axe",
+   "type": 2,
+   "uses": 60,
+   "unbreakable": false
+  },
+  "131": {
+   "name": "Emblem bow",
+   "type": 3,
+   "uses": 60,
+   "unbreakable": false
+  },
+  "132": {
+   "name": "Durandal",
+   "type": 0,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "133": {
+   "name": "Armads",
+   "type": 2,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "134": {
+   "name": "Aureola",
+   "type": 6,
+   "uses": 20,
+   "unbreakable": false
+  },
+  "135": {
+   "name": "Earth seal",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "136": {
+   "name": "Afa's Drops",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "137": {
+   "name": "Heaven seal",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "138": {
+   "name": "Emblem seal",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "139": {
+   "name": "Fell contract",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "140": {
+   "name": "Sol Katti",
+   "type": 0,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "141": {
+   "name": "Wolf Beil",
+   "type": 2,
+   "uses": 30,
+   "unbreakable": false
+  },
+  "142": {
+   "name": "Ereshkigal",
+   "type": 7,
+   "uses": 0,
+   "unbreakable": true
+  },
+  "143": {
+   "name": "Flametongue",
+   "type": 11,
+   "uses": 0,
+   "unbreakable": true
+  },
+  "144": {
+   "name": "Regal blade",
+   "type": 0,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "145": {
+   "name": "Rex Hasta",
+   "type": 1,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "146": {
+   "name": "Basilikos",
+   "type": 2,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "147": {
+   "name": "Rienfleche",
+   "type": 3,
+   "uses": 25,
+   "unbreakable": false
+  },
+  "148": {
+   "name": "Heavy spear",
+   "type": 1,
+   "uses": 16,
+   "unbreakable": false
+  },
+  "149": {
+   "name": "Short spear",
+   "type": 1,
+   "uses": 18,
+   "unbreakable": false
+  },
+  "150": {
+   "name": "Ocean seal",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "151": {
+   "name": "3, 000 G",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "152": {
+   "name": "5, 000 G",
+   "type": 9,
+   "uses": 1,
+   "unbreakable": false
+  },
+  "153": {
+   "name": "Wind sword",
+   "type": 0,
+   "uses": 40,
+   "unbreakable": false
+  },
+  "154": {
+   "name": "Vulnerary",
+   "type": 9,
+   "uses": 60,
+   "unbreakable": false
+  },
+  "155": {
+   "name": "Vulnerary",
+   "type": 9,
+   "uses": 60,
+   "unbreakable": false
+  },
+  "156": {
+   "name": "Vulnerary",
+   "type": 9,
+   "uses": 60,
+   "unbreakable": false
+  },
+  "157": {
+   "name": "Dance",
+   "type": 12,
+   "uses": 0,
+   "unbreakable": false
+  },
+  "158": {
+   "name": "Play",
+   "type": 12,
+   "uses": 0,
+   "unbreakable": false
+  }
+ },
+ "chapters": [
+  {
+   "title": "Prologue: A Girl from the Plains",
+   "alternate": "Prologue: A Girl from the Plains"
+  },
+  {
+   "title": "Ch. 1: Footsteps of Fate",
+   "alternate": "Ch. 1: Footsteps of Fate"
+  },
+  {
+   "title": "Ch. 2: Sword of Spirits",
+   "alternate": "Ch. 2: Sword of Spirits"
+  },
+  {
+   "title": "Ch. 3: Band of Mercenaries",
+   "alternate": "Ch. 3: Band of Mercenaries"
+  },
+  {
+   "title": "Ch. 4: In Occupation's Shadow",
+   "alternate": "Ch. 4: In Occupation's Shadow"
+  },
+  {
+   "title": "Ch. 5: Beyond the Borders",
+   "alternate": "Ch. 5: Beyond the Borders"
+  },
+  {
+   "title": "Ch. 6: Blood of Pride",
+   "alternate": "Ch. 6: Blood of Pride"
+  },
+  {
+   "title": "Ch. 7: Siblings Abroad",
+   "alternate": "Ch. 7: Siblings Abroad"
+  },
+  {
+   "title": "Ch. 7x: The Black Shadow",
+   "alternate": "Ch. 7x: The Black Shadow"
+  },
+  {
+   "title": "Ch. 8: Vortex of Strategy",
+   "alternate": "Ch. 8: Vortex of Strategy"
+  },
+  {
+   "title": "Ch. 9: A Grim Reunion",
+   "alternate": "Ch. 9: A Grim Reunion"
+  },
+  {
+   "title": "Ch. 10: The Distant Plains",
+   "alternate": "Ch. 10: The Distant Plains"
+  },
+  {
+   "title": "Ch. 11: Taking Leave",
+   "alternate": "Ch. 11: Taking Leave"
+  },
+  {
+   "title": "Ch. 11: Another Journey",
+   "alternate": "Ch. 11: Another Journey"
+  },
+  {
+   "title": "Ch. 12: Birds of a Feather",
+   "alternate": "Ch. 12: Birds of a Feather"
+  },
+  {
+   "title": "Ch. 13: In Search of Truth",
+   "alternate": "Ch. 13: In Search of Truth"
+  },
+  {
+   "title": "Ch. 13x: The Peddler Merlinus",
+   "alternate": "Ch. 13x: The Peddler Merlinus"
+  },
+  {
+   "title": "Ch. 14: False Friends",
+   "alternate": "Ch. 14: False Friends"
+  },
+  {
+   "title": "Ch. 15: Talons Alight",
+   "alternate": "Ch. 15: Talons Alight"
+  },
+  {
+   "title": "Ch. 15: Noble Lady of Caelin",
+   "alternate": "Ch. 16: Noble Lady of Caelin"
+  },
+  {
+   "title": "Ch. 16: Whereabouts Unknown",
+   "alternate": "Ch. 17: Whereabouts Unknown"
+  },
+  {
+   "title": "Ch. 16x: The Port of Badon",
+   "alternate": "Ch. 17x: The Port of Badon"
+  },
+  {
+   "title": "Ch. 17: Pirate Ship",
+   "alternate": "Ch. 18: Pirate Ship"
+  },
+  {
+   "title": "Ch. 18: The Dread Isle",
+   "alternate": "Ch. 19: The Dread Isle"
+  },
+  {
+   "title": "Ch. 18x: Imprisoner of Magic",
+   "alternate": "Ch. 19x: Prisoner of Magic"
+  },
+  {
+   "title": "Ch. 19x pt 2: A Glimpse in Time",
+   "alternate": "Ch. 19x pt 2: A Glimpse in Time"
+  },
+  {
+   "title": "Ch. 19: Dragon's Gate",
+   "alternate": "Ch. 20: Dragon's Gate"
+  },
+  {
+   "title": "Ch. 20: New Resolve",
+   "alternate": "Ch. 21: New Resolve"
+  },
+  {
+   "title": "Ch. 21: Kinship's Bond",
+   "alternate": "Ch. 22: Kinship's Bond"
+  },
+  {
+   "title": "Ch. 22: Living Legend",
+   "alternate": "Ch. 23: Living Legend"
+  },
+  {
+   "title": "Ch. 22x: Genesis",
+   "alternate": "Ch. 23x: Genesis"
+  },
+  {
+   "title": "Ch. 23: Four-Fanged Offense",
+   "alternate": "Ch. 24: Four-Fanged Offense"
+  },
+  {
+   "title": "Ch. 23: Four-Fanged Offense",
+   "alternate": "Ch. 24: Four-Fanged Offense"
+  },
+  {
+   "title": "Ch. 25: Crazed Beast",
+   "alternate": "Ch. 25: Crazed Beast"
+  },
+  {
+   "title": "Ch. 24: Unfulfilled Heart",
+   "alternate": "Ch. 26: Unfulfilled Heart"
+  },
+  {
+   "title": "Ch. 25: Pale Flower of Darkness",
+   "alternate": "Ch. 27: Pale Flower of Darkness"
+  },
+  {
+   "title": "Ch. 25: Pale Flower of Darkness",
+   "alternate": "Ch. 27: Pale Flower of Darkness"
+  },
+  {
+   "title": "Ch. 26: Battle before Dawn",
+   "alternate": "Ch. 28: Battle before Dawn"
+  },
+  {
+   "title": "Ch. 26x: Night of Farewells",
+   "alternate": "Ch. 28x: Night of Farewells"
+  },
+  {
+   "title": "Ch. 27: Cog of Destiny",
+   "alternate": "Ch. 29: Cog of Destiny"
+  },
+  {
+   "title": "Ch. 28: Valorous Roland",
+   "alternate": "Ch. 28: Valorous Roland"
+  },
+  {
+   "title": "Ch. 30: The Berserker",
+   "alternate": "Ch. 30: The Berserker"
+  },
+  {
+   "title": "Ch. 29: Sands of Time",
+   "alternate": "Ch. 31: Sands of Time"
+  },
+  {
+   "title": "Ch. 29x: Battle Preparations",
+   "alternate": "Ch. 31x: Battle Preparations"
+  },
+  {
+   "title": "Ch. 30: Victory or Death",
+   "alternate": "Ch. 32: Victory or Death"
+  },
+  {
+   "title": "Ch. 32x: The Value of Life",
+   "alternate": "Ch. 32x: The Value of Life"
+  },
+  {
+   "title": "Final Chapter: Light",
+   "alternate": "Final Chapter: Light"
+  },
+  {
+   "title": "Final Chapter: Light",
+   "alternate": "Final Chapter: Light"
+  },
+  {
+   "title": "",
+   "alternate": ""
+  }
+ ],
+ "support_talks": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   45
+  ],
+  [
+   1,
+   37
+  ],
+  [
+   1,
+   26
+  ],
+  [
+   1,
+   25
+  ],
+  [
+   1,
+   56
+  ],
+  [
+   1,
+   30
+  ],
+  [
+   2,
+   45
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   35
+  ],
+  [
+   2,
+   49
+  ],
+  [
+   2,
+   17
+  ],
+  [
+   2,
+   31
+  ],
+  [
+   45,
+   49
+  ],
+  [
+   45,
+   50
+  ],
+  [
+   45,
+   47
+  ],
+  [
+   45,
+   46
+  ],
+  [
+   45,
+   44
+  ],
+  [
+   4,
+   16
+  ],
+  [
+   4,
+   27
+  ],
+  [
+   4,
+   14
+  ],
+  [
+   4,
+   46
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   56,
+   52
+  ],
+  [
+   56,
+   25
+  ],
+  [
+   56,
+   26
+  ],
+  [
+   56,
+   33
+  ],
+  [
+   6,
+   35
+  ],
+  [
+   6,
+   50
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   27
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   55
+  ],
+  [
+   7,
+   51
+  ],
+  [
+   7,
+   16
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   5
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   8,
+   33
+  ],
+  [
+   8,
+   31
+  ],
+  [
+   9,
+   22
+  ],
+  [
+   9,
+   55
+  ],
+  [
+   9,
+   18
+  ],
+  [
+   5,
+   52
+  ],
+  [
+   5,
+   30
+  ],
+  [
+   5,
+   51
+  ],
+  [
+   11,
+   35
+  ],
+  [
+   11,
+   17
+  ],
+  [
+   11,
+   27
+  ],
+  [
+   46,
+   14
+  ],
+  [
+   46,
+   50
+  ],
+  [
+   46,
+   51
+  ],
+  [
+   46,
+   44
+  ],
+  [
+   14,
+   25
+  ],
+  [
+   14,
+   48
+  ],
+  [
+   14,
+   51
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   14,
+   20
+  ],
+  [
+   15,
+   21
+  ],
+  [
+   15,
+   19
+  ],
+  [
+   15,
+   34
+  ],
+  [
+   15,
+   32
+  ],
+  [
+   15,
+   48
+  ],
+  [
+   16,
+   27
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   17,
+   35
+  ],
+  [
+   17,
+   49
+  ],
+  [
+   17,
+   48
+  ],
+  [
+   17,
+   19
+  ],
+  [
+   18,
+   52
+  ],
+  [
+   18,
+   44
+  ],
+  [
+   18,
+   22
+  ],
+  [
+   20,
+   19
+  ],
+  [
+   20,
+   36
+  ],
+  [
+   20,
+   49
+  ],
+  [
+   20,
+   40
+  ],
+  [
+   20,
+   54
+  ],
+  [
+   20,
+   22
+  ],
+  [
+   21,
+   19
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   21,
+   34
+  ],
+  [
+   21,
+   30
+  ],
+  [
+   47,
+   48
+  ],
+  [
+   47,
+   30
+  ],
+  [
+   47,
+   31
+  ],
+  [
+   47,
+   44
+  ],
+  [
+   47,
+   32
+  ],
+  [
+   48,
+   30
+  ],
+  [
+   48,
+   27
+  ],
+  [
+   48,
+   52
+  ],
+  [
+   25,
+   52
+  ],
+  [
+   26,
+   25
+  ],
+  [
+   26,
+   40
+  ],
+  [
+   26,
+   52
+  ],
+  [
+   27,
+   19
+  ],
+  [
+   27,
+   32
+  ],
+  [
+   49,
+   31
+  ],
+  [
+   49,
+   30
+  ],
+  [
+   49,
+   37
+  ],
+  [
+   30,
+   31
+  ],
+  [
+   31,
+   51
+  ],
+  [
+   31,
+   55
+  ],
+  [
+   33,
+   22
+  ],
+  [
+   33,
+   32
+  ],
+  [
+   33,
+   55
+  ],
+  [
+   33,
+   44
+  ],
+  [
+   33,
+   40
+  ],
+  [
+   34,
+   37
+  ],
+  [
+   35,
+   36
+  ],
+  [
+   35,
+   54
+  ],
+  [
+   54,
+   36
+  ],
+  [
+   54,
+   32
+  ],
+  [
+   54,
+   52
+  ]
+ ],
+ "nodes": [],
+ "rom_sha256": "f1200d19771b366b6ead15dec0eee4a7785b538d894c069c36f7592321ee799b"
+}
