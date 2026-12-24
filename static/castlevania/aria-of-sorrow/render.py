@@ -44,29 +44,6 @@ def main():
         ("map", "The in-game map, 100.0% (staged: see the appendix)"),
     ])
 
-    everywhere = [(p["what"], p["where"]) for p in json.loads((HERE / "names.json").read_text())["pickups"]]
-    doc.heading(2, "What is left for 100%")
-    doc.para("The map is done. What remains is souls, the bestiary and the collections. The save does not "
-             "record what has ever been held, so equipment that was used up or sold is listed too.")
-    for f in files:
-        waiting = [(p["what"], p["where"]) for p in f["pickups_missing"]]
-        doc.heading(3, f"{f['name']}: still to do")
-        rows = [["Soul", n, how_to_get(f"{n} (soul)", [], waiting)]
-                for _, k in soul_groups for n, c in f[k].items() if not c]
-        rows += [["Bestiary", e["name"], "not yet recorded as defeated"] for e in f["bestiary"] if not e["defeated"]]
-        rows += [["Pickup", p["what"], p["where"] + (f" ({p['needs']})" if p["needs"] else "")]
-                 for p in f["pickups_missing"]
-                 if not p["what"].endswith("(soul)")]  # souls are listed above
-        doc.table(["Kind", "What", "How or where"], rows)
-        doc.heading(3, f"{f['name']}: weapons, armor and accessories not held")
-        doc.table(["Item", "How to get it"],
-                  [[n, how_to_get(n, f["bestiary"], waiting, everywhere)]
-                   for k in ("weapons", "armor") for n, c in f[k].items() if not c and n.strip("- ")])
-        drops = [[e["name"], e[k]] for e in f["bestiary"] for k, g in (("drop1", "got1"), ("drop2", "got2"))
-                 if e[k] and not e[g]]
-        doc.heading(3, f"{f['name']}: drops never obtained ({len(drops)})")
-        doc.table(["Enemy", "Drop"], drops)
-
     doc.heading(2, "The files")
     rows = [["Character", *[f["character"] for f in files]],
             ["Mode", *["Hard" if f["hard_mode"] else "Normal" for f in files]],
@@ -125,6 +102,28 @@ def main():
                   [[e["id"] + 1, e["name"], yes(e["defeated"]), e["hp"], e["exp"], e["attack"], e["defense"],
                     e["soul"] or "–", got(e, "drop1", "got1"), got(e, "drop2", "got2")] for e in b],
                   numeric=(0, 3, 4, 5, 6))
+    everywhere = [(p["what"], p["where"]) for p in json.loads((HERE / "names.json").read_text())["pickups"]]
+    doc.heading(2, "What is left for 100%")
+    doc.para("The map is done. What remains is souls, the bestiary and the collections. The save does not "
+             "record what has ever been held, so equipment that was used up or sold is listed too.")
+    for f in files:
+        waiting = [(p["what"], p["where"]) for p in f["pickups_missing"]]
+        doc.heading(3, f"{f['name']}: still to do")
+        rows = [["Soul", n, how_to_get(f"{n} (soul)", [], waiting)]
+                for _, k in soul_groups for n, c in f[k].items() if not c]
+        rows += [["Bestiary", e["name"], "not yet recorded as defeated"] for e in f["bestiary"] if not e["defeated"]]
+        rows += [["Pickup", p["what"], p["where"] + (f" ({p['needs']})" if p["needs"] else "")]
+                 for p in f["pickups_missing"]
+                 if not p["what"].endswith("(soul)")]  # souls are listed above
+        doc.table(["Kind", "What", "How or where"], rows)
+        doc.heading(3, f"{f['name']}: weapons, armor and accessories not held")
+        doc.table(["Item", "How to get it"],
+                  [[n, how_to_get(n, f["bestiary"], waiting, everywhere)]
+                   for k in ("weapons", "armor") for n, c in f[k].items() if not c and n.strip("- ")])
+        drops = [[e["name"], e[k]] for e in f["bestiary"] for k, g in (("drop1", "got1"), ("drop2", "got2"))
+                 if e[k] and not e[g]]
+        doc.heading(3, f"{f['name']}: drops never obtained ({len(drops)})")
+        doc.table(["Enemy", "Drop"], drops)
     doc.write(HERE, "Aria of Sorrow")
 
 

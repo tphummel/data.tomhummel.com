@@ -29,144 +29,6 @@
 
 *The in-game map, 100.0%*
 
-## What is left for 100%
-
-Cards and equipment come from enemy drops read from the ROM. The save does not record what has ever been held, so equipment that was used up or sold is listed too.
-
-### TOM: still to do
-
-| Kind | What | How or where |
-|---|---|---|
-| Boss | Dracula (final form) | not yet flagged as beaten |
-| DSS card | Griffin | dropped by Skeleton Athlete, Siren |
-| DSS card | Unicorn | dropped by White Armor |
-| DSS card | Black Dog | dropped by Devil Armor |
-| DSS card | Saturn | dropped by Fallen Angel |
-| DSS card | Uranus | dropped by Scary Candle |
-| DSS card | Pluto | dropped by Trick Candle |
-| Pickup | HP Max Up | Chapel Tower: Flame Armor climb room |
-| Pickup | Heart Max Up | Chapel Tower: Beastly wall kicks room - Brain side |
-| Pickup | Heart Max Up | Underground Warehouse: Holy fox hideout - Right roc ledge |
-| Pickup | Heart Max Up | Underground Gallery: Conveyor platform ride |
-
-### TOM: equipment not held
-
-| Item | How to get it |
-|---|---|
-| Diamond Armor | dropped by Ice Demon |
-| Dark Armor | dropped by Lilim |
-| Strength Armband | dropped by Demon Lord |
-| Gambler Armband | dropped by Mimic Candle |
-| Gauntlet | dropped by Earth Armor, Were-wolf, Merman, Hopper |
-| Bear Ring | dropped by Skeleton Medalist |
-
-### TOMHUM: still to do
-
-| Kind | What | How or where |
-|---|---|---|
-| Boss | Death | not yet flagged as beaten |
-| Boss | Camilla | not yet flagged as beaten |
-| Boss | Hugh | not yet flagged as beaten |
-| Boss | Dracula (first form) | not yet flagged as beaten |
-| Boss | Dracula (final form) | not yet flagged as beaten |
-| Arena | Battle Arena | not yet cleared |
-| Relic | Cleansing | not yet held |
-| Relic | Roc Wing | not yet held |
-| Relic | Last Key | not yet held |
-| Pickup | HP Max Up | Abyss Staircase: Roc ledge |
-| Pickup | Heart Max Up | Audience Room: Wicked roc chamber - Upper |
-| Pickup | Heart Max Up | Audience Room: Skeleton foyer fake wall |
-| Pickup | MP Max Up | Audience Room: Main gallery fake wall |
-| Pickup | HP Max Up | Triumph Hallway: Entrance Flame Armor climb |
-| Pickup | Heart Max Up | Audience Room: Below Machine Tower roc ledge |
-| Pickup | MP Max Up | Machine Tower: Foxy fake wall |
-| Pickup | HP Max Up | Machine Tower: Skelly-rang wall kicks room |
-| Pickup | HP Max Up | Machine Tower: Knight fox meeting room |
-| Pickup | MP Max Up | Machine Tower: Pre-Iron Golem fake wall |
-| Pickup | HP Max Up | Chapel Tower: Flame Armor climb room |
-| Pickup | MP Max Up | Chapel Tower: Lower chapel fake wall |
-| Pickup | HP Max Up | Chapel Tower: Upper chapel fake wall |
-| Pickup | HP Max Up | Chapel Tower: Upper belfry fake wall |
-| Pickup | MP Max Up | Underground Warehouse: Entrance push crate room |
-| Pickup | Heart Max Up | Underground Warehouse: Forever pushing room |
-| Pickup | MP Max Up | Underground Warehouse: Crate-nudge fox room |
-| Pickup | HP Max Up | Underground Warehouse: Succubus shaft roc ledge |
-| Pickup | Heart Max Up | Underground Warehouse: Fake Lilith wall |
-| Pickup | HP Max Up | Underground Warehouse: Holy fox hideout - Left |
-| Pickup | Heart Max Up | Underground Warehouse: Holy fox hideout - Right roc ledge |
-| Pickup | MP Max Up | Underground Warehouse: Forest Armor's domain fake wall |
-| Pickup | HP Max Up | Underground Warehouse: Dryad expulsion chamber |
-| Pickup | Heart Max Up | Underground Warehouse: Crate-nudge fake wall |
-| Pickup | Heart Max Up | Underground Warehouse: Optional puzzle ceiling fake wall |
-| Pickup | HP Max Up | Underground Warehouse: Behind Death fake wall |
-| Pickup | Heart Max Up | Underground Gallery: Conveyor platform ride |
-| Pickup | HP Max Up | Underground Gallery: Harpy climb room - Upper |
-| Pickup | MP Max Up | Underground Gallery: Harpy climb room - Lower |
-| Pickup | Heart Max Up | Underground Gallery: Myconid fake wall |
-| Pickup | MP Max Up | Underground Gallery: Crumble bridge fake wall |
-| Pickup | Heart Max Up | Underground Waterway: Beyond illusory wall |
-| Pickup | HP Max Up | Underground Waterway: Before illusory wall |
-| Pickup | HP Max Up | Underground Waterway: Brain freeze room |
-| Pickup | HP Max Up | Underground Waterway: Middle lone Ice Armor room |
-| Pickup | MP Max Up | Underground Waterway: Wicked Fishhead moat - Bottom |
-| Pickup | MP Max Up | Underground Waterway: Wicked Fishhead moat - Top |
-| Pickup | Heart Max Up | Underground Waterway: Lizard-man turf - Bottom |
-| Pickup | MP Max Up | Underground Waterway: Lizard-man turf - Top |
-| Pickup | Heart Max Up | Underground Waterway: Roc exit shaft |
-| Pickup | Heart Max Up | Underground Waterway: Entrance fake wall |
-| Pickup | MP Max Up | Underground Waterway: Ice Armor's domain fake wall |
-| Pickup | HP Max Up | Underground Waterway: Roc fake ceiling |
-| Pickup | HP Max Up | Underground Waterway: Roc exit shaft fake wall |
-| Pickup | MP Max Up | Outer Wall: Left roc ledge |
-| Pickup | MP Max Up | Audience Room: Roc horse jaguar armory - Left |
-| Pickup | Heart Max Up | Audience Room: Roc horse jaguar armory - Right |
-| Pickup | HP Max Up | Chapel Tower: Outside Battle Arena - Lower |
-| Pickup | MP Max Up | Chapel Tower: Outside Battle Arena - Upper |
-| Pickup | HP Max Up | Observation Tower: Wind Armor rampart |
-| Pickup | Heart Max Up | Outer Wall: Fake Nightmare floor |
-| Pickup | Heart Max Up | Observation Tower: Legion plaza Minotaur hallway |
-| Pickup | HP Max Up | Observation Tower: Evil Pillar pit fake wall |
-| Pickup | Heart Max Up | Observation Tower: Near warp room fake wall |
-| Pickup | MP Max Up | Observation Tower: Alraune garden |
-| Pickup | Heart Max Up | Observation Tower: Catoblepeas hallway |
-| Pickup | MP Max Up | Observation Tower: Legion plaza fake wall |
-| Pickup | Heart Max Up | Observation Tower: Siren balcony fake wall |
-| Pickup | HP Max Up | Observation Tower: Dark Armor's domain fake wall |
-| Pickup | HP Max Up | Ceremonial Room: Fake floor |
-| Pickup | Cleansing | Underground Warehouse: Behind Death |
-| Pickup | Roc Wing | Underground Waterway: Behind Camilla |
-| Pickup | Last Key | Observation Tower: Behind Hugh |
-| Pickup | Shinning Armor (Battle Arena reward) | Battle Arena: End reward |
-
-### TOMHUM: equipment not held
-
-| Item | How to get it |
-|---|---|
-| Chain Mail | dropped by Flame Demon, Forest Armor, Fishhead, Lizardman |
-| Steel Armor | dropped by Ice Armor, Thunder Armor, Golem, Evil Pillar |
-| Platinum Armor | dropped by Holy Armor, Dark Armor, Dullahan |
-| Diamond Armor | dropped by Ice Demon |
-| Mirror Armor | dropped by Devil |
-| Needle Armor | dropped by Nightmare |
-| Dark Armor | dropped by Lilim |
-| Shinning Armor | no drop or placed copy found |
-| Rainbow Robe | dropped by Poison Armor, Forest Armor, Ice Demon |
-| Magic Robe | dropped by Witch, Alraune |
-| Sage Robe | dropped by Lilith |
-| Night Suit | dropped by Golem, Hyena, Killer Bee |
-| Ninja Garb | dropped by Were-jaguar, Franken |
-| Soldier Fatigues | dropped by Catoblepas, Franken |
-| Double Grips | dropped by Dark Armor |
-| Star Bracelet | dropped by Harpy, Frozen Shade |
-| Luck Ring | dropped by Zombie Thief |
-| Cursed Ring | dropped by Poltergeist, Beast Demon, Arch Demon |
-| Strength Armband | dropped by Demon Lord |
-| Defense Armband | dropped by Were-horse |
-| Sage Armband | dropped by Wind Demon |
-| Gambler Armband | dropped by Mimic Candle |
-| Toy Ring | dropped by Evil Pillar, Skeleton Medalist |
-| Bear Ring | dropped by Skeleton Medalist |
-
 ## The files
 
 |  | File 1: TOM | File 3: TOMHUM |
@@ -317,6 +179,144 @@ Visited squares are filled. The layout is every square any file has visited, so 
 ### File 3: TOMHUM, 595 of 980 squares
 
 *(TOMHUM's map: the map is drawn in index.html)*
+
+## What is left for 100%
+
+Cards and equipment come from enemy drops read from the ROM. The save does not record what has ever been held, so equipment that was used up or sold is listed too.
+
+### TOM: still to do
+
+| Kind | What | How or where |
+|---|---|---|
+| Boss | Dracula (final form) | not yet flagged as beaten |
+| DSS card | Griffin | dropped by Skeleton Athlete, Siren |
+| DSS card | Unicorn | dropped by White Armor |
+| DSS card | Black Dog | dropped by Devil Armor |
+| DSS card | Saturn | dropped by Fallen Angel |
+| DSS card | Uranus | dropped by Scary Candle |
+| DSS card | Pluto | dropped by Trick Candle |
+| Pickup | HP Max Up | Chapel Tower: Flame Armor climb room |
+| Pickup | Heart Max Up | Chapel Tower: Beastly wall kicks room - Brain side |
+| Pickup | Heart Max Up | Underground Warehouse: Holy fox hideout - Right roc ledge |
+| Pickup | Heart Max Up | Underground Gallery: Conveyor platform ride |
+
+### TOM: equipment not held
+
+| Item | How to get it |
+|---|---|
+| Diamond Armor | dropped by Ice Demon |
+| Dark Armor | dropped by Lilim |
+| Strength Armband | dropped by Demon Lord |
+| Gambler Armband | dropped by Mimic Candle |
+| Gauntlet | dropped by Earth Armor, Were-wolf, Merman, Hopper |
+| Bear Ring | dropped by Skeleton Medalist |
+
+### TOMHUM: still to do
+
+| Kind | What | How or where |
+|---|---|---|
+| Boss | Death | not yet flagged as beaten |
+| Boss | Camilla | not yet flagged as beaten |
+| Boss | Hugh | not yet flagged as beaten |
+| Boss | Dracula (first form) | not yet flagged as beaten |
+| Boss | Dracula (final form) | not yet flagged as beaten |
+| Arena | Battle Arena | not yet cleared |
+| Relic | Cleansing | not yet held |
+| Relic | Roc Wing | not yet held |
+| Relic | Last Key | not yet held |
+| Pickup | HP Max Up | Abyss Staircase: Roc ledge |
+| Pickup | Heart Max Up | Audience Room: Wicked roc chamber - Upper |
+| Pickup | Heart Max Up | Audience Room: Skeleton foyer fake wall |
+| Pickup | MP Max Up | Audience Room: Main gallery fake wall |
+| Pickup | HP Max Up | Triumph Hallway: Entrance Flame Armor climb |
+| Pickup | Heart Max Up | Audience Room: Below Machine Tower roc ledge |
+| Pickup | MP Max Up | Machine Tower: Foxy fake wall |
+| Pickup | HP Max Up | Machine Tower: Skelly-rang wall kicks room |
+| Pickup | HP Max Up | Machine Tower: Knight fox meeting room |
+| Pickup | MP Max Up | Machine Tower: Pre-Iron Golem fake wall |
+| Pickup | HP Max Up | Chapel Tower: Flame Armor climb room |
+| Pickup | MP Max Up | Chapel Tower: Lower chapel fake wall |
+| Pickup | HP Max Up | Chapel Tower: Upper chapel fake wall |
+| Pickup | HP Max Up | Chapel Tower: Upper belfry fake wall |
+| Pickup | MP Max Up | Underground Warehouse: Entrance push crate room |
+| Pickup | Heart Max Up | Underground Warehouse: Forever pushing room |
+| Pickup | MP Max Up | Underground Warehouse: Crate-nudge fox room |
+| Pickup | HP Max Up | Underground Warehouse: Succubus shaft roc ledge |
+| Pickup | Heart Max Up | Underground Warehouse: Fake Lilith wall |
+| Pickup | HP Max Up | Underground Warehouse: Holy fox hideout - Left |
+| Pickup | Heart Max Up | Underground Warehouse: Holy fox hideout - Right roc ledge |
+| Pickup | MP Max Up | Underground Warehouse: Forest Armor's domain fake wall |
+| Pickup | HP Max Up | Underground Warehouse: Dryad expulsion chamber |
+| Pickup | Heart Max Up | Underground Warehouse: Crate-nudge fake wall |
+| Pickup | Heart Max Up | Underground Warehouse: Optional puzzle ceiling fake wall |
+| Pickup | HP Max Up | Underground Warehouse: Behind Death fake wall |
+| Pickup | Heart Max Up | Underground Gallery: Conveyor platform ride |
+| Pickup | HP Max Up | Underground Gallery: Harpy climb room - Upper |
+| Pickup | MP Max Up | Underground Gallery: Harpy climb room - Lower |
+| Pickup | Heart Max Up | Underground Gallery: Myconid fake wall |
+| Pickup | MP Max Up | Underground Gallery: Crumble bridge fake wall |
+| Pickup | Heart Max Up | Underground Waterway: Beyond illusory wall |
+| Pickup | HP Max Up | Underground Waterway: Before illusory wall |
+| Pickup | HP Max Up | Underground Waterway: Brain freeze room |
+| Pickup | HP Max Up | Underground Waterway: Middle lone Ice Armor room |
+| Pickup | MP Max Up | Underground Waterway: Wicked Fishhead moat - Bottom |
+| Pickup | MP Max Up | Underground Waterway: Wicked Fishhead moat - Top |
+| Pickup | Heart Max Up | Underground Waterway: Lizard-man turf - Bottom |
+| Pickup | MP Max Up | Underground Waterway: Lizard-man turf - Top |
+| Pickup | Heart Max Up | Underground Waterway: Roc exit shaft |
+| Pickup | Heart Max Up | Underground Waterway: Entrance fake wall |
+| Pickup | MP Max Up | Underground Waterway: Ice Armor's domain fake wall |
+| Pickup | HP Max Up | Underground Waterway: Roc fake ceiling |
+| Pickup | HP Max Up | Underground Waterway: Roc exit shaft fake wall |
+| Pickup | MP Max Up | Outer Wall: Left roc ledge |
+| Pickup | MP Max Up | Audience Room: Roc horse jaguar armory - Left |
+| Pickup | Heart Max Up | Audience Room: Roc horse jaguar armory - Right |
+| Pickup | HP Max Up | Chapel Tower: Outside Battle Arena - Lower |
+| Pickup | MP Max Up | Chapel Tower: Outside Battle Arena - Upper |
+| Pickup | HP Max Up | Observation Tower: Wind Armor rampart |
+| Pickup | Heart Max Up | Outer Wall: Fake Nightmare floor |
+| Pickup | Heart Max Up | Observation Tower: Legion plaza Minotaur hallway |
+| Pickup | HP Max Up | Observation Tower: Evil Pillar pit fake wall |
+| Pickup | Heart Max Up | Observation Tower: Near warp room fake wall |
+| Pickup | MP Max Up | Observation Tower: Alraune garden |
+| Pickup | Heart Max Up | Observation Tower: Catoblepeas hallway |
+| Pickup | MP Max Up | Observation Tower: Legion plaza fake wall |
+| Pickup | Heart Max Up | Observation Tower: Siren balcony fake wall |
+| Pickup | HP Max Up | Observation Tower: Dark Armor's domain fake wall |
+| Pickup | HP Max Up | Ceremonial Room: Fake floor |
+| Pickup | Cleansing | Underground Warehouse: Behind Death |
+| Pickup | Roc Wing | Underground Waterway: Behind Camilla |
+| Pickup | Last Key | Observation Tower: Behind Hugh |
+| Pickup | Shinning Armor (Battle Arena reward) | Battle Arena: End reward |
+
+### TOMHUM: equipment not held
+
+| Item | How to get it |
+|---|---|
+| Chain Mail | dropped by Flame Demon, Forest Armor, Fishhead, Lizardman |
+| Steel Armor | dropped by Ice Armor, Thunder Armor, Golem, Evil Pillar |
+| Platinum Armor | dropped by Holy Armor, Dark Armor, Dullahan |
+| Diamond Armor | dropped by Ice Demon |
+| Mirror Armor | dropped by Devil |
+| Needle Armor | dropped by Nightmare |
+| Dark Armor | dropped by Lilim |
+| Shinning Armor | no drop or placed copy found |
+| Rainbow Robe | dropped by Poison Armor, Forest Armor, Ice Demon |
+| Magic Robe | dropped by Witch, Alraune |
+| Sage Robe | dropped by Lilith |
+| Night Suit | dropped by Golem, Hyena, Killer Bee |
+| Ninja Garb | dropped by Were-jaguar, Franken |
+| Soldier Fatigues | dropped by Catoblepas, Franken |
+| Double Grips | dropped by Dark Armor |
+| Star Bracelet | dropped by Harpy, Frozen Shade |
+| Luck Ring | dropped by Zombie Thief |
+| Cursed Ring | dropped by Poltergeist, Beast Demon, Arch Demon |
+| Strength Armband | dropped by Demon Lord |
+| Defense Armband | dropped by Were-horse |
+| Sage Armband | dropped by Wind Demon |
+| Gambler Armband | dropped by Mimic Candle |
+| Toy Ring | dropped by Evil Pillar, Skeleton Medalist |
+| Bear Ring | dropped by Skeleton Medalist |
 
 ## Appendix: files and methodology
 

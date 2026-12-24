@@ -34,26 +34,6 @@ def main():
         ("boss-rush", "Boss Rush records, Easy"),
     ])
 
-    everywhere = [(p["what"], p["where"]) for p in json.loads((HERE / "locations.json").read_text())]
-    doc.heading(2, "What is left for 100%")
-    doc.para("The game's own figures are done: 200.0% completion and every boss. What remains is the bestiary "
-             "and the collections. The save does not record what has ever been held, so equipment that was "
-             "used up or sold is listed too.")
-    for f in files:
-        waiting = [(p["what"], p["where"]) for p in f["pickups_missing"]]
-        doc.heading(3, f"{f['name']}: still to do")
-        rows = [["Bestiary", e["name"], "not yet defeated; where it lives is not decoded"]
-                for e in f["bestiary"] if not e["defeated"]]
-        rows += [["Pickup", w, place] for w, place in waiting]
-        doc.table(["Kind", "What", "Where"], rows)
-        doc.heading(3, f"{f['name']}: equipment not held")
-        doc.table(["Item", "How to get it"], [[n, how_to_get(n, f["bestiary"], waiting, everywhere)]
-                                              for n, v in f["equipment"].items() if not v])
-        drops = [[e["name"], e[k]] for e in f["bestiary"] for k, g in (("drop1", "got1"), ("drop2", "got2"))
-                 if e[k] and not e[g]]
-        doc.heading(3, f"{f['name']}: drops never obtained ({len(drops)})")
-        doc.table(["Enemy", "Drop"], drops)
-
     doc.heading(2, "Boss Rush records")
     doc.para("The records on the game's score screen. They belong to the cartridge, not to a file.")
     doc.table(["Difficulty", "Rank", "Bosses beaten", "Time"],
@@ -101,6 +81,25 @@ def main():
                   [[e["id"] + 1, e["name"], yes(e["defeated"]), e["level"], e["hp"], e["exp"], e["attack"],
                     e["defense"], got(e, "drop1", "got1"), got(e, "drop2", "got2")] for e in f["bestiary"]],
                   numeric=(0, 3, 4, 5, 6, 7))
+    everywhere = [(p["what"], p["where"]) for p in json.loads((HERE / "locations.json").read_text())]
+    doc.heading(2, "What is left for 100%")
+    doc.para("The game's own figures are done: 200.0% completion and every boss. What remains is the bestiary "
+             "and the collections. The save does not record what has ever been held, so equipment that was "
+             "used up or sold is listed too.")
+    for f in files:
+        waiting = [(p["what"], p["where"]) for p in f["pickups_missing"]]
+        doc.heading(3, f"{f['name']}: still to do")
+        rows = [["Bestiary", e["name"], "not yet defeated; where it lives is not decoded"]
+                for e in f["bestiary"] if not e["defeated"]]
+        rows += [["Pickup", w, place] for w, place in waiting]
+        doc.table(["Kind", "What", "Where"], rows)
+        doc.heading(3, f"{f['name']}: equipment not held")
+        doc.table(["Item", "How to get it"], [[n, how_to_get(n, f["bestiary"], waiting, everywhere)]
+                                              for n, v in f["equipment"].items() if not v])
+        drops = [[e["name"], e[k]] for e in f["bestiary"] for k, g in (("drop1", "got1"), ("drop2", "got2"))
+                 if e[k] and not e[g]]
+        doc.heading(3, f"{f['name']}: drops never obtained ({len(drops)})")
+        doc.table(["Enemy", "Drop"], drops)
     doc.write(HERE, "Harmony of Dissonance")
 
 

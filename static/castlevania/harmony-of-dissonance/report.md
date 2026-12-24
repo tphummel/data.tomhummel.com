@@ -33,148 +33,6 @@
 
 *Boss Rush records, Easy*
 
-## What is left for 100%
-
-The game's own figures are done: 200.0% completion and every boss. What remains is the bestiary and the collections. The save does not record what has ever been held, so equipment that was used up or sold is listed too.
-
-### TOM: still to do
-
-| Kind | What | Where |
-|---|---|---|
-| Bestiary | Rare Ghost | not yet defeated; where it lives is not decoded |
-| Pickup | MK's Bracelet | Sky Walkway A: Maxim's memento |
-| Pickup | Hint Card 2 | Sky Walkway A: Lower dark hallway - Right crawlspace |
-| Pickup | Potion | Castle Treasury B: Portal staircase bottom |
-| Pickup | JB's Bracelet | Entrance A: Upper floor warp room |
-| Pickup | Ceramic Mail | Castle Treasury A: West chapel warp room |
-| Pickup | Platinum Crown | Luminous Cavern A: Destructible wall warp room |
-| Pickup | Life Max Up | Chapel of Dissonance B: Main construct center tower - Upper |
-| Pickup | Life Max Up | Sky Walkway A: Under construction chamber - Lower |
-| Pickup | Platinum Shoes | Castle Treasury A: Moonlit elevator warp room - Right |
-| Pickup | Mystic Brooch | Castle Top Floor A: Before Pazuzu warp room |
-| Pickup | Steel Glove | Connecting portal: Luminous B and Walkway A |
-| Pickup | Lightning Robe | Skeleton Cave A: Medusa's remains chamber - Lower |
-| Pickup | Potion | Entrance A: Sea chicken chamber - Upper |
-
-### TOM: equipment not held
-
-| Item | How to get it |
-|---|---|
-| Plate Coat | dropped by Lizard Man |
-| Cuirass Armor | dropped by Big Balloon |
-| Puff Coat | dropped by Ruler Sword |
-| Parade Armor | dropped by Fishman |
-| Chain Mail | dropped by Ruler Sword Lv2 |
-| Fire Mail | dropped by Fleaman Armor |
-| Brigandine | dropped by Mimic |
-| Heavy Armor | dropped by Poison Lizard |
-| Battle Armor | dropped by Master Lizard |
-| Ceramic Mail | lying in Castle Treasury A: West chapel warp room |
-| T-Shirt | no drop or placed copy found |
-| Thin Robe | dropped by Ectoplasm |
-| Loose Clothing | dropped by Witch |
-| Ramail Coat | dropped by Feather Demon |
-| Noble Robe | dropped by O |
-| Lightning Robe | lying in Skeleton Cave A: Medusa's remains chamber - Lower |
-| Ancient Robe | dropped by Clear Bone |
-| Sturdy Turban | dropped by Slime |
-| Sallet | no drop or placed copy found |
-| Bicocette | dropped by Skeleton Spider |
-| Greek Helm | dropped by Ruler Sword |
-| Bascinet | dropped by Harpy |
-| Silk Hat | dropped by Skeleton Mirror |
-| Barrel Helmet | no drop or placed copy found |
-| Morion | no drop or placed copy found |
-| Cabacete | no drop or placed copy found |
-| Pot Helm | no drop or placed copy found |
-| Steel Helmet | dropped by Blaze Master |
-| Gold Headband | dropped by Pike Master |
-| Platinum Crown | lying in Luminous Cavern A: Destructible wall warp room |
-| Red Silk Hat | no drop or placed copy found |
-| Gloves | dropped by Bone Archer |
-| Arm Guards | dropped by Ruler Sword Lv2 |
-| Steel Glove | lying in Connecting portal: Luminous B and Walkway A; dropped by Spriggan |
-| Bronze Boots | dropped by Bone Thrower |
-| Greaves | dropped by Ruler Sword Lv3 |
-| Floating Boots | dropped by Pike Master |
-| Platinum Shoes | lying in Castle Treasury A: Moonlit elevator warp room - Right |
-| Infinite Boots | no drop or placed copy found |
-| Crimson Cloak | dropped by Flying Bone |
-| Ninja Cloak | dropped by Victory Armor |
-| Crested Band | dropped by Hammer-Hammer |
-| Pendant | dropped by Medusa Head |
-| Gold Necklace | dropped by Arabaki |
-| Magic Necklace | dropped by Arthro Skeleton |
-| Medusa Pendant | dropped by Gold Medusa |
-| Mystic Brooch | lying in Castle Top Floor A: Before Pazuzu warp room; dropped by Rare Ghost |
-| Nova Ring | no drop or placed copy found |
-| Aurora Ring | no drop or placed copy found |
-
-### TOM: drops never obtained (60)
-
-| Enemy | Drop |
-|---|---|
-| Slime | Anti-venom |
-| Slime | Sturdy Turban |
-| Medusa Head | Pendant |
-| White Dragon Lv2 | Potion |
-| Lizard Man | Potion |
-| Lizard Man | Plate Coat |
-| Ectoplasm | Thin Robe |
-| Big Skeleton | Opal |
-| Flying Bone | Crimson Cloak |
-| Peeping Eye | Shin Guards |
-| Bone Thrower | Bronze Boots |
-| Skeleton Spider | Potion |
-| Skeleton Spider | Bicocette |
-| Axe Armor | Bangle |
-| Witch | Loose Clothing |
-| Siren | Mana Prism |
-| Big Balloon | Cuirass Armor |
-| Bone Archer | Gloves |
-| Ruler Sword | Puff Coat |
-| Ruler Sword | Greek Helm |
-| Disc Armor | Cloth Helmet |
-| Merman | Potion |
-| Fishman | Potion |
-| Fishman | Parade Armor |
-| Arabaki | Gold Necklace |
-| Ruler Sword Lv2 | Arm Guards |
-| Ruler Sword Lv2 | Chain Mail |
-| Feather Demon | Ramail Coat |
-| Fleaman Armor | Fire Mail |
-| Gold Medusa | Medusa Pendant |
-| Mimic | Potion |
-| Mimic | Brigandine |
-| White Dragon Lv3 | High Potion |
-| Skeleton Mirror | Silk Hat |
-| O | Noble Robe |
-| Harpy | Bascinet |
-| Specter | Noon Star |
-| Bone Liquid | Anti-venom |
-| Ruler Sword Lv3 | Greaves |
-| Poison Lizard | Turkey |
-| Poison Lizard | Heavy Armor |
-| Spriggan | Steel Glove |
-| Blaze Master | Steel Helmet |
-| Blaze Master | Bloody Glove |
-| Arthro Skeleton | High Potion |
-| Arthro Skeleton | Magic Necklace |
-| Rare Ghost | Lucky Ring |
-| Rare Ghost | Mystic Brooch |
-| Skeleton Glass | Ruby |
-| Victory Armor | Ninja Cloak |
-| Hammer-Hammer | High Potion |
-| Hammer-Hammer | Crested Band |
-| Disc Armor Lv2 | High Potion |
-| Pixie | Big Mana Prism |
-| Pixie | Diamond |
-| Master Lizard | Turkey |
-| Master Lizard | Battle Armor |
-| Clear Bone | Ancient Robe |
-| Pike Master | Gold Headband |
-| Pike Master | Floating Boots |
-
 ## Boss Rush records
 
 The records on the game's score screen. They belong to the cartridge, not to a file.
@@ -530,6 +388,148 @@ Enemy figures come from the game; the Defeated and drop columns from the save. A
 | 98 | Maxim | yes | 46 | 4800 | 0 | 144 | 20 | – | – |
 | 99 | Dracula Wraith (1) | yes | 52 | 2250 | 0 | 148 | 20 | – | – |
 | 100 | Dracula Wraith (2) | yes | 55 | 6666 | 0 | 135 | 20 | – | – |
+
+## What is left for 100%
+
+The game's own figures are done: 200.0% completion and every boss. What remains is the bestiary and the collections. The save does not record what has ever been held, so equipment that was used up or sold is listed too.
+
+### TOM: still to do
+
+| Kind | What | Where |
+|---|---|---|
+| Bestiary | Rare Ghost | not yet defeated; where it lives is not decoded |
+| Pickup | MK's Bracelet | Sky Walkway A: Maxim's memento |
+| Pickup | Hint Card 2 | Sky Walkway A: Lower dark hallway - Right crawlspace |
+| Pickup | Potion | Castle Treasury B: Portal staircase bottom |
+| Pickup | JB's Bracelet | Entrance A: Upper floor warp room |
+| Pickup | Ceramic Mail | Castle Treasury A: West chapel warp room |
+| Pickup | Platinum Crown | Luminous Cavern A: Destructible wall warp room |
+| Pickup | Life Max Up | Chapel of Dissonance B: Main construct center tower - Upper |
+| Pickup | Life Max Up | Sky Walkway A: Under construction chamber - Lower |
+| Pickup | Platinum Shoes | Castle Treasury A: Moonlit elevator warp room - Right |
+| Pickup | Mystic Brooch | Castle Top Floor A: Before Pazuzu warp room |
+| Pickup | Steel Glove | Connecting portal: Luminous B and Walkway A |
+| Pickup | Lightning Robe | Skeleton Cave A: Medusa's remains chamber - Lower |
+| Pickup | Potion | Entrance A: Sea chicken chamber - Upper |
+
+### TOM: equipment not held
+
+| Item | How to get it |
+|---|---|
+| Plate Coat | dropped by Lizard Man |
+| Cuirass Armor | dropped by Big Balloon |
+| Puff Coat | dropped by Ruler Sword |
+| Parade Armor | dropped by Fishman |
+| Chain Mail | dropped by Ruler Sword Lv2 |
+| Fire Mail | dropped by Fleaman Armor |
+| Brigandine | dropped by Mimic |
+| Heavy Armor | dropped by Poison Lizard |
+| Battle Armor | dropped by Master Lizard |
+| Ceramic Mail | lying in Castle Treasury A: West chapel warp room |
+| T-Shirt | no drop or placed copy found |
+| Thin Robe | dropped by Ectoplasm |
+| Loose Clothing | dropped by Witch |
+| Ramail Coat | dropped by Feather Demon |
+| Noble Robe | dropped by O |
+| Lightning Robe | lying in Skeleton Cave A: Medusa's remains chamber - Lower |
+| Ancient Robe | dropped by Clear Bone |
+| Sturdy Turban | dropped by Slime |
+| Sallet | no drop or placed copy found |
+| Bicocette | dropped by Skeleton Spider |
+| Greek Helm | dropped by Ruler Sword |
+| Bascinet | dropped by Harpy |
+| Silk Hat | dropped by Skeleton Mirror |
+| Barrel Helmet | no drop or placed copy found |
+| Morion | no drop or placed copy found |
+| Cabacete | no drop or placed copy found |
+| Pot Helm | no drop or placed copy found |
+| Steel Helmet | dropped by Blaze Master |
+| Gold Headband | dropped by Pike Master |
+| Platinum Crown | lying in Luminous Cavern A: Destructible wall warp room |
+| Red Silk Hat | no drop or placed copy found |
+| Gloves | dropped by Bone Archer |
+| Arm Guards | dropped by Ruler Sword Lv2 |
+| Steel Glove | lying in Connecting portal: Luminous B and Walkway A; dropped by Spriggan |
+| Bronze Boots | dropped by Bone Thrower |
+| Greaves | dropped by Ruler Sword Lv3 |
+| Floating Boots | dropped by Pike Master |
+| Platinum Shoes | lying in Castle Treasury A: Moonlit elevator warp room - Right |
+| Infinite Boots | no drop or placed copy found |
+| Crimson Cloak | dropped by Flying Bone |
+| Ninja Cloak | dropped by Victory Armor |
+| Crested Band | dropped by Hammer-Hammer |
+| Pendant | dropped by Medusa Head |
+| Gold Necklace | dropped by Arabaki |
+| Magic Necklace | dropped by Arthro Skeleton |
+| Medusa Pendant | dropped by Gold Medusa |
+| Mystic Brooch | lying in Castle Top Floor A: Before Pazuzu warp room; dropped by Rare Ghost |
+| Nova Ring | no drop or placed copy found |
+| Aurora Ring | no drop or placed copy found |
+
+### TOM: drops never obtained (60)
+
+| Enemy | Drop |
+|---|---|
+| Slime | Anti-venom |
+| Slime | Sturdy Turban |
+| Medusa Head | Pendant |
+| White Dragon Lv2 | Potion |
+| Lizard Man | Potion |
+| Lizard Man | Plate Coat |
+| Ectoplasm | Thin Robe |
+| Big Skeleton | Opal |
+| Flying Bone | Crimson Cloak |
+| Peeping Eye | Shin Guards |
+| Bone Thrower | Bronze Boots |
+| Skeleton Spider | Potion |
+| Skeleton Spider | Bicocette |
+| Axe Armor | Bangle |
+| Witch | Loose Clothing |
+| Siren | Mana Prism |
+| Big Balloon | Cuirass Armor |
+| Bone Archer | Gloves |
+| Ruler Sword | Puff Coat |
+| Ruler Sword | Greek Helm |
+| Disc Armor | Cloth Helmet |
+| Merman | Potion |
+| Fishman | Potion |
+| Fishman | Parade Armor |
+| Arabaki | Gold Necklace |
+| Ruler Sword Lv2 | Arm Guards |
+| Ruler Sword Lv2 | Chain Mail |
+| Feather Demon | Ramail Coat |
+| Fleaman Armor | Fire Mail |
+| Gold Medusa | Medusa Pendant |
+| Mimic | Potion |
+| Mimic | Brigandine |
+| White Dragon Lv3 | High Potion |
+| Skeleton Mirror | Silk Hat |
+| O | Noble Robe |
+| Harpy | Bascinet |
+| Specter | Noon Star |
+| Bone Liquid | Anti-venom |
+| Ruler Sword Lv3 | Greaves |
+| Poison Lizard | Turkey |
+| Poison Lizard | Heavy Armor |
+| Spriggan | Steel Glove |
+| Blaze Master | Steel Helmet |
+| Blaze Master | Bloody Glove |
+| Arthro Skeleton | High Potion |
+| Arthro Skeleton | Magic Necklace |
+| Rare Ghost | Lucky Ring |
+| Rare Ghost | Mystic Brooch |
+| Skeleton Glass | Ruby |
+| Victory Armor | Ninja Cloak |
+| Hammer-Hammer | High Potion |
+| Hammer-Hammer | Crested Band |
+| Disc Armor Lv2 | High Potion |
+| Pixie | Big Mana Prism |
+| Pixie | Diamond |
+| Master Lizard | Turkey |
+| Master Lizard | Battle Armor |
+| Clear Bone | Ancient Robe |
+| Pike Master | Gold Headband |
+| Pike Master | Floating Boots |
 
 ## Appendix: files and methodology
 
