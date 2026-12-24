@@ -8,6 +8,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from bytemap import summary
+from decode import unlocks
 from savefile import *
 
 HERE = Path(__file__).parent
@@ -58,6 +60,15 @@ def main():
                 ok &= grand_prix[machine] >= len(clears[course["series"]])
                 compared += len(clears[course["series"]])
     check(f"every Grand Prix clear left a Grand Prix time on each course with room ({compared} cases)", ok)
+
+    ok = True
+    for f in save["files"]:
+        derived = unlocks(f["clears"], f["vermilion_password"], f["championship_clear_count"])
+        ok &= (derived["count"], derived["queen_open"], derived["championship_open"]) \
+            == (f["extra_machines"], f["queen_open"], f["championship_open"])
+    check("stored unlocks follow from the clears by the game's rules", ok)
+    counts, loose = summary(data[:COPY])
+    check(f"all but {len(loose)} of {sum(counts.values())} non-zero bytes are explained", len(loose) == 13)
     sys.exit(not all(results))
 
 

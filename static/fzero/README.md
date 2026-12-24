@@ -7,6 +7,7 @@ Game Boy post (`content/report/adhoc/game-boy.md`).
 uv run decode.py input/fzero.sav   # -> data/save.json
 uv run render.py                   # -> index.html, report.md
 uv run verify.py                   # consistency checks
+uv run bytemap.py                  # what each byte is
 ```
 
 The screenshots and `data/replay.json` come from the emulator. They need the ROM

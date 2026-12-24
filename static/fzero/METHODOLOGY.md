@@ -14,6 +14,7 @@ All paths are relative to `static/fzero/`.
 | `emulate.py` | Takes the screenshots in `screens/` and watches the replay. Needs the ROM and `../ffta/emu.c`. |
 | `render.py` | Writes `index.html` and `report.md`. |
 | `verify.py` | Re-runs the checks listed below. |
+| `bytemap.py` | Puts every byte into a class and lists the unexplained ones. |
 
 The game ROM is not in the repository.
 
@@ -46,10 +47,10 @@ Offsets inside a file's block:
 |---|---|
 | `0x10` | Six bytes, unexplained |
 | `0x16` | Options: controller type, spare machines, music |
-| `0x17` | Extra machines (bits 0 to 4), an unsettled flag (bit 5), Queen open (bit 6), Championship open (bit 7) |
+| `0x17` | Extra machines (bits 0 to 4), Jet Vermilion password accepted (bit 5), Queen open (bit 6), Championship open (bit 7) |
 | `0x18` | Circuits 1 to 4 reached in each series, one bit each |
 | `0x1A` | Grand Prix clears: two bytes per machine, four bits per series, one per class |
-| `0x2E`, `0x2F` | Championship clear count (per the editor), one unexplained byte |
+| `0x2E`, `0x2F` | Championship clear count, one unexplained byte |
 | `0x30` | 21 courses of 10 times |
 | `0x2A6` | 21 lap records |
 
@@ -80,7 +81,9 @@ Addresses are file offsets; `uv run ../ffta/disasm.py GAME.gba START END` prints
 | `0x43CEC` to `0x43FD0` | How a time is inserted into a table, and its three-byte form |
 | `0x26AE8`, table `0x5153E` | The low half of a record byte comes from the race mode |
 | `0x44044` to `0x44250` | Accessors for the fields in a file's block |
-| `0x46480` | Sets flag bit 5, and raises a count of 5 extra machines to 6 |
+| `0x22B0C` | Works out extra machines, Queen, Championship and Jet Vermilion from the clears |
+| `0x46300` to `0x46500` | The password screen: an accepted password sets bit 5 |
+| `0x15DFC` to `0x16500` | With bit 5 set, the machine list wraps backwards to Jet Vermilion |
 | `0x2B5638` | The default ghost: MEGAN, 1'57"65 |
 
 ### Replaying the ghost
@@ -88,6 +91,12 @@ Addresses are file offsets; `uv run ../ffta/disasm.py GAME.gba START END` prints
 Championship, Time Attack offers to race the Champion Ghost, and Champion Replay shows it. `emulate.py` runs the replay, which draws the pressed buttons on screen, and reads the car's position and lap totals from memory (`0x02012D60`, offsets `0x00`, `0x04` and `0x58`). The buttons on screen match the stored bytes, at one fixed alignment, in every sampled frame.
 
 The racing line plots those positions. Its units are the game's own, and no track outline is drawn.
+
+### Jet Vermilion
+
+The password screen opens by pressing L, R, Start, R, L, Select on the Grand Prix machine screen. It does not open for BIGTOM. With bit 5 cleared in a scratch copy, it opens, and entering the password for the name BIGTOM set bit 5 again and changed nothing else apart from the save counter and checksums. The password was made with a reimplementation of the community generator's algorithm.
+
+The machine still did not appear while scrolling forwards. The code shows that the list wraps backwards to it, and the game confirms this on the unmodified save.
 
 ### Checks
 
@@ -101,22 +110,25 @@ The racing line plots those positions. Its units are the game's own, and no trac
 | Replay finishes in the stored time, fastest lap equal to the stored one | Pass |
 | Replay buttons against stored bytes | 316 of 316 |
 | Grand Prix clears against Grand Prix times on courses with room | 33 of 33 |
+| Unlocks of both files against the game's rules applied to their clears | Pass |
+| Non-zero bytes explained, in one copy | 9,211 of 9,224 |
 | Top five of all 21 of BIGTOM's tables, read on screen by eye | Match |
 | Machine lists and series menus of both files, on screen | Match |
 
 ### Not settled
 
-- **Flag bit 5.** The editor labels it Jet Vermilion. It is set for BIGTOM, who has Vermilion times, but the Grand Prix and Training lists for that file stop at Silver Thunder. The game has a password for Vermilion, which was not tried.
-- **Six bytes at `0x10` of a file's block.** In BIGTOM's block they spell the name TOM2010. Nothing read so far explains why.
-- **Exchange Rankings.** The Championship rankings menu offers this third list. It was not opened or tied to any bytes.
+- **Six bytes at `0x10` of a file's block.** In BIGTOM's block they spell the name TOM2010. Creating a new file on a scratch copy did not write anything like it.
 - **Byte `0x2F`** is 1 for BIGTOM and 0 for TOM2010.
 - **Ghost bytes `0x0E` to `0x13`.** The first two are the same as in the default ghost. Changing three of them in memory before the replay did not change its lap times.
+
+Exchange Rankings, on the Championship rankings menu, is a link-cable transfer. It waits for another player and has no table of its own that was found in the save.
 
 ### Sources
 
 | Source | Version | Used for |
 |---|---|---|
 | [RyudoSynbios/game-tools-collection](https://github.com/RyudoSynbios/game-tools-collection), F-Zero template | `40a7dbc` | Checksums, file fields, course and machine numbers, name characters |
+| [WaluigiBSOD/fzmv-password-generator](https://github.com/WaluigiBSOD/fzmv-password-generator) | `8202d54` | How passwords are built |
 | [TASVideos forum topic 14949](https://tasvideos.org/Forum/Topics/14949) | read 2026-12-24 | Where positions live in memory |
 | [mGBA](https://mgba.io) library | 0.10.2 | Running the game |
 | [Capstone](https://www.capstone-engine.org) | installed by `uv` | Disassembly |

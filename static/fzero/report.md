@@ -9,7 +9,7 @@
 | Championship record | 1'47"35 |
 | Championship best lap | 20"01 |
 | Grand Prix clears | 16 |
-| Extra machines | 3 of 6 |
+| BIGTOM's extra machines | 4 of 6 |
 
 ![The Champion Replay of the record run, with the buttons pressed](screens/replay.png)
 
@@ -18,6 +18,8 @@
 ![The Champion Ghost stored on the cartridge](screens/ghost.png)
 
 ![BIGTOM's Championship ranking](screens/rankings.png)
+
+![Jet Vermilion, one press up from the first machine](screens/vermilion.png)
 
 ![The two files](screens/files.png)
 
@@ -128,10 +130,32 @@ Which classes each machine has cleared: B Beginner, S Standard, E Expert, M Mast
 
 | File | Extra machines | Queen | Championship | Spare machines | Controller | Music |
 |---|---|---|---|---|---|---|
-| BIGTOM | 3 of 6 | open | open | x5 | Type 1 | on |
+| BIGTOM | 4 of 6 | open | open | x5 | Type 1 | on |
 | TOM2010 | 0 of 6 | locked | locked | x5 | Type 1 | on |
 
-BIGTOM's three extra machines are Sly Joker, The Stingray and Silver Thunder, on top of the four every file starts with.
+On top of the four machines every file starts with, BIGTOM has Sly Joker, The Stingray, Silver Thunder and Jet Vermilion. Jet Vermilion came from its password. It is not in the list until you go backwards past the first machine: press Up on the Grand Prix screen, or Left in Training.
+
+### How machines unlock
+
+The game counts how many of five conditions a file meets, with any machines, and hands out that many machines in a fixed order. Which condition was met does not matter.
+
+| Condition | BIGTOM | TOM2010 |
+|---|---|---|
+| Standard or better in Pawn, Knight and Bishop | met |  |
+| Expert or better in Pawn, Knight and Bishop | met |  |
+| Expert or better in Queen |  |  |
+| Master in any series | met |  |
+| Master in all four series |  |  |
+
+| Conditions met | Adds |
+|---|---|
+| 1 | Sly Joker |
+| 2 | The Stingray |
+| 3 | Silver Thunder |
+| 4 | Falcon Mk-II |
+| 5 | Fighting Comet |
+
+Jet Vermilion joins the normal list only once the other five are unlocked, and then needs one of: its password, a Master clear of every series with each of the other nine machines, or 255 Championship clears. Queen opens with Expert or better in Pawn, Knight and Bishop. The Championship opens once all three have been cleared in any class. The game counts Championship clears only after all five conditions are met, so both files show none.
 
 ## Where the times came from
 
@@ -474,14 +498,15 @@ Almost every byte that is not zero or filler is explained. These are not:
 |---|---|---|
 | BIGTOM, +0x10 | f4db4a500401 | Reads as the name TOM2010 |
 | BIGTOM, +0x2F | 1 | 0 for TOM2010 |
-| BIGTOM, flag bit 5 | 1 | Possibly Jet Vermilion; see the appendix |
 | Ghost, +0x0E | 14053f336fb9 | Half matches the default ghost |
 
 ## What is left
 
 For BIGTOM. Series and class pairs never cleared with any machine: Knight Master, Bishop Master, Queen Standard, Queen Expert, Queen Master.
 
-Machines not in the lists: Falcon Mk-II, Fighting Comet, Jet Vermilion.
+- Falcon Mk-II: clear Queen on Expert or Master.
+- Fighting Comet: after that, a Master clear in each of Knight, Bishop and Queen (Pawn is done).
+- Jet Vermilion then appears in its normal place, after Fighting Comet, since the password is already in.
 
 Clearing every class of every series with all ten machines would be 160 clears; BIGTOM has 12.
 
@@ -501,6 +526,7 @@ All paths are relative to `static/fzero/`.
 | `emulate.py` | Takes the screenshots in `screens/` and watches the replay. Needs the ROM and `../ffta/emu.c`. |
 | `render.py` | Writes `index.html` and `report.md`. |
 | `verify.py` | Re-runs the checks listed below. |
+| `bytemap.py` | Puts every byte into a class and lists the unexplained ones. |
 
 The game ROM is not in the repository.
 
@@ -533,10 +559,10 @@ Offsets inside a file's block:
 |---|---|
 | `0x10` | Six bytes, unexplained |
 | `0x16` | Options: controller type, spare machines, music |
-| `0x17` | Extra machines (bits 0 to 4), an unsettled flag (bit 5), Queen open (bit 6), Championship open (bit 7) |
+| `0x17` | Extra machines (bits 0 to 4), Jet Vermilion password accepted (bit 5), Queen open (bit 6), Championship open (bit 7) |
 | `0x18` | Circuits 1 to 4 reached in each series, one bit each |
 | `0x1A` | Grand Prix clears: two bytes per machine, four bits per series, one per class |
-| `0x2E`, `0x2F` | Championship clear count (per the editor), one unexplained byte |
+| `0x2E`, `0x2F` | Championship clear count, one unexplained byte |
 | `0x30` | 21 courses of 10 times |
 | `0x2A6` | 21 lap records |
 
@@ -567,7 +593,9 @@ Addresses are file offsets; `uv run ../ffta/disasm.py GAME.gba START END` prints
 | `0x43CEC` to `0x43FD0` | How a time is inserted into a table, and its three-byte form |
 | `0x26AE8`, table `0x5153E` | The low half of a record byte comes from the race mode |
 | `0x44044` to `0x44250` | Accessors for the fields in a file's block |
-| `0x46480` | Sets flag bit 5, and raises a count of 5 extra machines to 6 |
+| `0x22B0C` | Works out extra machines, Queen, Championship and Jet Vermilion from the clears |
+| `0x46300` to `0x46500` | The password screen: an accepted password sets bit 5 |
+| `0x15DFC` to `0x16500` | With bit 5 set, the machine list wraps backwards to Jet Vermilion |
 | `0x2B5638` | The default ghost: MEGAN, 1'57"65 |
 
 ### Replaying the ghost
@@ -575,6 +603,12 @@ Addresses are file offsets; `uv run ../ffta/disasm.py GAME.gba START END` prints
 Championship, Time Attack offers to race the Champion Ghost, and Champion Replay shows it. `emulate.py` runs the replay, which draws the pressed buttons on screen, and reads the car's position and lap totals from memory (`0x02012D60`, offsets `0x00`, `0x04` and `0x58`). The buttons on screen match the stored bytes, at one fixed alignment, in every sampled frame.
 
 The racing line plots those positions. Its units are the game's own, and no track outline is drawn.
+
+### Jet Vermilion
+
+The password screen opens by pressing L, R, Start, R, L, Select on the Grand Prix machine screen. It does not open for BIGTOM. With bit 5 cleared in a scratch copy, it opens, and entering the password for the name BIGTOM set bit 5 again and changed nothing else apart from the save counter and checksums. The password was made with a reimplementation of the community generator's algorithm.
+
+The machine still did not appear while scrolling forwards. The code shows that the list wraps backwards to it, and the game confirms this on the unmodified save.
 
 ### Checks
 
@@ -588,22 +622,25 @@ The racing line plots those positions. Its units are the game's own, and no trac
 | Replay finishes in the stored time, fastest lap equal to the stored one | Pass |
 | Replay buttons against stored bytes | 316 of 316 |
 | Grand Prix clears against Grand Prix times on courses with room | 33 of 33 |
+| Unlocks of both files against the game's rules applied to their clears | Pass |
+| Non-zero bytes explained, in one copy | 9,211 of 9,224 |
 | Top five of all 21 of BIGTOM's tables, read on screen by eye | Match |
 | Machine lists and series menus of both files, on screen | Match |
 
 ### Not settled
 
-- **Flag bit 5.** The editor labels it Jet Vermilion. It is set for BIGTOM, who has Vermilion times, but the Grand Prix and Training lists for that file stop at Silver Thunder. The game has a password for Vermilion, which was not tried.
-- **Six bytes at `0x10` of a file's block.** In BIGTOM's block they spell the name TOM2010. Nothing read so far explains why.
-- **Exchange Rankings.** The Championship rankings menu offers this third list. It was not opened or tied to any bytes.
+- **Six bytes at `0x10` of a file's block.** In BIGTOM's block they spell the name TOM2010. Creating a new file on a scratch copy did not write anything like it.
 - **Byte `0x2F`** is 1 for BIGTOM and 0 for TOM2010.
 - **Ghost bytes `0x0E` to `0x13`.** The first two are the same as in the default ghost. Changing three of them in memory before the replay did not change its lap times.
+
+Exchange Rankings, on the Championship rankings menu, is a link-cable transfer. It waits for another player and has no table of its own that was found in the save.
 
 ### Sources
 
 | Source | Version | Used for |
 |---|---|---|
 | [RyudoSynbios/game-tools-collection](https://github.com/RyudoSynbios/game-tools-collection), F-Zero template | `40a7dbc` | Checksums, file fields, course and machine numbers, name characters |
+| [WaluigiBSOD/fzmv-password-generator](https://github.com/WaluigiBSOD/fzmv-password-generator) | `8202d54` | How passwords are built |
 | [TASVideos forum topic 14949](https://tasvideos.org/Forum/Topics/14949) | read 2026-12-24 | Where positions live in memory |
 | [mGBA](https://mgba.io) library | 0.10.2 | Running the game |
 | [Capstone](https://www.capstone-engine.org) | installed by `uv` | Disassembly |

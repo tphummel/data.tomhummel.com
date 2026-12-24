@@ -27,6 +27,7 @@ SCREENS = [("replay", "The Champion Replay of the record run, with the buttons p
            ("finish", "The replay crossing the line in 1'47\"35"),
            ("ghost", "The Champion Ghost stored on the cartridge"),
            ("rankings", "BIGTOM's Championship ranking"),
+           ("vermilion", "Jet Vermilion, one press up from the first machine"),
            ("files", "The two files")]
 
 
@@ -39,13 +40,22 @@ def timed(e):
     return f"{clock(e['time'])} {e['machine']}" if e else ""
 
 
+EXTRAS = ["Sly Joker", "The Stingray", "Silver Thunder", "Falcon Mk-II", "Fighting Comet", "Jet Vermilion"]
+
+
+def extras(f):
+    """The extra machines a file can pick. An accepted password adds Jet Vermilion by itself."""
+    have = EXTRAS[:f["extra_machines"]]
+    return have + ["Jet Vermilion"] if f["vermilion_password"] and f["extra_machines"] < 6 else have
+
+
 def hero(doc, d):
     g = d["ghost"]
     times = sum(len(c["times"]) for f in d["files"] for c in f["courses"])
     facts = [("Files", len(d["files"])), ("Times in the files' rankings", times),
              ("Championship record", clock(g["time"])), ("Championship best lap", clock(g["best_lap"])),
              ("Grand Prix clears", sum(len(c) for f in d["files"] for m in f["clears"].values() for c in m.values())),
-             ("Extra machines", f"{d['files'][0]['extra_machines']} of 6")]
+             ("BIGTOM's extra machines", f"{len(extras(d['files'][0]))} of 6")]
     doc.both("# F-Zero: Maximum Velocity\n\n*One cartridge save · BIGTOM and TOM2010*\n",
              '<header><p class="kicker">F-Zero: Maximum Velocity</p><h1>BIGTOM</h1><p>and TOM2010</p><dl>'
              + "".join(f"<div><dt>{k}</dt><dd>{escape(str(v))}</dd></div>" for k, v in facts) + "</dl></header>")
@@ -131,13 +141,27 @@ def clears(doc, d):
 
 def settings(doc, d):
     doc.heading(2, "Unlocks and settings", "unlocks")
-    rows = [[f["name"], f"{f['extra_machines']} of 6", "open" if f["queen_open"] else "locked",
+    rows = [[f["name"], f"{len(extras(f))} of 6", "open" if f["queen_open"] else "locked",
              "open" if f["championship_open"] else "locked", f"x{f['options']['spare_machines']}",
              f"Type {f['options']['controller_type']}", "on" if f["options"]["music"] else "off"]
             for f in d["files"]]
     doc.table(["File", "Extra machines", "Queen", "Championship", "Spare machines", "Controller", "Music"], rows)
-    doc.para("BIGTOM's three extra machines are Sly Joker, The Stingray and Silver Thunder, on top of the four "
-             "every file starts with.")
+    b = d["files"][0]
+    doc.para(f"On top of the four machines every file starts with, BIGTOM has {', '.join(extras(b)[:-1])} and {extras(b)[-1]}. "
+             "Jet Vermilion came from its password. It is not in the list until you go backwards past the first "
+             "machine: press Up on the Grand Prix screen, or Left in Training.")
+    doc.heading(3, "How machines unlock", "unlock-rules")
+    doc.para("The game counts how many of five conditions a file meets, with any machines, and hands out that "
+             "many machines in a fixed order. Which condition was met does not matter.")
+    doc.table(["Condition"] + [f["name"] for f in d["files"]],
+              [[label] + ["met" if f["conditions"][n][1] else "" for f in d["files"]]
+               for n, (label, _) in enumerate(b["conditions"])])
+    doc.table(["Conditions met", "Adds"], [[n + 1, name] for n, name in enumerate(EXTRAS[:5])], numeric=(0,))
+    doc.para("Jet Vermilion joins the normal list only once the other five are unlocked, and then needs one of: "
+             "its password, a Master clear of every series with each of the other nine machines, or 255 "
+             "Championship clears. Queen opens with Expert or better in Pawn, Knight and Bishop. The "
+             "Championship opens once all three have been cleared in any class. The game counts Championship "
+             "clears only after all five conditions are met, so both files show none.")
 
 
 def habits(doc, d):
@@ -177,11 +201,10 @@ def save_file(doc, d):
     doc.para(f"The game has written this save {d['save_counter']} times, counting modulo 256. The last file "
              f"selected was number {d['last_file_selected']}. Nothing in it records a date or a play time.")
     doc.para("Almost every byte that is not zero or filler is explained. These are not:")
-    b, t = d["files"]
+    b = d["files"][0]
     doc.table(["Where", "Value", "Note"], [
         ["BIGTOM, +0x10", b["unknown_0x10"], f"Reads as the name {b['unknown_0x10_as_name']}"],
         ["BIGTOM, +0x2F", b["unknown_0x2f"], "0 for TOM2010"],
-        ["BIGTOM, flag bit 5", int(b["flag_bit5"]), "Possibly Jet Vermilion; see the appendix"],
         ["Ghost, +0x0E", d["ghost"]["unknown_0x0e"], "Half matches the default ghost"]])
 
 
@@ -190,9 +213,12 @@ def left(doc, d):
     f = d["files"][0]
     missing = [f"{s} {c}" for s in SERIES[:4] for c in CLASSES
                if not any(c in m[s] for m in f["clears"].values())]
-    locked = list(f["clears"])[4 + f["extra_machines"]:]
     doc.para(f"For BIGTOM. Series and class pairs never cleared with any machine: {', '.join(missing)}.")
-    doc.para(f"Machines not in the lists: {', '.join(locked)}.")
+    doc.bullets([
+        "Falcon Mk-II: clear Queen on Expert or Master.",
+        "Fighting Comet: after that, a Master clear in each of Knight, Bishop and Queen (Pawn is done).",
+        "Jet Vermilion then appears in its normal place, after Fighting Comet, since the password is already in.",
+    ])
     total = len(f["clears"]) * 16
     done = sum(len(c) for m in f["clears"].values() for c in m.values())
     doc.para(f"Clearing every class of every series with all ten machines would be {total} clears; "

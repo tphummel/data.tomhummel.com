@@ -31,6 +31,7 @@ CHAMPIONSHIP = BIGTOM + ["tap A 6 200"] + ["tap DOWN 4 20"] * 4 + ["tap A 6 200"
 SCREENS = [
     BOOT + ["shot files"],
     CHAMPIONSHIP + ["tap A 6 250", "tap A 6 250", "shot ghost"],
+    BIGTOM + ["tap A 6 200", "tap A 6 250", "tap UP 6 150", "shot vermilion"],
     BIGTOM + ["tap DOWN 6 60", "tap A 6 200"] + ["tap DOWN 6 40"] * 4 + ["tap A 6 200", "tap A 6 200", "shot rankings"],
 ]
 REPLAY = CHAMPIONSHIP + ["tap DOWN 4 20", "tap A 6 300", "tap A 6 100"]
@@ -113,7 +114,7 @@ def main():
                 commands.append("shot replay")
         commands += ["run 30", f"peek {PLAYER_POINTER:x} 4", "shot finish"]
         lines = [line.split() for line in emulate(args, commands, work).splitlines()]
-        for name in ("files", "ghost", "rankings", "replay", "finish"):
+        for name in ("files", "ghost", "vermilion", "rankings", "replay", "finish"):
             png(work / f"{name}.ppm", HERE / "screens" / f"{name}.png")
         words = lambda line: struct.unpack(f"<{(len(line) - 1) // 4}I", bytes.fromhex("".join(line[1:])))
         assert words(lines[-1])[0] == 0x02012D60, "the car is not where expected"

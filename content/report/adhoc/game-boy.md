@@ -22,6 +22,6 @@ The [full FFTA report](/ffta/) covers the clan, each unit, missions, items and t
 |---|---|---|
 | Times in the rankings | 184 | 27 |
 | Grand Prix clears | 12 | 4 |
-| Extra machines | 3 of 6 | 0 of 6 |
+| Extra machines | 4 of 6 | 0 of 6 |
 
 The cartridge still holds a button-by-button recording of BIGTOM's best Championship run: [1'47"35 in The Stingray](/fzero/#record-run), with a 20"01 best lap. The game can replay it, and in 6,933 frames the brake is never touched.

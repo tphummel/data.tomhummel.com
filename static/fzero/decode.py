@@ -57,6 +57,30 @@ def table(data, times, laps, names=None, lap_names=None):
     return courses
 
 
+# Extra machines in the order the game adds them. A file's count says how many it has.
+EXTRAS = ["Sly Joker", "The Stingray", "Silver Thunder", "Falcon Mk-II", "Fighting Comet", "Jet Vermilion"]
+
+
+def unlocks(clears, password, championships):
+    """What the game's routine at ROM 0x22B0C derives from a file's Grand Prix clears."""
+    got = {s: {c for m in clears.values() for c in m[s]} for s in ("Pawn", "Knight", "Bishop", "Queen")}
+    first_three = [got[s] for s in ("Pawn", "Knight", "Bishop")]
+    conditions = [
+        ("Standard or better in Pawn, Knight and Bishop", all(g - {"Beginner"} for g in first_three)),
+        ("Expert or better in Pawn, Knight and Bishop", all(g & {"Expert", "Master"} for g in first_three)),
+        ("Expert or better in Queen", bool(got["Queen"] & {"Expert", "Master"})),
+        ("Master in any series", any("Master" in g for g in got.values())),
+        ("Master in all four series", all("Master" in g for g in got.values())),
+    ]
+    count = sum(met for _, met in conditions)
+    every_machine = all("Master" in m[s] for name, m in clears.items() if name != "Jet Vermilion" for s in got)
+    if count == 5 and (password or every_machine or championships >= 255):
+        count = 6
+    return {"conditions": conditions, "count": count,
+            "queen_open": all(g & {"Expert", "Master"} for g in first_three),
+            "championship_open": all(first_three)}
+
+
 def file_block(data, i):
     at = SLOT + i * SLOT_SIZE
     flags, options = data[at + 0x17], data[at + 0x16]
@@ -68,7 +92,8 @@ def file_block(data, i):
     reached = u16(data, at + 0x18)
     return {
         "slot": i + 1, "name": name(data, NAMES + 6 * i),
-        "extra_machines": flags & 31, "flag_bit5": bool(flags & 32),
+        "extra_machines": flags & 31, "vermilion_password": bool(flags & 32),
+        "conditions": unlocks(clears, flags & 32, data[at + 0x2E])["conditions"],
         "queen_open": bool(flags & 64), "championship_open": bool(flags & 128),
         "circuits_reached": {s: [k + 1 for k in range(4) if reached >> (4 * n + k) & 1]
                              for n, (s, _) in enumerate(SERIES[:4])},

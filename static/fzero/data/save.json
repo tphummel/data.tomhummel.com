@@ -4,7 +4,29 @@
    "slot": 1,
    "name": "BIGTOM",
    "extra_machines": 3,
-   "flag_bit5": true,
+   "vermilion_password": true,
+   "conditions": [
+    [
+     "Standard or better in Pawn, Knight and Bishop",
+     true
+    ],
+    [
+     "Expert or better in Pawn, Knight and Bishop",
+     true
+    ],
+    [
+     "Expert or better in Queen",
+     false
+    ],
+    [
+     "Master in any series",
+     true
+    ],
+    [
+     "Master in all four series",
+     false
+    ]
+   ],
    "queen_open": true,
    "championship_open": true,
    "circuits_reached": {
@@ -1325,7 +1347,29 @@
    "slot": 2,
    "name": "TOM2010",
    "extra_machines": 0,
-   "flag_bit5": false,
+   "vermilion_password": false,
+   "conditions": [
+    [
+     "Standard or better in Pawn, Knight and Bishop",
+     false
+    ],
+    [
+     "Expert or better in Pawn, Knight and Bishop",
+     false
+    ],
+    [
+     "Expert or better in Queen",
+     false
+    ],
+    [
+     "Master in any series",
+     false
+    ],
+    [
+     "Master in all four series",
+     false
+    ]
+   ],
    "queen_open": false,
    "championship_open": false,
    "circuits_reached": {
