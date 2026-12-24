@@ -1,0 +1,263 @@
+{
+ "kinds": {
+  "progress": "Progress, decoded in this report",
+  "check": "Text markers and checksums",
+  "copy": "Identical second copy of the above",
+  "state": "Named, but not progress (camera, pose, animation, sound)",
+  "unknown": "Not identified"
+ },
+ "totals": {
+  "progress": 1122,
+  "check": 147,
+  "copy": 1330,
+  "state": 84,
+  "unknown": 0
+ },
+ "regions": [
+  {
+   "name": "File A: blocks broken for good",
+   "kind": "progress",
+   "bytes": 633
+  },
+  {
+   "name": "File A: collected tanks",
+   "kind": "progress",
+   "bytes": 203
+  },
+  {
+   "name": "File A: visited map squares",
+   "kind": "progress",
+   "bytes": 200
+  },
+  {
+   "name": "File C: visited map squares",
+   "kind": "progress",
+   "bytes": 17
+  },
+  {
+   "name": "File A: block and tank counts",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "File A: equipment",
+   "kind": "progress",
+   "bytes": 13
+  },
+  {
+   "name": "File C: equipment",
+   "kind": "progress",
+   "bytes": 8
+  },
+  {
+   "name": "File C: collected tanks",
+   "kind": "progress",
+   "bytes": 8
+  },
+  {
+   "name": "File A: station changes",
+   "kind": "progress",
+   "bytes": 7
+  },
+  {
+   "name": "File A: clock",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "File C: clock",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File A: cleared and intro seen",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File A: abilities and story step",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File C: abilities and story step",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File C: station changes",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File A: area and room",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File C: cleared and intro seen",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File C: area and room",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File C: block and tank counts",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Header: version text",
+   "kind": "check",
+   "bytes": 20
+  },
+  {
+   "name": "Last file used: checksum and text",
+   "kind": "check",
+   "bytes": 20
+  },
+  {
+   "name": "File A: text marker",
+   "kind": "check",
+   "bytes": 16
+  },
+  {
+   "name": "File C: text marker",
+   "kind": "check",
+   "bytes": 16
+  },
+  {
+   "name": "Last file used: end text",
+   "kind": "check",
+   "bytes": 16
+  },
+  {
+   "name": "Memory test text",
+   "kind": "check",
+   "bytes": 16
+  },
+  {
+   "name": "Header: checksum",
+   "kind": "check",
+   "bytes": 8
+  },
+  {
+   "name": "File A: checksum",
+   "kind": "check",
+   "bytes": 8
+  },
+  {
+   "name": "File A: end marker",
+   "kind": "check",
+   "bytes": 8
+  },
+  {
+   "name": "File C: checksum",
+   "kind": "check",
+   "bytes": 8
+  },
+  {
+   "name": "File C: end marker",
+   "kind": "check",
+   "bytes": 8
+  },
+  {
+   "name": "Header: marker",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Last file used: marker",
+   "kind": "check",
+   "bytes": 1
+  },
+  {
+   "name": "Second copies",
+   "kind": "copy",
+   "bytes": 1330
+  },
+  {
+   "name": "File A: Samus pose, graphics and effects",
+   "kind": "state",
+   "bytes": 20
+  },
+  {
+   "name": "File C: Samus pose, graphics and effects",
+   "kind": "state",
+   "bytes": 20
+  },
+  {
+   "name": "File A: background scroll",
+   "kind": "state",
+   "bytes": 7
+  },
+  {
+   "name": "File C: background scroll",
+   "kind": "state",
+   "bytes": 7
+  },
+  {
+   "name": "File A: conversations, cutscenes and sounds",
+   "kind": "state",
+   "bytes": 6
+  },
+  {
+   "name": "File C: conversations, cutscenes and sounds",
+   "kind": "state",
+   "bytes": 6
+  },
+  {
+   "name": "File A: music",
+   "kind": "state",
+   "bytes": 4
+  },
+  {
+   "name": "File C: music",
+   "kind": "state",
+   "bytes": 4
+  },
+  {
+   "name": "File A: camera",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "File C: camera",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "Header: settings",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File A: file in use",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File A: last door",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File C: file in use",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "File C: last door",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Last file used: write counter",
+   "kind": "state",
+   "bytes": 1
+  }
+ ]
+}

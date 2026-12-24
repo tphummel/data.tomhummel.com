@@ -1,0 +1,3348 @@
+{
+ "game": "Metroid Fusion (USA, Australia)",
+ "source": "fusion.sav",
+ "last_file": "A",
+ "sha256": "3b53299fe4c1c9c6b2b7a275ba54aaacdd0ca408af1e0d00a122cb4db3994952",
+ "slots": [
+  {
+   "slot": "A",
+   "used": true,
+   "copies_ok": {
+    "first": true,
+    "second": true
+   },
+   "copies_identical": true,
+   "cleared": true,
+   "time": {
+    "text": "5:05:55",
+    "frames": 1101337
+   },
+   "area": "Main Deck",
+   "room": 33,
+   "maximum": {
+    "energy": 1199,
+    "missile": 165,
+    "powerBomb": 28
+   },
+   "current": {
+    "energy": 1199,
+    "missile": 164,
+    "powerBomb": 26
+   },
+   "tanks": {
+    "energy": 11,
+    "missile": 31,
+    "powerBomb": 9
+   },
+   "percentage": 51,
+   "abilities": 17,
+   "beams": [
+    "Charge Beam",
+    "Wide Beam",
+    "Plasma Beam",
+    "Wave Beam"
+   ],
+   "weapons": [
+    "Missiles",
+    "Super Missiles",
+    "Ice Missiles",
+    "Diffusion Missiles",
+    "Bombs",
+    "Power Bombs"
+   ],
+   "suit_items": [
+    "Morph Ball",
+    "Hi-Jump",
+    "Speed Booster",
+    "Space Jump",
+    "Screw Attack",
+    "Varia Suit",
+    "Gravity Suit"
+   ],
+   "security_level": 4,
+   "areas": [
+    {
+     "name": "Main Deck",
+     "items": [
+      {
+       "room": 35,
+       "type": "missile",
+       "x": 14,
+       "y": 65
+      },
+      {
+       "room": 45,
+       "type": "missile",
+       "x": 4,
+       "y": 6
+      },
+      {
+       "room": 38,
+       "type": "energy",
+       "x": 53,
+       "y": 10
+      },
+      {
+       "room": 72,
+       "type": "missile",
+       "x": 13,
+       "y": 9
+      },
+      {
+       "room": 69,
+       "type": "missile",
+       "x": 29,
+       "y": 29
+      },
+      {
+       "room": 50,
+       "type": "energy",
+       "x": 54,
+       "y": 8
+      },
+      {
+       "room": 51,
+       "type": "missile",
+       "x": 5,
+       "y": 29
+      },
+      {
+       "room": 57,
+       "type": "powerBomb",
+       "x": 12,
+       "y": 10
+      }
+     ],
+     "tanks": {
+      "missile": 5,
+      "energy": 2,
+      "powerBomb": 1
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 7,
+      "powerBomb": 3
+     },
+     "map_tiles": 178,
+     "map_rows": [
+      "00060000",
+      "001f8000",
+      "001f8f80",
+      "00180f80",
+      "00183f80",
+      "001c1000",
+      "01f71000",
+      "01f97000",
+      "01ffefc0",
+      "00003f40",
+      "0001ffc0",
+      "0001fe40",
+      "000187fc",
+      "001f871c",
+      "00008000",
+      "00038000",
+      "00ff8000",
+      "00c30000",
+      "00c30000",
+      "00ff0000",
+      "00e70080",
+      "002000f0",
+      "00000010",
+      "00000218",
+      "000003f8",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [
+      {
+       "room": 69,
+       "x": 18,
+       "y": 18
+      },
+      {
+       "room": 69,
+       "x": 18,
+       "y": 19
+      },
+      {
+       "room": 69,
+       "x": 17,
+       "y": 17
+      },
+      {
+       "room": 69,
+       "x": 17,
+       "y": 18
+      },
+      {
+       "room": 69,
+       "x": 17,
+       "y": 19
+      },
+      {
+       "room": 69,
+       "x": 17,
+       "y": 16
+      },
+      {
+       "room": 69,
+       "x": 18,
+       "y": 17
+      },
+      {
+       "room": 69,
+       "x": 18,
+       "y": 16
+      },
+      {
+       "room": 43,
+       "x": 11,
+       "y": 6
+      },
+      {
+       "room": 43,
+       "x": 12,
+       "y": 6
+      },
+      {
+       "room": 43,
+       "x": 13,
+       "y": 6
+      },
+      {
+       "room": 43,
+       "x": 14,
+       "y": 6
+      },
+      {
+       "room": 43,
+       "x": 15,
+       "y": 6
+      },
+      {
+       "room": 6,
+       "x": 4,
+       "y": 38
+      },
+      {
+       "room": 6,
+       "x": 4,
+       "y": 37
+      },
+      {
+       "room": 48,
+       "x": 12,
+       "y": 16
+      },
+      {
+       "room": 48,
+       "x": 10,
+       "y": 16
+      },
+      {
+       "room": 48,
+       "x": 11,
+       "y": 16
+      },
+      {
+       "room": 48,
+       "x": 14,
+       "y": 29
+      },
+      {
+       "room": 48,
+       "x": 15,
+       "y": 29
+      },
+      {
+       "room": 49,
+       "x": 3,
+       "y": 15
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Sector 1 (SRX)",
+     "items": [
+      {
+       "room": 17,
+       "type": "missile",
+       "x": 25,
+       "y": 8
+      },
+      {
+       "room": 44,
+       "type": "missile",
+       "x": 4,
+       "y": 8
+      },
+      {
+       "room": 17,
+       "type": "missile",
+       "x": 44,
+       "y": 19
+      },
+      {
+       "room": 17,
+       "type": "missile",
+       "x": 8,
+       "y": 6
+      },
+      {
+       "room": 39,
+       "type": "powerBomb",
+       "x": 4,
+       "y": 6
+      }
+     ],
+     "tanks": {
+      "missile": 4,
+      "energy": 0,
+      "powerBomb": 1
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 6,
+      "powerBomb": 3
+     },
+     "map_tiles": 121,
+     "map_rows": [
+      "00000082",
+      "00018cfe",
+      "0001fff0",
+      "00007ff0",
+      "0001f9f0",
+      "0000ff00",
+      "0001ff18",
+      "00010ff0",
+      "0001effe",
+      "0001ff82",
+      "000023f8",
+      "0000221c",
+      "00003e04",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [
+      {
+       "room": 32,
+       "x": 10,
+       "y": 18
+      },
+      {
+       "room": 32,
+       "x": 10,
+       "y": 19
+      },
+      {
+       "room": 32,
+       "x": 11,
+       "y": 19
+      },
+      {
+       "room": 32,
+       "x": 10,
+       "y": 20
+      },
+      {
+       "room": 32,
+       "x": 11,
+       "y": 20
+      },
+      {
+       "room": 32,
+       "x": 8,
+       "y": 9
+      },
+      {
+       "room": 32,
+       "x": 8,
+       "y": 8
+      },
+      {
+       "room": 32,
+       "x": 7,
+       "y": 9
+      },
+      {
+       "room": 32,
+       "x": 7,
+       "y": 8
+      },
+      {
+       "room": 38,
+       "x": 10,
+       "y": 4
+      },
+      {
+       "room": 38,
+       "x": 9,
+       "y": 4
+      },
+      {
+       "room": 38,
+       "x": 8,
+       "y": 4
+      },
+      {
+       "room": 10,
+       "x": 10,
+       "y": 11
+      },
+      {
+       "room": 21,
+       "x": 10,
+       "y": 39
+      },
+      {
+       "room": 21,
+       "x": 10,
+       "y": 25
+      },
+      {
+       "room": 21,
+       "x": 11,
+       "y": 25
+      },
+      {
+       "room": 21,
+       "x": 12,
+       "y": 25
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Sector 2 (TRO)",
+     "items": [
+      {
+       "room": 31,
+       "type": "missile",
+       "x": 40,
+       "y": 7
+      },
+      {
+       "room": 17,
+       "type": "energy",
+       "x": 44,
+       "y": 7
+      },
+      {
+       "room": 6,
+       "type": "missile",
+       "x": 29,
+       "y": 8
+      },
+      {
+       "room": 33,
+       "type": "missile",
+       "x": 21,
+       "y": 8
+      },
+      {
+       "room": 47,
+       "type": "powerBomb",
+       "x": 29,
+       "y": 16
+      },
+      {
+       "room": 50,
+       "type": "powerBomb",
+       "x": 3,
+       "y": 7
+      },
+      {
+       "room": 50,
+       "type": "powerBomb",
+       "x": 3,
+       "y": 24
+      },
+      {
+       "room": 21,
+       "type": "energy",
+       "x": 29,
+       "y": 4
+      }
+     ],
+     "tanks": {
+      "missile": 3,
+      "energy": 2,
+      "powerBomb": 3
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 9,
+      "powerBomb": 5
+     },
+     "map_tiles": 132,
+     "map_rows": [
+      "00000600",
+      "00000604",
+      "000007fc",
+      "000003f0",
+      "00001fde",
+      "000035fe",
+      "0000fdde",
+      "0000ffc2",
+      "000305e2",
+      "0001fde2",
+      "00001fe3",
+      "00001ff7",
+      "00007ff6",
+      "000063fe",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [
+      {
+       "room": 31,
+       "x": 4,
+       "y": 19
+      },
+      {
+       "room": 31,
+       "x": 30,
+       "y": 7
+      },
+      {
+       "room": 31,
+       "x": 31,
+       "y": 7
+      },
+      {
+       "room": 31,
+       "x": 32,
+       "y": 7
+      },
+      {
+       "room": 9,
+       "x": 27,
+       "y": 22
+      },
+      {
+       "room": 9,
+       "x": 19,
+       "y": 34
+      },
+      {
+       "room": 9,
+       "x": 19,
+       "y": 37
+      },
+      {
+       "room": 9,
+       "x": 27,
+       "y": 39
+      },
+      {
+       "room": 9,
+       "x": 30,
+       "y": 39
+      },
+      {
+       "room": 9,
+       "x": 20,
+       "y": 46
+      },
+      {
+       "room": 9,
+       "x": 19,
+       "y": 52
+      },
+      {
+       "room": 10,
+       "x": 16,
+       "y": 10
+      },
+      {
+       "room": 10,
+       "x": 17,
+       "y": 10
+      },
+      {
+       "room": 10,
+       "x": 15,
+       "y": 10
+      },
+      {
+       "room": 10,
+       "x": 14,
+       "y": 10
+      },
+      {
+       "room": 17,
+       "x": 31,
+       "y": 20
+      },
+      {
+       "room": 17,
+       "x": 39,
+       "y": 11
+      },
+      {
+       "room": 0,
+       "x": 27,
+       "y": 38
+      },
+      {
+       "room": 6,
+       "x": 16,
+       "y": 6
+      },
+      {
+       "room": 6,
+       "x": 17,
+       "y": 6
+      },
+      {
+       "room": 57,
+       "x": 21,
+       "y": 9
+      },
+      {
+       "room": 57,
+       "x": 21,
+       "y": 10
+      },
+      {
+       "room": 57,
+       "x": 21,
+       "y": 11
+      },
+      {
+       "room": 57,
+       "x": 21,
+       "y": 12
+      },
+      {
+       "room": 19,
+       "x": 6,
+       "y": 8
+      },
+      {
+       "room": 19,
+       "x": 7,
+       "y": 8
+      },
+      {
+       "room": 0,
+       "x": 28,
+       "y": 29
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Sector 3 (PYR)",
+     "items": [
+      {
+       "room": 6,
+       "type": "missile",
+       "x": 5,
+       "y": 17
+      },
+      {
+       "room": 28,
+       "type": "missile",
+       "x": 36,
+       "y": 27
+      },
+      {
+       "room": 28,
+       "type": "energy",
+       "x": 12,
+       "y": 7
+      },
+      {
+       "room": 33,
+       "type": "missile",
+       "x": 15,
+       "y": 10
+      },
+      {
+       "room": 34,
+       "type": "missile",
+       "x": 10,
+       "y": 15
+      }
+     ],
+     "tanks": {
+      "missile": 4,
+      "energy": 1,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 7,
+      "powerBomb": 6
+     },
+     "map_tiles": 95,
+     "map_rows": [
+      "00000000",
+      "0003f010",
+      "00021ff6",
+      "0007ff06",
+      "0003fffe",
+      "00003ff8",
+      "00003300",
+      "00002378",
+      "000027f8",
+      "0000a700",
+      "0001ff00",
+      "00000400",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [
+      {
+       "room": 0,
+       "x": 9,
+       "y": 29
+      },
+      {
+       "room": 0,
+       "x": 7,
+       "y": 29
+      },
+      {
+       "room": 28,
+       "x": 32,
+       "y": 27
+      },
+      {
+       "room": 28,
+       "x": 32,
+       "y": 26
+      },
+      {
+       "room": 28,
+       "x": 31,
+       "y": 27
+      },
+      {
+       "room": 28,
+       "x": 31,
+       "y": 26
+      },
+      {
+       "room": 3,
+       "x": 3,
+       "y": 3
+      },
+      {
+       "room": 34,
+       "x": 16,
+       "y": 20
+      },
+      {
+       "room": 34,
+       "x": 16,
+       "y": 19
+      },
+      {
+       "room": 34,
+       "x": 17,
+       "y": 20
+      },
+      {
+       "room": 34,
+       "x": 17,
+       "y": 19
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Sector 4 (AQA)",
+     "items": [
+      {
+       "room": 10,
+       "type": "energy",
+       "x": 12,
+       "y": 29
+      },
+      {
+       "room": 13,
+       "type": "missile",
+       "x": 24,
+       "y": 9
+      },
+      {
+       "room": 13,
+       "type": "missile",
+       "x": 38,
+       "y": 15
+      },
+      {
+       "room": 46,
+       "type": "missile",
+       "x": 4,
+       "y": 10
+      },
+      {
+       "room": 33,
+       "type": "missile",
+       "x": 10,
+       "y": 13
+      },
+      {
+       "room": 28,
+       "type": "missile",
+       "x": 9,
+       "y": 6
+      },
+      {
+       "room": 15,
+       "type": "missile",
+       "x": 44,
+       "y": 5
+      },
+      {
+       "room": 23,
+       "type": "powerBomb",
+       "x": 57,
+       "y": 19
+      },
+      {
+       "room": 24,
+       "type": "powerBomb",
+       "x": 40,
+       "y": 7
+      },
+      {
+       "room": 17,
+       "type": "missile",
+       "x": 23,
+       "y": 20
+      },
+      {
+       "room": 41,
+       "type": "energy",
+       "x": 15,
+       "y": 4
+      }
+     ],
+     "tanks": {
+      "missile": 7,
+      "energy": 2,
+      "powerBomb": 2
+     },
+     "tank_totals": {
+      "energy": 2,
+      "missile": 9,
+      "powerBomb": 4
+     },
+     "map_tiles": 144,
+     "map_rows": [
+      "00007e00",
+      "00006e00",
+      "000067f0",
+      "0010f7f0",
+      "001fbf50",
+      "001fffff",
+      "001fbff7",
+      "0013c3f0",
+      "001fcff0",
+      "0000f100",
+      "000011f8",
+      "00001ff8",
+      "00000418",
+      "00000038",
+      "00000078",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [
+      {
+       "room": 13,
+       "x": 25,
+       "y": 5
+      },
+      {
+       "room": 13,
+       "x": 24,
+       "y": 5
+      },
+      {
+       "room": 20,
+       "x": 26,
+       "y": 5
+      },
+      {
+       "room": 20,
+       "x": 26,
+       "y": 4
+      },
+      {
+       "room": 20,
+       "x": 25,
+       "y": 5
+      },
+      {
+       "room": 21,
+       "x": 13,
+       "y": 33
+      },
+      {
+       "room": 22,
+       "x": 15,
+       "y": 8
+      },
+      {
+       "room": 9,
+       "x": 41,
+       "y": 7
+      },
+      {
+       "room": 9,
+       "x": 41,
+       "y": 6
+      },
+      {
+       "room": 6,
+       "x": 34,
+       "y": 19
+      },
+      {
+       "room": 15,
+       "x": 11,
+       "y": 5
+      },
+      {
+       "room": 15,
+       "x": 11,
+       "y": 4
+      },
+      {
+       "room": 15,
+       "x": 12,
+       "y": 5
+      },
+      {
+       "room": 15,
+       "x": 18,
+       "y": 7
+      },
+      {
+       "room": 15,
+       "x": 18,
+       "y": 6
+      },
+      {
+       "room": 15,
+       "x": 17,
+       "y": 6
+      },
+      {
+       "room": 15,
+       "x": 28,
+       "y": 5
+      },
+      {
+       "room": 15,
+       "x": 27,
+       "y": 5
+      },
+      {
+       "room": 15,
+       "x": 29,
+       "y": 5
+      },
+      {
+       "room": 15,
+       "x": 30,
+       "y": 5
+      },
+      {
+       "room": 15,
+       "x": 42,
+       "y": 6
+      },
+      {
+       "room": 15,
+       "x": 43,
+       "y": 6
+      },
+      {
+       "room": 15,
+       "x": 42,
+       "y": 5
+      },
+      {
+       "room": 15,
+       "x": 41,
+       "y": 5
+      },
+      {
+       "room": 15,
+       "x": 19,
+       "y": 7
+      },
+      {
+       "room": 24,
+       "x": 21,
+       "y": 16
+      },
+      {
+       "room": 24,
+       "x": 20,
+       "y": 16
+      },
+      {
+       "room": 24,
+       "x": 22,
+       "y": 16
+      },
+      {
+       "room": 24,
+       "x": 21,
+       "y": 15
+      },
+      {
+       "room": 24,
+       "x": 22,
+       "y": 15
+      },
+      {
+       "room": 24,
+       "x": 20,
+       "y": 15
+      },
+      {
+       "room": 24,
+       "x": 18,
+       "y": 4
+      },
+      {
+       "room": 24,
+       "x": 17,
+       "y": 4
+      },
+      {
+       "room": 17,
+       "x": 28,
+       "y": 9
+      },
+      {
+       "room": 17,
+       "x": 25,
+       "y": 9
+      },
+      {
+       "room": 17,
+       "x": 26,
+       "y": 9
+      },
+      {
+       "room": 17,
+       "x": 27,
+       "y": 9
+      },
+      {
+       "room": 40,
+       "x": 9,
+       "y": 12
+      },
+      {
+       "room": 40,
+       "x": 10,
+       "y": 12
+      },
+      {
+       "room": 41,
+       "x": 10,
+       "y": 8
+      },
+      {
+       "room": 41,
+       "x": 13,
+       "y": 8
+      },
+      {
+       "room": 41,
+       "x": 9,
+       "y": 4
+      },
+      {
+       "room": 41,
+       "x": 11,
+       "y": 3
+      },
+      {
+       "room": 41,
+       "x": 14,
+       "y": 3
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Sector 5 (ARC)",
+     "items": [
+      {
+       "room": 12,
+       "type": "energy",
+       "x": 3,
+       "y": 10
+      },
+      {
+       "room": 33,
+       "type": "missile",
+       "x": 14,
+       "y": 3
+      },
+      {
+       "room": 22,
+       "type": "powerBomb",
+       "x": 3,
+       "y": 48
+      },
+      {
+       "room": 4,
+       "type": "missile",
+       "x": 20,
+       "y": 8
+      },
+      {
+       "room": 47,
+       "type": "powerBomb",
+       "x": 4,
+       "y": 10
+      },
+      {
+       "room": 34,
+       "type": "energy",
+       "x": 14,
+       "y": 8
+      },
+      {
+       "room": 14,
+       "type": "energy",
+       "x": 13,
+       "y": 3
+      }
+     ],
+     "tanks": {
+      "missile": 2,
+      "energy": 3,
+      "powerBomb": 2
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 4,
+      "powerBomb": 8
+     },
+     "map_tiles": 116,
+     "map_rows": [
+      "00000000",
+      "000001e1",
+      "000001df",
+      "000001f0",
+      "007e7ff8",
+      "00fffe00",
+      "00ff2fe0",
+      "000fbe20",
+      "007f3f20",
+      "00007f20",
+      "00007fe0",
+      "00001f80",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [
+      {
+       "room": 0,
+       "x": 16,
+       "y": 14
+      },
+      {
+       "room": 7,
+       "x": 14,
+       "y": 23
+      },
+      {
+       "room": 24,
+       "x": 9,
+       "y": 31
+      },
+      {
+       "room": 43,
+       "x": 32,
+       "y": 6
+      },
+      {
+       "room": 43,
+       "x": 31,
+       "y": 6
+      },
+      {
+       "room": 43,
+       "x": 32,
+       "y": 10
+      },
+      {
+       "room": 43,
+       "x": 31,
+       "y": 10
+      },
+      {
+       "room": 43,
+       "x": 30,
+       "y": 10
+      },
+      {
+       "room": 43,
+       "x": 38,
+       "y": 10
+      },
+      {
+       "room": 43,
+       "x": 38,
+       "y": 9
+      },
+      {
+       "room": 43,
+       "x": 38,
+       "y": 8
+      },
+      {
+       "room": 43,
+       "x": 39,
+       "y": 10
+      },
+      {
+       "room": 43,
+       "x": 39,
+       "y": 9
+      },
+      {
+       "room": 43,
+       "x": 39,
+       "y": 8
+      },
+      {
+       "room": 43,
+       "x": 39,
+       "y": 7
+      },
+      {
+       "room": 43,
+       "x": 38,
+       "y": 7
+      },
+      {
+       "room": 43,
+       "x": 30,
+       "y": 6
+      },
+      {
+       "room": 43,
+       "x": 38,
+       "y": 6
+      },
+      {
+       "room": 43,
+       "x": 39,
+       "y": 6
+      },
+      {
+       "room": 43,
+       "x": 38,
+       "y": 5
+      },
+      {
+       "room": 43,
+       "x": 39,
+       "y": 5
+      },
+      {
+       "room": 22,
+       "x": 8,
+       "y": 40
+      },
+      {
+       "room": 22,
+       "x": 7,
+       "y": 40
+      },
+      {
+       "room": 22,
+       "x": 6,
+       "y": 40
+      },
+      {
+       "room": 22,
+       "x": 8,
+       "y": 39
+      },
+      {
+       "room": 22,
+       "x": 7,
+       "y": 39
+      },
+      {
+       "room": 22,
+       "x": 6,
+       "y": 39
+      },
+      {
+       "room": 47,
+       "x": 4,
+       "y": 9
+      },
+      {
+       "room": 45,
+       "x": 3,
+       "y": 27
+      }
+     ],
+     "map_downloaded": true
+    },
+    {
+     "name": "Sector 6 (NOC)",
+     "items": [
+      {
+       "room": 0,
+       "type": "missile",
+       "x": 41,
+       "y": 18
+      },
+      {
+       "room": 26,
+       "type": "energy",
+       "x": 5,
+       "y": 6
+      },
+      {
+       "room": 30,
+       "type": "missile",
+       "x": 19,
+       "y": 8
+      },
+      {
+       "room": 30,
+       "type": "missile",
+       "x": 9,
+       "y": 13
+      },
+      {
+       "room": 24,
+       "type": "missile",
+       "x": 29,
+       "y": 9
+      },
+      {
+       "room": 15,
+       "type": "missile",
+       "x": 3,
+       "y": 3
+      },
+      {
+       "room": 18,
+       "type": "missile",
+       "x": 29,
+       "y": 20
+      }
+     ],
+     "tanks": {
+      "missile": 6,
+      "energy": 1,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 6,
+      "powerBomb": 3
+     },
+     "map_tiles": 91,
+     "map_rows": [
+      "00000000",
+      "00000001",
+      "000007ff",
+      "00007cf0",
+      "000007c0",
+      "00001cc0",
+      "00001fc0",
+      "00007f70",
+      "00007ff0",
+      "00003bde",
+      "00003fe0",
+      "00007fe0",
+      "00000c00",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [
+      {
+       "room": 0,
+       "x": 25,
+       "y": 11
+      },
+      {
+       "room": 0,
+       "x": 24,
+       "y": 11
+      },
+      {
+       "room": 0,
+       "x": 22,
+       "y": 11
+      },
+      {
+       "room": 0,
+       "x": 23,
+       "y": 11
+      },
+      {
+       "room": 3,
+       "x": 3,
+       "y": 18
+      },
+      {
+       "room": 27,
+       "x": 22,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 22,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 21,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 21,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 20,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 20,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 19,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 19,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 30,
+       "y": 7
+      },
+      {
+       "room": 27,
+       "x": 30,
+       "y": 6
+      },
+      {
+       "room": 27,
+       "x": 30,
+       "y": 5
+      },
+      {
+       "room": 27,
+       "x": 30,
+       "y": 4
+      },
+      {
+       "room": 27,
+       "x": 31,
+       "y": 4
+      },
+      {
+       "room": 27,
+       "x": 18,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 18,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 31,
+       "y": 7
+      },
+      {
+       "room": 27,
+       "x": 31,
+       "y": 6
+      },
+      {
+       "room": 27,
+       "x": 31,
+       "y": 5
+      },
+      {
+       "room": 27,
+       "x": 17,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 17,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 16,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 16,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 15,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 15,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 14,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 14,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 13,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 13,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 12,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 12,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 11,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 11,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 10,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 10,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 9,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 9,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 8,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 8,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 7,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 7,
+       "y": 9
+      },
+      {
+       "room": 27,
+       "x": 6,
+       "y": 8
+      },
+      {
+       "room": 27,
+       "x": 6,
+       "y": 9
+      },
+      {
+       "room": 28,
+       "x": 16,
+       "y": 9
+      },
+      {
+       "room": 24,
+       "x": 16,
+       "y": 10
+      },
+      {
+       "room": 10,
+       "x": 4,
+       "y": 20
+      },
+      {
+       "room": 10,
+       "x": 3,
+       "y": 20
+      },
+      {
+       "room": 26,
+       "x": 13,
+       "y": 14
+      },
+      {
+       "room": 26,
+       "x": 13,
+       "y": 13
+      },
+      {
+       "room": 7,
+       "x": 17,
+       "y": 10
+      },
+      {
+       "room": 7,
+       "x": 17,
+       "y": 9
+      },
+      {
+       "room": 7,
+       "x": 16,
+       "y": 9
+      },
+      {
+       "room": 7,
+       "x": 16,
+       "y": 10
+      },
+      {
+       "room": 7,
+       "x": 16,
+       "y": 8
+      },
+      {
+       "room": 7,
+       "x": 17,
+       "y": 8
+      },
+      {
+       "room": 7,
+       "x": 17,
+       "y": 7
+      },
+      {
+       "room": 7,
+       "x": 16,
+       "y": 7
+      },
+      {
+       "room": 7,
+       "x": 17,
+       "y": 6
+      },
+      {
+       "room": 7,
+       "x": 16,
+       "y": 6
+      },
+      {
+       "room": 7,
+       "x": 17,
+       "y": 5
+      },
+      {
+       "room": 7,
+       "x": 16,
+       "y": 5
+      }
+     ],
+     "map_downloaded": true
+    }
+   ],
+   "story_step": 99,
+   "story": [
+    {
+     "id": 1,
+     "name": "NAVIGATION_ROOM_BEFORE_QUARANTINE_BAY",
+     "reached": true
+    },
+    {
+     "id": 2,
+     "name": "QUARANTINE_BAY_HORNOAD_DEAD",
+     "reached": true
+    },
+    {
+     "id": 3,
+     "name": "NAVIGATION_ROOM_AFTER_QUARANTINE_BAY",
+     "reached": true
+    },
+    {
+     "id": 4,
+     "name": "NAVIGATION_ROOM_BEFORE_ELEVATOR",
+     "reached": true
+    },
+    {
+     "id": 5,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_1",
+     "reached": true
+    },
+    {
+     "id": 6,
+     "name": "ENTERED_MISSILE_DATA_ROOM",
+     "reached": true
+    },
+    {
+     "id": 7,
+     "name": "MISSILE_DATA_DOWNLOADED",
+     "reached": true
+    },
+    {
+     "id": 8,
+     "name": "ENTERED_NAVIGATION_ROOM_POWER_OUTAGE",
+     "reached": true
+    },
+    {
+     "id": 9,
+     "name": "NAVIGATION_ROOM_AFTER_MISSILES",
+     "reached": true
+    },
+    {
+     "id": 10,
+     "name": "MORPH_BALL_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 11,
+     "name": "NAVIGATION_ROOM_AFTER_MORPH_BALL",
+     "reached": true
+    },
+    {
+     "id": 12,
+     "name": "ENTERED_ELEVATOR_ROOM",
+     "reached": true
+    },
+    {
+     "id": 13,
+     "name": "SA_X_ELEVATOR_CUTSCENE_ENDS",
+     "reached": true
+    },
+    {
+     "id": 14,
+     "name": "NAVIGATION_ROOM_ENTERING_SRX",
+     "reached": true
+    },
+    {
+     "id": 15,
+     "name": "CHARGE_BEAM_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 16,
+     "name": "ALL_STABILIZERS_ONLINE",
+     "reached": true
+    },
+    {
+     "id": 17,
+     "name": "NAVIGATION_ROOM_LEAVING_SRX",
+     "reached": true
+    },
+    {
+     "id": 18,
+     "name": "NAVIGATION_ROOM_ENTERING_TRO",
+     "reached": true
+    },
+    {
+     "id": 19,
+     "name": "SECURITY_LEVEL_1_UNLOCKED",
+     "reached": true
+    },
+    {
+     "id": 20,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_2",
+     "reached": true
+    },
+    {
+     "id": 21,
+     "name": "ENTERING_BOMB_DATA_ROOM",
+     "reached": true
+    },
+    {
+     "id": 22,
+     "name": "BOMB_DATA_DOWNLOADED",
+     "reached": true
+    },
+    {
+     "id": 23,
+     "name": "SA_X_QUAKE",
+     "reached": true
+    },
+    {
+     "id": 24,
+     "name": "LEFT_SA_X_QUAKE_ROOM",
+     "reached": true
+    },
+    {
+     "id": 25,
+     "name": "HIGH_JUMP_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 26,
+     "name": "ESCAPED_TRO_1_SA_X",
+     "reached": true
+    },
+    {
+     "id": 27,
+     "name": "NAVIGATION_ROOM_LEAVING_TRO",
+     "reached": true
+    },
+    {
+     "id": 28,
+     "name": "NAVIGATION_ROOM_ENTERING_AQA",
+     "reached": true
+    },
+    {
+     "id": 29,
+     "name": "SPEED_BOOSTER_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 30,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_3",
+     "reached": true
+    },
+    {
+     "id": 31,
+     "name": "ENTERED_PUMP_CONTROL_UNIT",
+     "reached": true
+    },
+    {
+     "id": 32,
+     "name": "WATER_LEVEL_LOWERED",
+     "reached": true
+    },
+    {
+     "id": 33,
+     "name": "NAVIGATION_ROOM_LEAVING_AQA",
+     "reached": true
+    },
+    {
+     "id": 34,
+     "name": "NAVIGATION_ROOM_ENTERING_PYR",
+     "reached": true
+    },
+    {
+     "id": 35,
+     "name": "SECURITY_LEVEL_2_UNLOCKED",
+     "reached": true
+    },
+    {
+     "id": 36,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_4",
+     "reached": true
+    },
+    {
+     "id": 37,
+     "name": "ENTERED_SUPER_MISSILE_DATA_ROOM",
+     "reached": true
+    },
+    {
+     "id": 38,
+     "name": "SUPER_MISSILE_DATA_DOWNLOADED",
+     "reached": true
+    },
+    {
+     "id": 39,
+     "name": "TRIGGERED_BOX_RUMBLE",
+     "reached": true
+    },
+    {
+     "id": 40,
+     "name": "BOX_DEFEATED",
+     "reached": true
+    },
+    {
+     "id": 41,
+     "name": "NAVIGATION_ROOM_LEAVING_PYR",
+     "reached": true
+    },
+    {
+     "id": 42,
+     "name": "LEFT_NAVIGATION_ROOM",
+     "reached": true
+    },
+    {
+     "id": 43,
+     "name": "FEDERATION_DISPATCH",
+     "reached": true
+    },
+    {
+     "id": 44,
+     "name": "FEDERATION_DISPATCH_OVER",
+     "reached": true
+    },
+    {
+     "id": 45,
+     "name": "SKIPPED_BY_USING_NOC_NAVIGATION_ROOM",
+     "reached": true
+    },
+    {
+     "id": 46,
+     "name": "ENTERED_NOC_NAVIGATION_ROOM",
+     "reached": true
+    },
+    {
+     "id": 47,
+     "name": "NAVIGATION_ROOM_ENTERING_NOC",
+     "reached": true
+    },
+    {
+     "id": 48,
+     "name": "NOC_SA_X_ENCOUNTER",
+     "reached": true
+    },
+    {
+     "id": 49,
+     "name": "ESCAPED_NOC_SA_X",
+     "reached": true
+    },
+    {
+     "id": 50,
+     "name": "NOC_DATA_ROOM_DESTROYED",
+     "reached": true
+    },
+    {
+     "id": 51,
+     "name": "VARIA_SUIT_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 52,
+     "name": "REACHED_TOP_OF_ROOM_AFTER_VARIA",
+     "reached": true
+    },
+    {
+     "id": 53,
+     "name": "NAVIGATION_ROOM_LEAVING_NOC",
+     "reached": true
+    },
+    {
+     "id": 54,
+     "name": "NAVIGATION_ROOM_ENTERING_ARC",
+     "reached": true
+    },
+    {
+     "id": 55,
+     "name": "SECURITY_LEVEL_3_UNLOCKED",
+     "reached": true
+    },
+    {
+     "id": 56,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_5",
+     "reached": true
+    },
+    {
+     "id": 57,
+     "name": "ENTERED_ICE_MISSILE_DATA_ROOM",
+     "reached": true
+    },
+    {
+     "id": 58,
+     "name": "ICE_MISSILE_DATA_DOWNLOADED",
+     "reached": true
+    },
+    {
+     "id": 59,
+     "name": "NAVIGATION_ROOM_LEAVING_ARC",
+     "reached": true
+    },
+    {
+     "id": 60,
+     "name": "WIDE_BEAM_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 61,
+     "name": "COOLING_UNIT_OPERATIONAL",
+     "reached": true
+    },
+    {
+     "id": 62,
+     "name": "NAVIGATION_ROOM_LEAVING_PYR_2",
+     "reached": true
+    },
+    {
+     "id": 63,
+     "name": "ANIMALS_RELEASED",
+     "reached": true
+    },
+    {
+     "id": 64,
+     "name": "NAVIGATION_ROOM_AFTER_ANIMALS",
+     "reached": true
+    },
+    {
+     "id": 65,
+     "name": "NAVIGATION_ROOM_ENTERING_ARC_2",
+     "reached": true
+    },
+    {
+     "id": 66,
+     "name": "POWER_BOMB_DATA_DOWNLOADED",
+     "reached": true
+    },
+    {
+     "id": 67,
+     "name": "ARC_SA_X_ENCOUNTER",
+     "reached": true
+    },
+    {
+     "id": 68,
+     "name": "ESCAPED_ARC_SA_X",
+     "reached": true
+    },
+    {
+     "id": 69,
+     "name": "NAVIGATION_ROOM_LEAVING_ARC_2",
+     "reached": true
+    },
+    {
+     "id": 70,
+     "name": "POWER_OUTAGE",
+     "reached": true
+    },
+    {
+     "id": 71,
+     "name": "ENTERED_SHIP",
+     "reached": true
+    },
+    {
+     "id": 72,
+     "name": "ENTERED_YAKUZA_ROOM",
+     "reached": true
+    },
+    {
+     "id": 73,
+     "name": "SPACE_JUMP_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 74,
+     "name": "AUXILARY_POWER_ENGAGED",
+     "reached": true
+    },
+    {
+     "id": 75,
+     "name": "NAVIGATION_ROOM_AFTER_YAKUZA",
+     "reached": true
+    },
+    {
+     "id": 76,
+     "name": "ENGAGED_TRO_2_SA_X",
+     "reached": true
+    },
+    {
+     "id": 77,
+     "name": "ESCAPED_TRO_2_SA_X",
+     "reached": true
+    },
+    {
+     "id": 78,
+     "name": "PLASMA_BEAM_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 79,
+     "name": "NAVIGATION_ROOM_LEAVING_TRO_2",
+     "reached": true
+    },
+    {
+     "id": 80,
+     "name": "NAVIGATION_ROOM_ENTERING_ARC_3",
+     "reached": true
+    },
+    {
+     "id": 81,
+     "name": "GRAVITY_SUIT_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 82,
+     "name": "ENTERED_LEVEL_4_SECURITY_ROOM",
+     "reached": true
+    },
+    {
+     "id": 83,
+     "name": "SECURITY_LEVEL_4_UNLOCKED",
+     "reached": true
+    },
+    {
+     "id": 84,
+     "name": "SECRET_MESSAGE_2",
+     "reached": true
+    },
+    {
+     "id": 85,
+     "name": "ENTERED_DIFFUSION_MISSILE_DATA_ROOM",
+     "reached": true
+    },
+    {
+     "id": 86,
+     "name": "DIFFUSION_MISSILE_DATA_DOWNLOADED",
+     "reached": true
+    },
+    {
+     "id": 87,
+     "name": "NAVIGATION_ROOM_LEAVING_AQA_2",
+     "reached": true
+    },
+    {
+     "id": 88,
+     "name": "NAVIGATION_ROOM_ENTERING_NOC_2",
+     "reached": true
+    },
+    {
+     "id": 89,
+     "name": "RESTRICTED_ZONE_WARNING",
+     "reached": true
+    },
+    {
+     "id": 90,
+     "name": "TRIGGERED_BOX_2_RUMBLE",
+     "reached": true
+    },
+    {
+     "id": 91,
+     "name": "WAVE_BEAM_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 92,
+     "name": "RESTRICTED_LABORATORY_EXPLOSION",
+     "reached": true
+    },
+    {
+     "id": 93,
+     "name": "60_SECONDS_TO_DETACHMENT",
+     "reached": true
+    },
+    {
+     "id": 94,
+     "name": "ESCAPED_RESTRICTED_LABORATORY",
+     "reached": true
+    },
+    {
+     "id": 95,
+     "name": "NAVIGATION_ROOM_AFTER_RESTRICTED_LABORATORY",
+     "reached": true
+    },
+    {
+     "id": 96,
+     "name": "SCREW_ATTACK_ABILITY_RECOVERED",
+     "reached": true
+    },
+    {
+     "id": 97,
+     "name": "NAVIGATION_ROOM_LEAVING_SRX_2",
+     "reached": true
+    },
+    {
+     "id": 98,
+     "name": "END_OF_FIRST_CONVERSATION",
+     "reached": true
+    },
+    {
+     "id": 99,
+     "name": "SECOND_CONVERSATION",
+     "reached": true
+    },
+    {
+     "id": 100,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_6",
+     "reached": false
+    },
+    {
+     "id": 101,
+     "name": "ENTERED_OPERATION_DECK",
+     "reached": false
+    },
+    {
+     "id": 102,
+     "name": "SA_X_DEFEATED",
+     "reached": false
+    },
+    {
+     "id": 103,
+     "name": "ORBIT_CHANGE_IMPLEMENTED",
+     "reached": false
+    },
+    {
+     "id": 104,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_7",
+     "reached": false
+    },
+    {
+     "id": 105,
+     "name": "ENTERED_SHIP_ROOM",
+     "reached": false
+    },
+    {
+     "id": 106,
+     "name": "SA_X_KILLED_BY_OMEGA_METROID",
+     "reached": false
+    },
+    {
+     "id": 107,
+     "name": "ICE_BEAM_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 108,
+     "name": "OMEGA_METROID_DEFEATED",
+     "reached": false
+    },
+    {
+     "id": 109,
+     "name": "ESCAPED_ON_SHIP",
+     "reached": false
+    }
+   ],
+   "station": {
+    "atmospheric_stabilisers": 5,
+    "missile_gerons": 2,
+    "super_missile_gerons": 3,
+    "power_bomb_gerons": 2,
+    "gadoras": 10,
+    "missile_hatch_destroyed": true,
+    "water_lowered": true
+   }
+  },
+  {
+   "slot": "B",
+   "used": false,
+   "copies_ok": {
+    "first": false,
+    "second": false
+   },
+   "copies_identical": true
+  },
+  {
+   "slot": "C",
+   "used": true,
+   "copies_ok": {
+    "first": true,
+    "second": true
+   },
+   "copies_identical": true,
+   "cleared": false,
+   "time": {
+    "text": "0:05:59",
+    "frames": 21586
+   },
+   "area": "Main Deck",
+   "room": 37,
+   "maximum": {
+    "energy": 99,
+    "missile": 20,
+    "powerBomb": 10
+   },
+   "current": {
+    "energy": 99,
+    "missile": 20,
+    "powerBomb": 10
+   },
+   "tanks": {
+    "energy": 0,
+    "missile": 2,
+    "powerBomb": 0
+   },
+   "percentage": 2,
+   "abilities": 1,
+   "beams": [],
+   "weapons": [
+    "Missiles"
+   ],
+   "suit_items": [],
+   "security_level": 0,
+   "areas": [
+    {
+     "name": "Main Deck",
+     "items": [
+      {
+       "room": 35,
+       "type": "missile",
+       "x": 14,
+       "y": 65
+      },
+      {
+       "room": 45,
+       "type": "missile",
+       "x": 4,
+       "y": 6
+      }
+     ],
+     "tanks": {
+      "missile": 2,
+      "energy": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 7,
+      "powerBomb": 3
+     },
+     "map_tiles": 54,
+     "map_rows": [
+      "00020000",
+      "001f8000",
+      "001e0000",
+      "00180000",
+      "00180000",
+      "001c0000",
+      "00770000",
+      "00790000",
+      "0003ec00",
+      "00002f00",
+      "0001f800",
+      "00010000",
+      "00010000",
+      "001f0000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [],
+     "map_downloaded": true
+    },
+    {
+     "name": "Sector 1 (SRX)",
+     "items": [],
+     "tanks": {
+      "missile": 0,
+      "energy": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 6,
+      "powerBomb": 3
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Sector 2 (TRO)",
+     "items": [],
+     "tanks": {
+      "missile": 0,
+      "energy": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 9,
+      "powerBomb": 5
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Sector 3 (PYR)",
+     "items": [],
+     "tanks": {
+      "missile": 0,
+      "energy": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 7,
+      "powerBomb": 6
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Sector 4 (AQA)",
+     "items": [],
+     "tanks": {
+      "missile": 0,
+      "energy": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 2,
+      "missile": 9,
+      "powerBomb": 4
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Sector 5 (ARC)",
+     "items": [],
+     "tanks": {
+      "missile": 0,
+      "energy": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 4,
+      "powerBomb": 8
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [],
+     "map_downloaded": false
+    },
+    {
+     "name": "Sector 6 (NOC)",
+     "items": [],
+     "tanks": {
+      "missile": 0,
+      "energy": 0,
+      "powerBomb": 0
+     },
+     "tank_totals": {
+      "energy": 3,
+      "missile": 6,
+      "powerBomb": 3
+     },
+     "map_tiles": 0,
+     "map_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "blocks": [],
+     "map_downloaded": false
+    }
+   ],
+   "story_step": 9,
+   "story": [
+    {
+     "id": 1,
+     "name": "NAVIGATION_ROOM_BEFORE_QUARANTINE_BAY",
+     "reached": true
+    },
+    {
+     "id": 2,
+     "name": "QUARANTINE_BAY_HORNOAD_DEAD",
+     "reached": true
+    },
+    {
+     "id": 3,
+     "name": "NAVIGATION_ROOM_AFTER_QUARANTINE_BAY",
+     "reached": true
+    },
+    {
+     "id": 4,
+     "name": "NAVIGATION_ROOM_BEFORE_ELEVATOR",
+     "reached": true
+    },
+    {
+     "id": 5,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_1",
+     "reached": true
+    },
+    {
+     "id": 6,
+     "name": "ENTERED_MISSILE_DATA_ROOM",
+     "reached": true
+    },
+    {
+     "id": 7,
+     "name": "MISSILE_DATA_DOWNLOADED",
+     "reached": true
+    },
+    {
+     "id": 8,
+     "name": "ENTERED_NAVIGATION_ROOM_POWER_OUTAGE",
+     "reached": true
+    },
+    {
+     "id": 9,
+     "name": "NAVIGATION_ROOM_AFTER_MISSILES",
+     "reached": true
+    },
+    {
+     "id": 10,
+     "name": "MORPH_BALL_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 11,
+     "name": "NAVIGATION_ROOM_AFTER_MORPH_BALL",
+     "reached": false
+    },
+    {
+     "id": 12,
+     "name": "ENTERED_ELEVATOR_ROOM",
+     "reached": false
+    },
+    {
+     "id": 13,
+     "name": "SA_X_ELEVATOR_CUTSCENE_ENDS",
+     "reached": false
+    },
+    {
+     "id": 14,
+     "name": "NAVIGATION_ROOM_ENTERING_SRX",
+     "reached": false
+    },
+    {
+     "id": 15,
+     "name": "CHARGE_BEAM_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 16,
+     "name": "ALL_STABILIZERS_ONLINE",
+     "reached": false
+    },
+    {
+     "id": 17,
+     "name": "NAVIGATION_ROOM_LEAVING_SRX",
+     "reached": false
+    },
+    {
+     "id": 18,
+     "name": "NAVIGATION_ROOM_ENTERING_TRO",
+     "reached": false
+    },
+    {
+     "id": 19,
+     "name": "SECURITY_LEVEL_1_UNLOCKED",
+     "reached": false
+    },
+    {
+     "id": 20,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_2",
+     "reached": false
+    },
+    {
+     "id": 21,
+     "name": "ENTERING_BOMB_DATA_ROOM",
+     "reached": false
+    },
+    {
+     "id": 22,
+     "name": "BOMB_DATA_DOWNLOADED",
+     "reached": false
+    },
+    {
+     "id": 23,
+     "name": "SA_X_QUAKE",
+     "reached": false
+    },
+    {
+     "id": 24,
+     "name": "LEFT_SA_X_QUAKE_ROOM",
+     "reached": false
+    },
+    {
+     "id": 25,
+     "name": "HIGH_JUMP_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 26,
+     "name": "ESCAPED_TRO_1_SA_X",
+     "reached": false
+    },
+    {
+     "id": 27,
+     "name": "NAVIGATION_ROOM_LEAVING_TRO",
+     "reached": false
+    },
+    {
+     "id": 28,
+     "name": "NAVIGATION_ROOM_ENTERING_AQA",
+     "reached": false
+    },
+    {
+     "id": 29,
+     "name": "SPEED_BOOSTER_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 30,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_3",
+     "reached": false
+    },
+    {
+     "id": 31,
+     "name": "ENTERED_PUMP_CONTROL_UNIT",
+     "reached": false
+    },
+    {
+     "id": 32,
+     "name": "WATER_LEVEL_LOWERED",
+     "reached": false
+    },
+    {
+     "id": 33,
+     "name": "NAVIGATION_ROOM_LEAVING_AQA",
+     "reached": false
+    },
+    {
+     "id": 34,
+     "name": "NAVIGATION_ROOM_ENTERING_PYR",
+     "reached": false
+    },
+    {
+     "id": 35,
+     "name": "SECURITY_LEVEL_2_UNLOCKED",
+     "reached": false
+    },
+    {
+     "id": 36,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_4",
+     "reached": false
+    },
+    {
+     "id": 37,
+     "name": "ENTERED_SUPER_MISSILE_DATA_ROOM",
+     "reached": false
+    },
+    {
+     "id": 38,
+     "name": "SUPER_MISSILE_DATA_DOWNLOADED",
+     "reached": false
+    },
+    {
+     "id": 39,
+     "name": "TRIGGERED_BOX_RUMBLE",
+     "reached": false
+    },
+    {
+     "id": 40,
+     "name": "BOX_DEFEATED",
+     "reached": false
+    },
+    {
+     "id": 41,
+     "name": "NAVIGATION_ROOM_LEAVING_PYR",
+     "reached": false
+    },
+    {
+     "id": 42,
+     "name": "LEFT_NAVIGATION_ROOM",
+     "reached": false
+    },
+    {
+     "id": 43,
+     "name": "FEDERATION_DISPATCH",
+     "reached": false
+    },
+    {
+     "id": 44,
+     "name": "FEDERATION_DISPATCH_OVER",
+     "reached": false
+    },
+    {
+     "id": 45,
+     "name": "SKIPPED_BY_USING_NOC_NAVIGATION_ROOM",
+     "reached": false
+    },
+    {
+     "id": 46,
+     "name": "ENTERED_NOC_NAVIGATION_ROOM",
+     "reached": false
+    },
+    {
+     "id": 47,
+     "name": "NAVIGATION_ROOM_ENTERING_NOC",
+     "reached": false
+    },
+    {
+     "id": 48,
+     "name": "NOC_SA_X_ENCOUNTER",
+     "reached": false
+    },
+    {
+     "id": 49,
+     "name": "ESCAPED_NOC_SA_X",
+     "reached": false
+    },
+    {
+     "id": 50,
+     "name": "NOC_DATA_ROOM_DESTROYED",
+     "reached": false
+    },
+    {
+     "id": 51,
+     "name": "VARIA_SUIT_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 52,
+     "name": "REACHED_TOP_OF_ROOM_AFTER_VARIA",
+     "reached": false
+    },
+    {
+     "id": 53,
+     "name": "NAVIGATION_ROOM_LEAVING_NOC",
+     "reached": false
+    },
+    {
+     "id": 54,
+     "name": "NAVIGATION_ROOM_ENTERING_ARC",
+     "reached": false
+    },
+    {
+     "id": 55,
+     "name": "SECURITY_LEVEL_3_UNLOCKED",
+     "reached": false
+    },
+    {
+     "id": 56,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_5",
+     "reached": false
+    },
+    {
+     "id": 57,
+     "name": "ENTERED_ICE_MISSILE_DATA_ROOM",
+     "reached": false
+    },
+    {
+     "id": 58,
+     "name": "ICE_MISSILE_DATA_DOWNLOADED",
+     "reached": false
+    },
+    {
+     "id": 59,
+     "name": "NAVIGATION_ROOM_LEAVING_ARC",
+     "reached": false
+    },
+    {
+     "id": 60,
+     "name": "WIDE_BEAM_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 61,
+     "name": "COOLING_UNIT_OPERATIONAL",
+     "reached": false
+    },
+    {
+     "id": 62,
+     "name": "NAVIGATION_ROOM_LEAVING_PYR_2",
+     "reached": false
+    },
+    {
+     "id": 63,
+     "name": "ANIMALS_RELEASED",
+     "reached": false
+    },
+    {
+     "id": 64,
+     "name": "NAVIGATION_ROOM_AFTER_ANIMALS",
+     "reached": false
+    },
+    {
+     "id": 65,
+     "name": "NAVIGATION_ROOM_ENTERING_ARC_2",
+     "reached": false
+    },
+    {
+     "id": 66,
+     "name": "POWER_BOMB_DATA_DOWNLOADED",
+     "reached": false
+    },
+    {
+     "id": 67,
+     "name": "ARC_SA_X_ENCOUNTER",
+     "reached": false
+    },
+    {
+     "id": 68,
+     "name": "ESCAPED_ARC_SA_X",
+     "reached": false
+    },
+    {
+     "id": 69,
+     "name": "NAVIGATION_ROOM_LEAVING_ARC_2",
+     "reached": false
+    },
+    {
+     "id": 70,
+     "name": "POWER_OUTAGE",
+     "reached": false
+    },
+    {
+     "id": 71,
+     "name": "ENTERED_SHIP",
+     "reached": false
+    },
+    {
+     "id": 72,
+     "name": "ENTERED_YAKUZA_ROOM",
+     "reached": false
+    },
+    {
+     "id": 73,
+     "name": "SPACE_JUMP_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 74,
+     "name": "AUXILARY_POWER_ENGAGED",
+     "reached": false
+    },
+    {
+     "id": 75,
+     "name": "NAVIGATION_ROOM_AFTER_YAKUZA",
+     "reached": false
+    },
+    {
+     "id": 76,
+     "name": "ENGAGED_TRO_2_SA_X",
+     "reached": false
+    },
+    {
+     "id": 77,
+     "name": "ESCAPED_TRO_2_SA_X",
+     "reached": false
+    },
+    {
+     "id": 78,
+     "name": "PLASMA_BEAM_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 79,
+     "name": "NAVIGATION_ROOM_LEAVING_TRO_2",
+     "reached": false
+    },
+    {
+     "id": 80,
+     "name": "NAVIGATION_ROOM_ENTERING_ARC_3",
+     "reached": false
+    },
+    {
+     "id": 81,
+     "name": "GRAVITY_SUIT_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 82,
+     "name": "ENTERED_LEVEL_4_SECURITY_ROOM",
+     "reached": false
+    },
+    {
+     "id": 83,
+     "name": "SECURITY_LEVEL_4_UNLOCKED",
+     "reached": false
+    },
+    {
+     "id": 84,
+     "name": "SECRET_MESSAGE_2",
+     "reached": false
+    },
+    {
+     "id": 85,
+     "name": "ENTERED_DIFFUSION_MISSILE_DATA_ROOM",
+     "reached": false
+    },
+    {
+     "id": 86,
+     "name": "DIFFUSION_MISSILE_DATA_DOWNLOADED",
+     "reached": false
+    },
+    {
+     "id": 87,
+     "name": "NAVIGATION_ROOM_LEAVING_AQA_2",
+     "reached": false
+    },
+    {
+     "id": 88,
+     "name": "NAVIGATION_ROOM_ENTERING_NOC_2",
+     "reached": false
+    },
+    {
+     "id": 89,
+     "name": "RESTRICTED_ZONE_WARNING",
+     "reached": false
+    },
+    {
+     "id": 90,
+     "name": "TRIGGERED_BOX_2_RUMBLE",
+     "reached": false
+    },
+    {
+     "id": 91,
+     "name": "WAVE_BEAM_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 92,
+     "name": "RESTRICTED_LABORATORY_EXPLOSION",
+     "reached": false
+    },
+    {
+     "id": 93,
+     "name": "60_SECONDS_TO_DETACHMENT",
+     "reached": false
+    },
+    {
+     "id": 94,
+     "name": "ESCAPED_RESTRICTED_LABORATORY",
+     "reached": false
+    },
+    {
+     "id": 95,
+     "name": "NAVIGATION_ROOM_AFTER_RESTRICTED_LABORATORY",
+     "reached": false
+    },
+    {
+     "id": 96,
+     "name": "SCREW_ATTACK_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 97,
+     "name": "NAVIGATION_ROOM_LEAVING_SRX_2",
+     "reached": false
+    },
+    {
+     "id": 98,
+     "name": "END_OF_FIRST_CONVERSATION",
+     "reached": false
+    },
+    {
+     "id": 99,
+     "name": "SECOND_CONVERSATION",
+     "reached": false
+    },
+    {
+     "id": 100,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_6",
+     "reached": false
+    },
+    {
+     "id": 101,
+     "name": "ENTERED_OPERATION_DECK",
+     "reached": false
+    },
+    {
+     "id": 102,
+     "name": "SA_X_DEFEATED",
+     "reached": false
+    },
+    {
+     "id": 103,
+     "name": "ORBIT_CHANGE_IMPLEMENTED",
+     "reached": false
+    },
+    {
+     "id": 104,
+     "name": "SKIPPED_BY_NOT_TALKING_TO_COMPUTER_7",
+     "reached": false
+    },
+    {
+     "id": 105,
+     "name": "ENTERED_SHIP_ROOM",
+     "reached": false
+    },
+    {
+     "id": 106,
+     "name": "SA_X_KILLED_BY_OMEGA_METROID",
+     "reached": false
+    },
+    {
+     "id": 107,
+     "name": "ICE_BEAM_ABILITY_RECOVERED",
+     "reached": false
+    },
+    {
+     "id": 108,
+     "name": "OMEGA_METROID_DEFEATED",
+     "reached": false
+    },
+    {
+     "id": 109,
+     "name": "ESCAPED_ON_SHIP",
+     "reached": false
+    }
+   ],
+   "station": {
+    "atmospheric_stabilisers": 0,
+    "missile_gerons": 1,
+    "super_missile_gerons": 0,
+    "power_bomb_gerons": 0,
+    "gadoras": 0,
+    "missile_hatch_destroyed": true,
+    "water_lowered": false
+   }
+  }
+ ]
+}

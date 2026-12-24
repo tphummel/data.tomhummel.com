@@ -69,3 +69,9 @@ The one soul TOM's file lacks is the Hippogryph ability, still waiting on the To
 | Extra machines | 4 of 6 | 0 of 6 |
 
 The cartridge still holds a button-by-button recording of BIGTOM's best Championship run: [1'47"35 in The Stingray](/fzero/#record-run), with a 20"01 best lap. The game can replay it, and in 6,933 frames the brake is never touched.
+
+## Metroid Fusion
+
+Two save files. The finished one is cleared with 51% of the items and about 5 hours on the clock.
+
+The [full Fusion report](/metroid-fusion/) covers each file's equipment, tanks, visited map and story progress.
