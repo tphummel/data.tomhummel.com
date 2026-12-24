@@ -182,6 +182,33 @@ def settings_section(doc, slots):
               [[name] + [s["settings"][name] for s in slots] for name in slots[0]["settings"]])
 
 
+def story_section(doc, save):
+    """The player's own account of two files, with the figures from the save beside each other."""
+    path = HERE / "input/notes.json"
+    if not path.exists():
+        return
+    notes = json.loads(path.read_text())
+    slots = [save["slots"][n - 1] for n in notes["files"]]
+    head = [""] + [f"File {s['slot']}" for s in slots]
+    doc.heading(2, notes["title"], "runs")
+    for paragraph in notes["text"]:
+        doc.para(paragraph)
+    doc.table(head, [
+        ["Outcome"] + ["cleared" if s["completed"] else "stopped at the final chapter" for s in slots],
+        ["Play time"] + [s["time"]["text"] for s in slots],
+        ["Enemies defeated by the army"] + [f'{sum(r["kills"] for r in s["records"]):,}' for s in slots],
+        ["Funds total"] + [f'{s["total_gold"]:,}' for s in slots]])
+    for name in notes["units"]:
+        units = [next(u for u in s["units"] if u["name"] == name) for s in slots]
+        fought = [next(r for r in s["records"] if r["name"] == name) for s in slots]
+        doc.heading(3, name)
+        doc.table(head, [["Class and level"] + [f'{u["class"]} {u["level"]}' for u in units]]
+                  + [[label] + [u[key] for u in units] for label, key in
+                     (("HP", "hp"), ("Str/Mag", "pow"), ("Skl", "skl"), ("Spd", "spd"), ("Lck", "lck"), ("Def", "def"), ("Res", "res"))]
+                  + [["Battles"] + [r["battles"] for r in fought], ["Enemies defeated"] + [r["kills"] for r in fought],
+                     ["Experience gained"] + [f'{r["exp_gained"]:,}' for r in fought]])
+
+
 def file_section(doc, tables, slot):
     doc.heading(2, f"File {slot['slot']}", f"file-{slot['slot']}")
     facts = [["Route", slot["route"]], ["Difficulty", slot["difficulty"]], ["Where it stands", where(slot)],
@@ -284,6 +311,9 @@ def build(save, appendix, screens=True):
             f'<figure><img src="screens/{n}.png" width="480" height="320" alt="{html.escape(c)}">'
             f"<figcaption>{html.escape(c)}</figcaption></figure>" for n, c in shots) + "</div>",
             "\n\n".join(f"![{c}](screens/{n}.png)" for n, c in shots))
+
+    if screens:
+        story_section(doc, save)
 
     doc.heading(2, "The three files", "files")
     row = lambda label, fn: [label] + [fn(x) if x["used"] else "empty" for x in save["slots"]]

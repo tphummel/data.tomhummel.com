@@ -1,0 +1,9 @@
+{
+ "title": "Two runs at Eliwood's tale",
+ "text": [
+  "File 1 was the first run. It got stuck: Eliwood was too weak to get through the final boss fight.",
+  "File 2 was the restart that corrected the mistake, and it finished the game."
+ ],
+ "files": [1, 2],
+ "units": ["Eliwood", "Hector", "Lyn"]
+}

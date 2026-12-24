@@ -7,6 +7,7 @@ Everything for this report is in one folder. The game ROM is not included.
 | `index.html`, `report.md` | The report. |
 | `input/fire-emblem.sav` | The 32 KiB cartridge save, as dumped from the cartridge with an Epilogue GB Operator. |
 | `input/screen.json` | Values read from the game's own screens, compared with the decoding by `verify.py`. |
+| `input/notes.json` | The player's own account of files 1 and 2. It is not read from the save; the figures beside it are. |
 | `data/save.json` | Everything decoded from the save. |
 | `data/tables.json` | Names, class figures, support pairs, chapter titles and the Sound Room list, read from the ROM. |
 | `data/coverage.json` | What every non-blank byte of the save is. |

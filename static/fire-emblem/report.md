@@ -18,6 +18,67 @@ Have a save of your own? [Build a report from it](tool/index.html).
 
 ![File 3 at the start of chapter 15](screens/chapter.png)
 
+## Two runs at Eliwood's tale
+
+File 1 was the first run. It got stuck: Eliwood was too weak to get through the final boss fight.
+
+File 2 was the restart that corrected the mistake, and it finished the game.
+
+|  | File 1 | File 2 |
+| --- | --- | --- |
+| Outcome | stopped at the final chapter | cleared |
+| Play time | 31:10:35 | 18:26:45 |
+| Enemies defeated by the army | 684 | 660 |
+| Funds total | 128,604 | 313,153 |
+
+### Eliwood
+
+|  | File 1 | File 2 |
+| --- | --- | --- |
+| Class and level | Knight Lord 3 | Knight Lord 17 |
+| HP | 38 | 60 |
+| Str/Mag | 15 | 24 |
+| Skl | 15 | 26 |
+| Spd | 14 | 21 |
+| Lck | 19 | 26 |
+| Def | 12 | 17 |
+| Res | 3 | 20 |
+| Battles | 72 | 178 |
+| Enemies defeated | 33 | 104 |
+| Experience gained | 1,304 | 3,590 |
+
+### Hector
+
+|  | File 1 | File 2 |
+| --- | --- | --- |
+| Class and level | Great Lord 4 | Great Lord 10 |
+| HP | 35 | 47 |
+| Str/Mag | 15 | 23 |
+| Skl | 11 | 21 |
+| Spd | 15 | 20 |
+| Lck | 6 | 10 |
+| Def | 16 | 19 |
+| Res | 10 | 13 |
+| Battles | 96 | 123 |
+| Enemies defeated | 40 | 68 |
+| Experience gained | 1,606 | 2,855 |
+
+### Lyn
+
+|  | File 1 | File 2 |
+| --- | --- | --- |
+| Class and level | Blade Lord 2 | Blade Lord 14 |
+| HP | 26 | 51 |
+| Str/Mag | 14 | 18 |
+| Skl | 21 | 26 |
+| Spd | 21 | 30 |
+| Lck | 13 | 16 |
+| Def | 10 | 9 |
+| Res | 11 | 13 |
+| Battles | 45 | 122 |
+| Enemies defeated | 29 | 68 |
+| Experience gained | 969 | 1,817 |
+
 ## The three files
 
 |  | File 1 | File 2 | File 3 |
@@ -891,6 +952,7 @@ Everything for this report is in one folder. The game ROM is not included.
 | `index.html`, `report.md` | The report. |
 | `input/fire-emblem.sav` | The 32 KiB cartridge save, as dumped from the cartridge with an Epilogue GB Operator. |
 | `input/screen.json` | Values read from the game's own screens, compared with the decoding by `verify.py`. |
+| `input/notes.json` | The player's own account of files 1 and 2. It is not read from the save; the figures beside it are. |
 | `data/save.json` | Everything decoded from the save. |
 | `data/tables.json` | Names, class figures, support pairs, chapter titles and the Sound Room list, read from the ROM. |
 | `data/coverage.json` | What every non-blank byte of the save is. |

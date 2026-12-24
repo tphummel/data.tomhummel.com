@@ -10,9 +10,9 @@ Data decoded from my Game Boy save files.
 
 ## Fire Emblem
 
-Three save files. Eliwood's story is finished once, in 18 hours 26 minutes, and the longest file waits at the final chapter after 31 hours.
+Three save files. The first run at Eliwood's story stuck at the final boss after 31 hours, with an underpowered Eliwood. A restart corrected that and finished it in 18 hours 26 minutes.
 
-The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, battle records and chapter log, plus the rankings and supports.
+The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, battle records and chapter log, plus the rankings and supports, and [compares the two runs](/fire-emblem/#runs).
 
 ## Metroid: Zero Mission
 
