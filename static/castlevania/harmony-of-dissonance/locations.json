@@ -1,0 +1,1242 @@
+[
+ {
+  "flag": 1,
+  "what": "Lizard Tail",
+  "where": "Shrine of the Apostates A: Behind Living Armor"
+ },
+ {
+  "flag": 2,
+  "what": "Floodgate Key",
+  "where": "Skeleton Cave A: Crate balancing act chamber"
+ },
+ {
+  "flag": 3,
+  "what": "Griffin's Wing",
+  "where": "Luminous Cavern A: Behind Death"
+ },
+ {
+  "flag": 4,
+  "what": "Crush Boots",
+  "where": "The Wailing Way B: Contorted pants room - Top-left left"
+ },
+ {
+  "flag": 5,
+  "what": "Crushing Stone",
+  "where": "Clock Tower B: Upper crankshaft crawlspace"
+ },
+ {
+  "flag": 6,
+  "what": "Sylph Feather",
+  "where": "Skeleton Cave B: Behind Skull Knight"
+ },
+ {
+  "flag": 7,
+  "what": "MK's Bracelet",
+  "where": "Sky Walkway A: Maxim's memento"
+ },
+ {
+  "flag": 8,
+  "what": "Hint Card 3",
+  "where": "Entrance A: Subterranean warp room"
+ },
+ {
+  "flag": 9,
+  "what": "Skull Key",
+  "where": "Luminous Cavern A: Hammer-Hammer's home"
+ },
+ {
+  "flag": 10,
+  "what": "Lure Key",
+  "where": "Entrance B: Warped wine cellar"
+ },
+ {
+  "flag": 11,
+  "what": "Guardian Armor",
+  "where": "Clock Tower A: Guardian grinder - Far-right"
+ },
+ {
+  "flag": 12,
+  "what": "Guardian Helm",
+  "where": "Clock Tower A: Guardian grinder - Mid-right"
+ },
+ {
+  "flag": 13,
+  "what": "Guardian Glove",
+  "where": "Clock Tower A: Guardian grinder - Far-left"
+ },
+ {
+  "flag": 14,
+  "what": "Guardian Boots",
+  "where": "Clock Tower A: Guardian grinder - Mid-left"
+ },
+ {
+  "flag": 15,
+  "what": "Soul Orb",
+  "where": "Entrance A: Hangman's patio"
+ },
+ {
+  "flag": 16,
+  "what": "Fairy Journal",
+  "where": "Marble Corridor A: Wailing exit - Right"
+ },
+ {
+  "flag": 17,
+  "what": "Monster Tome",
+  "where": "The Wailing Way A: Ghostly graveyard pedestal"
+ },
+ {
+  "flag": 18,
+  "what": "Eye of Vlad",
+  "where": "Chapel of Dissonance A: Main building middle tower"
+ },
+ {
+  "flag": 19,
+  "what": "Heart of Vlad",
+  "where": "Sky Walkway B: Save room wall dried spring"
+ },
+ {
+  "flag": 20,
+  "what": "Rib of Vlad",
+  "where": "Entrance B: Observation tower atlas chamber"
+ },
+ {
+  "flag": 21,
+  "what": "Nail of Vlad",
+  "where": "Aqueduct of Dragons A: Beyond goddess's illusory wall"
+ },
+ {
+  "flag": 22,
+  "what": "Fang of Vlad",
+  "where": "Clock Tower A: Pinball zone illusory crawlspace"
+ },
+ {
+  "flag": 23,
+  "what": "Vlad's Ring",
+  "where": "Marble Corridor A: Grand staircase top storage - Upper"
+ },
+ {
+  "flag": 24,
+  "what": "Fire Book",
+  "where": "Marble Corridor A: Save slide storage - Left"
+ },
+ {
+  "flag": 25,
+  "what": "Ice Book",
+  "where": "Marble Corridor A: Push crate storage - Right"
+ },
+ {
+  "flag": 26,
+  "what": "Bolt Book",
+  "where": "Clock Tower A: Pinball zone end - Top"
+ },
+ {
+  "flag": 27,
+  "what": "Wind Book",
+  "where": "Castle Top Floor B: Behind Minotaur - Right"
+ },
+ {
+  "flag": 28,
+  "what": "Summoning Tome",
+  "where": "Skeleton Cave B: Hidden chamber above save room - Left"
+ },
+ {
+  "flag": 29,
+  "what": "Hint Card 1",
+  "where": "Luminous Cavern A: Path to floodgate start - Left"
+ },
+ {
+  "flag": 30,
+  "what": "Hint Card 2",
+  "where": "Sky Walkway A: Lower dark hallway - Right crawlspace"
+ },
+ {
+  "flag": 31,
+  "what": "Wristband",
+  "where": "Castle Treasury B: West volcano shelter - Left"
+ },
+ {
+  "flag": 32,
+  "what": "Hint Card 4",
+  "where": "Clock Tower A: Medusa's home attic"
+ },
+ {
+  "flag": 33,
+  "what": "Hint Card 5",
+  "where": "Skeleton Cave A: Museum of Mimics above end room"
+ },
+ {
+  "flag": 34,
+  "what": "Hint Card 6",
+  "where": "Chapel of Dissonance B: Main construct center tower - Lower"
+ },
+ {
+  "flag": 35,
+  "what": "Castle Map 1",
+  "where": "Marble Corridor A: West common room"
+ },
+ {
+  "flag": 36,
+  "what": "Potion",
+  "where": "Castle Treasury B: Portal staircase bottom"
+ },
+ {
+  "flag": 37,
+  "what": "Castle Map 3",
+  "where": "Clock Tower A: Flea Man fleapit"
+ },
+ {
+  "flag": 38,
+  "what": "Red Stone",
+  "where": "Marble Corridor A: East common room"
+ },
+ {
+  "flag": 39,
+  "what": "Blue Stone",
+  "where": "Aqueduct of Dragons A: Guillotine corridor"
+ },
+ {
+  "flag": 40,
+  "what": "Yellow Stone",
+  "where": "Luminous Cavern B: Execution elevator slimy storage - Left"
+ },
+ {
+  "flag": 41,
+  "what": "Green Stone",
+  "where": "Clock Tower A: Max Slimer's feathery friends"
+ },
+ {
+  "flag": 42,
+  "what": "Steel Tip",
+  "where": "Castle Top Floor A: Behind Minotaur Lv2"
+ },
+ {
+  "flag": 43,
+  "what": "Platinum Tip",
+  "where": "Entrance A: Warp winery"
+ },
+ {
+  "flag": 44,
+  "what": "Energy Circle",
+  "where": "Shrine of the Apostates A: Dead victory casket"
+ },
+ {
+  "flag": 45,
+  "what": "Bullet Tip",
+  "where": "Skeleton Cave B: Lower spider den wall"
+ },
+ {
+  "flag": 46,
+  "what": "Magical Armor",
+  "where": "Entrance A: Gatehouse tower break room"
+ },
+ {
+  "flag": 47,
+  "what": "Lucky Charm",
+  "where": "Connecting portal: Room A and Treasury B"
+ },
+ {
+  "flag": 48,
+  "what": "Logoth's Ring",
+  "where": "The Wailing Way A: U-bendy passages - Top-left left"
+ },
+ {
+  "flag": 49,
+  "what": "Holy Ring",
+  "where": "Castle Treasury A: Above elevator guarded stairs"
+ },
+ {
+  "flag": 50,
+  "what": "Heaven's Ring",
+  "where": "Castle Treasury A: Prase quartz mine top chamber"
+ },
+ {
+  "flag": 51,
+  "what": "Moon Armor",
+  "where": "Castle Treasury A: Moonlit elevator warp room - Left"
+ },
+ {
+  "flag": 52,
+  "what": "Greed Amulet",
+  "where": "Castle Treasury A: Hall of the Ruler"
+ },
+ {
+  "flag": 53,
+  "what": "Rare Ring",
+  "where": "Skeleton Cave A: Museum of Mimics end room"
+ },
+ {
+  "flag": 54,
+  "what": "Cipher's Charm",
+  "where": "Skeleton Cave A: Behind Legion (corpse)"
+ },
+ {
+  "flag": 55,
+  "what": "Heart Choker",
+  "where": "Clock Tower B: Steel ball run end - Top"
+ },
+ {
+  "flag": 56,
+  "what": "Healing Mail",
+  "where": "Clock Tower B: Steel ball run end - Bottom"
+ },
+ {
+  "flag": 57,
+  "what": "Lucky Ring",
+  "where": "Clock Tower B: Steel ball run side chamber - Right"
+ },
+ {
+  "flag": 58,
+  "what": "Night Goggles",
+  "where": "Sky Walkway A: Behind Devil"
+ },
+ {
+  "flag": 59,
+  "what": "Chaos Ring",
+  "where": "Sky Walkway A: Lower dark hallway - Left crawlspace"
+ },
+ {
+  "flag": 60,
+  "what": "JB's Bracelet",
+  "where": "Entrance A: Upper floor warp room"
+ },
+ {
+  "flag": 61,
+  "what": "Ceramic Mail",
+  "where": "Castle Treasury A: West chapel warp room"
+ },
+ {
+  "flag": 62,
+  "what": "Platinum Crown",
+  "where": "Luminous Cavern A: Destructible wall warp room"
+ },
+ {
+  "flag": 63,
+  "what": "Mystical Robe",
+  "where": "Castle Top Floor B: Wrecked throne room"
+ },
+ {
+  "flag": 64,
+  "what": "Medicine Jar",
+  "where": "Castle Top Floor B: Kaiser's attic storage center - Left"
+ },
+ {
+  "flag": 65,
+  "what": "Medicine Jar",
+  "where": "Castle Top Floor B: Kaiser's attic storage center - Right"
+ },
+ {
+  "flag": 66,
+  "what": "Sun Armor",
+  "where": "Castle Treasury B: Sunny elevator warp room"
+ },
+ {
+  "flag": 67,
+  "what": "Earth Ring",
+  "where": "Aqueduct of Dragons B: Luminous Cavern shortcut"
+ },
+ {
+  "flag": 68,
+  "what": "Walk Armor",
+  "where": "Luminous Cavern B: Execution elevator shaft - Upper"
+ },
+ {
+  "flag": 69,
+  "what": "Kaiser Knuckle",
+  "where": "Clock Tower B: Skeleton fatality attic"
+ },
+ {
+  "flag": 70,
+  "what": "Life Max Up",
+  "where": "Entrance A: Subterranean shaft top"
+ },
+ {
+  "flag": 71,
+  "what": "Life Max Up",
+  "where": "Room of Illusion A: Lizard-man turf"
+ },
+ {
+  "flag": 72,
+  "what": "Life Max Up",
+  "where": "Marble Corridor A: Hope of victory hall - Right"
+ },
+ {
+  "flag": 73,
+  "what": "Life Max Up",
+  "where": "The Wailing Way A: Ghostly graveyard ceiling tomb"
+ },
+ {
+  "flag": 74,
+  "what": "Life Max Up",
+  "where": "Shrine of the Apostates A: White Dragon's treasure"
+ },
+ {
+  "flag": 75,
+  "what": "Life Max Up",
+  "where": "Shrine of the Apostates A: Lower lizard crawlspace"
+ },
+ {
+  "flag": 76,
+  "what": "Life Max Up",
+  "where": "Clock Tower B: Behind Peeping Big"
+ },
+ {
+  "flag": 77,
+  "what": "Life Max Up",
+  "where": "Chapel of Dissonance A: Main building highest tower - Left"
+ },
+ {
+  "flag": 78,
+  "what": "Life Max Up",
+  "where": "Clock Tower A: Pinball zone end - Middle"
+ },
+ {
+  "flag": 79,
+  "what": "Life Max Up",
+  "where": "Chapel of Dissonance B: Main construct center tower - Upper"
+ },
+ {
+  "flag": 80,
+  "what": "Life Max Up",
+  "where": "Castle Top Floor A: Handy statue attic - Right"
+ },
+ {
+  "flag": 81,
+  "what": "Life Max Up",
+  "where": "Castle Top Floor A: Lydie's balcony tower - Left"
+ },
+ {
+  "flag": 82,
+  "what": "Life Max Up",
+  "where": "Castle Treasury A: West chapel save room dead end"
+ },
+ {
+  "flag": 83,
+  "what": "Life Max Up",
+  "where": "Skeleton Cave A: Secret attic above save room - Right"
+ },
+ {
+  "flag": 84,
+  "what": "Life Max Up",
+  "where": "Skeleton Cave A: Outside skeleton testing chamber"
+ },
+ {
+  "flag": 85,
+  "what": "Life Max Up",
+  "where": "Clock Tower A: Attic engine room"
+ },
+ {
+  "flag": 86,
+  "what": "Life Max Up",
+  "where": "Sky Walkway A: Under construction chamber - Lower"
+ },
+ {
+  "flag": 87,
+  "what": "Life Max Up",
+  "where": "Aqueduct of Dragons A: Behind Giant Merman - Middle"
+ },
+ {
+  "flag": 88,
+  "what": "Life Max Up",
+  "where": "Luminous Cavern A: Behind Talos - Left"
+ },
+ {
+  "flag": 89,
+  "what": "Life Max Up",
+  "where": "Marble Corridor B: Lizard family reunion"
+ },
+ {
+  "flag": 90,
+  "what": "Life Max Up",
+  "where": "The Wailing Way B: Deserted cemetery pedestal"
+ },
+ {
+  "flag": 91,
+  "what": "Life Max Up",
+  "where": "Room of Illusion B: Spriggan into action"
+ },
+ {
+  "flag": 92,
+  "what": "Life Max Up",
+  "where": "Castle Top Floor B: Behind Minotaur - Left"
+ },
+ {
+  "flag": 93,
+  "what": "Life Max Up",
+  "where": "Castle Treasury B: West volcanic Lure hall"
+ },
+ {
+  "flag": 94,
+  "what": "Life Max Up",
+  "where": "Skeleton Cave B: Museum of skulls end room"
+ },
+ {
+  "flag": 95,
+  "what": "Life Max Up",
+  "where": "Clock Tower B: Armored ambush room"
+ },
+ {
+  "flag": 96,
+  "what": "Life Max Up",
+  "where": "Sky Walkway B: Before Shadow - Left"
+ },
+ {
+  "flag": 97,
+  "what": "Life Max Up",
+  "where": "Aqueduct of Dragons B: Before godless illusory wall"
+ },
+ {
+  "flag": 98,
+  "what": "Life Max Up",
+  "where": "Aqueduct of Dragons B: East zombie zone"
+ },
+ {
+  "flag": 99,
+  "what": "Life Max Up",
+  "where": "Luminous Cavern B: Push crate puzzle reward"
+ },
+ {
+  "flag": 100,
+  "what": "Heart Max Up",
+  "where": "Entrance A: Upper guard hall"
+ },
+ {
+  "flag": 101,
+  "what": "Heart Max Up",
+  "where": "Marble Corridor A: Push crate storage - Left"
+ },
+ {
+  "flag": 102,
+  "what": "Heart Max Up",
+  "where": "Marble Corridor A: Grand staircase top storage - Lower"
+ },
+ {
+  "flag": 103,
+  "what": "Heart Max Up",
+  "where": "Marble Corridor A: Grand staircase above window ledge"
+ },
+ {
+  "flag": 104,
+  "what": "Heart Max Up",
+  "where": "Room of Illusion A: Crawlspace to the Other World - Left"
+ },
+ {
+  "flag": 105,
+  "what": "Heart Max Up",
+  "where": "The Wailing Way A: Lone lizard skull door"
+ },
+ {
+  "flag": 106,
+  "what": "Heart Max Up",
+  "where": "Chapel of Dissonance A: Main building lowest tower"
+ },
+ {
+  "flag": 107,
+  "what": "Heart Max Up",
+  "where": "Luminous Cavern A: Beneath Hammer-Hammer's home shaft"
+ },
+ {
+  "flag": 108,
+  "what": "Heart Max Up",
+  "where": "Luminous Cavern A: Behind Talos - Right"
+ },
+ {
+  "flag": 109,
+  "what": "Heart Max Up",
+  "where": "Castle Top Floor B: Kaiser's attic storage right - Left"
+ },
+ {
+  "flag": 110,
+  "what": "Heart Max Up",
+  "where": "Clock Tower A: Pinball zone end - Bottom-right"
+ },
+ {
+  "flag": 111,
+  "what": "Heart Max Up",
+  "where": "Chapel of Dissonance B: Main construct middle stairs ledge"
+ },
+ {
+  "flag": 112,
+  "what": "Heart Max Up",
+  "where": "Castle Top Floor A: Lydie's balcony tower - Right"
+ },
+ {
+  "flag": 113,
+  "what": "Heart Max Up",
+  "where": "Castle Treasury A: Prase quartz mine lower tunnel"
+ },
+ {
+  "flag": 114,
+  "what": "Heart Max Up",
+  "where": "Skeleton Cave A: Far-right push crate challenge"
+ },
+ {
+  "flag": 115,
+  "what": "Heart Max Up",
+  "where": "Clock Tower A: Skull painting room attic"
+ },
+ {
+  "flag": 116,
+  "what": "Heart Max Up",
+  "where": "Aqueduct of Dragons A: Marauding Mermen territory - Left"
+ },
+ {
+  "flag": 117,
+  "what": "Heart Max Up",
+  "where": "Aqueduct of Dragons A: Behind Giant Merman - Right"
+ },
+ {
+  "flag": 118,
+  "what": "Heart Max Up",
+  "where": "Luminous Cavern A: Outside destructible wall warp - Left"
+ },
+ {
+  "flag": 119,
+  "what": "Heart Max Up",
+  "where": "Entrance B: Double hangman's patio"
+ },
+ {
+  "flag": 120,
+  "what": "Heart Max Up",
+  "where": "Marble Corridor B: 0 hope of victory hall"
+ },
+ {
+  "flag": 121,
+  "what": "Heart Max Up",
+  "where": "Shrine of the Apostates B: Before Cyclops"
+ },
+ {
+  "flag": 122,
+  "what": "Heart Max Up",
+  "where": "Shrine of the Apostates B: Bouncing bone zone coffin"
+ },
+ {
+  "flag": 123,
+  "what": "Heart Max Up",
+  "where": "Castle Treasury B: West volcanic save room"
+ },
+ {
+  "flag": 124,
+  "what": "Heart Max Up",
+  "where": "Castle Treasury B: Above elevator unguarded stairs - Right"
+ },
+ {
+  "flag": 125,
+  "what": "Heart Max Up",
+  "where": "Skeleton Cave B: Monument to Carmilla - Right"
+ },
+ {
+  "flag": 126,
+  "what": "Heart Max Up",
+  "where": "Clock Tower B: Gear-jammed dragon shelter"
+ },
+ {
+  "flag": 127,
+  "what": "Heart Max Up",
+  "where": "Sky Walkway B: Museum of murder end"
+ },
+ {
+  "flag": 128,
+  "what": "Heart Max Up",
+  "where": "Sky Walkway B: Above Legion (saint) right tower - Left"
+ },
+ {
+  "flag": 129,
+  "what": "Heart Max Up",
+  "where": "Luminous Cavern B: Path to sky portal upper cavern"
+ },
+ {
+  "flag": 130,
+  "what": "Leather Armor",
+  "where": "Entrance A: Triple skull table"
+ },
+ {
+  "flag": 131,
+  "what": "Potion",
+  "where": "The Wailing Way A: West of crossroads ceiling tomb"
+ },
+ {
+  "flag": 132,
+  "what": "Cloth Tunic",
+  "where": "Castle Treasury B: Rose quartz mine top chamber"
+ },
+ {
+  "flag": 133,
+  "what": "Platinum Shoes",
+  "where": "Castle Treasury A: Moonlit elevator warp room - Right"
+ },
+ {
+  "flag": 134,
+  "what": "Padded Armor",
+  "where": "Castle Treasury B: Above elevator unguarded stairs - Left"
+ },
+ {
+  "flag": 135,
+  "what": "Mystic Brooch",
+  "where": "Castle Top Floor A: Before Pazuzu warp room"
+ },
+ {
+  "flag": 136,
+  "what": "Steel Glove",
+  "where": "Connecting portal: Luminous B and Walkway A"
+ },
+ {
+  "flag": 137,
+  "what": "Scale Armor",
+  "where": "Clock Tower A: Above grandfather Ruler"
+ },
+ {
+  "flag": 138,
+  "what": "Mana Prism",
+  "where": "Sky Walkway B: Before Legion (saint)"
+ },
+ {
+  "flag": 140,
+  "what": "Plate Mail",
+  "where": "Castle Treasury A: Merchant's open hideout"
+ },
+ {
+  "flag": 142,
+  "what": "Silver Armor",
+  "where": "Castle Top Floor A: Corridor griffin passage - Left"
+ },
+ {
+  "flag": 143,
+  "what": "Kaiser Mail",
+  "where": "Castle Top Floor B: Kaiser's attic storage left"
+ },
+ {
+  "flag": 144,
+  "what": "Fancy Bandana",
+  "where": "Room of Illusion A: Lava flow chamber"
+ },
+ {
+  "flag": 146,
+  "what": "Leather Cap",
+  "where": "Skeleton Cave B: Castle entrance ascent point"
+ },
+ {
+  "flag": 148,
+  "what": "Face-guard",
+  "where": "Sky Walkway A: Upper dark hallway"
+ },
+ {
+  "flag": 149,
+  "what": "Bagonette",
+  "where": "Clock Tower A: West entrance shaft bottom - Right"
+ },
+ {
+  "flag": 153,
+  "what": "Full Helmet",
+  "where": "Luminous Cavern A: Outside destructible wall warp - Right"
+ },
+ {
+  "flag": 155,
+  "what": "Viking Helm",
+  "where": "Marble Corridor B: Flea Man armory"
+ },
+ {
+  "flag": 156,
+  "what": "Summer Clothes",
+  "where": "Marble Corridor A: Save slide storage - Right"
+ },
+ {
+  "flag": 157,
+  "what": "Fancy Clothes",
+  "where": "The Wailing Way A: U-bendy passages - Top-right"
+ },
+ {
+  "flag": 159,
+  "what": "Blizzard Robe",
+  "where": "Sky Walkway B: Over construction chamber - Middle"
+ },
+ {
+  "flag": 161,
+  "what": "Lightning Robe",
+  "where": "Skeleton Cave A: Medusa's remains chamber - Lower"
+ },
+ {
+  "flag": 162,
+  "what": "War Fatigues",
+  "where": "Entrance B: Start of the Other's adventure"
+ },
+ {
+  "flag": 163,
+  "what": "Silk Cloak",
+  "where": "The Wailing Way A: Ghostly graveyard left ground tomb - Right"
+ },
+ {
+  "flag": 164,
+  "what": "Emerald Cloak",
+  "where": "Chapel of Dissonance A: Main building central stairs ledge"
+ },
+ {
+  "flag": 165,
+  "what": "Wind Cloak",
+  "where": "Clock Tower B: Wrecked attic"
+ },
+ {
+  "flag": 166,
+  "what": "Twilight Cloak",
+  "where": "Marble Corridor B: Save secret crawlspace"
+ },
+ {
+  "flag": 167,
+  "what": "Leather Gloves",
+  "where": "Marble Corridor A: Above Giant Bat hall"
+ },
+ {
+  "flag": 169,
+  "what": "Hard Gloves",
+  "where": "Aqueduct of Dragons A: Slimy pipe shaft - Left"
+ },
+ {
+  "flag": 171,
+  "what": "Arm Plates",
+  "where": "Luminous Cavern A: Death's flooded upper cavern"
+ },
+ {
+  "flag": 172,
+  "what": "Leather Boots",
+  "where": "Entrance A: Hangman's hall - Left"
+ },
+ {
+  "flag": 173,
+  "what": "Ankle Guards",
+  "where": "Skeleton Cave B: Giant Ghost's remains chamber - Upper"
+ },
+ {
+  "flag": 176,
+  "what": "Leggings",
+  "where": "Luminous Cavern A: Death's flooded lower cavern"
+ },
+ {
+  "flag": 178,
+  "what": "Big Mana Prism",
+  "where": "Entrance A: Gatehouse tower top"
+ },
+ {
+  "flag": 181,
+  "what": "Potion",
+  "where": "Entrance A: Sea chicken chamber - Upper"
+ },
+ {
+  "flag": 182,
+  "what": "Potion",
+  "where": "Entrance A: Sea chicken chamber - Lower"
+ },
+ {
+  "flag": 183,
+  "what": "Anti-venom",
+  "where": "Marble Corridor A: Grand staircase window ledge"
+ },
+ {
+  "flag": 184,
+  "what": "Anti-venom",
+  "where": "Marble Corridor A: Grand staircase bottom bunker - Right"
+ },
+ {
+  "flag": 185,
+  "what": "Potion",
+  "where": "Marble Corridor A: Grand staircase bottom bunker - Left"
+ },
+ {
+  "flag": 186,
+  "what": "Mana Prism",
+  "where": "The Wailing Way A: Griffin crossroads ceiling tomb"
+ },
+ {
+  "flag": 187,
+  "what": "Potion",
+  "where": "Marble Corridor A: Descent of illusion"
+ },
+ {
+  "flag": 188,
+  "what": "Drumstick",
+  "where": "The Wailing Way A: Ghostly graveyard right ground tomb"
+ },
+ {
+  "flag": 189,
+  "what": "Potion",
+  "where": "Shrine of the Apostates A: Wailing exit - Right"
+ },
+ {
+  "flag": 190,
+  "what": "Drumstick",
+  "where": "Shrine of the Apostates A: Lizard land storerooms - Left"
+ },
+ {
+  "flag": 191,
+  "what": "Opal",
+  "where": "Shrine of the Apostates A: Lizard land storerooms - Right"
+ },
+ {
+  "flag": 192,
+  "what": "Elixir",
+  "where": "Castle Top Floor A: Handy statue attic - Left"
+ },
+ {
+  "flag": 193,
+  "what": "Turkey",
+  "where": "Castle Top Floor A: Handy statue attic stairs"
+ },
+ {
+  "flag": 194,
+  "what": "Candlestick",
+  "where": "Castle Top Floor A: Handy statue attic - Middle"
+ },
+ {
+  "flag": 195,
+  "what": "Big Mana Prism",
+  "where": "Castle Top Floor A: Handy statue attic stairs ledge"
+ },
+ {
+  "flag": 196,
+  "what": "Castle Drawing",
+  "where": "Castle Top Floor A: Above Minotaur Lv2 corridor - Right"
+ },
+ {
+  "flag": 197,
+  "what": "Elixir",
+  "where": "Castle Top Floor A: Elevator room stairs"
+ },
+ {
+  "flag": 200,
+  "what": "Phonograph",
+  "where": "Skeleton Cave A: Medusa's remains chamber - Upper"
+ },
+ {
+  "flag": 201,
+  "what": "Bookshelf",
+  "where": "Skeleton Cave A: Monument to the Evil God - Right"
+ },
+ {
+  "flag": 202,
+  "what": "Big Mana Prism",
+  "where": "Skeleton Cave A: Secret attic above save room - Left"
+ },
+ {
+  "flag": 203,
+  "what": "Teacup",
+  "where": "Castle Treasury A: West spectral hangout - Left"
+ },
+ {
+  "flag": 204,
+  "what": "Teapot",
+  "where": "Castle Treasury A: West spectral hangout - Right"
+ },
+ {
+  "flag": 205,
+  "what": "Potion",
+  "where": "Castle Treasury A: Stairs of the Ruler"
+ },
+ {
+  "flag": 206,
+  "what": "Closet",
+  "where": "Castle Treasury A: Prase quartz mine upper tunnel - Right"
+ },
+ {
+  "flag": 207,
+  "what": "Chandelier",
+  "where": "Castle Treasury A: Entrance to center - Left"
+ },
+ {
+  "flag": 208,
+  "what": "Drumstick",
+  "where": "Luminous Cavern A: Near aqueduct exit"
+ },
+ {
+  "flag": 210,
+  "what": "Medicine Jar",
+  "where": "Luminous Cavern A: Dead end chamber above Talos - Bottom-left"
+ },
+ {
+  "flag": 211,
+  "what": "Potion",
+  "where": "Chapel of Dissonance A: Main building highest tower - Right"
+ },
+ {
+  "flag": 213,
+  "what": "Anti-venom",
+  "where": "Chapel of Dissonance A: Walkway passage - Right"
+ },
+ {
+  "flag": 214,
+  "what": "Anti-venom",
+  "where": "Sky Walkway A: Under construction chamber - Upper"
+ },
+ {
+  "flag": 215,
+  "what": "High Potion",
+  "where": "Sky Walkway A: Under construction chamber - Middle"
+ },
+ {
+  "flag": 217,
+  "what": "Silver Trinket",
+  "where": "Sky Walkway A: Above Devil right tower - Left"
+ },
+ {
+  "flag": 218,
+  "what": "Gold Trinket",
+  "where": "Sky Walkway A: Above Devil left tower"
+ },
+ {
+  "flag": 219,
+  "what": "Elixir",
+  "where": "Sky Walkway A: Above Devil White Dragon"
+ },
+ {
+  "flag": 220,
+  "what": "Medicine Jar",
+  "where": "Sky Walkway A: Save room wall hot spring - Left"
+ },
+ {
+  "flag": 221,
+  "what": "Medicine Jar",
+  "where": "Sky Walkway A: Save room wall hot spring - Right"
+ },
+ {
+  "flag": 222,
+  "what": "Antique Table",
+  "where": "Clock Tower A: Bottom east shaft White Dragon"
+ },
+ {
+  "flag": 223,
+  "what": "Lucky Cat",
+  "where": "Clock Tower A: Pinball zone end - Bottom-left"
+ },
+ {
+  "flag": 224,
+  "what": "Ancient Urn",
+  "where": "Entrance B: Observation tower - Upper"
+ },
+ {
+  "flag": 225,
+  "what": "Big Mana Prism",
+  "where": "Entrance B: Observation tower - Lower"
+ },
+ {
+  "flag": 227,
+  "what": "Pretty Vase",
+  "where": "Entrance B: Secret skeletal passage - Upper"
+ },
+ {
+  "flag": 228,
+  "what": "High Potion",
+  "where": "Entrance B: Secret skeletal passage - Middle"
+ },
+ {
+  "flag": 231,
+  "what": "Big Mana Prism",
+  "where": "Entrance B: Secret skeletal passage - Lower"
+ },
+ {
+  "flag": 235,
+  "what": "High Potion",
+  "where": "Marble Corridor B: East uncommon room"
+ },
+ {
+  "flag": 237,
+  "what": "Silk Curtain",
+  "where": "Room of Illusion B: Battlegrounds of many victories"
+ },
+ {
+  "flag": 238,
+  "what": "Anti-venom",
+  "where": "The Wailing Way B: Deserted cemetery top alcove"
+ },
+ {
+  "flag": 240,
+  "what": "Candleholder",
+  "where": "The Wailing Way B: Silent stairs top balcony"
+ },
+ {
+  "flag": 242,
+  "what": "Smiling Statue",
+  "where": "The Wailing Way B: Contorted pants room - Top-right"
+ },
+ {
+  "flag": 243,
+  "what": "Potion",
+  "where": "The Wailing Way B: Contorted pants room - Bottom-right"
+ },
+ {
+  "flag": 245,
+  "what": "Turkey",
+  "where": "Shrine of the Apostates B: Bouncing bone zone above coffin"
+ },
+ {
+  "flag": 246,
+  "what": "Drumstick",
+  "where": "Shrine of the Apostates B: Simon says square"
+ },
+ {
+  "flag": 247,
+  "what": "Elixir",
+  "where": "Shrine of the Apostates B: East owl house - Left"
+ },
+ {
+  "flag": 249,
+  "what": "Wine Glass",
+  "where": "Castle Top Floor B: Kaiser's attic storage right - Right"
+ },
+ {
+  "flag": 250,
+  "what": "Potion",
+  "where": "Castle Top Floor B: Below throne room corridor"
+ },
+ {
+  "flag": 251,
+  "what": "High Potion",
+  "where": "Castle Top Floor B: Above Minotaur corridor - Right"
+ },
+ {
+  "flag": 252,
+  "what": "Potion",
+  "where": "Skeleton Cave B: Giant Ghost's remains chamber - Lower"
+ },
+ {
+  "flag": 253,
+  "what": "Side Table",
+  "where": "Skeleton Cave B: Rolling skull chamber"
+ },
+ {
+  "flag": 254,
+  "what": "Stuffed Stag",
+  "where": "Skeleton Cave B: Crocomire graveyard"
+ },
+ {
+  "flag": 255,
+  "what": "Wizard's Urn",
+  "where": "Skeleton Cave B: Hidden chamber above save room - Right"
+ },
+ {
+  "flag": 258,
+  "what": "Uncurse Potion",
+  "where": "Castle Treasury B: West volcano shelter - Right"
+ },
+ {
+  "flag": 259,
+  "what": "Chair",
+  "where": "Castle Treasury B: Rose quartz mine lower tunnel"
+ },
+ {
+  "flag": 260,
+  "what": "Turquoise",
+  "where": "Luminous Cavern B: Near aqueduct entrance"
+ },
+ {
+  "flag": 261,
+  "what": "Elixir",
+  "where": "Clock Tower B: Above Peeping Big"
+ },
+ {
+  "flag": 262,
+  "what": "Big Mana Prism",
+  "where": "Clock Tower B: Perilous pendulum passage - Left"
+ },
+ {
+  "flag": 263,
+  "what": "High Potion",
+  "where": "Clock Tower B: Perilous pendulum passage - Right"
+ },
+ {
+  "flag": 264,
+  "what": "Medicine Jar",
+  "where": "Clock Tower B: Near lower crankshaft"
+ },
+ {
+  "flag": 265,
+  "what": "Tall Clock",
+  "where": "Clock Tower B: Peeping lookout"
+ },
+ {
+  "flag": 266,
+  "what": "Raccoon Figure",
+  "where": "Clock Tower B: Steel ball run side chamber - Left"
+ },
+ {
+  "flag": 267,
+  "what": "Mana Prism",
+  "where": "Luminous Cavern B: Outside indestructible wall warp - Left"
+ },
+ {
+  "flag": 268,
+  "what": "Sage Statue",
+  "where": "Luminous Cavern B: Outside indestructible wall warp - Right"
+ },
+ {
+  "flag": 269,
+  "what": "Elixir",
+  "where": "Luminous Cavern B: Execution elevator shaft - Lower"
+ },
+ {
+  "flag": 270,
+  "what": "Silver Dishes",
+  "where": "Luminous Cavern B: Path to push crates"
+ },
+ {
+  "flag": 271,
+  "what": "Strange Mirror",
+  "where": "Luminous Cavern B: Execution elevator slimy storage - Right"
+ },
+ {
+  "flag": 272,
+  "what": "High Potion",
+  "where": "Luminous Cavern B: Path to sky portal lower cavern"
+ },
+ {
+  "flag": 273,
+  "what": "Potion",
+  "where": "Luminous Cavern B: Dead end chamber above Golem - Bottom-left"
+ },
+ {
+  "flag": 274,
+  "what": "Uncurse Potion",
+  "where": "Luminous Cavern B: Dead end chamber above Golem - Top"
+ },
+ {
+  "flag": 275,
+  "what": "Uncurse Potion",
+  "where": "Aqueduct of Dragons B: Dry pipe shaft"
+ },
+ {
+  "flag": 276,
+  "what": "Elixir",
+  "where": "Aqueduct of Dragons B: West zombie zone - Left"
+ },
+ {
+  "flag": 277,
+  "what": "Big Mana Prism",
+  "where": "Chapel of Dissonance B: Main construct tallest tower"
+ },
+ {
+  "flag": 278,
+  "what": "Hero Statue",
+  "where": "Chapel of Dissonance B: Main construct shortest tower"
+ },
+ {
+  "flag": 279,
+  "what": "High Potion",
+  "where": "Chapel of Dissonance B: Corridors of frightening lightning"
+ },
+ {
+  "flag": 280,
+  "what": "Old Radio",
+  "where": "Sky Walkway B: Over construction chamber - Bottom-left"
+ },
+ {
+  "flag": 281,
+  "what": "Rocking Chair",
+  "where": "Sky Walkway B: Over construction chamber - Bottom-right"
+ },
+ {
+  "flag": 282,
+  "what": "King-size Bed",
+  "where": "Sky Walkway B: Above Legion (saint) left tower"
+ },
+ {
+  "flag": 283,
+  "what": "Turkey",
+  "where": "Sky Walkway B: Hall of mirrors entrance"
+ }
+]

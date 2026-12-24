@@ -14,6 +14,44 @@ Final Fantasy Tactics Advance: 95 hours of play, every story mission cleared, 19
 
 The [full FFTA report](/ffta/) covers the clan, each unit, missions, items and the world map, plus [how to pick the game back up](/ffta/#resume) and how the save was decoded.
 
+## Castlevania: Circle of the Moon
+
+[Open the full Circle of the Moon report](/castlevania/circle-of-the-moon/), with the explored maps, stats, equipment, cards, items and uncollected pickups.
+
+| File | Mode | Play time | Level | Squares mapped | Max ups | DSS cards | Bosses |
+|---|---|---|---|---|---|---|---|
+| TOM | Vampire Killer | 26:45:57 | 99 | 980 | 111 of 115 | 14 of 20 | 9 of 10 |
+| TOMHUM | Magician | 7:22:32 | 32 | 595 | 55 of 115 | 20 of 20 | 5 of 10 |
+
+TOM has mapped all 980 squares. The one boss flag TOM's file lacks is Dracula's final form, and four max ups are still uncollected. See [what is left for each file](/castlevania/circle-of-the-moon/#what-is-left-for-100).
+
+## Castlevania: Harmony of Dissonance
+
+[Open the full Harmony of Dissonance report](/castlevania/harmony-of-dissonance/), with both castle maps, the bestiary, items and uncollected pickups.
+
+| | |
+|---|---|
+| Play time | 11:44:51 |
+| Level | 50 |
+| Completion | 200.0% |
+| Bosses | 18 of 18 |
+| Furniture placed | 31 of 31 |
+| Relics | 12 of 12 |
+| Enemies defeated | 99 of 100 |
+| Kinds of equipment held | 79 of 128 |
+
+The bestiary is one short: the Rare Ghost. Both castles are fully mapped. The report has the [Boss Rush records](/castlevania/harmony-of-dissonance/#boss-rush-records), with full clears in 6:13.76 on Easy and 11:13.28 on Normal, and [what is left to collect](/castlevania/harmony-of-dissonance/#what-is-left-for-100).
+
+## Castlevania: Aria of Sorrow
+
+[Open the full Aria of Sorrow report](/castlevania/aria-of-sorrow/), with the castle map, bestiary, souls, items and uncollected pickups.
+
+| File | Mode | Play time | Level | Map | Soul kinds | Gold |
+|---|---|---|---|---|---|---|
+| TOM | Hard | 23:09:31 | 62 | 100.0% | 119 of 120 | 257,341 |
+
+The one soul TOM's file lacks is the Hippogryph ability, still waiting on the Top Floor. The bestiary has 112 of 113: only Chaos, the final boss, is unrecorded. The best Boss Rush time is 5:42.76, and the report lists [what is left to collect](/castlevania/aria-of-sorrow/#what-is-left-for-100).
+
 ## F-Zero: Maximum Velocity
 
 [Open the full F-Zero report](/fzero/), with the racing line of the record run, course records, Grand Prix clears and every ranking table.
