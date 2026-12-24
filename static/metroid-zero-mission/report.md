@@ -1,0 +1,279 @@
+# Metroid: Zero Mission
+
+**Cleared on:** Normal · **Best clear:** 4:14:09 · **Items:** 53% · **Time on file:** 4:09:02 · **Energy:** 599 · **Missiles:** 130 · **Files used:** 3
+
+Figures above are file A.
+
+## From the game
+
+![Title screen](screens/title.png)
+
+![The three files on the file select screen](screens/files.png)
+
+![Where file A picks up](screens/ingame.png)
+
+![File A's map screen](screens/map.png)
+
+![File A's status screen](screens/status.png)
+
+## The three files
+
+|  | File A | File B | File C |
+| --- | --- | --- | --- |
+| Difficulty | Normal | Normal | Easy |
+| Cleared on | Normal | not yet | not yet |
+| Time on file | 4:09:02 | 3:21:21 | 0:28:17 |
+| Saved in | Chozodia | Chozodia | Brinstar |
+| Item percentage | 53% | 59% | 3% |
+| Energy | 599 / 599 | 999 / 999 | 85 / 99 |
+| Missiles | 130 / 130 | 99 / 155 | 1 / 5 |
+| Super Missiles | 12 / 12 | 1 / 10 | 0 / 0 |
+| Power Bombs | 4 / 4 | 0 / 0 | 0 / 0 |
+| Map squares visited | 956 | 844 | 51 |
+| Hatches opened | 385 | 358 | 23 |
+
+## File A
+
+### Equipment
+
+- Long Beam
+- Ice Beam
+- Wave Beam
+- Plasma Beam
+- Charge Beam
+- Bombs
+- Morph Ball
+- Power Grip
+- Hi-Jump
+- Speed Booster
+- Space Jump
+- Screw Attack
+- Varia Suit
+- Gravity Suit
+
+### Tanks and items by area
+
+| Area | Energy | Missile | Super | Power Bomb | Map squares | Hatches | Map downloaded |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brinstar | 2 / 3 | 7 / 10 | 0 / 1 | 0 / 0 | 156 | 71 | yes |
+| Kraid | 1 / 2 | 4 / 9 | 0 / 0 | 0 / 0 | 126 | 74 | yes |
+| Norfair | 0 / 1 | 9 / 13 | 1 / 2 | 0 / 1 | 193 | 89 | yes |
+| Ridley | 2 / 3 | 4 / 13 | 2 / 3 | 0 / 0 | 99 | 49 | yes |
+| Tourian | 0 / 0 | 0 / 1 | 0 / 0 | 0 / 1 | 62 | 25 | no |
+| Crateria | 0 / 0 | 2 / 3 | 0 / 1 | 0 / 1 | 76 | 12 | no |
+| Chozodia | 0 / 3 | 0 / 1 | 3 / 8 | 2 / 6 | 244 | 65 | yes |
+| Total | 5 / 12 | 26 / 50 | 6 / 15 | 2 / 9 | 956 | 385 |  |
+
+### Where you have been
+
+The visited map of each area is drawn in the web version.
+
+### Time at each recorded boss
+
+| Boss | Clock when beaten |
+| --- | --- |
+| Kraid | 1:23:35 |
+| Mother Brain | 3:41:38 |
+| Ruins Test | 3:57:52 |
+
+### Best clear times
+
+| Category | Difficulty | Language | Time |
+| --- | --- | --- | --- |
+| any% | Normal | English or European | 4:14:09 |
+
+### Story flags: 63 of 78 set
+
+**Set (63):** Enter norfair demo played, Exit kraid demo played, Enter ridley demo played, Enter mothership demo played, Enter tourian demo played, Statue long beam grabbed, Statue bombs grabbed, Statue ice beam grabbed, Statue speedbooster grabbed, Statue high jump grabbed, Statue varia suit grabbed, Statue wave beam grabbed, Statue screw attack grabbed, Power grip obtained, Chozo pillar fully extended, High jump obtained, Varia suit obtained, Charge beam obtained, Screw attack obtained, Space jump obtained, Gravity suit obtained, Plasma beam obtained, Deorem encountered at first location or killed, Deorem encountered at second location or killed, Acid worm killed, Kraid gadora killed, Kraid killed, Kraid elevator statue destroyed, Caterpillar killed, Imago tunnel discovered, Imago cocoon killed, Imago killed, Ridley gadora killed, Ridley killed, Ridley elevator statue destroyed, Mother brain killed, Viewed statue room, Long beam dessgeega killed, Three hives destroyed, Bugs killed, Ziplines activated, Plant destroyed lava, Plant destroyed varia2, Plant destroyed varia3, Plant destroyed varia1, Kraid baristutes killed, Kraid statue opened, Ridley statue opened, First metroid room cleared, Third metroid room cleared, Fifth metroid room cleared, Second metroid room cleared, Sixth metroid room cleared, Fourth metroid room cleared, Zebetite one destroyed, Zebetite two destroyed, Zebetite three destroyed, Zebetite four destroyed, Escaped zebes, Fully powered suit obtained, Power bomb stolen, Space pirate with power bomb one, Space pirate with power bomb two
+
+**Not set (15):** Easy, Hard, Deorem killed at second location, Crocomire killed, Repel machine killed, Plant destroyed post varia, Marker between zebes and mothership, Skipped varia suit, Chozoblock, Glass tube broken, Mecha ridley killed, Escaped chozodia, Aki, Bombate, End unused
+
+## File B
+
+### Equipment
+
+- Long Beam
+- Ice Beam (switched off)
+- Wave Beam (switched off)
+- Plasma Beam (switched off)
+- Charge Beam
+- Bombs (switched off)
+- Morph Ball (switched off)
+- Power Grip
+- Hi-Jump (switched off)
+- Speed Booster (switched off)
+- Space Jump (switched off)
+- Screw Attack (switched off)
+- Varia Suit (switched off)
+- Gravity Suit (switched off)
+
+Struck-through equipment is owned but switched off.
+
+### Tanks and items by area
+
+| Area | Energy | Missile | Super | Power Bomb | Map squares | Hatches | Map downloaded |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brinstar | 3 / 3 | 7 / 10 | 0 / 1 | 0 / 0 | 157 | 73 | yes |
+| Kraid | 2 / 2 | 5 / 9 | 0 / 0 | 0 / 0 | 127 | 76 | yes |
+| Norfair | 1 / 1 | 12 / 13 | 2 / 2 | 0 / 1 | 194 | 93 | yes |
+| Ridley | 3 / 3 | 6 / 13 | 3 / 3 | 0 / 0 | 107 | 48 | yes |
+| Tourian | 0 / 0 | 0 / 1 | 0 / 0 | 0 / 1 | 62 | 24 | no |
+| Crateria | 0 / 0 | 1 / 3 | 0 / 1 | 0 / 1 | 66 | 12 | no |
+| Chozodia | 0 / 3 | 0 / 1 | 0 / 8 | 0 / 6 | 131 | 32 | yes |
+| Total | 9 / 12 | 31 / 50 | 5 / 15 | 0 / 9 | 844 | 358 |  |
+
+### Where you have been
+
+The visited map of each area is drawn in the web version.
+
+### Time at each recorded boss
+
+| Boss | Clock when beaten |
+| --- | --- |
+| Kraid | 0:56:51 |
+| Mother Brain | 3:09:40 |
+
+### Story flags: 60 of 78 set
+
+**Set (60):** Enter norfair demo played, Exit kraid demo played, Enter ridley demo played, Enter mothership demo played, Enter tourian demo played, Statue long beam grabbed, Statue bombs grabbed, Statue ice beam grabbed, Statue speedbooster grabbed, Statue high jump grabbed, Statue varia suit grabbed, Statue wave beam grabbed, Statue screw attack grabbed, Power grip obtained, Chozo pillar fully extended, High jump obtained, Varia suit obtained, Charge beam obtained, Screw attack obtained, Space jump obtained, Gravity suit obtained, Plasma beam obtained, Deorem encountered at first location or killed, Deorem encountered at second location or killed, Acid worm killed, Kraid gadora killed, Kraid killed, Kraid elevator statue destroyed, Caterpillar killed, Imago tunnel discovered, Imago cocoon killed, Imago killed, Ridley gadora killed, Ridley killed, Ridley elevator statue destroyed, Mother brain killed, Viewed statue room, Long beam dessgeega killed, Three hives destroyed, Bugs killed, Ziplines activated, Plant destroyed lava, Plant destroyed varia2, Plant destroyed varia3, Plant destroyed varia1, Kraid baristutes killed, Kraid statue opened, Ridley statue opened, First metroid room cleared, Third metroid room cleared, Fifth metroid room cleared, Second metroid room cleared, Sixth metroid room cleared, Fourth metroid room cleared, Zebetite one destroyed, Zebetite two destroyed, Zebetite three destroyed, Zebetite four destroyed, Escaped zebes, Power bomb stolen
+
+**Not set (18):** Easy, Hard, Deorem killed at second location, Crocomire killed, Repel machine killed, Plant destroyed post varia, Marker between zebes and mothership, Fully powered suit obtained, Skipped varia suit, Chozoblock, Space pirate with power bomb one, Space pirate with power bomb two, Glass tube broken, Mecha ridley killed, Escaped chozodia, Aki, Bombate, End unused
+
+## File C
+
+### Equipment
+
+- Long Beam
+- Morph Ball
+
+### Tanks and items by area
+
+| Area | Energy | Missile | Super | Power Bomb | Map squares | Hatches | Map downloaded |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brinstar | 0 / 3 | 1 / 10 | 0 / 1 | 0 / 0 | 51 | 23 | no |
+| Kraid | 0 / 2 | 0 / 9 | 0 / 0 | 0 / 0 | 0 | 0 | no |
+| Norfair | 0 / 1 | 0 / 13 | 0 / 2 | 0 / 1 | 0 | 0 | no |
+| Ridley | 0 / 3 | 0 / 13 | 0 / 3 | 0 / 0 | 0 | 0 | no |
+| Tourian | 0 / 0 | 0 / 1 | 0 / 0 | 0 / 1 | 0 | 0 | no |
+| Crateria | 0 / 0 | 0 / 3 | 0 / 1 | 0 / 1 | 0 | 0 | no |
+| Chozodia | 0 / 3 | 0 / 1 | 0 / 8 | 0 / 6 | 0 | 0 | no |
+| Total | 0 / 12 | 1 / 50 | 0 / 15 | 0 / 9 | 51 | 23 |  |
+
+### Where you have been
+
+The visited map of each area is drawn in the web version.
+
+### Story flags: 6 of 78 set
+
+**Set (6):** Easy, Statue long beam grabbed, Statue bombs grabbed, Deorem encountered at first location or killed, Viewed statue room, Long beam dessgeega killed
+
+**Not set (72):** Hard, Enter norfair demo played, Exit kraid demo played, Enter ridley demo played, Enter mothership demo played, Enter tourian demo played, Statue ice beam grabbed, Statue speedbooster grabbed, Statue high jump grabbed, Statue varia suit grabbed, Statue wave beam grabbed, Statue screw attack grabbed, Power grip obtained, Chozo pillar fully extended, High jump obtained, Varia suit obtained, Charge beam obtained, Screw attack obtained, Space jump obtained, Gravity suit obtained, Plasma beam obtained, Deorem encountered at second location or killed, Deorem killed at second location, Acid worm killed, Kraid gadora killed, Kraid killed, Kraid elevator statue destroyed, Caterpillar killed, Imago tunnel discovered, Imago cocoon killed, Imago killed, Ridley gadora killed, Ridley killed, Ridley elevator statue destroyed, Mother brain killed, Crocomire killed, Repel machine killed, Three hives destroyed, Bugs killed, Ziplines activated, Plant destroyed lava, Plant destroyed post varia, Plant destroyed varia2, Plant destroyed varia3, Plant destroyed varia1, Kraid baristutes killed, Kraid statue opened, Ridley statue opened, First metroid room cleared, Third metroid room cleared, Fifth metroid room cleared, Second metroid room cleared, Sixth metroid room cleared, Fourth metroid room cleared, Zebetite one destroyed, Zebetite two destroyed, Zebetite three destroyed, Zebetite four destroyed, Escaped zebes, Marker between zebes and mothership, Fully powered suit obtained, Skipped varia suit, Chozoblock, Power bomb stolen, Space pirate with power bomb one, Space pirate with power bomb two, Glass tube broken, Mecha ridley killed, Escaped chozodia, Aki, Bombate, End unused
+
+## Unlocks shared by all files
+
+| Unlock | State |
+| --- | --- |
+| Difficulties cleared | Normal |
+| Ending pictures in the gallery | 1 (numbers: 0) |
+| Pictures from linking with Metroid Fusion | 0 |
+
+## Save file
+
+| Item | Value |
+| --- | --- |
+| File | zero-mission.sav |
+| SHA-256 | 2bcddda69f78ecd10b6daa2333bcb2e6abffc4784c39d10c3441e9f71fb2430f |
+| File A | main and backup copies pass their checksums, identical |
+| File B | main and backup copies pass their checksums, identical |
+| File C | main and backup copies pass their checksums, but differ |
+
+## Appendix: files and methodology
+
+### Files
+
+Everything for this report is in one folder. The game ROM is not included.
+
+| File | What it is |
+|---|---|
+| `index.html`, `report.md` | The report. |
+| `input/zero-mission.sav` | The 32 KiB cartridge save, as dumped from the cartridge with an Epilogue GB Operator. |
+| `input/screen.json` | Values read from the game's own screens, compared with the decoding by `verify.py`. |
+| `data/save.json` | Everything decoded from the save, including every collected item's room and position. |
+| `data/tables.json` | Area names, tank totals and story flag names. |
+| `decode.py` | Save to `data/save.json`. |
+| `render.py` | `data/save.json` and this file to the report. |
+| `verify.py` | Checks on the decoding. |
+| `tables.py` | Rebuilds `data/tables.json` from a clone of the decompilation. |
+| `screens/`, `screens.py`, `emu.c` | The screenshots, the script that captures them, and the small mGBA driver it uses. |
+| `README.md` | How to run the scripts. |
+
+### Sources
+
+The save layout comes from [metroidret/mzm](https://github.com/metroidret/mzm), a community
+decompilation of the game: `include/structs/save_file.h` for the structures, `src/save_file.c` for
+checksums, `src/chozodia_escape.c` for the completion percentage and `src/connection.c` for hatches.
+Only names and numbers were copied into this folder.
+
+### Save layout
+
+| Offset | Content |
+|---|---|
+| `0x0000`, `0x0040` | Options shared by all files: cleared difficulties and gallery unlocks, stored twice. |
+| `0x0080` | Files A, B and C, `0x1220` bytes each. |
+| `0x36E0` | A second copy of the three files. |
+
+Each file starts with the text `ZERO_MISSION_010`, a checksum and its inverse. The checksum is the
+sum of the file as 32-bit words, with the checksum fields taken as 0 and `0xFFFFFFFF`.
+
+The decompilation's structures pad every member to four bytes, as the game's compiler does. Offsets
+were calibrated against the text markers inside each file.
+
+| Offset in a file | Content |
+|---|---|
+| `0x18` | Cleared-game bits (one per difficulty and language), intro seen, language. |
+| `0x1D`, `0x1E`, `0x20` | Area, room and map position of the save. |
+| `0x3C` | Difficulty. |
+| `0x3F`, `0x47` | Per area: blocks broken for good, and items collected. |
+| `0x19C` | Equipment: maximum and current energy and ammunition, beams, suit items, downloaded maps, suit. |
+| `0x1FC` | In-game clock: hours, minutes, seconds, frames. |
+| `0x200`, `0x230` | Best clear times, and the clock at each recorded boss. |
+| `0x300` | Visited map squares: a 32 by 32 bit grid per area. |
+| `0xF00` | Collected items, four bytes each: room, type, x, y. |
+| `0x1100` | Hatches, 256 bits per area. A bit is cleared when the hatch is opened. |
+| `0x1200` | Story flags. |
+
+The item percentage is the number of abilities (14 at most) plus the number of tanks (86 at most).
+
+### Checks
+
+`verify.py` confirms that every file passes its checksum in both copies, that the collected item
+records add up to the same tank totals as the equipment block and the same percentage as the game's
+formula, and that the decoding matches what the game shows. For the last part, copies of the game and
+save were run in mGBA 0.10.2 and the file select screen, file A's map screen and its status screen
+were read by eye.
+
+### Not decoded
+
+- The camera and background scroll positions, Samus's pose, and animation and effect state saved so
+  that play resumes mid-motion.
+- The time attack records and password data, the demo recording and the debug block outside the
+  three files.
+- Map squares are drawn from the visited bits alone. The game's full map for each area is in the ROM
+  and is not reproduced, so there is no percentage of the map explored.
+- The boss times are the clock values the game stores for its time attack password. Mecha Ridley's is
+  absent from file A, which was saved before that fight.
+
+### Reproducing
+
+```sh
+uv run tables.py /path/to/mzm
+uv run decode.py
+uv run render.py
+uv run verify.py
+cc -O2 emu.c -o emu -lmgba
+uv run screens.py --rom /path/to/zero-mission.gba --emu ./emu
+```
+
+The screenshots show the game's artwork, which belongs to Nintendo. This analysis was done with
+Claude Code.
+

@@ -1,0 +1,13 @@
+{
+  "file_select": {
+    "A": {"difficulty": "Normal", "time": "4:09:02", "area": "Chozodia", "energy_tanks": 5},
+    "B": {"difficulty": "Normal", "time": "3:21:21", "area": "Chozodia", "energy_tanks": 9},
+    "C": {"difficulty": "Easy", "time": "0:28:17", "area": "Brinstar", "energy_tanks": 0}
+  },
+  "file_a_map_chozodia": {"energy": [0, 3], "missile": [0, 1], "superMissile": [3, 8], "powerBomb": [2, 6]},
+  "file_a_status": {
+    "energy": 599, "missile": 130, "superMissile": 12, "powerBomb": 4,
+    "equipment": ["Long Beam", "Charge Beam", "Ice Beam", "Wave Beam", "Plasma Beam", "Bombs", "Varia Suit",
+                  "Gravity Suit", "Morph Ball", "Power Grip", "Speed Booster", "Hi-Jump", "Screw Attack", "Space Jump"]
+  }
+}
