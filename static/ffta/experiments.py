@@ -12,6 +12,7 @@ import shutil
 import struct
 import subprocess
 import tempfile
+from collections import Counter
 from pathlib import Path
 
 import decode
@@ -132,6 +133,77 @@ def main():
         {"item": n + 1, "removed": e.read(f"item{n}.ram")[at + 0x2A:at + 0x34] != save[at + 0x2A:at + 0x34],
          "bytes_0x0C_to_0x14": e.read(f"item{n}.ram")[at + 0x0C:at + 0x15].hex(" ")} for n in range(5)]
     out["bytes_0x0C_to_0x14_in_save"] = save[at + 0x0C:at + 0x15].hex(" ")
+
+    # Travel to a town, open its pub and accept a mission, watching the quest entries.
+    def entries(name):
+        ram_ = e.read(name)
+        found = {}
+        for at in range(0x21C8, 0x25C8, 16):
+            mission = struct.unpack_from("<H", ram_, at)[0] & 0x1FF
+            if mission:
+                found[mission] = ram_[at:at + 16]
+        return found
+
+    e.run(["restore map.st", "tap RIGHT 50 30", "tap A 6 400", "dump arrive.ram",
+           "tap A 6 200", "tap A 6 200", "run 300", "tap B 6 150", "tap DOWN 6 40",
+           "tap A 6 200", "dump pub.ram", "state pub.st"])
+    e.run(["restore pub.st", "tap DOWN 4 20"] + ["tap A 6 200"] * 8 + ["dump accept.ram"])
+    before, arrive, pub, accept = (entries(n) for n in ("map.ram", "arrive.ram", "pub.ram", "accept.ram"))
+
+    def moves(a, b):
+        return dict(sorted(Counter(f"{a[q][2]:02x}>{b[q][2]:02x}" for q in a if q in b).items()))
+
+    taken = [q for q in pub if q in accept and accept[q][2] == 0 and pub[q][2] != 0]
+    ram_ = e.read("accept.ram")
+    out["quests"] = {
+        "state_changes_on_the_road": moves(before, arrive),
+        "state_changes_on_opening_the_pub_list": moves(arrive, pub),
+        "waiting_entries_dropped_on_the_road": sorted(
+            {before[q][3] for q in before if q not in arrive and before[q][2] == 0x0C}),
+        "accepted": [{"mission": q, "before": pub[q][:8].hex(" "), "after": accept[q][:8].hex(" ")} for q in taken],
+        "units_dispatched_to_it": sum(struct.unpack_from("<H", ram_, 0x80 + i * 0x108 + 0x16)[0] in taken
+                                      for i in range(24)) if taken else 0,
+    }
+
+    def job_elements(job):
+        packed = struct.unpack_from("<I", rom, decode.JOBS + 52 * job + 18)[0]
+        return [(packed >> 3 * k) & 7 for k in range(1, 9)]
+
+    # Re-equip an item, then change job, and watch Liza's affinities.
+    liza = 0x80 + LIZA * 0x108
+    page = UNIT_PAGE + ["tap RIGHT 6 40", "tap RIGHT 6 40", "tap RIGHT 6 60"]
+    e.run(page + ["tap A 6 90", "tap L 6 90", "tap A 6 120", "tap A 6 120", "dump equip.ram"])
+    e.run(page + ["tap DOWN 6 20", "tap DOWN 6 20", "tap A 6 150", "tap RIGHT 6 90", "tap A 6 120",
+                  "tap LEFT 6 40", "tap A 6 150", "tap A 6 150", "tap A 6 150", "dump job.ram"])
+    equip, job = e.read("equip.ram"), e.read("job.ram")
+    out["affinities"] = {
+        "liza_in_save": list(save[liza + 0x0D:liza + 0x15]),
+        "after_re_equipping": list(equip[liza + 0x0D:liza + 0x15]),
+        "job_before_and_after": [save[liza + 7], job[liza + 7]],
+        "after_changing_job": list(job[liza + 0x0D:liza + 0x15]),
+        "the_new_job_in_the_rom": job_elements(job[liza + 7]),
+    }
+
+    # Meet a clan on the road, set the enemies' health to zero, and see what winning changes.
+    e.run(["restore map.st", "tap RIGHT 50 30", "tap A 6 400", "tap B 6 90", "tap LEFT 50 20",
+           "tap UP 15 40", "tap A 6 600", "run 300", "dump meet.ram"]
+          + ["tap A 6 120"] * 3 + ["tap A 6 90"] * 14
+          + ["tap START 6 90", "tap A 6 600", "run 600", "tap A 6 600", "tap A 6 600"]
+          + [f"poke {0x02002FC4 + n * 0x108 + 0x18 + b:x} 0" for n in range(6) for b in (0, 1)]
+          + ["tap A 6 300"] * 6 + ["run 300", "dump won.ram"])
+    met, won = e.read("meet.ram"), e.read("won.ram")
+    out["win_a_battle"] = {
+        "battle_counter_0x1F6C": [met[0x1F6C], won[0x1F6C]],
+        "units_whose_turn_count_reset": sum(met[at + 0x101] > 0 and won[at + 0x101] == 0
+                                            for at in range(0x80, 0x80 + 24 * 0x108, 0x108)),
+        "bytes_changed_in_the_saved_area": sum(a != b for a, b in zip(met[:0x2FC4], won[:0x2FC4])),
+        "gil_gained": struct.unpack_from("<I", won, 0x1F64)[0] - struct.unpack_from("<I", met, 0x1F64)[0],
+        "enemies_matching_their_job_affinities": sum(
+            list(met[at + 0x0D:at + 0x15]) == job_elements(met[at + 7])
+            for at in range(0x2FC4, 0x2FC4 + 6 * 0x108, 0x108)),
+        "units_with_changed_bytes_0x0C_to_0x14": sum(met[at + 0x0C:at + 0x15] != won[at + 0x0C:at + 0x15]
+                                                    for at in range(0x80, 0x80 + 24 * 0x108, 0x108)),
+    }
 
     shutil.rmtree(e.dir)
     (HERE / "data/experiments.json").write_text(json.dumps(out, indent=1) + "\n")

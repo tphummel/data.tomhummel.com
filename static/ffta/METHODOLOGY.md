@@ -22,7 +22,9 @@ All paths are relative to `static/ffta/`.
 | `report.md` | The same content as Markdown. |
 | `input/ffta.sav` | The cartridge save the report was built from, unmodified (64 KiB). |
 | `data/save.json` | Every decoded value, including each unit's raw 264-byte record, the raw bytes of each quest, map and monster record, and everything not yet decoded. |
-| `decode.py` | Reads the save and the ROM, writes `data/save.json`. |
+| `decode.py` | Reads the save and either `data/tables.json` or the ROM, writes `data/save.json`. |
+| `tables.py`, `data/tables.json` | The names and stats the decoder looks up, and the script that takes them from the ROM. |
+| `tool/index.html`, `tool/builder.py` | A page at `/ffta/tool/` that builds a report from an uploaded save, in the browser. |
 | `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
 | `verify.py` | Re-runs the consistency checks listed below. |
 | `emu.c` | A small driver for the mGBA emulator: presses buttons, takes screenshots, reads and changes memory. |
@@ -35,7 +37,7 @@ All paths are relative to `static/ffta/`.
 | `METHODOLOGY.md` | The source of this appendix. |
 | `README.md` | How to rebuild. |
 
-The game ROM is **not** in the repository. It supplies all names, item statistics and ability tables.
+The game ROM is **not** in the repository. All names, item statistics and ability tables come from it. `data/tables.json` keeps the ones the decoder needs, so decoding a save no longer requires the ROM; it holds names and numbers, with no code, art, sound or story text.
 
 - ROM used: Final Fantasy Tactics Advance (USA, Australia), SHA-256 `43fc8204c6dceee58828aebc7af0c72eb807e99f35ad641c8bb0a4fa8b6edc19`
 - Save: SHA-256 `fbebe187aa9a568626ee9266c0ecd840e4890006814a621e6256abb0ea54419f`
@@ -43,7 +45,8 @@ The game ROM is **not** in the repository. It supplies all names, item statistic
 ### Rebuilding
 
 ```
-uv run decode.py input/ffta.sav --rom /path/to/ffta.gba
+uv run tables.py --rom /path/to/ffta.gba     # only if the lookups change
+uv run decode.py input/ffta.sav
 uv run render.py
 uv run verify.py --rom /path/to/ffta.gba
 ```
@@ -104,7 +107,7 @@ uv run romtools.py /path/to/ffta.gba fields
 | `0x1940` | Inventory: item ID, quantity, equipped count |
 | `0x1F3C` | Law cards, 20 two-byte slots |
 | `0x1F6A`, `0x1F6B` | Law set in force, and the day counted from zero |
-| `0x1F6C` | Battle counter (inferred) |
+| `0x1F6C` | Battle counter |
 | `0x1F70` | Event flag bits, including cleared missions |
 | `0x2030` | Event variables, one byte each |
 | `0x1F1C`, `0x1F64` | Player name, gil |
@@ -148,7 +151,7 @@ Offsets are from the start of each record. Fields not listed are undecoded.
 | Record | Fields |
 |---|---|
 | Inventory (4 bytes) | item ID (two bytes), quantity, number equipped |
-| Quest (16 bytes) | `0x0` mission ID in the low 9 bits, `0x3` days left (`0xFF` none), `0x8` and `0xA` item rewards, `0xC` and `0xE` law card rewards |
+| Quest (16 bytes) | `0x0` mission ID in the low 9 bits, the 6 bits above it the number of days, battles or enemies the mission asks for (what remains once accepted), `0x2` status (`0x08` on offer, `0x04` on offer and seen in a pub list, `0x0C` waiting to return, `0x00` accepted), `0x3` days (`0xFF` none), `0x8` and `0xA` item rewards, `0xC` and `0xE` law card rewards |
 | Map area (12 bytes, in area-name order) | `0x0` flag (3 = freed), `0x2` position from 1 to 30 |
 | Monster pen (16 bytes) | `0x0` name ID, `0x5` level, `0x7` affection, `0x8` to `0xF` six stats of 10 bits each |
 
@@ -156,7 +159,7 @@ Offsets are from the start of each record. Fields not listed are undecoded.
 
 | Offset | Table | Fields used |
 |---|---|---|
-| `0x521A14` | Jobs, 52 bytes each | `0x0` name, `0x4` race, `0x10` command set, `0x28` Move, `0x2A` Evade, `0x2E` and `0x2F` ability range |
+| `0x521A14` | Jobs, 52 bytes each | `0x0` name, `0x4` race, `0x10` command set, `0x28` Move, `0x2A` Evade, `0x2E` and `0x2F` ability range, `0x12` a 32-bit word whose bits 3 to 26 are eight 3-bit elemental affinities |
 | `0x51D1A0` | Items, 32 bytes each | `0x0` name, `0x4` buy, `0x6` sell, `0x8` type, `0x10` to `0x17` attack, defence, power, resistance, speed, evade, move, jump, `0x1D` teaching group |
 | `0x51BB6C` onward | Abilities by race, 8 bytes each | `0x0` name, `0x6` kind, `0x7` AP cost divided by ten |
 | `0x520080` | Gear teaching groups, 20 bytes | count, then (job, ability index) pairs |
@@ -218,6 +221,16 @@ The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the R
 | Load the regular save, then read the file | Both copies remain |
 | Read the current mission's screens | Elmon is dispatched on Jagd Helje, mission 275, the value in Elmon's bytes `0x16` and `0x17` |
 | Open the job-change screen | Nothing on it corresponds to the nine bytes at `0x0C` |
+| Travel two days to Muscadet and compare the quest entries | 24 entries went from `0x08` to `0x0C`, with 19 or 4 days to go after the two-day trip; `0x0C` entries that had 2 days were dropped. Memory holds the list at the same offset as the save |
+| Open the pub's mission list | It showed 14 missions, and exactly 14 entries went from `0x08` to `0x04` |
+| Accept "You, Immortal" | Its entry's status became `0x00`, days `0xFF`, byte `0x4` `0x6A` and bytes `0x6` and `0x7` `0x0001`; one unit's `0x16` took the mission ID |
+| Read the clear condition of eight missions in the pub, plus two already seen | All ten match byte `0x1` divided by four, as days, battles or enemies |
+| Meet a clan on the road, set the enemies' health to zero and finish the battle | The battle was won, paying gil, an item, a law card and 50 AP. `0x1F6C` went from 212 to 213, the turn counts were cleared and the nine bytes at `0x0C` did not change |
+| Compare each combatant's bytes `0x0D` to `0x14` with its job record | All seven in the test battle match. In the ROM, Bomb absorbs fire and is weak to ice, the Ice Flan is the reverse, and the Vampire is weak to holy and absorbs dark |
+| Change one unit's equipment, then job | Re-equipping left the affinities alone. Changing job reset them to the new job's values and removed the equipment |
+| Change quest bytes `0x6` and `0x7` to four other values on four missions | The three detail pages stayed pixel-identical |
+| Compare movement bytes with the job records | `0xFC` and `0xFD` are the two halves of job byte `0x2B`, except that both Feather Boots wearers have `0xFD` one higher and the Fairy Shoes wearer has `0xFC` two higher |
+| Compare the world map records after travel and a battle | Bytes `0x7` to `0x9` did not change |
 | Compare memory after loading with the file | Differences are name pointers, a few header bytes, the seconds and short runs near `0x2C10` and `0x2F38` |
 
 ### Leads for the open items
@@ -226,20 +239,23 @@ For anyone who picks this up again. Values are from this save.
 
 | Item | What is known |
 |---|---|
-| Unit `0x0C` to `0x14` | Nine bytes, all 1 for every unit but Liza. ffta-tool calls them job mastery markers. |
+| Unit `0x0C` | 1 for every unit and monster seen, just before the affinities. |
+| Liza's affinities | Fire and Air immune, Earth, Lightning and Holy weak, Ice half, Dark absorbed. No job has this mix, so what set it is unknown. |
 | Unit `0x3D` | 5 for Shara and Littlevili, 6 for Nina, otherwise 0. |
-| Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. Possibly deployment order. |
-| Unit `0xFC`, `0xFD` | `0xFC` is 1 except Nina (3). `0xFD` is mostly 2, 3 for both Snipers, 1 for Babus. Likely movement type and leap distance. |
-| Unit `0x104` | 255 for everyone outside the six main units. |
+| Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. In an emulator battle against six enemies, the one unit deployed went from 1 to 6, so it may be a unit's number in the last battle. |
+| Unit `0xFC`, `0xFD` | Halves of job byte `0x2B`, adjusted by footwear. Likely movement type and leap distance. |
+| Unit `0x104` | 255 for everyone outside the six main units. Reset when a battle starts. |
 | Unit `0xF2` | Counts knockouts of targets lacking battle flag 4 (at `0xE8` in battle memory). What that flag marks is unknown. |
-| Quest bytes `0x6`, `0x7` | Non-zero in all 63 entries; the Japanese list also calls them unknown. |
+| Quest byte `0x4` | Zero while on offer. `0x6A` just after accepting a dispatch; zero on the accepted Jagd Helje. |
+| Quest bytes `0x6`, `0x7` | Non-zero in all 63 entries and unchanged by days passing. Rewritten on acceptance. |
 | Event flags | `0x200` upward appear in mission records as conditions. `romtools.py flags` lists the numbers code passes as constants. |
 
 ### Not tried
 
-- Visiting a pub to compare the quest list on screen.
-- Playing turns of the paused battle and watching counters change.
-- Moving to other areas, or letting days pass, and comparing memory.
+- Visiting a second pub, to see whether they all list the same quests.
+- Fighting a battle with real attacks and abilities, to watch knockout counters and per-unit bytes. The one battle run here was won by editing enemy health.
+- Testing the order of Air, Earth and Water, and what an affinity value of 4 does, with real attacks.
+- Longer stretches of travel, to watch dispatches finish and waiting quests return.
 - Dumping the cartridge again after playing, to see which bytes move.
 - Comparing knockouts, ability points and the armory with their screens.
 
@@ -275,9 +291,9 @@ These statuses are judgements and are weaker than the decoded values. Most have 
 
 ### Confidence
 
-- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards, laws in force, freed areas, Move, Jump and Evade. Cross-checked above, or read from the game's own code.
-- **Reasonable:** quest list, monster bank.
-- **Inferred:** that `0x1F6C` counts battles (it is added to during battle set-up), and the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
+- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards, the battle counter, quest clear counts, laws in force, freed areas, Move, Jump and Evade. Cross-checked above, or read from the game's own code.
+- **Reasonable:** quest status and days (watched in the emulator over one trip), monster bank.
+- **Inferred:** that an affinity value of 4 means immune, the order of Air, Earth and Water, and the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
 - **Not established:** what the second knockout counter's targets have in common, most remaining event flags, and everything listed under "Not yet decoded". Each entry there carries a status and what is known.
 
@@ -287,5 +303,8 @@ Some layouts were first worked out on the European release. Values listed under 
 
 - **A false list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, not flags. The real flags were found later, in the game's code.
 - **A wrong unit name.** One recruit was listed as Elvos. The game shows Littlevili: that name comes from the story table, not the recruit table. Running the game caught it.
+- **A half-decoded byte counted as decoded.** Quest byte `0x1` holds the top bit of the mission ID, so it was counted as understood while its other bits, the clear count, were not.
+- **Elemental affinities taken for job mastery.** A community tool's label for `0x0C` to `0x14` was repeated here as a lead. The ROM's job records and monsters with known traits show that `0x0D` to `0x14` are elemental affinities.
+- **Quest days misread.** Every entry's day count was first reported as days left to take the quest. For entries with status `0x0C` it is a countdown until the entry is dropped. A community list's reading of byte `0x2` as an information fee status did not match either.
 - **A unit misidentified as Cid.** An earlier pass guessed from the job number. The ROM shows the job is Runeseeker, which makes the unit Babus.
 - **Abilities mastered without the AP.** 16 mastered flags have less stored AP than the ability costs, mostly on recruited units. The flag is treated as authoritative, on the assumption that they joined with the ability.

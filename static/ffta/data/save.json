@@ -2334,6 +2334,16 @@
     "move": 5,
     "evade": 42,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Paladin",
      "Thief"
@@ -3547,6 +3557,16 @@
     "move": 6,
     "evade": 92,
     "jump": 4,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Thief",
      "Time Mage"
@@ -4328,6 +4348,16 @@
     "move": 4,
     "evade": 40,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Bishop",
      "Defender"
@@ -5025,6 +5055,16 @@
     "move": 4,
     "evade": 35,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Black Mage",
      "White Mage"
@@ -5863,6 +5903,16 @@
     "move": 5,
     "evade": 65,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Ninja",
      "Thief"
@@ -7076,6 +7126,16 @@
     "move": 5,
     "evade": 65,
     "jump": 4,
+    "elements": {
+     "Fire": "immune",
+     "Air": "immune",
+     "Earth": "weak",
+     "Water": "normal",
+     "Ice": "half",
+     "Lightning": "weak",
+     "Holy": "weak",
+     "Dark": "absorbs"
+    },
     "command_sets": [
      "Assassin",
      "Sniper"
@@ -7842,6 +7902,16 @@
     "move": 4,
     "evade": 62,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Runeseeker"
     ],
@@ -7948,6 +8018,16 @@
     "move": 4,
     "evade": 62,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Sniper"
     ],
@@ -8713,6 +8793,16 @@
     "move": 4,
     "evade": 64,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Sniper"
     ],
@@ -9478,6 +9568,16 @@
     "move": 3,
     "evade": 35,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Black Mage"
     ],
@@ -10690,6 +10790,16 @@
     "move": 4,
     "evade": 50,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Red Mage"
     ],
@@ -11455,6 +11565,16 @@
     "move": 4,
     "evade": 60,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Warrior"
     ],
@@ -12151,6 +12271,16 @@
     "move": 4,
     "evade": 76,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Fencer"
     ],
@@ -12916,6 +13046,16 @@
     "move": 4,
     "evade": 61,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "White Monk"
     ],
@@ -13612,6 +13752,16 @@
     "move": 3,
     "evade": 56,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Mog Knight"
     ],
@@ -14393,6 +14543,16 @@
     "move": 3,
     "evade": 42,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "White Mage"
     ],
@@ -15158,6 +15318,16 @@
     "move": 3,
     "evade": 35,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Black Mage"
     ],
@@ -15995,6 +16165,16 @@
     "move": 4,
     "evade": 70,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Fencer"
     ],
@@ -16760,6 +16940,16 @@
     "move": 4,
     "evade": 61,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Soldier"
     ],
@@ -26955,6 +27145,8 @@
     "reward_items": [
      "Silvril"
     ],
+    "status": "on offer",
+    "clear_count": 0,
     "days_left": 27,
     "law_cards": [
      "Anti: Addle"
@@ -26965,6 +27157,8 @@
     "id": 367,
     "name": "Demon Redux",
     "reward_items": [],
+    "status": "on offer",
+    "clear_count": 0,
     "days_left": null,
     "law_cards": [],
     "raw": "6f 01 08 ff 00 00 d0 00 00 00 00 00 00 00 00 00"
@@ -26976,6 +27170,8 @@
      "Bent Sword",
      "Ninja Gear"
     ],
+    "status": "on offer",
+    "clear_count": 5,
     "days_left": 28,
     "law_cards": [
      "Stop",
@@ -26990,6 +27186,8 @@
      "Materite",
      "Javelin"
     ],
+    "status": "waiting to return",
+    "clear_count": 10,
     "days_left": 2,
     "law_cards": [
      "Steal"
@@ -27003,6 +27201,8 @@
      "Ancient Text",
      "Shamshir"
     ],
+    "status": "waiting to return",
+    "clear_count": 5,
     "days_left": 12,
     "law_cards": [
      "Color Magic",
@@ -27017,6 +27217,8 @@
      "Beastsword",
      "Flurry Robe"
     ],
+    "status": "on offer",
+    "clear_count": 4,
     "days_left": 2,
     "law_cards": [
      "Aim",
@@ -27031,6 +27233,8 @@
      "Tonberrian",
      "Flame Shield"
     ],
+    "status": "on offer",
+    "clear_count": 15,
     "days_left": 2,
     "law_cards": [
      "Anti: Greatswords",
@@ -27045,6 +27249,8 @@
      "Runba's Tale",
      "Master Bow"
     ],
+    "status": "waiting to return",
+    "clear_count": 10,
     "days_left": 14,
     "law_cards": [
      "Anti: Sabers",
@@ -27059,6 +27265,8 @@
      "Insignia",
      "Aegis Shield"
     ],
+    "status": "waiting to return",
+    "clear_count": 2,
     "days_left": 16,
     "law_cards": [
      "Anti: Ice",
@@ -27073,6 +27281,8 @@
      "Crusite Alloy",
      "Lohengrin"
     ],
+    "status": "on offer",
+    "clear_count": 10,
     "days_left": 37,
     "law_cards": [
      "Anti: Steal",
@@ -27084,6 +27294,8 @@
     "id": 368,
     "name": "Newbie Hunt",
     "reward_items": [],
+    "status": "on offer",
+    "clear_count": 1,
     "days_left": null,
     "law_cards": [],
     "raw": "70 05 08 ff 00 00 0f 00 00 00 00 00 00 00 00 00"
@@ -27095,6 +27307,8 @@
      "Goldcap",
      "Scarab"
     ],
+    "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 8,
     "law_cards": [
      "Silence",
@@ -27109,6 +27323,8 @@
      "Skull",
      "Death Claws"
     ],
+    "status": "on offer",
+    "clear_count": 5,
     "days_left": 40,
     "law_cards": [
      "Anti: Dmg2: Animal",
@@ -27120,6 +27336,8 @@
     "id": 371,
     "name": "Ezel's Letter",
     "reward_items": [],
+    "status": "on offer",
+    "clear_count": 2,
     "days_left": null,
     "law_cards": [],
     "raw": "73 09 08 ff 00 00 ca 00 00 00 00 00 00 00 00 00"
@@ -27131,6 +27349,8 @@
      "Kiddy Bread",
      "Pearl Blade"
     ],
+    "status": "waiting to return",
+    "clear_count": 20,
     "days_left": 15,
     "law_cards": [
      "Anti: Silence",
@@ -27145,6 +27365,8 @@
      "Zodiac Ore",
      "SaveTheQueen"
     ],
+    "status": "on offer",
+    "clear_count": 1,
     "days_left": 1,
     "law_cards": [
      "Anti: Charm"
@@ -27158,6 +27380,8 @@
      "Dame's Blush",
      "Kain's Lance"
     ],
+    "status": "waiting to return",
+    "clear_count": 10,
     "days_left": 10,
     "law_cards": [
      "Broadswords",
@@ -27171,6 +27395,8 @@
     "reward_items": [
      "Jerky"
     ],
+    "status": "waiting to return",
+    "clear_count": 5,
     "days_left": 2,
     "law_cards": [
      "Anti: Rapiers"
@@ -27181,6 +27407,8 @@
     "id": 370,
     "name": "Expert Hunt",
     "reward_items": [],
+    "status": "on offer",
+    "clear_count": 1,
     "days_left": null,
     "law_cards": [],
     "raw": "72 05 08 ff 00 00 b2 00 00 00 00 00 00 00 00 00"
@@ -27192,6 +27420,8 @@
      "Gun Gear",
      "Lost Gun"
     ],
+    "status": "waiting to return",
+    "clear_count": 10,
     "days_left": 10,
     "law_cards": [
      "Sabers",
@@ -27203,6 +27433,8 @@
     "id": 366,
     "name": "Dark Wanderer",
     "reward_items": [],
+    "status": "on offer",
+    "clear_count": 0,
     "days_left": null,
     "law_cards": [],
     "raw": "6e 01 08 ff 00 00 72 00 00 00 00 00 00 00 00 00"
@@ -27211,6 +27443,8 @@
     "id": 369,
     "name": "Real Hunt",
     "reward_items": [],
+    "status": "on offer",
+    "clear_count": 1,
     "days_left": null,
     "law_cards": [],
     "raw": "71 05 08 ff 00 00 51 00 00 00 00 00 00 00 00 00"
@@ -27222,6 +27456,8 @@
      "Water Sigil",
      "Heal Chime"
     ],
+    "status": "on offer",
+    "clear_count": 2,
     "days_left": 1,
     "law_cards": [
      "Blades"
@@ -27235,6 +27471,8 @@
      "Victor Sword",
      "Char Bow"
     ],
+    "status": "on offer",
+    "clear_count": 1,
     "days_left": 1,
     "law_cards": [],
     "raw": "17 05 08 01 00 00 0d 01 0a 00 a3 00 00 00 00 00"
@@ -27245,6 +27483,8 @@
     "reward_items": [
      "Chill Rod"
     ],
+    "status": "on offer",
+    "clear_count": 15,
     "days_left": 1,
     "law_cards": [
      "Charm"
@@ -27258,6 +27498,8 @@
      "Telaq Flower",
      "El Cid Sword"
     ],
+    "status": "waiting to return",
+    "clear_count": 2,
     "days_left": 16,
     "law_cards": [],
     "raw": "fe 08 0c 10 00 00 46 00 ed 01 42 00 00 00 00 00"
@@ -27269,6 +27511,8 @@
      "Stradivari",
      "Magic Ring"
     ],
+    "status": "on offer",
+    "clear_count": 30,
     "days_left": 9,
     "law_cards": [
      "Anti: Haste",
@@ -27283,6 +27527,8 @@
      "Silvril",
      "Bless Staff"
     ],
+    "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 2,
     "law_cards": [],
     "raw": "db 3c 0c 02 00 00 fc 00 90 01 7e 00 00 00 00 00"
@@ -27294,6 +27540,8 @@
      "Fight Trophy",
      "Blood Sword"
     ],
+    "status": "on offer",
+    "clear_count": 1,
     "days_left": 6,
     "law_cards": [
      "Knightswords"
@@ -27307,6 +27555,8 @@
      "Rabbit Tail",
      "Heal Chime"
     ],
+    "status": "on offer",
+    "clear_count": 10,
     "days_left": 1,
     "law_cards": [
      "Haste"
@@ -27320,6 +27570,8 @@
      "Sequence",
      "Perseus Bow"
     ],
+    "status": "waiting to return",
+    "clear_count": 0,
     "days_left": 6,
     "law_cards": [
      "Anti: Poison"
@@ -27333,6 +27585,8 @@
      "Insignia",
      "Red Boots"
     ],
+    "status": "on offer",
+    "clear_count": 15,
     "days_left": 38,
     "law_cards": [
      "Anti: Color Magic",
@@ -27347,6 +27601,8 @@
      "Ally Finder2",
      "Force Rod"
     ],
+    "status": "on offer",
+    "clear_count": 1,
     "days_left": 39,
     "law_cards": [
      "Anti: Steal",
@@ -27361,6 +27617,8 @@
      "Choco Gratin",
      "Target Bow"
     ],
+    "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 12,
     "law_cards": [
      "Rapiers",
@@ -27375,6 +27633,8 @@
      "Clock Post",
      "Petalchaser"
     ],
+    "status": "on offer",
+    "clear_count": 20,
     "days_left": 11,
     "law_cards": [
      "Berserk",
@@ -27389,6 +27649,8 @@
      "Adamantite",
      "Terre Rod"
     ],
+    "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 20,
     "law_cards": [
      "Anti: Petrify"
@@ -27401,6 +27663,8 @@
     "reward_items": [
      "Vigilante"
     ],
+    "status": "accepted",
+    "clear_count": 2,
     "days_left": null,
     "law_cards": [
      "Anti: Chivalry"
@@ -27411,6 +27675,8 @@
     "id": 365,
     "name": "Pam Le Fey",
     "reward_items": [],
+    "status": "on offer",
+    "clear_count": 0,
     "days_left": null,
     "law_cards": [],
     "raw": "6d 01 08 ff 00 00 2e 01 00 00 00 00 00 00 00 00"
@@ -27421,6 +27687,8 @@
     "reward_items": [
      "Gysahl Greens"
     ],
+    "status": "on offer",
+    "clear_count": 10,
     "days_left": 1,
     "law_cards": [
      "Defend"
@@ -27434,6 +27702,8 @@
      "Sport Trophy",
      "Defender"
     ],
+    "status": "on offer",
+    "clear_count": 1,
     "days_left": 27,
     "law_cards": [
      "Steal",
@@ -27448,6 +27718,8 @@
      "Power Fruit",
      "Feather Boots"
     ],
+    "status": "waiting to return",
+    "clear_count": 1,
     "days_left": 10,
     "law_cards": [
      "Knives",
@@ -27462,6 +27734,8 @@
      "Helje Key",
      "Nike Bow"
     ],
+    "status": "on offer",
+    "clear_count": 0,
     "days_left": 6,
     "law_cards": [
      "Anti: Charge"
@@ -27474,6 +27748,8 @@
     "reward_items": [
      "Outsider"
     ],
+    "status": "on offer",
+    "clear_count": 0,
     "days_left": 6,
     "law_cards": [
      "Dmg2: Bangaa"
@@ -27487,6 +27763,8 @@
      "Grownup Bread",
      "Kain's Lance"
     ],
+    "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 12,
     "law_cards": [
      "Spears",
@@ -27500,6 +27778,8 @@
     "reward_items": [
      "Aegis Shield"
     ],
+    "status": "on offer",
+    "clear_count": 10,
     "days_left": 1,
     "law_cards": [
      "Anti: Ice"
@@ -27512,6 +27792,8 @@
     "reward_items": [
      "Scorpion Tail"
     ],
+    "status": "on offer",
+    "clear_count": 10,
     "days_left": 1,
     "law_cards": [
      "Target Area"
@@ -27524,6 +27806,8 @@
     "reward_items": [
      "Fairy Shoes"
     ],
+    "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Berserk"
@@ -27536,6 +27820,8 @@
     "reward_items": [
      "Perseus Bow"
     ],
+    "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Blades"
@@ -27548,6 +27834,8 @@
     "reward_items": [
      "Harpe"
     ],
+    "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Copycat"
@@ -27560,6 +27848,8 @@
     "reward_items": [
      "Wizard Hat"
     ],
+    "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [],
     "raw": "ff 0c 08 01 00 00 0f 00 19 01 00 00 00 00 00 00"
@@ -27570,6 +27860,8 @@
     "reward_items": [
      "Ice Shield"
     ],
+    "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "Missile"
@@ -27582,6 +27874,8 @@
     "reward_items": [
      "Shamshir"
     ],
+    "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "Status"
@@ -27592,6 +27886,8 @@
     "id": 372,
     "name": "Ritz's Letter",
     "reward_items": [],
+    "status": "on offer",
+    "clear_count": 2,
     "days_left": null,
     "law_cards": [],
     "raw": "74 09 08 ff 00 00 2b 00 00 00 00 00 00 00 00 00"
@@ -27602,6 +27898,8 @@
     "reward_items": [
      "Survivor"
     ],
+    "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "Ice"
@@ -27614,6 +27912,8 @@
     "reward_items": [
      "Cure Staff"
     ],
+    "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "R6 Antilaw"
@@ -27626,6 +27926,8 @@
     "reward_items": [
      "Cure Staff"
     ],
+    "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "Control"
@@ -27638,6 +27940,8 @@
     "reward_items": [
      "Diamond Helm"
     ],
+    "status": "on offer",
+    "clear_count": 5,
     "days_left": 1,
     "law_cards": [
      "Anti: Broadswords"
@@ -27648,6 +27952,8 @@
     "id": 373,
     "name": "Cid's Letter",
     "reward_items": [],
+    "status": "on offer",
+    "clear_count": 2,
     "days_left": null,
     "law_cards": [],
     "raw": "75 09 08 ff 00 00 09 01 00 00 00 00 00 00 00 00"
@@ -27658,6 +27964,8 @@
     "reward_items": [
      "Mirror Mail"
     ],
+    "status": "on offer",
+    "clear_count": 5,
     "days_left": 1,
     "law_cards": [
      "Color Magic"
@@ -27670,6 +27978,8 @@
     "reward_items": [
      "Zorlin Shape"
     ],
+    "status": "on offer",
+    "clear_count": 5,
     "days_left": 1,
     "law_cards": [
      "Corner"
@@ -27682,6 +27992,8 @@
     "reward_items": [
      "Giot Gun"
     ],
+    "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Anti: Control"
@@ -27694,6 +28006,8 @@
     "reward_items": [
      "Fey Bow"
     ],
+    "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Sharpshoot"
@@ -27707,6 +28021,8 @@
      "Rhomphaia",
      "Artemis Bow"
     ],
+    "status": "waiting to return",
+    "clear_count": 20,
     "days_left": 16,
     "law_cards": [
      "Slow",
@@ -27929,7 +28245,7 @@
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 596,
+   "unexplained_bytes": 385,
    "other_flags_set": 158,
    "entries": [
     {
@@ -28012,7 +28328,7 @@
     {
      "where": "0x2E54 to 0x2E70",
      "status": "Likely purpose",
-     "note": "Code picks some of these at random from 1 to 9 and compares them with law records. Changing them in the emulator did not alter the Law screen.",
+     "note": "Rewritten by one battle. Code picks some at random from 1 to 9 and compares them with law records; changing them did not alter the Law screen.",
      "count": 19,
      "bytes": "05 00 00 00 0b 00 00 00 00 00 01 02 06 02 00 00 21 97 58 48 a1 48 7b 76 57 7c 4c 11 66"
     },
@@ -28024,44 +28340,37 @@
      "bytes": "88 16 00 00"
     },
     {
-     "where": "Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14",
+     "where": "Unit records: 0x0C",
      "status": "Unresolved",
-     "note": "A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them.",
-     "count": 168,
+     "note": "1 for every unit and monster seen. It comes just before the eight elemental affinities.",
+     "count": 19,
      "bytes": ""
     },
     {
      "where": "Unit records: 0xFC, 0xFD",
      "status": "Likely purpose",
-     "note": "Movement data read by battle code, next to Jump.",
+     "note": "Movement values copied from a packed byte in the job record, adjusted by Feather Boots and Fairy Shoes. What each value measures is not confirmed.",
      "count": 38,
      "bytes": ""
     },
     {
      "where": "Unit records: 0x104",
      "status": "Likely purpose",
-     "note": "Unit state. A community tool reads 0xFF as ready.",
+     "note": "A per-battle number, different for each combatant in an emulator battle, possibly turn order.",
      "count": 24,
      "bytes": ""
     },
     {
      "where": "Unit records: 0x3D, 0xFB, 0x107",
      "status": "Unresolved",
-     "note": "No confirmed meaning. 0xFB counts 0 to 5 across the six main units.",
+     "note": "No confirmed meaning. 0xFB changes from battle to battle and may be the unit's number in the last one.",
      "count": 19,
-     "bytes": ""
-    },
-    {
-     "where": "Quest list: 0x02",
-     "status": "Likely purpose",
-     "note": "Information fee status, per the Japanese address list.",
-     "count": 62,
      "bytes": ""
     },
     {
      "where": "Quest list: 0x06, 0x07",
      "status": "Unresolved",
-     "note": "The same list also marks these unknown.",
+     "note": "Rewritten when a quest is accepted, so probably progress from then on. What they hold while on offer is unknown.",
      "count": 74,
      "bytes": ""
     },

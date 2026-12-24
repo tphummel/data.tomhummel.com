@@ -4,6 +4,7 @@ Usage: uv run verify.py --rom GAME.gba [SAVE.sav]
 """
 import argparse
 import json
+import struct
 from collections import Counter
 from pathlib import Path
 
@@ -35,6 +36,15 @@ def main():
     alloy = [q for q in d["quests"] if q["name"] == "Crusite Alloy"]
     check("Crusite Alloy quest rewards Crusite Alloy",
           bool(alloy) and "Crusite Alloy" in alloy[0]["reward_items"])
+    def of_job(job):
+        packed = struct.unpack_from("<I", rom.b, decode.JOBS + 52 * job + 18)[0]
+        return [(packed >> 3 * k) & 7 for k in range(1, 9)]
+
+    records = [bytes.fromhex(u["raw_record"]) for u in d["units"]]
+    odd = [u["name"] for u, r in zip(d["units"], records) if list(r[0x0D:0x15]) != of_job(r[7])]
+    print(f"NOTE  elemental affinities differ from the job's for: {', '.join(odd) or 'no one'}")
+    check("data/tables.json decodes this save exactly as the ROM does",
+          decode.decode(buf, decode.Tables(HERE / "data/tables.json")) == decode.decode(buf, rom))
     skills = [a for u in d["units"] for j in u["jobs"] for a in j["abilities"] if a["mastered"]]
     short = sum(a["ap"] < a["cost"] for a in skills)
     print(f"NOTE  {short} of {len(skills)} mastered flags have less AP than the ability costs")
@@ -52,6 +62,14 @@ def main():
 
     screen = json.loads((HERE / "input/screen.json").read_text())
     print("\nAgainst what the game showed (input/screen.json):")
+    counts = {q["name"]: q["clear_count"] for q in d["quests"]}
+    check("the number of days, battles or enemies each quest asks for",
+          all(counts[n] == v[0] for n, v in screen["clear_conditions"].items()),
+          f"{len(screen['clear_conditions'])} quests")
+    status = {q["name"]: q["status"] for q in d["quests"]}
+    seen = [n for n in screen["pub_visit"]["missions"] if n in status]
+    check("every saved quest the pub listed was marked as on offer",
+          all(status[n].startswith("on offer") for n in seen), f"{len(seen)} quests")
     check("gil, date and play time", (d["gil"], d["date"]) == (screen["gil"], screen["date"])
           and d["play_time"].startswith(screen["play_time_shown"]))
     clan = screen["clan"]
