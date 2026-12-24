@@ -198,6 +198,9 @@ def unit(b, index, rom):
         "equipment": [rom.item(i)["name"] for i in equipped if i],
         "command_sets": [set_names.get(u[o], f"set #{u[o]}") for o in (0x35, 0x36) if u[o] > 1],
         "reaction": slot(0x3A), "support": slot(0x3B), "combo": slot(0x3C),
+        # Battle history. Knockouts stop counting at 255.
+        "knockouts": u[0xF1], "knockouts_special": u[0xF2],
+        "red_cards": u[0x102], "yellow_cards": u[0x103],
         "jobs": jobs, "raw_record": u.hex(),
     }
 
@@ -231,6 +234,11 @@ def world_map(buf, rom):
 
 def flag(buf, n):
     return bool(buf[FLAGS + (n >> 3)] >> (n & 7) & 1)
+
+
+def ordinary_save(data):
+    """The newest normal save. Quicksaves (type 2) are deliberately ignored."""
+    return max((c for c in slots(data) if c["slot_byte"] <= 1), key=lambda c: c["counter"])
 
 
 def missions(buf, rom):
@@ -273,8 +281,6 @@ def decode(buf, rom):
                          "level": buf[0x21B6 + 2 * i], "exp": buf[0x21B7 + 2 * i]} for i in range(8)],
         "missions": missions(buf, rom),
         "law_cards": [rom.law_card(u16(buf, o)) for o in range(0x1F3C, 0x1F64, 2) if u16(buf, o)],
-        "quicksave_laws": ([rom.law_card(u16(buf, o))["name"] for o in range(0x3C34, 0x3C3C, 2)
-                            if u16(buf, o)] if buf[0x10] == 2 else []),
         "units": [x for x in (unit(buf, i, rom) for i in range(24)) if x],
         "inventory": inventory,
         "equipment_not_in_inventory": [rom.item(i) for i in range(1, 362) if i not in owned],
@@ -283,13 +289,83 @@ def decode(buf, rom):
         "monster_bank": pens,
         "quests": quests(buf, rom),
         "world_map": world_map(buf, rom),
-        "undecoded": {
-            "0x1F68 (8 bytes after gil)": raw(0x1F68, 0x1F70),
-            "0x1F70 (event flags; only the mission bits are decoded)": raw(0x1F70, 0x1F80),
-            "0x1FB0 (bit flags)": raw(0x1FB0, 0x1FC0),
-            "0x1FD0 (event flags, including mission cleared bits)": raw(0x1FD0, 0x2000),
-            "0x2000 (mixed)": raw(0x2000, 0x2070),
-        },
+        "undecoded": undecoded(buf, rom),
+    }
+
+
+# Byte ranges, within each repeating record, that the decoder reads.
+UNIT_FIELDS = [(0, 2), (4, 5), (6, 8), (9, 11), (0x18, 0x34), (0x35, 0x37), (0x3A, 0x3D),
+               (0xD2, 0xD4), (0xD6, 0xD7),
+               (0xF1, 0xF3), (0x102, 0x104)]
+RECORDS = [  # label, start, count, size, fields read
+    ("Unit records", 0x80, 24, 0x108, UNIT_FIELDS),
+    ("Quest list", 0x21C8, 64, 16, [(0, 2), (3, 4), (8, 16)]),
+    ("Mission items", 0x2B08, 64, 4, [(0, 1)]),
+    ("World map", 0x2CC1, 30, 12, [(0, 1), (2, 3)]),
+    ("Monster bank", 0x2E78, 20, 16, [(0, 2), (5, 6), (7, 16)]),
+]
+SINGLES = [  # other ranges that are understood
+    (0x0000, 0x0032), (0x0052, 0x0066), (0x0074, 0x0078), (0x1940, 0x1F30), (0x1F3C, 0x1F68),
+    (0x21A0, 0x21C6), (0x2FBA, 0x2FC0),
+]
+POINTERS = (0x25C8, 0x28CC)  # RAM addresses the game rebuilds: identified, holds no progress
+END = 0x2FC4                 # end of an ordinary save
+
+
+def undecoded(buf, rom):
+    """Every non-zero byte of the ordinary save that no decoded field accounts for."""
+    known = bytearray(END)
+    mark = lambda a, b: known.__setitem__(slice(a, b), b"\1" * (b - a))
+    for a, b in SINGLES + [POINTERS]:
+        mark(a, b)
+    record_of = {}
+    for label, start, count, size, fields in RECORDS:
+        for n in range(count):
+            at = start + n * size
+            for o in range(at, at + size):
+                record_of[o] = (label, o - at)
+            for a, b in fields:
+                mark(at + a, at + b)
+    # Ability bytes: one per ability index the unit's race can learn.
+    for i in range(24):
+        u = unit(buf, i, rom)
+        for job in (u["jobs"] if u else []):
+            for a in job["abilities"]:
+                known[0x80 + i * 0x108 + 0x40 + a["index"]] = 1
+
+    # Cleared-mission bits are decoded one bit at a time.
+    decoded_bits = {0x36} | {m + 0x2FF for m in rom.mission_list()}
+    masks = Counter()
+    for n in decoded_bits:
+        masks[FLAGS + (n >> 3)] |= 1 << (n & 7)
+
+    in_records, regions, other_flags = {}, [], 0
+    for o in range(END):
+        value = buf[o] & ~masks[o] & 0xFF
+        if known[o] or not value:
+            continue
+        if o in record_of:
+            label, offset = record_of[o]
+            in_records.setdefault(label, {}).setdefault(offset, 0)
+            in_records[label][offset] += 1
+            continue
+        if FLAGS <= o < 0x2000:
+            other_flags += bin(value).count("1")
+        if regions and o - regions[-1][1] <= 16:
+            regions[-1][1] = o + 1
+        else:
+            regions.append([o, o + 1])
+
+    total = sum(1 for o in range(END) if buf[o])
+    left = sum(sum(v.values()) for v in in_records.values())
+    left += sum(1 for a, b in regions for o in range(a, b)
+                if not known[o] and buf[o] & ~masks[o] & 0xFF)
+    return {
+        "nonzero_bytes": total, "unexplained_bytes": left, "other_flags_set": other_flags,
+        "within_records": [{"record": label, "offsets": [f"0x{o:02X}" for o in sorted(v)],
+                            "bytes": sum(v.values())} for label, v in in_records.items()],
+        "regions": [{"start": f"0x{a:04X}", "end": f"0x{b - 1:04X}", "bytes": buf[a:b].hex(" ")}
+                    for a, b in regions],
     }
 
 
@@ -300,20 +376,13 @@ def main():
     ap.add_argument("--out", default="data/save.json")
     args = ap.parse_args()
     rom = Rom(args.rom)
-    copies = list(slots(Path(args.save).read_bytes()))
-    newest = max(copies, key=lambda c: c["counter"])
-    latest = decode(newest["buf"], rom)
-    others = []
-    for c in copies:
-        if c is not newest:
-            o = decode(c["buf"], rom)
-            others.append({"counter": c["counter"],
-                           "differs_in": {k: o[k] for k in latest if latest[k] != o[k]}})
-    meta = [{k: v for k, v in c.items() if k != "buf"} for c in copies]
+    save = ordinary_save(Path(args.save).read_bytes())
+    latest = decode(save["buf"], rom)
+    meta = {k: v for k, v in save.items() if k != "buf"}
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps({"save_file": Path(args.save).name, "copies": meta,
-                               "latest": latest, "other_copies": others}, indent=1) + "\n")
+    out.write_text(json.dumps({"save_file": Path(args.save).name, "copy": meta, "latest": latest},
+                              indent=1) + "\n")
     print(f"wrote {out}: {len(latest['units'])} units, {len(latest['inventory'])} items, "
           f"{len(latest['quests'])} quests")
 

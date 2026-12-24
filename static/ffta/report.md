@@ -4,14 +4,40 @@
 
 | Field | Value |
 |---|---|
-| Play time | 95:09:28 |
-| In-game date | Madmoon 17 |
+| Play time | 95:07:34 |
+| In-game date | Madmoon 15 |
 | Gil | 1,582,070 |
 | Missions cleared | 191 |
 | Clan level | 51 |
 | Units | 19 |
 | Distinct items | 282 |
 | Areas placed | 30/30 |
+
+## Career
+
+| Achievement | Total |
+|---|---|
+| Missions cleared | 191 (190 of the 300 listed, plus 1) |
+| Knockouts dealt by the clan | 889 |
+| Abilities mastered across all units | 274 |
+| Different pieces of equipment held | 275 of 361 |
+| Pieces in the armory | 546 |
+| Mission item slots filled | 64 of 64 |
+| Areas placed on the map | 30 of 30 |
+| Gil | 1,582,070 |
+
+### Battle record
+
+Knockouts are confirmed from the game's code and stop counting at 255. The special column is a second counter for one kind of target that has not been identified; those knockouts are already in the total. The card columns use a community tool's labels and are not confirmed. Units with nothing recorded are left out.
+
+| Unit | Knockouts | Of which special | Yellow cards | Red cards |
+|---|---|---|---|---|
+| Marche | 252 | 5 | 3 | 0 |
+| Galor | 155 | 8 | 3 | 3 |
+| Gilbert | 132 | 9 | 7 | 1 |
+| Liza | 132 | 9 | 4 | 0 |
+| Benton | 114 | 12 | 6 | 2 |
+| Montblanc | 104 | 12 | 1 | 1 |
 
 ## Clan
 
@@ -927,69 +953,69 @@ The 63 entries in the clan's quest list at the time of saving, with their reward
 
 | Quest | Days left | Item rewards | Law card rewards |
 |---|---|---|---|
-| Mythril Rush | 25 | Silvril | Anti: Addle |
+| Mythril Rush | 27 | Silvril | Anti: Addle |
 | Demon Redux | no limit | none | none |
-| Coo's Break | 26 | Bent Sword, Ninja Gear | Stop, Knives |
-| Mirage Town | 40 | Magic Fruit, Lotus Mace | R1 Antilaw, Missile |
-| Earthy Colors | 10 | Ancient Text, Shamshir | Color Magic, Ice |
-| Alba Cave | 20 | Beastsword, Flurry Robe | Aim, Anti: Frog |
-| The Performer | 20 | Tonberrian, Flame Shield | Anti: Greatswords, Techniques |
-| Novel Ascent | 12 | Runba's Tale, Master Bow | Anti: Sabers, Anti: Stop |
-| Alchemist Boy | 14 | Insignia, Aegis Shield | Anti: Ice, Summon |
-| Crusite Alloy | 35 | Crusite Alloy, Lohengrin | Anti: Steal, Holy |
+| Coo's Break | 28 | Bent Sword, Ninja Gear | Stop, Knives |
+| Materite | 2 | Materite, Javelin | Steal |
+| Earthy Colors | 12 | Ancient Text, Shamshir | Color Magic, Ice |
+| Alba Cave | 2 | Beastsword, Flurry Robe | Aim, Anti: Frog |
+| The Performer | 2 | Tonberrian, Flame Shield | Anti: Greatswords, Techniques |
+| Novel Ascent | 14 | Runba's Tale, Master Bow | Anti: Sabers, Anti: Stop |
+| Alchemist Boy | 16 | Insignia, Aegis Shield | Anti: Ice, Summon |
+| Crusite Alloy | 37 | Crusite Alloy, Lohengrin | Anti: Steal, Holy |
 | Newbie Hunt | no limit | none | none |
-| Seven Nights | 6 | Goldcap, Scarab | Silence, Anti: Haste |
-| On The Waves | 38 | Skull, Death Claws | Anti: Dmg2: Animal, Anti: Shell |
+| Seven Nights | 8 | Goldcap, Scarab | Silence, Anti: Haste |
+| On The Waves | 40 | Skull, Death Claws | Anti: Dmg2: Animal, Anti: Shell |
 | Ezel's Letter | no limit | none | none |
-| Bread Woes | 13 | Kiddy Bread, Pearl Blade | Anti: Silence, Anti: Target All |
-| Dig Dig Dig | 19 | Zodiac Ore, SaveTheQueen | Anti: Charm |
-| Falcon Flown | 8 | Dame's Blush, Kain's Lance | Broadswords, Anti: Addle |
-| Swap Meet | 40 | Ancient Bills, Excalibur | Anti: Rapiers, Sharpshoot |
+| Bread Woes | 15 | Kiddy Bread, Pearl Blade | Anti: Silence, Anti: Target All |
+| Dig Dig Dig | 1 | Zodiac Ore, SaveTheQueen | Anti: Charm |
+| Falcon Flown | 10 | Dame's Blush, Kain's Lance | Broadswords, Anti: Addle |
+| Jerky Days | 2 | Jerky | Anti: Rapiers |
 | Expert Hunt | no limit | none | none |
-| Powder Worries | 8 | Gun Gear, Lost Gun | Sabers, Gunmanship |
+| Powder Worries | 10 | Gun Gear, Lost Gun | Sabers, Gunmanship |
 | Dark Wanderer | no limit | none | none |
 | Real Hunt | no limit | none | none |
-| Water City | 19 | Water Sigil, Heal Chime | Blades |
-| Swords In Cyril | 19 | Victor Sword, Char Bow | none |
-| Jagd Ahli | 4 | Chill Rod | Charm |
-| For A Flower | 14 | Telaq Flower, El Cid Sword | none |
-| You, Immortal | 7 | Stradivari, Magic Ring | Anti: Haste, Anti: Rapiers |
-| Conundrum | 40 | Crusite Alloy, Venus Blade | Anti: Elementals, R4 Antilaw |
-| Sprohm Meet | 4 | Fight Trophy, Blood Sword | Knightswords |
-| One More Tail | 19 | Rabbit Tail, Heal Chime | Haste |
-| Battle Tourney | 4 | Sequence, Perseus Bow | Anti: Poison |
-| A Worthy Eye | 36 | Insignia, Red Boots | Anti: Color Magic, Anti: Chivalry |
-| Darn Kids | 37 | Ally Finder2, Force Rod | Anti: Steal, Anti: Greatswords |
-| Mama's Taste | 10 | Choco Gratin, Target Bow | Rapiers, Anti: Ice |
-| Clocktower | 9 | Clock Post, Petalchaser | Berserk, Call |
-| Metal Hunt | 18 | Adamantite, Terre Rod | Anti: Petrify |
+| Water City | 1 | Water Sigil, Heal Chime | Blades |
+| Swords In Cyril | 1 | Victor Sword, Char Bow | none |
+| Jagd Ahli | 1 | Chill Rod | Charm |
+| For A Flower | 16 | Telaq Flower, El Cid Sword | none |
+| You, Immortal | 9 | Stradivari, Magic Ring | Anti: Haste, Anti: Rapiers |
+| Seeking Silver | 2 | Silvril, Bless Staff | none |
+| Sprohm Meet | 6 | Fight Trophy, Blood Sword | Knightswords |
+| One More Tail | 1 | Rabbit Tail, Heal Chime | Haste |
+| Battle Tourney | 6 | Sequence, Perseus Bow | Anti: Poison |
+| A Worthy Eye | 38 | Insignia, Red Boots | Anti: Color Magic, Anti: Chivalry |
+| Darn Kids | 39 | Ally Finder2, Force Rod | Anti: Steal, Anti: Greatswords |
+| Mama's Taste | 12 | Choco Gratin, Target Bow | Rapiers, Anti: Ice |
+| Clocktower | 11 | Clock Post, Petalchaser | Berserk, Call |
+| Metal Hunt | 20 | Adamantite, Terre Rod | Anti: Petrify |
 | Jagd Helje | no limit | Vigilante | Anti: Chivalry |
 | Pam Le Fey | no limit | none | none |
-| New Fields | 19 | Gysahl Greens | Defend |
-| Run For Fun | 25 | Sport Trophy, Defender | Steal, Holy |
-| Soldier's Wish | 8 | Power Fruit, Feather Boots | Knives, Fire |
-| Prison Break | 4 | Helje Key, Nike Bow | Anti: Charge |
-| Yellow Powerz | 4 | Outsider | Dmg2: Bangaa |
-| The Well Maze | 10 | Grownup Bread, Kain's Lance | Spears, Addle |
-| Siena Gorge | 4 | Aegis Shield | Anti: Ice |
-| Deti Plains | 4 | Scorpion Tail | Target Area |
-| Tubola Cave | 4 | Fairy Shoes | Berserk |
-| Bugbusters | 4 | Perseus Bow | Blades |
-| Delia Dunes | 4 | Harpe | Copycat |
-| Giza Plains | 4 | Wizard Hat | none |
-| Lutia Pass | 4 | Ice Shield | Missile |
-| Eluut Sands | 4 | Shamshir | Status |
+| New Fields | 1 | Gysahl Greens | Defend |
+| Run For Fun | 27 | Sport Trophy, Defender | Steal, Holy |
+| Soldier's Wish | 10 | Power Fruit, Feather Boots | Knives, Fire |
+| Prison Break | 6 | Helje Key, Nike Bow | Anti: Charge |
+| Yellow Powerz | 6 | Outsider | Dmg2: Bangaa |
+| The Well Maze | 12 | Grownup Bread, Kain's Lance | Spears, Addle |
+| Siena Gorge | 1 | Aegis Shield | Anti: Ice |
+| Deti Plains | 1 | Scorpion Tail | Target Area |
+| Tubola Cave | 1 | Fairy Shoes | Berserk |
+| Bugbusters | 1 | Perseus Bow | Blades |
+| Delia Dunes | 1 | Harpe | Copycat |
+| Giza Plains | 1 | Wizard Hat | none |
+| Lutia Pass | 1 | Ice Shield | Missile |
+| Eluut Sands | 1 | Shamshir | Status |
 | Ritz's Letter | no limit | none | none |
-| Ulei River | 4 | Survivor | Ice |
-| Aisenfield | 4 | Cure Staff | R6 Antilaw |
-| Roda Volcano | 4 | Cure Staff | Control |
-| Travel Aid | 4 | Diamond Helm | Anti: Broadswords |
+| Ulei River | 1 | Survivor | Ice |
+| Aisenfield | 1 | Cure Staff | R6 Antilaw |
+| Roda Volcano | 1 | Cure Staff | Control |
+| Travel Aid | 1 | Diamond Helm | Anti: Broadswords |
 | Cid's Letter | no limit | none | none |
-| Kudik Peaks | 4 | Mirror Mail | Color Magic |
-| Jeraw Sands | 4 | Zorlin Shape | Corner |
-| Uladon Bog | 4 | Giot Gun | Anti: Control |
-| Gotor Sands | 4 | Fey Bow | Sharpshoot |
-| Food For Truth | 14 | Rhomphaia, Artemis Bow | Slow, Anti: Control |
+| Kudik Peaks | 1 | Mirror Mail | Color Magic |
+| Jeraw Sands | 1 | Zorlin Shape | Corner |
+| Uladon Bog | 1 | Giot Gun | Anti: Control |
+| Gotor Sands | 1 | Fey Bow | Sharpshoot |
+| Food For Truth | 16 | Rhomphaia, Artemis Bow | Slow, Anti: Control |
 
 ## Law cards (15 of 20 slots)
 
@@ -1010,8 +1036,6 @@ The 63 entries in the clan's quest list at the time of saving, with their reward
 | Anti: Protect | Antilaw |
 | R1 Antilaw | Antilaw |
 | R4 Antilaw | Antilaw |
-
-The quicksave also holds these in its active-law slots: Stop, Sabers, Status. They may be left over from an earlier battle.
 
 ## Armory and supplies
 
@@ -1558,31 +1582,80 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 | 4 | Ice Flan | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 13 | Antlion | 7 | 49 | 82 | 70 | 167 | 330 | 396 | 736 |
 
+## Not yet decoded
+
+Of the 3,666 non-zero bytes in the save, 2,915 (80%) are accounted for and 751 are not. Zero bytes are not counted, so a field that happens to be zero would not show here.
+
+### Open questions
+
+| Question | Where to look |
+|---|---|
+| What do the other event flags record (story progress, unlocks, treasures)? | 135 other bits set in 0x1F70 to 0x1FFF |
+| Which targets does the special knockout counter count? | Battle flag 4, tested by the knockout code |
+| What other per-unit history is there? | Unread bytes of each unit record, mostly filled for the six units played most |
+| What is the world map record flag? | First byte of each map record |
+| What else does a quest entry hold? | Bytes 2 and 4 to 7 of each entry |
+| What do the remaining regions hold? | The table of regions below |
+
+### Unread bytes inside known records
+
+| Record | Non-zero unread bytes | Offsets within the record |
+|---|---|---|
+| Unit records | 386 | 0x05, 0x08, 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14, 0x16, 0x17, 0x34, 0x3D, 0x41, 0x42, 0x43, 0x44, 0x45, 0x46, 0xF6, 0xF7, 0xF8, 0xF9, 0xFA, 0xFB, 0xFC, 0xFD, 0xFE, 0xFF, 0x101, 0x104, 0x106, 0x107 |
+| Quest list | 136 | 0x02, 0x06, 0x07 |
+| World map | 58 | 0x07, 0x08, 0x09 |
+| Monster bank | 2 | 0x04 |
+
+### Unexplained regions
+
+Each run of bytes is shown in full. A run can include zeros and a few decoded values where they sit close to unknown ones.
+
+```
+0x0032-0x0036
+  01 00 00 00 14
+0x0072-0x0072
+  01
+0x1F69-0x1F79
+  05 06 0e d4 00 00 00 ea ef ff df f7 7f 48 10 08 08
+0x1FB0-0x1FBD
+  ff ff ff 0f 01 f8 ef ef 0f 40 02 6e 01 03
+0x1FD0-0x1FD3
+  ff ff ff fd
+0x1FF7-0x2064
+  f8 97 00 d5 6f 40 00 00 0e 00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 1a 05 00 01 1a 00 00 01 00 00 00 00 2f 06 04
+0x20B0-0x20B2
+  16 00 02
+0x20D0-0x20E7
+  18 24 00 02 80 00 00 02 00 00 00 00 01 00 ee 01 00 04 02 00 01 01 ff ff
+0x2168-0x2177
+  a9 17 0c 11 26 68 b8 08 e7 00 d6 00 00 00 03 07
+0x2190-0x219E
+  1e 1e a9 00 00 00 00 00 00 00 00 00 00 00 85
+0x21C6-0x21C6
+  12
+0x2C08-0x2C2D
+  3f fd ff ff ff ff ff ff 00 00 00 f6 00 00 70 00 58 00 70 58 00 00 ff ff ff 00 00 0b 54 00 5a 00 00 00 05 1d 04 18
+0x2C74-0x2C7B
+  0f 02 01 00 18 14 00 02
+0x2C9E-0x2C9E
+  0c
+0x2CB8-0x2CBB
+  14 00 01 05
+0x2E3A-0x2E3F
+  4a 80 25 7f 00 0c
+0x2E54-0x2E70
+  05 00 00 00 0b 00 00 00 00 00 01 02 06 02 00 00 21 97 58 48 a1 48 7b 76 57 7c 4c 11 66
+0x2FC0-0x2FC1
+  88 16
+```
+
 ## Inside the save file
 
-| Header sector | Sector chain | Slot byte | Write counter | Checksum |
-|---|---|---|---|---|
-| 9 | 9, 8, 7, 6 | 0 | 307 | ok |
-| 15 | 15, 14, 13, 12 | 2 | 308 | ok |
+| Header sector | Sector chain | Write counter | Checksum |
+|---|---|---|---|
+| 9 | 9, 8, 7, 6 | 307 | ok |
 
-The copy with write counter 307 differs from the one reported here in: date, play_time, quicksave_laws, units, quests, undecoded. It shows play time 95:07:34 and date Madmoon 15. Differences under units and quests are in raw bytes unless the decoded values above say otherwise.
-
-### Not yet decoded
-
-Raw bytes from persistent regions whose meaning is unknown, kept so later work has a starting point.
-
-```
-0x1F68 (8 bytes after gil)
-  00 05 06 10 d5 00 00 00
-0x1F70 (event flags; only the mission bits are decoded)
-  e2 ef ff df f7 7f 48 10 28 08 00 00 00 00 00 00
-0x1FB0 (bit flags)
-  ff ff ff 0f 00 f8 ef ef 0f 40 02 6e 01 03 00 00
-0x1FD0 (event flags, including mission cleared bits)
-  ff ff ff fd 83 ff ff fb df 00 00 f8 2f c3 b9 81 7f 9e 77 fd f3 b7 fe af 13 be e0 ed bb 73 83 e6 de 2c 70 63 cb 00 00 f8 97 00 d5 6f 40 00 00 0e
-0x2000 (mixed)
-  00 a0 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 63 04 00 00 00 e0 e1 19 08 a0 00 00 00 00 00 85 ff b3 3f 40 bd 00 00 00 00 00 00 00 00 00 00 00 00 01 01 00 00 01 12 00 00 00 00 00 00 07 09 08 03 07 00 0b 00 00 00 00 00 00 00 01 00 00 00 01 00 01 01 00 01 18 03 00 01 18 00 00 01 00 00 00 00 2d 00 07 00 00 00 00 00 00 00 00 00 00 00
-```
+The file also holds a quicksave. It is a snapshot of a session in progress, and this report ignores it.
 
 ## Appendix: files and methodology
 
@@ -1595,7 +1668,7 @@ All paths are relative to `static/ffta/`.
 | `index.html` | This report, styled and self-contained. Open it in a browser. |
 | `report.md` | The same content as Markdown. |
 | `input/ffta.sav` | The cartridge save the report was built from, unmodified (64 KiB). |
-| `data/save.json` | Every decoded value, including each unit's raw 264-byte record and the raw bytes of each quest, map and monster record. |
+| `data/save.json` | Every decoded value, including each unit's raw 264-byte record, the raw bytes of each quest, map and monster record, and everything not yet decoded. |
 | `decode.py` | Reads the save and the ROM, writes `data/save.json`. |
 | `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
 | `verify.py` | Re-runs the consistency checks listed below. |
@@ -1628,8 +1701,8 @@ uv run verify.py --rom /path/to/ffta.gba
 
 ### How the save was read
 
-1. The file is 16 sectors of 4 KiB. A header starting `FFTEX000` names the four sectors that make up one 16 KiB save copy. There are two copies.
-2. The copy with the higher write counter is reported.
+1. The file is 16 sectors of 4 KiB. A header starting `FFTEX000` names the four sectors that make up one 16 KiB save copy. There are two copies: a normal save and a quicksave.
+2. The normal save is reported. The quicksave is ignored.
 3. Offsets within a copy match the game's working memory from address `0x02000000`, so published memory addresses can be used directly as file offsets.
 4. IDs are turned into names through the ROM's pointer tables and custom character encoding.
 
@@ -1648,15 +1721,14 @@ uv run verify.py --rom /path/to/ffta.gba
 | `0x2CC1` | World map, 30 records of 12 bytes |
 | `0x2E78` | Monster bank, 20 pens of 16 bytes |
 | `0x2FBA` | Month, day, play time |
-| `0x2FC4` | Quicksaves only: battle state, including active laws at `0x3C34` |
 
 ### Reading the game's own code
 
-Community notes did not cover missions, law cards or clan skills, and the newer save copy appeared to fail its checksum. These were settled by disassembling the ROM (Thumb code). Addresses are file offsets; `uv run disasm.py GAME.gba START END` prints any range.
+Community notes did not cover missions, law cards or clan skills. These were settled by disassembling the ROM (Thumb code). Addresses are file offsets; `uv run disasm.py GAME.gba START END` prints any range.
 
 | ROM offset | Routine | What it established |
 |---|---|---|
-| `0x13B2A8` | Writes a save | The checksum covers `0x2FC4` bytes, or `0x3CA8` when the save type is 2 (quicksave). |
+| `0x13B2A8` | Writes a save | The checksum of a normal save covers `0x2FC4` bytes. |
 | `0x13ADF0` | Checksum | Standard CRC-32. |
 | `0x13B9F8` | Counts cleared missions | Walks the mission list at `0x529EE4` and tests flag `ID + 0x2FF` for each. Adds one if flag `0x36` is set or mission `0x17F` is on the quest list. |
 | `0x0C95D8` | Tests an event flag | Flag *n* is bit *n* mod 8 of the byte at `0x1F70 + n / 8`. |
@@ -1664,8 +1736,9 @@ Community notes did not cover missions, law cards or clan skills, and the newer 
 | `0x0CB4E0` | Names a law card | Name table entry `ID + 625` for IDs up to 85, otherwise `ID + 540`. |
 | `0x0CCA3C` | Reads a law card record | IDs above 85 use the record of `ID - 85`: the antilaw of the same law. |
 | `0x046200` to `0x04681E` | Draws the clan screen | Eight level and experience byte pairs starting at `0x21B6`. |
+| `0x0A2670` and `0x132AEA` | Combat knockouts | The attacker's unit byte `0xF1` goes up by one, stopping at 255. `0xF2` also goes up when the target lacks battle flag 4. |
 
-The cleared-mission flags, plus the one special case, give 191 in both copies, which is the game's own counter.
+The cleared-mission flags, plus the one special case, give 191, which is the game's own counter.
 
 The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 170. The game draws those cards with the law's name.
 
@@ -1673,30 +1746,27 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 | Check | Result |
 |---|---|
-| Save checksums | Both copies pass |
-| Cleared-mission flags against the game's counter | 191 and 191 in both copies |
+| Save checksum | Pass |
+| Cleared-mission flags against the game's counter | 191 and 191 |
 | Every law card ID resolves to a name | Pass |
 | Inventory "equipped" counts against the gear on all 19 units | Exact match |
 | Map positions across the 30 areas | Each of 1 to 30 exactly once |
-| Quest days-left between the two copies | 26 timers fall by exactly 2, the number of in-game days between them. 24 are higher, which fits quests being posted again. None falls by any other amount. |
 | Quest item rewards | The Crusite Alloy quest rewards Crusite Alloy |
 | Gear teaching table | Shortsword teaches Soldier and Warrior First Aid |
 | Marche's Paladin abilities and recruit names from the ROM | Read as sensible, matching names |
 
-The newer copy is the one reported. It is a quicksave, about two minutes of play and two in-game days after the older copy.
-
 ### Confidence
 
-- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards. Cross-checked above, or read from the game's own code.
-- **Reasonable:** clan skill levels (the bytes come from the game's code; matching them to names assumes they are stored in the order of the game's skill name table), quest list, monster bank, active laws in the quicksave.
+- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals. Cross-checked above, or read from the game's own code.
+- **Reasonable:** clan skill levels (the bytes come from the game's code; matching them to names assumes they are stored in the order of the game's skill name table), quest list, monster bank.
 - **Inferred:** the names Shara and Ritz, from each unit's job and story identity number. Babus is identified by the unique Runeseeker job.
-- **Not established:** the map record flag, most event flags, the 12 battle records in the quicksave, and the regions listed under "Not yet decoded".
+- **Borrowed, unconfirmed:** red and yellow card counts (`0x102`, `0x103`), labelled by [ffta-tool](https://github.com/izaac/ffta-tool). The same tool calls `0x101` a jail sentence, which does not fit these units, so it is left undecoded. It also treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters.
+- **Not established:** what the second knockout counter's targets have in common, the map record flag, most event flags, and everything listed under "Not yet decoded".
 
 Some layouts were first worked out on the European release. No value here has been checked against the running game, so spot-check a few in an emulator.
 
 ### Dead ends and corrections
 
-- **A false list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, and which positions are empty differs between the two copies. The real flags were found later, in the game's code.
-- **A checksum that seemed to fail.** An earlier version checked every copy over `0x2FC4` bytes, so the quicksave did not match.
+- **A false list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, not flags. The real flags were found later, in the game's code.
 - **A unit misidentified as Cid.** An earlier pass guessed from the job number. The ROM shows the job is Runeseeker, which makes the unit Babus.
 - **Abilities mastered without the AP.** 16 mastered flags have less stored AP than the ability costs, mostly on recruited units. The flag is treated as authoritative, on the assumption that they joined with the ability.

@@ -70,7 +70,7 @@ def bar(done, total):
     return f'<span class="bar"><i style="width:{pct}%"></i></span><small>{done}/{total}</small>'
 
 
-def hero(doc, d, copies):
+def hero(doc, d):
     owned = d["inventory"]
     facts = [("Play time", d["play_time"]), ("In-game date", d["date"]), ("Gil", f"{d['gil']:,}"),
              ("Missions cleared", d["missions_cleared"]), ("Clan level", d["clan_level"]),
@@ -110,9 +110,34 @@ def missions(doc, d):
 def laws(doc, d):
     doc.heading(2, f"Law cards ({len(d['law_cards'])} of 20 slots)", "law-cards")
     doc.table(["Card", "Kind"], [[c["name"], c["kind"]] for c in d["law_cards"]])
-    if d["quicksave_laws"]:
-        doc.para("The quicksave also holds these in its active-law slots: "
-                 + ", ".join(d["quicksave_laws"]) + ". They may be left over from an earlier battle.")
+
+
+def career(doc, d):
+    doc.heading(2, "Career")
+    units = d["units"]
+    gear = [i for i in d["inventory"] if i["id"] <= 361]
+    mastered = sum(a["mastered"] for u in units for a in unique_abilities(u))
+    listed = d["missions"]["listed"]
+    doc.table(["Achievement", "Total"], [
+        ["Missions cleared", f"{d['missions']['count']} ({sum(m['cleared'] for m in listed)} of the {len(listed)} listed, plus {d['missions']['special_case']})"],
+        ["Knockouts dealt by the clan", f"{sum(u['knockouts'] for u in units):,}"],
+        ["Abilities mastered across all units", mastered],
+        ["Different pieces of equipment held", f"{len(gear)} of 361"],
+        ["Pieces in the armory", f"{sum(i['total'] for i in d['inventory']):,}"],
+        ["Mission item slots filled", f"{len(d['mission_items'])} of 64"],
+        ["Areas placed on the map", f"{len(d['world_map'])} of 30"],
+        ["Gil", f"{d['gil']:,}"],
+    ])
+    fought = sorted((u for u in units if u["knockouts"] or u["yellow_cards"] or u["red_cards"]),
+                    key=lambda u: -u["knockouts"])
+    doc.heading(3, "Battle record", "battle-record")
+    doc.para("Knockouts are confirmed from the game's code and stop counting at 255. The special "
+             "column is a second counter for one kind of target that has not been identified; those "
+             "knockouts are already in the total. The card columns use a community tool's labels and "
+             "are not confirmed. Units with nothing recorded are left out.")
+    doc.table(["Unit", "Knockouts", "Of which special", "Yellow cards", "Red cards"],
+              [[u["name"], u["knockouts"], u["knockouts_special"], u["yellow_cards"], u["red_cards"]]
+               for u in fought], numeric=(1, 2, 3, 4))
 
 
 def roster(doc, d):
@@ -256,21 +281,39 @@ def collections(doc, d):
 
 def save_file(doc, save):
     d = save["latest"]
+    u = d["undecoded"]
+    c = save["copy"]
+    doc.heading(2, "Not yet decoded", "not-decoded")
+    done = u["nonzero_bytes"] - u["unexplained_bytes"]
+    doc.para(f"Of the {u['nonzero_bytes']:,} non-zero bytes in the save, {done:,} "
+             f"({done / u['nonzero_bytes']:.0%}) are accounted for and {u['unexplained_bytes']:,} are not. "
+             "Zero bytes are not counted, so a field that happens to be zero would not show here.")
+    doc.heading(3, "Open questions", "open-questions")
+    doc.table(["Question", "Where to look"], [
+        ["What do the other event flags record (story progress, unlocks, treasures)?",
+         f"{u['other_flags_set']} other bits set in 0x1F70 to 0x1FFF"],
+        ["Which targets does the special knockout counter count?", "Battle flag 4, tested by the knockout code"],
+        ["What other per-unit history is there?", "Unread bytes of each unit record, mostly filled for the six units played most"],
+        ["What is the world map record flag?", "First byte of each map record"],
+        ["What else does a quest entry hold?", "Bytes 2 and 4 to 7 of each entry"],
+        ["What do the remaining regions hold?", "The table of regions below"],
+    ])
+    doc.heading(3, "Unread bytes inside known records", "unread-records")
+    doc.table(["Record", "Non-zero unread bytes", "Offsets within the record"],
+              [[r["record"], r["bytes"], ", ".join(r["offsets"])] for r in u["within_records"]],
+              numeric=(1,))
+    doc.heading(3, "Unexplained regions", "unread-regions")
+    doc.para("Each run of bytes is shown in full. A run can include zeros and a few decoded values "
+             "where they sit close to unknown ones.")
+    doc.both("```\n" + "\n".join(f"{r['start']}-{r['end']}\n  {r['bytes']}" for r in u["regions"]) + "\n```\n",
+             "".join(f"<details><summary>{r['start']} to {r['end']}</summary><pre>{r['bytes']}</pre></details>"
+                     for r in u["regions"]))
     doc.heading(2, "Inside the save file", "save-file")
-    doc.table(["Header sector", "Sector chain", "Slot byte", "Write counter", "Checksum"],
-              [[c["sector"], ", ".join(map(str, c["chain"])), c["slot_byte"], c["counter"],
-                "ok" if c["crc_ok"] else "does not match"] for c in save["copies"]], numeric=(0, 2, 3))
-    for o in save["other_copies"]:
-        diff = o["differs_in"]
-        doc.para(f"The copy with write counter {o['counter']} differs from the one reported here in: "
-                 f"{', '.join(diff)}. It shows play time {diff.get('play_time', d['play_time'])} and "
-                 f"date {diff.get('date', d['date'])}. Differences under units and quests are in raw "
-                 "bytes unless the decoded values above say otherwise.")
-    doc.heading(3, "Not yet decoded")
-    doc.para("Raw bytes from persistent regions whose meaning is unknown, kept so later work has a "
-             "starting point.")
-    doc.both("```\n" + "\n".join(f"{k}\n  {v}" for k, v in d["undecoded"].items()) + "\n```\n",
-             "".join(f"<h4>{escape(k)}</h4><pre>{escape(v)}</pre>" for k, v in d["undecoded"].items()))
+    doc.table(["Header sector", "Sector chain", "Write counter", "Checksum"],
+              [[c["sector"], ", ".join(map(str, c["chain"])), c["counter"],
+                "ok" if c["crc_ok"] else "does not match"]], numeric=(0, 2))
+    doc.para("The file also holds a quicksave. It is a snapshot of a session in progress, and this "
+             "report ignores it.")
 
 
 CSS = """
@@ -316,9 +359,9 @@ def main():
     save = json.loads((HERE / "data/save.json").read_text())
     d = save["latest"]
     doc = Doc()
-    hero(doc, d, save["copies"])
+    hero(doc, d)
     nav_at = len(doc.html)
-    for section in (clan, roster, units, world, missions, quests, laws, armory, collections):
+    for section in (career, clan, roster, units, world, missions, quests, laws, armory, collections):
         section(doc, d)
     save_file(doc, save)
 
