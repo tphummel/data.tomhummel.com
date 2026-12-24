@@ -205,6 +205,7 @@ def unit(b, index, rom):
         "move": rom.b[JOBS + 52 * u[7] + 40] + sum(rom.item(i)["move"] for i in equipped if i),
         "evade": rom.b[JOBS + 52 * u[7] + 42] + sum(rom.item(i)["evade"] for i in equipped if i),
         "jump": u[0xFE],
+        "elements": {e: AFFINITY.get(u[0x0D + i], f"value {u[0x0D + i]}") for i, e in enumerate(ELEMENTS)},
         "command_sets": [set_names.get(u[o], f"set #{u[o]}") for o in (0x35, 0x36) if u[o] > 1],
         "reaction": slot(0x3A), "support": slot(0x3B), "combo": slot(0x3C),
         # Battle history. Knockouts stop counting at 255.
@@ -218,6 +219,11 @@ def unit(b, index, rom):
         "jobs": jobs, "raw_record": u.hex(),
     }
 
+
+# Elemental affinities: eight bytes from 0x0D, matching the job's packed values in the ROM.
+# The order of Air, Earth and Water is the usual one for the series and was not confirmed.
+ELEMENTS = ["Fire", "Air", "Earth", "Water", "Ice", "Lightning", "Holy", "Dark"]
+AFFINITY = {0: "weak", 1: "normal", 2: "half", 3: "absorbs", 4: "immune"}
 
 # Byte 2 of a quest entry, worked out by watching it in the emulator.
 QUEST_STATUS = {0x08: "on offer", 0x04: "on offer, seen", 0x0C: "waiting to return", 0x00: "accepted"}
@@ -352,7 +358,7 @@ def decode(buf, rom):
 # Byte ranges, within each repeating record, that the decoder reads.
 UNIT_FIELDS = [(0, 2), (4, 11), (0x34, 0x35), (0xF6, 0xFB), (0x101, 0x102), (0x18, 0x34), (0x35, 0x37), (0x3A, 0x3D),
                (0xD2, 0xD4), (0xD6, 0xD7),
-               (0xF1, 0xF3), (0x102, 0x104), (0xFE, 0x100), (0x106, 0x107), (0x16, 0x18)]
+               (0xF1, 0xF3), (0x102, 0x104), (0xFE, 0x100), (0x106, 0x107), (0x16, 0x18), (0x0D, 0x15)]
 RECORDS = [  # label, start, count, size, fields read
     ("Unit records", 0x80, 24, 0x108, UNIT_FIELDS),
     ("Quest list", 0x21C8, 64, 16, [(0, 4), (8, 16)]),
@@ -389,7 +395,7 @@ BLOCKS = [  # start, end, status, note
     (0x2FC0, 0x2FC4, UNKNOWN, "Values read by many routines."),
 ]
 FIELDS = [  # record, offsets, status, note
-    ("Unit records", range(0x0C, 0x15), UNKNOWN, "A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them."),
+    ("Unit records", [0x0C], UNKNOWN, "1 for every unit and monster seen. It comes just before the eight elemental affinities."),
     ("Unit records", range(0xFC, 0xFE), PARTIAL, "Movement data read by battle code, next to Jump."),
     ("Unit records", [0x104], PARTIAL, "A per-battle number. It was reset when a battle started in the emulator; its meaning is not confirmed."),
     ("Unit records", [0x3D, 0xFB, 0x107], UNKNOWN, "No confirmed meaning. 0xFB changes from battle to battle and may be the unit's number in the last one."),

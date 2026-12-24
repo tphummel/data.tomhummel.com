@@ -473,6 +473,52 @@
   ],
   "units_dispatched_to_it": 1
  },
+ "affinities": {
+  "liza_in_save": [
+   4,
+   4,
+   0,
+   1,
+   2,
+   0,
+   0,
+   3
+  ],
+  "after_re_equipping": [
+   4,
+   4,
+   0,
+   1,
+   2,
+   0,
+   0,
+   3
+  ],
+  "job_before_and_after": [
+   34,
+   35
+  ],
+  "after_changing_job": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "the_new_job_in_the_rom": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
  "win_a_battle": {
   "battle_counter_0x1F6C": [
    212,
@@ -481,6 +527,7 @@
   "units_whose_turn_count_reset": 6,
   "bytes_changed_in_the_saved_area": 78,
   "gil_gained": 2789,
+  "enemies_matching_their_job_affinities": 6,
   "units_with_changed_bytes_0x0C_to_0x14": 0
  }
 }

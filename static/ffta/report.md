@@ -274,6 +274,8 @@ Max HP 395 · Max MP 90 · W.Atk 509 · W.Def 496 · M.Pow 404 · M.Res 452 · S
 
 Commands: Paladin, Thief. Reaction: Bonecrusher. Support: Double Sword. Combo: Knight Combo.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Bangaa Helm | Helmet | defense +16, resistance +6 |
@@ -304,6 +306,8 @@ Max HP 315 · Max MP 186 · W.Atk 397 · W.Def 487 · M.Pow 452 · M.Res 528 · 
 
 Commands: Thief, Time Mage. Reaction: Counter. Support: Shieldbearer. Combo: Gun Combo.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Acacia Hat | Hat | defense +2, power +5, resistance +2, speed +2, evade +5, move +1, jump +1 |
@@ -331,6 +335,8 @@ Max HP 413 · Max MP 93 · W.Atk 505 · W.Def 483 · M.Pow 407 · M.Res 380 · S
 
 Commands: Bishop, Defender. Reaction: Strikeback. Support: Shieldbearer. Combo: Defend Combo.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Headband | Hat | attack +5, defense +6, resistance +2 |
@@ -355,6 +361,8 @@ Commands: Bishop, Defender. Reaction: Strikeback. Support: Shieldbearer. Combo: 
 Max HP 320 · Max MP 356 · W.Atk 363 · W.Def 426 · M.Pow 533 · M.Res 527 · Speed 158 · Move 4 · Jump 2 · Evade 35 · EXP 10 · JP 1
 
 Commands: Black Mage, White Mage. Reaction: Reflex. Support: Half MP. Combo: Wise Combo.
+
+Elements: all normal.
 
 | Equipped | Type | Stat values |
 |---|---|---|
@@ -382,6 +390,8 @@ Commands: Black Mage, White Mage. Reaction: Reflex. Support: Half MP. Combo: Wis
 Max HP 349 · Max MP 120 · W.Atk 447 · W.Def 416 · M.Pow 413 · M.Res 458 · Speed 183 · Move 5 · Jump 3 · Evade 65 · EXP 74 · JP 7
 
 Commands: Ninja, Thief. Reaction: Counter. Support: Double Sword. Combo: -.
+
+Elements: all normal.
 
 | Equipped | Type | Stat values |
 |---|---|---|
@@ -413,6 +423,8 @@ Max HP 329 · Max MP 213 · W.Atk 457 · W.Def 419 · M.Pow 486 · M.Res 436 · 
 
 Commands: Assassin, Sniper. Reaction: Auto-Regen. Support: Concentrate. Combo: -.
 
+Elements: Fire immune, Air immune, Earth weak, Ice half, Lightning weak, Holy weak, Dark absorbs.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Zanmato | Katana | attack +22, power +2 |
@@ -440,6 +452,8 @@ Max HP 269 · Max MP 345 · W.Atk 354 · W.Def 216 · M.Pow 377 · M.Res 259 · 
 
 Commands: Runeseeker. Reaction: Counter. Support: Weapon Def+. Combo: -.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Headband | Hat | attack +5, defense +6, resistance +2 |
@@ -457,6 +471,8 @@ Commands: Runeseeker. Reaction: Counter. Support: Weapon Def+. Combo: -.
 Max HP 258 · Max MP 96 · W.Atk 439 · W.Def 320 · M.Pow 363 · M.Res 356 · Speed 175 · Move 4 · Jump 3 · Evade 62 · EXP 0 · JP 0
 
 Commands: Sniper. Reaction: Auto-Regen. Support: -. Combo: -.
+
+Elements: all normal.
 
 | Equipped | Type | Stat values |
 |---|---|---|
@@ -485,6 +501,8 @@ Max HP 298 · Max MP 114 · W.Atk 500 · W.Def 364 · M.Pow 409 · M.Res 401 · 
 
 Commands: Sniper. Reaction: -. Support: -. Combo: -.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Ribbon | Ribbon | defense +2, resistance +5 |
@@ -511,6 +529,8 @@ Commands: Sniper. Reaction: -. Support: -. Combo: -.
 Max HP 275 · Max MP 236 · W.Atk 312 · W.Def 373 · M.Pow 424 · M.Res 414 · Speed 158 · Move 3 · Jump 2 · Evade 35 · EXP 0 · JP 0
 
 Commands: Black Mage. Reaction: -. Support: -. Combo: -.
+
+Elements: all normal.
 
 | Equipped | Type | Stat values |
 |---|---|---|
@@ -542,6 +562,8 @@ Max HP 310 · Max MP 130 · W.Atk 417 · W.Def 394 · M.Pow 429 · M.Res 400 · 
 
 Commands: Red Mage. Reaction: Catch. Support: -. Combo: -.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Headband | Hat | attack +5, defense +6, resistance +2 |
@@ -569,6 +591,8 @@ Max HP 294 · Max MP 58 · W.Atk 416 · W.Def 389 · M.Pow 428 · M.Res 350 · S
 
 Commands: Warrior. Reaction: -. Support: -. Combo: -.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Wizard Hat | Hat | defense +3, power +1, resistance +10 |
@@ -594,6 +618,8 @@ Commands: Warrior. Reaction: -. Support: -. Combo: -.
 Max HP 353 · Max MP 54 · W.Atk 438 · W.Def 420 · M.Pow 394 · M.Res 369 · Speed 180 · Move 4 · Jump 2 · Evade 76 · EXP 0 · JP 0
 
 Commands: Fencer. Reaction: -. Support: -. Combo: -.
+
+Elements: all normal.
 
 | Equipped | Type | Stat values |
 |---|---|---|
@@ -622,6 +648,8 @@ Max HP 295 · Max MP 55 · W.Atk 415 · W.Def 389 · M.Pow 427 · M.Res 346 · S
 
 Commands: White Monk. Reaction: Counter. Support: -. Combo: -.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Brigandine | Clothing | defense +37, resistance +6 |
@@ -647,6 +675,8 @@ Commands: White Monk. Reaction: Counter. Support: -. Combo: -.
 Max HP 336 · Max MP 121 · W.Atk 387 · W.Def 452 · M.Pow 372 · M.Res 459 · Speed 156 · Move 3 · Jump 2 · Evade 56 · EXP 0 · JP 0
 
 Commands: Mog Knight. Reaction: -. Support: -. Combo: -.
+
+Elements: all normal.
 
 | Equipped | Type | Stat values |
 |---|---|---|
@@ -675,6 +705,8 @@ Max HP 281 · Max MP 231 · W.Atk 323 · W.Def 369 · M.Pow 458 · M.Res 389 · 
 
 Commands: White Mage. Reaction: -. Support: -. Combo: -.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Green Beret | Hat | defense +2, resistance +2, evade +2 |
@@ -701,6 +733,8 @@ Commands: White Mage. Reaction: -. Support: -. Combo: -.
 Max HP 250 · Max MP 261 · W.Atk 320 · W.Def 345 · M.Pow 472 · M.Res 525 · Speed 135 · Move 3 · Jump 2 · Evade 35 · EXP 0 · JP 0
 
 Commands: Black Mage. Reaction: -. Support: -. Combo: -.
+
+Elements: all normal.
 
 | Equipped | Type | Stat values |
 |---|---|---|
@@ -729,6 +763,8 @@ Max HP 387 · Max MP 57 · W.Atk 468 · W.Def 448 · M.Pow 414 · M.Res 396 · S
 
 Commands: Fencer. Reaction: Block Arrows. Support: -. Combo: -.
 
+Elements: all normal.
+
 | Equipped | Type | Stat values |
 |---|---|---|
 | Joyeuse | Rapier | attack +37, resistance +5, speed +2 |
@@ -755,6 +791,8 @@ Commands: Fencer. Reaction: Block Arrows. Support: -. Combo: -.
 Max HP 398 · Max MP 61 · W.Atk 464 · W.Def 457 · M.Pow 318 · M.Res 377 · Speed 156 · Move 4 · Jump 2 · Evade 61 · EXP 0 · JP 0
 
 Commands: Soldier. Reaction: -. Support: -. Combo: -.
+
+Elements: all normal.
 
 | Equipped | Type | Stat values |
 |---|---|---|
@@ -1820,13 +1858,13 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 
 ## Not yet decoded
 
-Of the 3,666 non-zero bytes in the save, 3,132 (85%) are decoded. The other 534 are listed below with what is known about each. Zero bytes are not counted.
+Of the 3,666 non-zero bytes in the save, 3,281 (89%) are decoded. The other 385 are listed below with what is known about each. Zero bytes are not counted.
 
 | Status | Bytes | Meaning |
 |---|---|---|
 | Working data | 40 | The game's own bookkeeping, not a record of play |
 | Likely purpose | 170 | A lead from the game code or a community source; values not decoded |
-| Unresolved | 324 | No confirmed meaning |
+| Unresolved | 175 | No confirmed meaning |
 
 | Where | Status | Bytes | What is known |
 |---|---|---|---|
@@ -1843,7 +1881,7 @@ Of the 3,666 non-zero bytes in the save, 3,132 (85%) are decoded. The other 534 
 | 0x2E3A to 0x2E3F | Likely purpose | 5 | Bit fields used by quest and rumour code. |
 | 0x2E54 to 0x2E70 | Likely purpose | 19 | Rewritten by one battle. Code picks some at random from 1 to 9 and compares them with law records; changing them did not alter the Law screen. |
 | 0x2FC0 to 0x2FC3 | Unresolved | 2 | Values read by many routines. |
-| Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14 | Unresolved | 168 | A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them. |
+| Unit records: 0x0C | Unresolved | 19 | 1 for every unit and monster seen. It comes just before the eight elemental affinities. |
 | Unit records: 0xFC, 0xFD | Likely purpose | 38 | Movement data read by battle code, next to Jump. |
 | Unit records: 0x104 | Likely purpose | 24 | A per-battle number. It was reset when a battle started in the emulator; its meaning is not confirmed. |
 | Unit records: 0x3D, 0xFB, 0x107 | Unresolved | 19 | No confirmed meaning. 0xFB changes from battle to battle and may be the unit's number in the last one. |
@@ -2051,7 +2089,7 @@ Offsets are from the start of each record. Fields not listed are undecoded.
 
 | Offset | Table | Fields used |
 |---|---|---|
-| `0x521A14` | Jobs, 52 bytes each | `0x0` name, `0x4` race, `0x10` command set, `0x28` Move, `0x2A` Evade, `0x2E` and `0x2F` ability range |
+| `0x521A14` | Jobs, 52 bytes each | `0x0` name, `0x4` race, `0x10` command set, `0x28` Move, `0x2A` Evade, `0x2E` and `0x2F` ability range, `0x12` a 32-bit word whose bits 3 to 26 are eight 3-bit elemental affinities |
 | `0x51D1A0` | Items, 32 bytes each | `0x0` name, `0x4` buy, `0x6` sell, `0x8` type, `0x10` to `0x17` attack, defence, power, resistance, speed, evade, move, jump, `0x1D` teaching group |
 | `0x51BB6C` onward | Abilities by race, 8 bytes each | `0x0` name, `0x6` kind, `0x7` AP cost divided by ten |
 | `0x520080` | Gear teaching groups, 20 bytes | count, then (job, ability index) pairs |
@@ -2118,6 +2156,8 @@ The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the R
 | Accept "You, Immortal" | Its entry's status became `0x00`, days `0xFF`, byte `0x4` `0x6A` and bytes `0x6` and `0x7` `0x0001`; one unit's `0x16` took the mission ID |
 | Read the clear condition of eight missions in the pub, plus two already seen | All ten match byte `0x1` divided by four, as days, battles or enemies |
 | Meet a clan on the road, set the enemies' health to zero and finish the battle | The battle was won, paying gil, an item, a law card and 50 AP. `0x1F6C` went from 212 to 213, the turn counts were cleared and the nine bytes at `0x0C` did not change |
+| Compare each combatant's bytes `0x0D` to `0x14` with its job record | All seven in the test battle match. In the ROM, Bomb absorbs fire and is weak to ice, the Ice Flan is the reverse, and the Vampire is weak to holy and absorbs dark |
+| Change one unit's equipment, then job | Re-equipping left the affinities alone. Changing job reset them to the new job's values and removed the equipment |
 | Compare memory after loading with the file | Differences are name pointers, a few header bytes, the seconds and short runs near `0x2C10` and `0x2F38` |
 
 ### Leads for the open items
@@ -2126,7 +2166,8 @@ For anyone who picks this up again. Values are from this save.
 
 | Item | What is known |
 |---|---|
-| Unit `0x0C` to `0x14` | Nine bytes, all 1 for every unit but Liza. ffta-tool calls them job mastery markers. |
+| Unit `0x0C` | 1 for every unit and monster seen, just before the affinities. |
+| Liza's affinities | Fire and Air immune, Earth, Lightning and Holy weak, Ice half, Dark absorbed. No job has this mix, so what set it is unknown. |
 | Unit `0x3D` | 5 for Shara and Littlevili, 6 for Nina, otherwise 0. |
 | Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. In an emulator battle against six enemies, the one unit deployed went from 1 to 6, so it may be a unit's number in the last battle. |
 | Unit `0xFC`, `0xFD` | `0xFC` is 1 except Nina (3). `0xFD` is mostly 2, 3 for both Snipers, 1 for Babus. Likely movement type and leap distance. |
@@ -2140,7 +2181,7 @@ For anyone who picks this up again. Values are from this save.
 
 - Visiting a second pub, to see whether they all list the same quests.
 - Fighting a battle with real attacks and abilities, to watch knockout counters and per-unit bytes. The one battle run here was won by editing enemy health.
-- Mastering an ability or changing a job, to watch the bytes at `0x0C`.
+- Testing the order of Air, Earth and Water, and what an affinity value of 4 does, with real attacks.
 - Longer stretches of travel, to watch dispatches finish and waiting quests return.
 - Dumping the cartridge again after playing, to see which bytes move.
 - Comparing knockouts, ability points and the armory with their screens.
@@ -2179,7 +2220,7 @@ These statuses are judgements and are weaker than the decoded values. Most have 
 
 - **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards, the battle counter, quest clear counts, laws in force, freed areas, Move, Jump and Evade. Cross-checked above, or read from the game's own code.
 - **Reasonable:** quest status and days (watched in the emulator over one trip), monster bank.
-- **Inferred:** the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
+- **Inferred:** that an affinity value of 4 means immune, the order of Air, Earth and Water, and the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
 - **Not established:** what the second knockout counter's targets have in common, most remaining event flags, and everything listed under "Not yet decoded". Each entry there carries a status and what is known.
 
@@ -2190,6 +2231,7 @@ Some layouts were first worked out on the European release. Values listed under 
 - **A false list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, not flags. The real flags were found later, in the game's code.
 - **A wrong unit name.** One recruit was listed as Elvos. The game shows Littlevili: that name comes from the story table, not the recruit table. Running the game caught it.
 - **A half-decoded byte counted as decoded.** Quest byte `0x1` holds the top bit of the mission ID, so it was counted as understood while its other bits, the clear count, were not.
+- **Elemental affinities taken for job mastery.** A community tool's label for `0x0C` to `0x14` was repeated here as a lead. The ROM's job records and monsters with known traits show that `0x0D` to `0x14` are elemental affinities.
 - **Quest days misread.** Every entry's day count was first reported as days left to take the quest. For entries with status `0x0C` it is a countdown until the entry is dropped. A community list's reading of byte `0x2` as an information fee status did not match either.
 - **A unit misidentified as Cid.** An earlier pass guessed from the job number. The ROM shows the job is Runeseeker, which makes the unit Babus.
 - **Abilities mastered without the AP.** 16 mastered flags have less stored AP than the ability costs, mostly on recruited units. The flag is treated as authoritative, on the assumption that they joined with the ability.

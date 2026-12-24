@@ -2334,6 +2334,16 @@
     "move": 5,
     "evade": 42,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Paladin",
      "Thief"
@@ -3547,6 +3557,16 @@
     "move": 6,
     "evade": 92,
     "jump": 4,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Thief",
      "Time Mage"
@@ -4328,6 +4348,16 @@
     "move": 4,
     "evade": 40,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Bishop",
      "Defender"
@@ -5025,6 +5055,16 @@
     "move": 4,
     "evade": 35,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Black Mage",
      "White Mage"
@@ -5863,6 +5903,16 @@
     "move": 5,
     "evade": 65,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Ninja",
      "Thief"
@@ -7076,6 +7126,16 @@
     "move": 5,
     "evade": 65,
     "jump": 4,
+    "elements": {
+     "Fire": "immune",
+     "Air": "immune",
+     "Earth": "weak",
+     "Water": "normal",
+     "Ice": "half",
+     "Lightning": "weak",
+     "Holy": "weak",
+     "Dark": "absorbs"
+    },
     "command_sets": [
      "Assassin",
      "Sniper"
@@ -7842,6 +7902,16 @@
     "move": 4,
     "evade": 62,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Runeseeker"
     ],
@@ -7948,6 +8018,16 @@
     "move": 4,
     "evade": 62,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Sniper"
     ],
@@ -8713,6 +8793,16 @@
     "move": 4,
     "evade": 64,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Sniper"
     ],
@@ -9478,6 +9568,16 @@
     "move": 3,
     "evade": 35,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Black Mage"
     ],
@@ -10690,6 +10790,16 @@
     "move": 4,
     "evade": 50,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Red Mage"
     ],
@@ -11455,6 +11565,16 @@
     "move": 4,
     "evade": 60,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Warrior"
     ],
@@ -12151,6 +12271,16 @@
     "move": 4,
     "evade": 76,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Fencer"
     ],
@@ -12916,6 +13046,16 @@
     "move": 4,
     "evade": 61,
     "jump": 3,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "White Monk"
     ],
@@ -13612,6 +13752,16 @@
     "move": 3,
     "evade": 56,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Mog Knight"
     ],
@@ -14393,6 +14543,16 @@
     "move": 3,
     "evade": 42,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "White Mage"
     ],
@@ -15158,6 +15318,16 @@
     "move": 3,
     "evade": 35,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Black Mage"
     ],
@@ -15995,6 +16165,16 @@
     "move": 4,
     "evade": 70,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Fencer"
     ],
@@ -16760,6 +16940,16 @@
     "move": 4,
     "evade": 61,
     "jump": 2,
+    "elements": {
+     "Fire": "normal",
+     "Air": "normal",
+     "Earth": "normal",
+     "Water": "normal",
+     "Ice": "normal",
+     "Lightning": "normal",
+     "Holy": "normal",
+     "Dark": "normal"
+    },
     "command_sets": [
      "Soldier"
     ],
@@ -28055,7 +28245,7 @@
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 534,
+   "unexplained_bytes": 385,
    "other_flags_set": 158,
    "entries": [
     {
@@ -28150,10 +28340,10 @@
      "bytes": "88 16 00 00"
     },
     {
-     "where": "Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14",
+     "where": "Unit records: 0x0C",
      "status": "Unresolved",
-     "note": "A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them.",
-     "count": 168,
+     "note": "1 for every unit and monster seen. It comes just before the eight elemental affinities.",
+     "count": 19,
      "bytes": ""
     },
     {

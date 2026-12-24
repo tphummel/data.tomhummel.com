@@ -294,6 +294,8 @@ def units(doc, d):
         doc.para(f"{stats} · EXP {u['exp']} · JP {u['judge_points']}")
         doc.para(f"Commands: {', '.join(u['command_sets']) or 'none'}. "
                  f"Reaction: {u['reaction']}. Support: {u['support']}. Combo: {u['combo']}.")
+        odd = [f"{e} {v}" for e, v in u["elements"].items() if v != "normal"]
+        doc.para(f"Elements: {', '.join(odd) if odd else 'all normal'}.")
         gear = []
         for name in u["equipment"]:
             i = items.get(name)

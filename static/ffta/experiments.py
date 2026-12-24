@@ -165,6 +165,25 @@ def main():
                                       for i in range(24)) if taken else 0,
     }
 
+    def job_elements(job):
+        packed = struct.unpack_from("<I", rom, decode.JOBS + 52 * job + 18)[0]
+        return [(packed >> 3 * k) & 7 for k in range(1, 9)]
+
+    # Re-equip an item, then change job, and watch Liza's affinities.
+    liza = 0x80 + LIZA * 0x108
+    page = UNIT_PAGE + ["tap RIGHT 6 40", "tap RIGHT 6 40", "tap RIGHT 6 60"]
+    e.run(page + ["tap A 6 90", "tap L 6 90", "tap A 6 120", "tap A 6 120", "dump equip.ram"])
+    e.run(page + ["tap DOWN 6 20", "tap DOWN 6 20", "tap A 6 150", "tap RIGHT 6 90", "tap A 6 120",
+                  "tap LEFT 6 40", "tap A 6 150", "tap A 6 150", "tap A 6 150", "dump job.ram"])
+    equip, job = e.read("equip.ram"), e.read("job.ram")
+    out["affinities"] = {
+        "liza_in_save": list(save[liza + 0x0D:liza + 0x15]),
+        "after_re_equipping": list(equip[liza + 0x0D:liza + 0x15]),
+        "job_before_and_after": [save[liza + 7], job[liza + 7]],
+        "after_changing_job": list(job[liza + 0x0D:liza + 0x15]),
+        "the_new_job_in_the_rom": job_elements(job[liza + 7]),
+    }
+
     # Meet a clan on the road, set the enemies' health to zero, and see what winning changes.
     e.run(["restore map.st", "tap RIGHT 50 30", "tap A 6 400", "tap B 6 90", "tap LEFT 50 20",
            "tap UP 15 40", "tap A 6 600", "run 300", "dump meet.ram"]
@@ -179,6 +198,9 @@ def main():
                                             for at in range(0x80, 0x80 + 24 * 0x108, 0x108)),
         "bytes_changed_in_the_saved_area": sum(a != b for a, b in zip(met[:0x2FC4], won[:0x2FC4])),
         "gil_gained": struct.unpack_from("<I", won, 0x1F64)[0] - struct.unpack_from("<I", met, 0x1F64)[0],
+        "enemies_matching_their_job_affinities": sum(
+            list(met[at + 0x0D:at + 0x15]) == job_elements(met[at + 7])
+            for at in range(0x2FC4, 0x2FC4 + 6 * 0x108, 0x108)),
         "units_with_changed_bytes_0x0C_to_0x14": sum(met[at + 0x0C:at + 0x15] != won[at + 0x0C:at + 0x15]
                                                     for at in range(0x80, 0x80 + 24 * 0x108, 0x108)),
     }
