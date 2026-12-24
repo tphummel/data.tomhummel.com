@@ -103,6 +103,10 @@ def build(save, appendix, screens=True):
             "# Metroid: Zero Mission\n\n" + " · ".join(f"**{k}:** {v}" for k, v in stats)
             + f"\n\nFigures above are file {main['slot']}.")
 
+    if appendix:
+        doc.raw('<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>',
+                "Have a save of your own? [Build a report from it](tool/index.html).")
+
     shots = [(n, c) for n, c in CAPTIONS if screens and (HERE / f"screens/{n}.png").exists()]
     if shots:
         doc.heading(2, "From the game")

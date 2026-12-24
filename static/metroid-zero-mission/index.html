@@ -32,6 +32,7 @@ details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em}
 </style></head><body><header><p class="kicker">Cartridge save report</p><h1>Metroid: Zero Mission</h1><dl><div><dt>Cleared on</dt><dd>Normal</dd></div><div><dt>Best clear</dt><dd>4:14:09</dd></div><div><dt>Items</dt><dd>53%</dd></div><div><dt>Time on file</dt><dd>4:09:02</dd></div><div><dt>Energy</dt><dd>599</dd></div><div><dt>Missiles</dt><dd>130</dd></div><div><dt>Files used</dt><dd>3</dd></div></dl><p class="kicker">Figures above are file A</p></header>
+<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
 <h2>From the game</h2>
 <div class="screens"><figure><img src="screens/title.png" width="480" height="320" alt="Title screen"><figcaption>Title screen</figcaption></figure><figure><img src="screens/files.png" width="480" height="320" alt="The three files on the file select screen"><figcaption>The three files on the file select screen</figcaption></figure><figure><img src="screens/ingame.png" width="480" height="320" alt="Where file A picks up"><figcaption>Where file A picks up</figcaption></figure><figure><img src="screens/map.png" width="480" height="320" alt="File A&#x27;s map screen"><figcaption>File A&#x27;s map screen</figcaption></figure><figure><img src="screens/status.png" width="480" height="320" alt="File A&#x27;s status screen"><figcaption>File A&#x27;s status screen</figcaption></figure></div>
 <h2 id="files">The three files</h2>
@@ -127,6 +128,10 @@ code{font-size:.9em}
 <tr>
 <td><code>screens/</code>, <code>screens.py</code>, <code>emu.c</code></td>
 <td>The screenshots, the script that captures them, and the small mGBA driver it uses.</td>
+</tr>
+<tr>
+<td><code>tool/</code></td>
+<td>A browser page that builds this report from any save, running <code>decode.py</code> and <code>render.py</code> with <a href="https://pyodide.org">Pyodide</a>. The save stays in the browser.</td>
 </tr>
 <tr>
 <td><code>README.md</code></td>
