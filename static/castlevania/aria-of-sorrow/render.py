@@ -96,8 +96,9 @@ def build(data, own=True):
         doc.table(["Item", *head], [[n, *[f[key][n] or "–" for f in files]]
                                     for n in top[key] if any(f[key][n] for f in files)], numeric=num)
     doc.heading(2, "Castle map")
-    doc.para("Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges "
-             "doors. Dots mark pickups not yet collected (hover for the name).")
+    doc.para("Visited squares are blue, unvisited ones pale; red squares are save rooms, yellow squares warp rooms, dashed edges "
+             "doors. Dots mark pickups not yet collected (hover for the name). "
+             "The separate block at the bottom left is part of the Chaotic Realm, which the game does not count.")
     cells = {(x, y): v for x, y, v in data["map"]["cells"]}
     for f in files:
         seen = {tuple(c) for c in f["visited"]}

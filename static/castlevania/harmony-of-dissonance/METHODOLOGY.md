@@ -30,22 +30,22 @@ come from the ROM. The map bits start 0x128 into the slot, as two 32-column
 halves of 40 rows, each row holding a Castle A word and a Castle B word.
 `verify.py` recomputes the 200.0% completion from them.
 
-### Screenshots
-
-Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
-artwork belongs to Konami.
-
 Boss Rush records follow the three slots: boss counts from `0xBF9` (31 means all) and times in
 frames from `0xC08`, five each for Easy, Normal and Hard. They match the game's score screen.
 
 The event flags start `0x3B0` into the slot; their names come from the randomizer. The saved position at
 `0x3A8` holds the castle and map square, and lands on a save room.
 
+### Screenshots
+
+Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
+artwork belongs to Konami.
+
 ### Limits
 
 - The inventory counts in the save leave out worn equipment; the counts here add it back.
 - Uncollected pickups rest on flag numbers from a randomizer project. Sub-weapons and button events are left out.
-- Warp rooms opened are not decoded.
+- Which warp rooms have been opened is not decoded.
 - No checksum has been identified.
 - The name's letter encoding (A = 2) is inferred from this save.
 

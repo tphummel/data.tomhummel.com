@@ -28,7 +28,7 @@ ITEM_GROUPS = (("items", 28), ("whip", 9), ("equipment", 128), ("spellbooks", 5)
 DROP_TYPES = {3: "items", 4: "whip", 5: "equipment", 6: "spellbooks", 7: "relics", 8: "furniture"}
 FIRST_SLOT, SLOT_SIZE, SLOTS = 0x10, 0x3F8, 3
 # Offsets are within a slot. Player values: working-memory address minus 0x02018770.
-# Map, flags and boss values: address plus 0x9C.
+# Map, flags and boss values: offset within working memory (address minus 0x02000000) plus 0x9C.
 SUBWEAPONS = ["none", "Knife", "Axe", "Cross", "Holy Water", "Holy Book", "Sacred Fist", "Shuriken"]
 BOSSES = ["Giant Bat", "Skull Knight", "Living Armor", "Golem", "Minotaur", "Devil", "Giant Merman", "Max Slimer",
           "Peeping Big", "Legion (saint)", "Shadow", "Minotaur Lv2", "Legion (corpse)", "Talos", "Death",

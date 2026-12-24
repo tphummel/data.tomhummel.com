@@ -30,7 +30,7 @@ def build(data, own=True):
     if own:
         doc.screens(HERE, [
             ("title", "Title screen"),
-            ("action", "Juste fighting a Peeping Eye in the Clock Tower"),
+            ("action", "Juste fighting a Peeping Eye in the Sky Walkway and Chapel of Dissonance"),
             ("status", "TOM's status screen"),
             ("map", "The in-game map of Castle B"),
             ("boss-rush", "Boss Rush records, Easy"),
@@ -73,7 +73,7 @@ def build(data, own=True):
         doc.heading(2, "Items" + of)
         doc.table(["Item", "Count"], [[n, v] for n, v in f["items"].items() if v], numeric=(1,))
         doc.heading(2, "Castle maps" + of)
-        doc.para("Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed "
+        doc.para("Visited squares are blue, unvisited ones pale; red squares are save rooms, yellow squares warp rooms, dashed "
                  "edges doors.")
         cells = {(x, y): v for x, y, v in data["map"]["cells"]}
         for name, key in (("Castle A", "castle_a"), ("Castle B", "castle_b")):

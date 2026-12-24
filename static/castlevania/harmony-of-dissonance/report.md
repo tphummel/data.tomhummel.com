@@ -19,9 +19,9 @@ Have a save of your own? [Build a report from it](tool/index.html).
 
 *Title screen*
 
-![Juste fighting a Peeping Eye in the Clock Tower](screens/action.png)
+![Juste fighting a Peeping Eye in the Sky Walkway and Chapel of Dissonance](screens/action.png)
 
-*Juste fighting a Peeping Eye in the Clock Tower*
+*Juste fighting a Peeping Eye in the Sky Walkway and Chapel of Dissonance*
 
 ![TOM's status screen](screens/status.png)
 
@@ -278,7 +278,7 @@ The records on the game's score screen. They belong to the cartridge, not to a f
 
 ## Castle maps
 
-Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges doors.
+Visited squares are blue, unvisited ones pale; red squares are save rooms, yellow squares warp rooms, dashed edges doors.
 
 ### Castle A: 674 of 674 squares
 
@@ -294,69 +294,69 @@ Visited squares are filled; red squares are save rooms, yellow squares warp room
 
 | Event | Set |
 |---|---|
-| Pressed shrine A button | yes |
-| Pressed clock A button | yes |
-| Pressed top A button | yes |
-| Pressed skeleton A mimic button | yes |
+| Pressed Shrine A button | yes |
+| Pressed Clock A button | yes |
+| Pressed Top A button | yes |
+| Pressed Skeleton A mimic button | yes |
 | Hard mode | no |
-| Defeated dracula wraith 2 | no |
+| Defeated Dracula Wraith 2 | no |
 | Unlocked floodgate | yes |
-| Pressed luminous B crate button | yes |
-| Rode luminous B elevator | yes |
-| Broke luminous A warp room crushing stone wall | yes |
-| Hammered bronze guarder | yes |
-| Lowered clock B crankshaft | yes |
+| Pressed Luminous B crate button | yes |
+| Rode Luminous B elevator | yes |
+| Broke Luminous A warp room crushing stone wall | yes |
+| Hammered Bronze Guarder | yes |
+| Lowered Clock B crankshaft | yes |
 | Met merchant once | yes |
-| Broke walkway B pre shadow crushing stone wall | yes |
-| Unlocked mk bracelet doors | yes |
-| Broke top A stairs crushing stone wall | yes |
-| Unlocked treasury lower lure door | yes |
-| Unlocked marble top skull doors | yes |
-| Unlocked wailing treasury skull doors | yes |
-| Unlocked treasury upper lure door | yes |
-| Broke entrance A sub shaft upper crushing stone wall | yes |
-| Broke entrance A sub shaft lower crushing stone wall | yes |
-| Broke entrance B sub shaft upper crushing stone wall | yes |
-| Broke entrance B sub shaft lower crushing stone wall | yes |
-| Broke entrance ramp statue | yes |
-| Broke skeleton B lower crushing stone wall | yes |
-| Broke skeleton B crocomire logs | yes |
-| Broke aqueduct lower crushing stone wall | yes |
-| Rolled skeleton B giant skull | yes |
-| Broke skeleton B rock logs | yes |
-| Cutscene evil maxims introduction | yes |
-| Saw entrance drawbridge raise | yes |
+| Broke Walkway B before Shadow crushing stone wall | yes |
+| Unlocked MK bracelet doors | yes |
+| Broke Top A stairs crushing stone wall | yes |
+| Unlocked Treasury lower lure door | yes |
+| Unlocked Marble Top skull doors | yes |
+| Unlocked wailing Treasury skull doors | yes |
+| Unlocked Treasury upper lure door | yes |
+| Broke Entrance A sub shaft upper crushing stone wall | yes |
+| Broke Entrance A sub shaft lower crushing stone wall | yes |
+| Broke Entrance B sub shaft upper crushing stone wall | yes |
+| Broke Entrance B sub shaft lower crushing stone wall | yes |
+| Broke Entrance ramp statue | yes |
+| Broke Skeleton B lower crushing stone wall | yes |
+| Broke Skeleton B Crocomire logs | yes |
+| Broke Aqueduct lower crushing stone wall | yes |
+| Rolled Skeleton B giant skull | yes |
+| Broke Skeleton B rock logs | yes |
+| Cutscene Evil Maxim's introduction | yes |
+| Saw Entrance drawbridge raise | yes |
 | Cutscene castle arrival | yes |
-| Cutscene maxim feels dazed | yes |
-| Cutscene maxims confession | yes |
-| Cutscene deaths castles explanation | yes |
-| Cutscene evil maxim summons shadow | yes |
-| Cutscene maxim gives bracelet | yes |
-| Cutscene death kidnaps lydie | yes |
-| Cutscene death pre fight | yes |
-| Cutscene center A maxim pre fight | no |
-| Cutscene deaths introduction | yes |
-| Cutscene center B maxim pre fight | no |
-| Cutscene medium ending maxims death | no |
-| Cutscene worst ending maxims death | no |
-| Defeated maxim with bracelets | no |
+| Cutscene Maxim feels dazed | yes |
+| Cutscene Maxim's confession | yes |
+| Cutscene Death's explanation of the castles | yes |
+| Cutscene Evil Maxim summons shadow | yes |
+| Cutscene Maxim gives bracelet | yes |
+| Cutscene Death kidnaps Lydie | yes |
+| Cutscene Death pre fight | yes |
+| Cutscene Center A Maxim pre fight | no |
+| Cutscene Death's introduction | yes |
+| Cutscene Center B Maxim pre fight | no |
+| Cutscene medium ending, Maxim's death | no |
+| Cutscene worst ending, Maxim's death | no |
+| Defeated Maxim with bracelets | no |
 | Cutscene ending outside | no |
-| Unlocked entrance lure door | yes |
+| Unlocked Entrance lure door | yes |
 | Visited furniture room once | yes |
 | Changed castles once | yes |
-| Broke top A attic crush boots ceiling | yes |
-| Broke top B attic crush boots ceiling | yes |
-| Broke top A stairs crush boots ceiling | yes |
-| Broke top B stairs crush boots ceiling | yes |
-| Broke entrance B gatehouse crush boots ceiling | yes |
-| Opened center A floor gate | yes |
-| Opened center B floor gate | yes |
-| Destroyed gate guarder boulder | yes |
-| Destroyed guardian armor | yes |
-| Changed castles once after death explanation | yes |
-| Defeated maxim | no |
-| Defeated dracula wraith 1 | no |
-| Broke entrance A gatehouse crush boots ceiling | yes |
+| Broke Top A attic Crush Boots ceiling | yes |
+| Broke Top B attic Crush Boots ceiling | yes |
+| Broke Top A stairs Crush Boots ceiling | yes |
+| Broke Top B stairs Crush Boots ceiling | yes |
+| Broke Entrance B gatehouse Crush Boots ceiling | yes |
+| Opened Center A Floor Gate | yes |
+| Opened Center B Floor Gate | yes |
+| Destroyed Gate Guarder boulder | yes |
+| Destroyed Guardian Armor | yes |
+| Changed castles once after Death explanation | yes |
+| Defeated Maxim | no |
+| Defeated Dracula Wraith 1 | no |
+| Broke Entrance A gatehouse Crush Boots ceiling | yes |
 
 ## Bestiary
 
@@ -639,22 +639,22 @@ come from the ROM. The map bits start 0x128 into the slot, as two 32-column
 halves of 40 rows, each row holding a Castle A word and a Castle B word.
 `verify.py` recomputes the 200.0% completion from them.
 
-### Screenshots
-
-Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
-artwork belongs to Konami.
-
 Boss Rush records follow the three slots: boss counts from `0xBF9` (31 means all) and times in
 frames from `0xC08`, five each for Easy, Normal and Hard. They match the game's score screen.
 
 The event flags start `0x3B0` into the slot; their names come from the randomizer. The saved position at
 `0x3A8` holds the castle and map square, and lands on a save room.
 
+### Screenshots
+
+Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
+artwork belongs to Konami.
+
 ### Limits
 
 - The inventory counts in the save leave out worn equipment; the counts here add it back.
 - Uncollected pickups rest on flag numbers from a randomizer project. Sub-weapons and button events are left out.
-- Warp rooms opened are not decoded.
+- Which warp rooms have been opened is not decoded.
 - No checksum has been identified.
 - The name's letter encoding (A = 2) is inferred from this save.
 

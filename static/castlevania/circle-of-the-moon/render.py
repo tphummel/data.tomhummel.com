@@ -39,7 +39,7 @@ def build(data, own=True):
             ("title", "Title screen"),
             ("action", "Nathan's whip landing on a poltergeist, just outside the save room"),
             ("status", "TOM's status screen"),
-            ("map", "The in-game map, 100.0%"),
+            ("map", "The in-game map, every square visited"),
         ])
 
     doc.heading(2, "The files")
@@ -96,8 +96,8 @@ def build(data, own=True):
                if any(n in f["inventory"] for f in files)], numeric=range(1, len(files) + 1))
 
     doc.heading(2, "Explored maps")
-    doc.para("Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges "
-             "doors. Dots mark where the file was saved and any breakable walls not yet broken. Layout and walls are read from the ROM.")
+    doc.para("Visited squares are blue, unvisited ones pale; red squares are save rooms, yellow squares warp rooms, dashed edges "
+             "doors and broken walls. Dots mark where the file was saved and any breakable walls not yet broken. Layout and walls are read from the ROM.")
     for f in files:
         seen = {tuple(c) for c in f["visited"]}
         here = tuple(f["saved_at"])
@@ -137,7 +137,8 @@ def build(data, own=True):
             rows.append(["DSS", f"{100 - len(f['combos'])} card combinations", "see the combinations table"])
         doc.table(["Kind", "What", "How or where"], rows)
         doc.heading(3, f"{f['name']}: equipment not held")
-        doc.table(["Item", "How to get it"], [[n, how_to_get(n, NAMES["enemies"])]
+        doc.table(["Item", "How to get it"], [[n, "the Battle Arena reward" if n == "Shinning Armor"
+                                               else how_to_get(n, NAMES["enemies"])]
                                               for n in NAMES["equipment"][:40] if n not in f["inventory"]])
     return doc
 

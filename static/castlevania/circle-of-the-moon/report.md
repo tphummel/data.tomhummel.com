@@ -27,9 +27,9 @@ Have a save of your own? [Build a report from it](tool/index.html).
 
 *TOM's status screen*
 
-![The in-game map, 100.0%](screens/map.png)
+![The in-game map, every square visited](screens/map.png)
 
-*The in-game map, 100.0%*
+*The in-game map, every square visited*
 
 ## The files
 
@@ -209,7 +209,7 @@ Counts held, including what is worn. A dash means none.
 
 ## Explored maps
 
-Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges doors. Dots mark where the file was saved and any breakable walls not yet broken. Layout and walls are read from the ROM.
+Visited squares are blue, unvisited ones pale; red squares are save rooms, yellow squares warp rooms, dashed edges doors and broken walls. Dots mark where the file was saved and any breakable walls not yet broken. Layout and walls are read from the ROM.
 
 ### File 1: TOM, 980 squares
 
@@ -343,7 +343,7 @@ Cards and equipment come from enemy drops read from the ROM. The save does not r
 | Mirror Armor | dropped by Devil |
 | Needle Armor | dropped by Nightmare |
 | Dark Armor | dropped by Lilim |
-| Shinning Armor | no drop or placed copy found |
+| Shinning Armor | the Battle Arena reward |
 | Rainbow Robe | dropped by Poison Armor, Forest Armor, Ice Demon |
 | Magic Robe | dropped by Witch, Alraune |
 | Sage Robe | dropped by Lilith |
@@ -388,7 +388,8 @@ of squares in the map bitfield, for both files.
 
 `verify.py` also checks each slot's checksum (the byte sum of the slot, kept in
 byte 9), that the ROM's equipment bonus table explains the gap between base and
-equipped stats, and that the selected DSS cards are held. The ROM also says what
+equipped stats, that the selected DSS cards are held and every used pairing is of cards held, that the
+visited squares are all rooms in the layout, and that the saved room is a save room. The ROM also says what
 kind of item each uncollected pickup is.
 
 The castle layout, with its walls, doors, save and warp rooms, is read from the ROM table at `0x0D9B3C`,
@@ -400,13 +401,13 @@ The 100 bytes at `0x320` record the DSS card pairings used, at `(action card - 1
 This was read from the code that writes them and checked in the emulator: clearing one byte turns that
 pairing's description on the DSS screen into `???`.
 
+Enemy drops are read from the ROM's enemy table at `0xCB2C4` (located by the randomizer), with enemy
+names from the same project.
+
 ### Screenshots
 
 Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
 artwork belongs to Konami.
-
-Enemy drops are read from the ROM's enemy table at `0xCB2C4` (located by the randomizer), with enemy
-names from the same project.
 
 ### Limits
 
@@ -423,7 +424,7 @@ Offsets are within a slot. Everything non-zero that the report does not use:
 | `0x000` | `FF` in both files. Unknown. |
 | `0x009` | The slot checksum, verified. |
 | `0x00A` | `04` in both files, and the same after the save's header text. Unknown. |
-| `0x00B`-`0x012` | Event flags numbered below the pickups (`0x00`-`0x34`). Not named. |
+| `0x00C`-`0x012` | Event flags numbered below the pickups (`0x00`-`0x34`). Not named. |
 | `0x0AA`-`0x0AB` | `01 00` in both files. Unknown. |
 | `0x2C6`, `0x2CE`, `0x2D4` | Current HP, MP and Hearts; the report gives the maximums. |
 | `0x2E0`, `0x2E8`, `0x2F0`, `0x2F8` | Further copies of the four stats. |

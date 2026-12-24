@@ -77,42 +77,42 @@ Have a save of your own? [Build a report from it](tool/index.html).
 | Event | File 1: TOM |
 |---|---|
 | Prologue done | yes |
-| Met graham | yes |
-| Met yoko | yes |
-| Met j | yes |
-| Graham claims dracula | yes |
+| Met Graham | yes |
+| Met Yoko | yes |
+| Met J | yes |
+| Graham claims Dracula | yes |
 | Yoko plans trap | yes |
 | Yoko rescued | yes |
 | J regains memories | yes |
 | Graham battle started | yes |
 | Julius battle started | yes |
 | Julius battle ended | yes |
-| Chaotic realm messages | no |
+| Chaotic Realm messages | no |
 | Returned home | no |
 | Ending seen | no |
-| Met hammer | yes |
+| Met Hammer | yes |
 | Hammer talk met | yes |
 | Hammer talk trap | no |
 | Hammer talk rescue | yes |
 | Hammer talk awakened | no |
 | Mina talk prologue | no |
-| Mina talk hammer | yes |
+| Mina talk Hammer | yes |
 | Mina talk rescue | yes |
 | Mina talk awakened | no |
-| Mina talk graham | no |
-| Unconscious yoko | no |
+| Mina talk Graham | no |
+| Unconscious Yoko | no |
 | Warp room used | yes |
 | Soma awakened | yes |
 | Mina talk items | yes |
-| Floating garden room1 | yes |
-| Floating garden room5 | yes |
-| Wrecking ball hit arena 09 | yes |
-| Wrecking ball hit top floor 18 | yes |
+| Floating Garden room 1 | yes |
+| Floating Garden room 5 | yes |
+| Wrecking ball hit in The Arena 9 | yes |
+| Wrecking ball hit on Top Floor 18 | yes |
 | Input challenge solved | yes |
-| Floor switch forbidden 01 | yes |
+| Floor switch in Forbidden Area 1 | yes |
 | Headhunter room cleared | yes |
 | Julius room cleared | yes |
-| Chaotic realm portal arrived | yes |
+| Chaotic Realm portal arrived | yes |
 
 | Breakable wall | File 1: TOM |
 |---|---|
@@ -392,7 +392,7 @@ The number held of each item at the time of saving. Items never found and items 
 
 ## Castle map
 
-Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges doors. Dots mark pickups not yet collected (hover for the name).
+Visited squares are blue, unvisited ones pale; red squares are save rooms, yellow squares warp rooms, dashed edges doors. Dots mark pickups not yet collected (hover for the name). The separate block at the bottom left is part of the Chaotic Realm, which the game does not count.
 
 ### TOM: 100.0% (848 squares)
 
@@ -661,7 +661,8 @@ Nothing decoded in this report comes from that copy.
 
 ### Limits
 
-- Chaotic Realm is not on the map: the save does not record it.
+- The save records 40 rows of the map. Part of the Chaotic Realm falls inside them and is drawn as 35
+  unvisited squares, which the game does not count; the rest of the realm lies below and is not drawn.
 - A pickup's square is worked out from its position in the room.
 - The name's letter encoding (A = 2) is inferred from this save.
 

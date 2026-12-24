@@ -22,13 +22,15 @@ dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mut
 dd{margin:0;font-size:1.4rem;font-variant-numeric:tabular-nums}
 nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0}
 .scroll{overflow-x:auto}
+#appendix table{display:block;overflow-x:auto}
+code{overflow-wrap:anywhere}
 table{border-collapse:collapse;width:100%;background:var(--card);margin:.6em 0;font-size:.9rem}
 th,td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top}
 th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
 .n{text-align:right;font-variant-numeric:tabular-nums}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;white-space:pre-wrap;font-size:.8rem}
 svg{width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px}
-svg .v{fill:var(--accent)}
+svg .v{fill:#3f63b8}
 svg .u{fill:var(--line)}
 svg .s{fill:#c0392b}
 svg .w{fill:#d4a017}

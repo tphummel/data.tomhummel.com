@@ -41,7 +41,8 @@ Nothing decoded in this report comes from that copy.
 
 ### Limits
 
-- Chaotic Realm is not on the map: the save does not record it.
+- The save records 40 rows of the map. Part of the Chaotic Realm falls inside them and is drawn as 35
+  unvisited squares, which the game does not count; the rest of the realm lies below and is not drawn.
 - A pickup's square is worked out from its position in the room.
 - The name's letter encoding (A = 2) is inferred from this save.
 
