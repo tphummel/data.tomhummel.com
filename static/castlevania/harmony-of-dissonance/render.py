@@ -13,11 +13,10 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
-from report import Doc  # noqa: E402
+from report import Doc, how_to_get  # noqa: E402
 
 yes = lambda v: "yes" if v else "no"
 have = lambda d: sum(1 for v in d.values() if v)
-missing = lambda d: ", ".join(k for k, v in d.items() if not v) or "nothing"
 def main():
     data = json.loads((HERE / "data/save.json").read_text())
     files = data["files"]
@@ -32,7 +31,34 @@ def main():
         ("action", "Juste fighting a Peeping Eye in the Clock Tower"),
         ("status", "TOM's status screen"),
         ("map", "The in-game map of Castle B"),
+        ("boss-rush", "Boss Rush records, Easy"),
     ])
+
+    everywhere = [(p["what"], p["where"]) for p in json.loads((HERE / "locations.json").read_text())]
+    doc.heading(2, "What is left for 100%")
+    doc.para("The game's own figures are done: 200.0% completion and every boss. What remains is the bestiary "
+             "and the collections. The save does not record what has ever been held, so equipment that was "
+             "used up or sold is listed too.")
+    for f in files:
+        waiting = [(p["what"], p["where"]) for p in f["pickups_missing"]]
+        doc.heading(3, f"{f['name']}: still to do")
+        rows = [["Bestiary", e["name"], "not yet defeated; where it lives is not decoded"]
+                for e in f["bestiary"] if not e["defeated"]]
+        rows += [["Pickup", w, place] for w, place in waiting]
+        doc.table(["Kind", "What", "Where"], rows)
+        doc.heading(3, f"{f['name']}: equipment not held")
+        doc.table(["Item", "How to get it"], [[n, how_to_get(n, f["bestiary"], waiting, everywhere)]
+                                              for n, v in f["equipment"].items() if not v])
+        drops = [[e["name"], e[k]] for e in f["bestiary"] for k, g in (("drop1", "got1"), ("drop2", "got2"))
+                 if e[k] and not e[g]]
+        doc.heading(3, f"{f['name']}: drops never obtained ({len(drops)})")
+        doc.table(["Enemy", "Drop"], drops)
+
+    doc.heading(2, "Boss Rush records")
+    doc.para("The records on the game's score screen. They belong to the cartridge, not to a file.")
+    doc.table(["Difficulty", "Rank", "Bosses beaten", "Time"],
+              [[level, r["rank"], r["bosses"], r["time"]]
+               for level, records in data["boss_rush"].items() for r in records if r["time"]], numeric=(1, 2, 3))
 
     for f in files:
         doc.heading(2, f"File {f['file']}: {f['name']}")
@@ -48,7 +74,6 @@ def main():
                 ("Enemies defeated", "defeated"), ("First drop obtained", "drop1"),
                 ("Second drop obtained", "drop2"), ("Bosses defeated", "bosses")]
         doc.table(["Collection", "Have", "Of"], [[t, have(f[k]), len(f[k])] for t, k in sets], numeric=(1, 2))
-        doc.para(f"The one enemy missing from the bestiary: {missing(f['defeated'])}.")
         doc.heading(2, "Relics, books, whip and furniture")
         for title, key in sets[:4]:
             doc.heading(3, title)
@@ -56,8 +81,6 @@ def main():
         doc.heading(2, "Equipment")
         doc.heading(3, f"Held ({have(f['equipment'])})")
         doc.table(["Item", "Count"], [[n, v] for n, v in f["equipment"].items() if v], numeric=(1,))
-        doc.heading(3, f"Not held ({len(f['equipment']) - have(f['equipment'])})")
-        doc.para("Not in the inventory at this save. It may never have been found, or was sold. " + missing(f["equipment"]) + ".")
         doc.heading(2, "Items")
         doc.table(["Item", "Count"], [[n, v] for n, v in f["items"].items() if v], numeric=(1,))
         doc.heading(2, "Castle maps")
@@ -78,10 +101,6 @@ def main():
                   [[e["id"] + 1, e["name"], yes(e["defeated"]), e["level"], e["hp"], e["exp"], e["attack"],
                     e["defense"], got(e, "drop1", "got1"), got(e, "drop2", "got2")] for e in f["bestiary"]],
                   numeric=(0, 3, 4, 5, 6, 7))
-        doc.heading(2, "Pickups not collected")
-        doc.para(f"{len(f['pickups_missing'])} of {f['pickups_total']} one-off pickups have no collected flag. "
-                 "Sub-weapons are not counted.")
-        doc.table(["Pickup", "Where"], [[p["what"], p["where"]] for p in f["pickups_missing"]])
     doc.write(HERE, "Harmony of Dissonance")
 
 

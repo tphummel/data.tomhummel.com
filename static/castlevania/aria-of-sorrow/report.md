@@ -30,6 +30,102 @@
 
 *The in-game map, 100.0% (staged: see the appendix)*
 
+## What is left for 100%
+
+The map is done. What remains is souls, the bestiary and the collections. The save does not record what has ever been held, so equipment that was used up or sold is listed too.
+
+### TOM: still to do
+
+| Kind | What | How or where |
+|---|---|---|
+| Soul | Hippogryph | lying in Top Floor, room 6 |
+| Bestiary | Chaos | not yet recorded as defeated |
+| Pickup | Lance | Castle Corridor, room 9 |
+| Pickup | Cutall | Dance Hall, room 6 |
+| Pickup | Vjaya | Castle Corridor, room 2 |
+| Pickup | Bamboo Sword | Chapel, room 3 |
+| Pickup | Yasutsuna | Castle Corridor, room 25 |
+| Pickup | Death's Sickle | Clock Tower, room 19 (Hard mode) |
+| Pickup | Armor of Fire | Castle Corridor, room 38 |
+| Pickup | Mind Up | Castle Corridor, room 11 |
+| Pickup | High Potion | Dance Hall, room 8 |
+| Pickup | Uncurse Potion | Study, room 2 |
+| Pickup | gold | Chapel, room 8 |
+
+### TOM: weapons, armor and accessories not held
+
+| Item | How to get it |
+|---|---|
+| Knife | no drop or placed copy found |
+| Baselard | dropped by Zombie, Evil Butcher |
+| Gladius | dropped by Manticore |
+| Gram | no drop or placed copy found |
+| Durandal | dropped by Giant Skeleton |
+| Vjaya | lying in Castle Corridor, room 2 |
+| Scimitar | no drop or placed copy found |
+| Claymore | no drop or placed copy found |
+| Great Sword | dropped by Great Armor |
+| Ascalon | no drop or placed copy found |
+| Final Sword | dropped by Final Guard |
+| Bamboo Sword | lying in Chapel, room 3 |
+| Katana | no drop or placed copy found |
+| Onikiri | dropped by Cagnazzo |
+| Yasutsuna | lying in Castle Corridor, room 25 |
+| Muramasa | dropped by Lubicant |
+| Warhammer | no drop or placed copy found |
+| Battle Axe | dropped by Minotaur, Red Minotaur |
+| Death's Sickle | lying in Clock Tower, room 19 |
+| Cutall | lying in Dance Hall, room 6 |
+| Spear | dropped by Winged Skeleton |
+| Partizan | dropped by Valkyrie |
+| Gabolg | dropped by Witch |
+| Mach Punch | dropped by Werejaguar |
+| Whip Knuckle | dropped by Weretiger |
+| Poison Fist | dropped by Skull Millione |
+| Positron Rifle | no drop or placed copy found |
+| Valmanway | no drop or placed copy found |
+| Casual Clothes | no drop or placed copy found |
+| War Fatigues | no drop or placed copy found |
+| Soldier Uniform | no drop or placed copy found |
+| Silver Plate | no drop or placed copy found |
+| Gold Plate | dropped by Final Guard |
+| Demon's Mail | dropped by Demon Lord |
+| Armor of Fire | lying in Castle Corridor, room 38 |
+| Blocking Mail | dropped by Dead Crusader |
+| Army Jacket | dropped by Zombie Officer |
+| Flame Necklace | dropped by Curly |
+
+### TOM: drops never obtained (26)
+
+| Enemy | Drop |
+|---|---|
+| Killer Fish | Tasty Meat |
+| Durga | Coffee |
+| Evil Butcher | Baselard |
+| Quezlcoatl | Ancient Belt |
+| Ghost Dancer | Tea |
+| Waiter Skeleton | Beef Curry |
+| Chronomage | Pudding |
+| Valkyrie | Iron Plate |
+| Curly | Flame Necklace |
+| Cockatrice | Potion |
+| Devil | High Mind Up |
+| Golem | High Potion |
+| Manticore | Gladius |
+| Man-Eater | Rahab's Sword |
+| Triton | Potato Pancake |
+| Big Golem | Milican's Sword |
+| Arc Demon | High Mind Up |
+| Cagnazzo | Onikiri |
+| Alura Une | Melon |
+| Flesh Golem | Spoiled Milk |
+| Weretiger | Whip Knuckle |
+| Giant Skeleton | Durandal |
+| Stolas | High Potion |
+| Basilisk | Milican's Sword |
+| Demon Lord | Demon's Mail |
+| Final Guard | Final Sword |
+
 ## The files
 
 |  | File 1: TOM |
@@ -48,6 +144,7 @@
 | INT | 122 |
 | LCK | 70 |
 | Souls gained, lifetime counter | 466 |
+| Boss Rush best | 05:42:76 |
 | Soul kinds held | 119/120 |
 | Equipped: weapon | Claimh Solais |
 | Equipped: armor | Death's Robe |
@@ -258,8 +355,6 @@ The number held of each item at the time of saving. Items never found and items 
 | Handgun | 1 |
 | Silver Gun | 1 |
 
-Not held by TOM: Knife, Baselard, Gladius, Gram, Durandal, Vjaya, Scimitar, Claymore, Great Sword, Ascalon, Final Sword, Bamboo Sword, Katana, Onikiri, Yasutsuna, Muramasa, Warhammer, Battle Axe, Death's Sickle, Cutall, Spear, Partizan, Gabolg, Mach Punch, Whip Knuckle, Poison Fist, Positron Rifle, Valmanway.
-
 ### Armor and accessories (TOM: 35/45 kinds)
 
 | Item | File 1: TOM |
@@ -300,8 +395,6 @@ Not held by TOM: Knife, Baselard, Gladius, Gram, Durandal, Vjaya, Scimitar, Clay
 | Gold Ring | 1 |
 | Chaos Ring | 1 |
 
-Not held by TOM: Casual Clothes, War Fatigues, Soldier Uniform, Silver Plate, Gold Plate, Demon's Mail, Armor of Fire, Blocking Mail, Army Jacket, Flame Necklace.
-
 ### Consumables and key items (TOM: 13/32 kinds)
 
 | Item | File 1: TOM |
@@ -320,8 +413,6 @@ Not held by TOM: Casual Clothes, War Fatigues, Soldier Uniform, Silver Plate, Go
 | CASTLE MAP 2 | 1 |
 | CASTLE MAP 3 | 2 |
 
-Not held by TOM: Potion, High Potion, Meat Strip, Tasty Meat, Potato Pancake, Beef Curry, Ramen, Cream Soda, Cream Puff, Milk, Coffee, Tea, Pudding, Strawberry, Melon, Grapes, Rotten Meat, Spoiled Milk, Skull Key.
-
 ## Castle map
 
 Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges doors. Dots mark pickups not yet collected (hover for the name).
@@ -329,23 +420,6 @@ Visited squares are filled; red squares are save rooms, yellow squares warp room
 ### TOM: 100.0% (848 squares)
 
 *(TOM's map: the map is drawn in index.html)*
-
-### Pickups not collected (12 of 121)
-
-| Pickup | Where | Needs |
-|---|---|---|
-| Hippogryph (soul) | Top Floor, room 6 | – |
-| Lance | Castle Corridor, room 9 | – |
-| Cutall | Dance Hall, room 6 | – |
-| Vjaya | Castle Corridor, room 2 | – |
-| Bamboo Sword | Chapel, room 3 | – |
-| Yasutsuna | Castle Corridor, room 25 | – |
-| Death's Sickle | Clock Tower, room 19 | Hard mode |
-| Armor of Fire | Castle Corridor, room 38 | – |
-| Mind Up | Castle Corridor, room 11 | – |
-| High Potion | Dance Hall, room 8 | – |
-| Uncurse Potion | Study, room 2 | – |
-| gold | Chapel, room 8 | – |
 
 Warp rooms opened: 8. Breakable walls broken: 11 of 13.
 

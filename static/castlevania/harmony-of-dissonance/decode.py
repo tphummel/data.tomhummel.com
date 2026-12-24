@@ -129,6 +129,21 @@ def decode_slot(s, number, rom):
     }
 
 
+def boss_rush(raw):
+    """The score screen: five records each for Easy, Normal and Hard. Boss
+    counts from 0xBF9 (31 means all of them), times in frames from 0xC08."""
+    records = {}
+    for k, level in enumerate(("Easy", "Normal", "Hard")):
+        records[level] = []
+        for rank in range(5):
+            i = 5 * k + rank
+            count, frames = raw[0xBF9 + i], struct.unpack_from("<I", raw, 0xC08 + 4 * i)[0]
+            cs = frames % 60 * 100 // 60
+            records[level].append({"rank": rank + 1, "bosses": "all" if count == 31 else count,
+                                   "time": f"{frames // 3600:02}:{frames // 60 % 60:02}:{cs:02}" if count else ""})
+    return records
+
+
 def decode(raw, rom):
     if not raw.startswith(b"CASTLEVANIA1"):
         sys.exit("not a Harmony of Dissonance save")
@@ -137,7 +152,7 @@ def decode(raw, rom):
         s = raw[FIRST_SLOT + n * SLOT_SIZE:FIRST_SLOT + (n + 1) * SLOT_SIZE]
         if any(s):
             files.append(decode_slot(s, n + 1, rom))
-    return {"files": files, "map": {"cells": [[x, y, v] for (x, y), v in rom.cells.items()], "edges": rom.edges}}
+    return {"files": files, "boss_rush": boss_rush(raw), "map": {"cells": [[x, y, v] for (x, y), v in rom.cells.items()], "edges": rom.edges}}
 
 
 def main():

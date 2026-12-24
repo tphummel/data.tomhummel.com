@@ -84,6 +84,23 @@ def visited_cells(data, rows=40, pair=0):
             if bit(data[((x >> 5) * rows + y) * 8 + 4 * pair:], x & 31)}
 
 
+def plain(name):
+    """A name with case and punctuation removed, for matching across sources."""
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def how_to_get(item, enemies, waiting=(), collected=()):
+    """Where an item can still come from: waiting and collected are (name, place)."""
+    ways = [f"lying in {place}" for what, place in waiting if plain(what) == plain(item)]
+    droppers = list(dict.fromkeys(e["name"] for e in enemies if item in (e["drop1"], e["drop2"])))
+    if droppers:
+        ways.append("dropped by " + ", ".join(droppers))
+    if not ways:
+        taken = [place for what, place in collected if plain(what) == plain(item)]
+        ways = [f"the copy in {taken[0]} is already collected" if taken else "no drop or placed copy found"]
+    return "; ".join(ways)
+
+
 def bit(data, i):
     return data[i // 8] >> (i % 8) & 1
 

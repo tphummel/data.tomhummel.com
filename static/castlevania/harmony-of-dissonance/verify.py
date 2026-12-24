@@ -31,6 +31,11 @@ def main():
         missing = {p["what"] for p in f["pickups_missing"]}
         odd = [n for k in ("relics", "furniture_owned") for n, v in f[k].items() if v and n in missing]
         check(f"{who}: owned relics and furniture are not listed as uncollected", not odd, ", ".join(odd))
+    rush = decode.decode((decode.HERE / "input/hod.sav").read_bytes(), rom)["boss_rush"]
+    shown = [r["time"] for level in rush.values() for r in level if r["time"]]
+    # Read off the game's Boss Rush score screen in mGBA.
+    check("Boss Rush times match the game's score screen",
+          shown == ["06:13:76", "07:12:81", "05:27:31", "05:58:88", "04:21:86", "11:13:28"], ", ".join(shown))
     sys.exit(bool(failed))
 
 

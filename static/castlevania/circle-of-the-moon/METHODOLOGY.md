@@ -7,7 +7,7 @@ All paths are relative to `static/castlevania/circle-of-the-moon/`.
 | `input/cotm.sav` | The cartridge save with other players' files blanked. SHA-256 `4ede0a2958d01e71533893fc6bcceec86d0b70c0283c090a64c25928a4524f65` |
 | `decode.py` | Reads the save, writes `data/save.json`. |
 | `data/save.json` | Every decoded value. |
-| `names.json` | Item names, pickup types and equipment bonuses, cached from the ROM (upgrade flag numbers come from the sources below). |
+| `names.json` | Item names, pickup types, equipment bonuses and enemy drops, cached from the ROM (upgrade flag numbers come from the sources below). |
 | `locations.json` | Where each placed pickup is, and where the ROM defines it. |
 | `screens/`, `../screens.py` | Screenshots, and the script that captures them by playing the save in mGBA. |
 | `render.py` | Writes `index.html` and `report.md`. |
@@ -36,6 +36,9 @@ the number the game divides by for its percentage.
 
 Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
 artwork belongs to Konami.
+
+Enemy drops are read from the ROM's enemy table at `0xCB2C4` (located by the randomizer), with enemy
+names from the same project.
 
 ### Limits
 

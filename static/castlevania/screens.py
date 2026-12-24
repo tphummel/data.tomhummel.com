@@ -47,6 +47,8 @@ GAMES = {
     ]),
     "hod": ("harmony-of-dissonance", [
         (["run 1800", "shot title"], None),
+        (["run 1800", "tap DOWN 6 40", "tap A 6 200", "tap DOWN 6 40", "tap A 6 120", "tap RIGHT 6 60",
+          "shot boss-rush"], None),
         (HOD + ["tap SELECT 6 120", "shot map"], None),
         (HOD + ["tap START 6 120", "shot status"], None),
         (HOD + ["tap LEFT 60 0", "tap LEFT+A 30 0", "tap LEFT 120 100", "tap B 4 6", "tap B 4 6",

@@ -13,11 +13,14 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
-from report import Doc  # noqa: E402
+from report import Doc, how_to_get  # noqa: E402
 
 yes = lambda v: "yes" if v else "no"
 have = lambda d: sum(1 for v in d.values() if v)
-missing = lambda d: ", ".join(k for k, v in d.items() if not v) or "nothing"
+def play_time_cs(frames):
+    return f"{frames // 3600:02}:{frames // 60 % 60:02}:{frames % 60 * 100 // 60:02}"
+
+
 def main():
     data = json.loads((HERE / "data/save.json").read_text())
     files = data["files"]
@@ -41,6 +44,29 @@ def main():
         ("map", "The in-game map, 100.0% (staged: see the appendix)"),
     ])
 
+    everywhere = [(p["what"], p["where"]) for p in json.loads((HERE / "names.json").read_text())["pickups"]]
+    doc.heading(2, "What is left for 100%")
+    doc.para("The map is done. What remains is souls, the bestiary and the collections. The save does not "
+             "record what has ever been held, so equipment that was used up or sold is listed too.")
+    for f in files:
+        waiting = [(p["what"], p["where"]) for p in f["pickups_missing"]]
+        doc.heading(3, f"{f['name']}: still to do")
+        rows = [["Soul", n, how_to_get(f"{n} (soul)", [], waiting)]
+                for _, k in soul_groups for n, c in f[k].items() if not c]
+        rows += [["Bestiary", e["name"], "not yet recorded as defeated"] for e in f["bestiary"] if not e["defeated"]]
+        rows += [["Pickup", p["what"], p["where"] + (f" ({p['needs']})" if p["needs"] else "")]
+                 for p in f["pickups_missing"]
+                 if not p["what"].endswith("(soul)")]  # souls are listed above
+        doc.table(["Kind", "What", "How or where"], rows)
+        doc.heading(3, f"{f['name']}: weapons, armor and accessories not held")
+        doc.table(["Item", "How to get it"],
+                  [[n, how_to_get(n, f["bestiary"], waiting, everywhere)]
+                   for k in ("weapons", "armor") for n, c in f[k].items() if not c and n.strip("- ")])
+        drops = [[e["name"], e[k]] for e in f["bestiary"] for k, g in (("drop1", "got1"), ("drop2", "got2"))
+                 if e[k] and not e[g]]
+        doc.heading(3, f"{f['name']}: drops never obtained ({len(drops)})")
+        doc.table(["Enemy", "Drop"], drops)
+
     doc.heading(2, "The files")
     rows = [["Character", *[f["character"] for f in files]],
             ["Mode", *["Hard" if f["hard_mode"] else "Normal" for f in files]],
@@ -50,6 +76,7 @@ def main():
                        ("STR", "str"), ("CON", "con"), ("INT", "int"), ("LCK", "lck"),
                        ("Souls gained, lifetime counter", "souls_total")):
         rows.append([label, *[f"{f[key]:,}" for f in files]])
+    rows.append(["Boss Rush best", *[play_time_cs(f["boss_rush_frames"]) for f in files]])
     rows.append(["Soul kinds held", *[kinds(f) for f in files]])
     for slot in top["equipped"]:
         rows.append([f"Equipped: {slot.lower()}", *[f["equipped"][slot] for f in files]])
@@ -74,7 +101,6 @@ def main():
         doc.heading(3, f"{title} ({top['name']}: {have(top[key])}/{len(top[key])} kinds)")
         doc.table(["Item", *head], [[n, *[f[key][n] or "–" for f in files]]
                                     for n in top[key] if any(f[key][n] for f in files)], numeric=num)
-        doc.para(f"Not held by {top['name']}: {missing(top[key])}.")
     doc.heading(2, "Castle map")
     doc.para("Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges "
              "doors. Dots mark pickups not yet collected (hover for the name).")
@@ -86,9 +112,6 @@ def main():
                 {c: ("s" if v & 0x8000 else "w" if v & 0x4000 else "v") if c in seen else "u" for c, v in cells.items()},
                 data["map"]["edges"],
                 [(p["x"], p["y"], f"{p['what']} ({p['where']})") for p in f["pickups_missing"]])
-        doc.heading(3, f"Pickups not collected ({len(f['pickups_missing'])} of {f['pickups_total']})")
-        doc.table(["Pickup", "Where", "Needs"],
-                  [[p["what"], p["where"], p["needs"] or "–"] for p in f["pickups_missing"]])
         doc.para(f"Warp rooms opened: {f['warps_open']}. Breakable walls broken: {f['walls_broken']} of 13.")
 
     doc.heading(2, "Bestiary")

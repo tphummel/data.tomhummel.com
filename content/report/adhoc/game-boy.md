@@ -90,7 +90,7 @@ The file's quicksave is left out on purpose. The save holds no real-world dates 
 | TOM | Vampire Killer | 26:45:57 | 99 | 980 | 111 of 115 | 14 of 20 | 9 of 10 |
 | TOMHUM | Magician | 7:22:32 | 32 | 595 | 55 of 115 | 20 of 20 | 5 of 10 |
 
-TOM has mapped all 980 squares. The one boss flag TOM's file lacks is Dracula's final form, and four max ups are still uncollected.
+TOM has mapped all 980 squares. The one boss flag TOM's file lacks is Dracula's final form, and four max ups are still uncollected. See [what is left for each file](/castlevania/circle-of-the-moon/#what-is-left-for-100).
 
 ## Castlevania: Harmony of Dissonance
 
@@ -107,7 +107,7 @@ TOM has mapped all 980 squares. The one boss flag TOM's file lacks is Dracula's 
 | Enemies defeated | 99 of 100 |
 | Kinds of equipment held | 79 of 128 |
 
-The bestiary is one short: the Rare Ghost. Both castles are fully mapped.
+The bestiary is one short: the Rare Ghost. Both castles are fully mapped. The report has the [Boss Rush records](/castlevania/harmony-of-dissonance/#boss-rush-records), with full clears in 6:13.76 on Easy and 11:13.28 on Normal, and [what is left to collect](/castlevania/harmony-of-dissonance/#what-is-left-for-100).
 
 ## Castlevania: Aria of Sorrow
 
@@ -117,4 +117,4 @@ The bestiary is one short: the Rare Ghost. Both castles are fully mapped.
 |---|---|---|---|---|---|---|
 | TOM | Hard | 23:09:31 | 62 | 100.0% | 119 of 120 | 257,341 |
 
-The one soul TOM's file lacks is the Hippogryph ability, still waiting on the Top Floor. The bestiary has 112 of 113: only Chaos, the final boss, is unrecorded.
+The one soul TOM's file lacks is the Hippogryph ability, still waiting on the Top Floor. The bestiary has 112 of 113: only Chaos, the final boss, is unrecorded. The best Boss Rush time is 5:42.76, and the report lists [what is left to collect](/castlevania/aria-of-sorrow/#what-is-left-for-100).

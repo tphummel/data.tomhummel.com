@@ -23,6 +23,7 @@ BONUSES = 0x0E0970  # ROM: STR, DEF, INT, LCK changes per equipment id, 4 x s16
 TEXT_CHARS = dict(zip(bytes.fromhex("3e4d44454e564f40436b665f4252674b99464147606e496d536f293c3332283a39312d623d30362e2b38612c2f2a343f37573b6527"),
                       "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz "))
 EQUIPMENT_TEXT = "5f28292a31282c273e2c362b2c"  # "Leather Armor", the first of the names
+ENEMY_DROPS = 0x0CB2C4  # ROM: 20 bytes an enemy: item, chance, item, chance
 MAP_SQUARES = 980  # the game divides by this for its percentage
 FIRST_SLOT, SLOT_SIZE, SLOTS = 0x10, 0x3D0, 8
 # Offsets are within a slot: working-memory address minus 0x02025368.
@@ -45,6 +46,11 @@ def refresh_reference(rom):
     NAMES["equipment_bonuses"] = [list(struct.unpack_from("<4h", rom, BONUSES + 8 * i))
                                   for i in range(len(NAMES["equipment"]) + 1)]
     NAMES["pickups"] = {str(p["flag"]): pickup_name(rom, p["rom"]) for p in LOCATIONS}
+    # Drops: 1-54 are equipment and consumables, 55-74 the DSS cards.
+    drops = ["", *NAMES["equipment"], *[c + " card" for c in NAMES["attribute_cards"] + NAMES["action_cards"]]]
+    for i, enemy in enumerate(NAMES["enemies"]):
+        first, _, second, _ = struct.unpack_from("<4H", rom, ENEMY_DROPS + 20 * i)
+        enemy["drop1"], enemy["drop2"] = drops[first], drops[second]
     (HERE / "names.json").write_text(json.dumps(NAMES, ensure_ascii=False) + "\n")
 
 

@@ -13,7 +13,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
-from report import Doc  # noqa: E402
+from report import Doc, how_to_get  # noqa: E402
 
 yes = lambda v: "yes" if v else "no"
 have = lambda d: sum(1 for v in d.values() if v)
@@ -39,6 +39,23 @@ def main():
         ("status", "TOM's status screen"),
         ("map", "The in-game map, 100.0%"),
     ])
+
+    doc.heading(2, "What is left for 100%")
+    doc.para("Cards and equipment come from enemy drops read from the ROM. The save does not record what has "
+             "ever been held, so equipment that was used up or sold is listed too.")
+    for f in files:
+        doc.heading(3, f"{f['name']}: still to do")
+        rows = [["Boss", b, "not yet flagged as beaten"] for b, done in f["bosses"].items() if not done]
+        if not f["arena_cleared"]:
+            rows.append(["Arena", "Battle Arena", "not yet cleared"])
+        rows += [["DSS card", c, how_to_get(f"{c} card", NAMES["enemies"])]
+                 for key in ("attribute_cards", "action_cards") for c in NAMES[key] if c not in f[key]]
+        rows += [["Relic", r, "not yet held"] for r in NAMES["relics"] if r not in f["relics"]]
+        rows += [["Pickup", p["what"], p["where"]] for p in f["pickups_missing"]]
+        doc.table(["Kind", "What", "How or where"], rows)
+        doc.heading(3, f"{f['name']}: equipment not held")
+        doc.table(["Item", "How to get it"], [[n, how_to_get(n, NAMES["enemies"])]
+                                              for n in NAMES["equipment"][:40] if n not in f["inventory"]])
 
     doc.heading(2, "The files")
     doc.table(["", *[f"File {f['file']}: {f['name']}" for f in files]], [
@@ -89,10 +106,6 @@ def main():
         doc.heading(3, f"File {f['file']}: {f['name']}, {len(seen)} of {len(castle)} squares")
         doc.svg(f"{f['name']}'s map", {c: "v" if c in seen else "u" for c in castle})
 
-    doc.heading(2, "Pickups not collected")
-    for f in files:
-        doc.heading(3, f"{f['name']}: {len(f['pickups_missing'])} of {f['pickups_total']}")
-        doc.table(["Pickup", "Where"], [[p["what"], p["where"]] for p in f["pickups_missing"]])
     doc.write(HERE, "Circle of the Moon")
 
 

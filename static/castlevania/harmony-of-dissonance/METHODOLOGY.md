@@ -34,6 +34,9 @@ halves of 40 rows, each row holding a Castle A word and a Castle B word.
 Captured in mGBA 0.10.2 on a copy of the committed save, shown at twice the original size. The game's
 artwork belongs to Konami.
 
+Boss Rush records follow the three slots: boss counts from `0xBF9` (31 means all) and times in
+frames from `0xC08`, five each for Easy, Normal and Hard. They match the game's score screen.
+
 ### Limits
 
 - The inventory counts in the save leave out worn equipment; the counts here add it back.
