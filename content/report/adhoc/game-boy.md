@@ -80,3 +80,41 @@ The largest open items:
 - **Event flags:** 158 set flags have no names. Some appear to be mission unlock conditions.
 
 The file's quicksave is left out on purpose. The save holds no real-world dates that I've found.
+
+## Castlevania: Circle of the Moon
+
+[Open the full Circle of the Moon report](/castlevania/circle-of-the-moon/), with the explored maps, stats, equipment, cards, items and uncollected pickups.
+
+| File | Mode | Play time | Level | Squares mapped | Max ups | DSS cards | Bosses |
+|---|---|---|---|---|---|---|---|
+| TOM | Vampire Killer | 26:45:57 | 99 | 980 | 111 of 115 | 14 of 20 | 9 of 10 |
+| TOMHUM | Magician | 7:22:32 | 32 | 595 | 55 of 115 | 20 of 20 | 5 of 10 |
+
+TOM has mapped all 980 squares. The one boss flag TOM's file lacks is Dracula's final form, and four max ups are still uncollected.
+
+## Castlevania: Harmony of Dissonance
+
+[Open the full Harmony of Dissonance report](/castlevania/harmony-of-dissonance/), with both castle maps, the bestiary, items and uncollected pickups.
+
+| | |
+|---|---|
+| Play time | 11:44:51 |
+| Level | 50 |
+| Completion | 200.0% |
+| Bosses | 18 of 18 |
+| Furniture placed | 31 of 31 |
+| Relics | 12 of 12 |
+| Enemies defeated | 99 of 100 |
+| Kinds of equipment held | 79 of 128 |
+
+The bestiary is one short: the Rare Ghost. Both castles are fully mapped.
+
+## Castlevania: Aria of Sorrow
+
+[Open the full Aria of Sorrow report](/castlevania/aria-of-sorrow/), with the castle map, bestiary, souls, items and uncollected pickups.
+
+| File | Mode | Play time | Level | Map | Soul kinds | Gold |
+|---|---|---|---|---|---|---|
+| TOM | Hard | 23:09:31 | 62 | 100.0% | 119 of 120 | 257,341 |
+
+The one soul TOM's file lacks is the Hippogryph ability, still waiting on the Top Floor. The bestiary has 112 of 113: only Chaos, the final boss, is unrecorded.

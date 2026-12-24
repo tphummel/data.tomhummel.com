@@ -1,0 +1,622 @@
+[
+ {
+  "flag": 53,
+  "rom": 852752,
+  "where": "Sealed Room: Main shaft left fake wall"
+ },
+ {
+  "flag": 54,
+  "rom": 852836,
+  "where": "Catacomb: Fleamen brain room - Upper"
+ },
+ {
+  "flag": 55,
+  "rom": 853592,
+  "where": "Catacomb: Push crate treasure room"
+ },
+ {
+  "flag": 56,
+  "rom": 855524,
+  "where": "Catacomb: Tackle block treasure room"
+ },
+ {
+  "flag": 57,
+  "rom": 856772,
+  "where": "Catacomb: Right column fake wall"
+ },
+ {
+  "flag": 58,
+  "rom": 856184,
+  "where": "Catacomb: Earth Demon bone pit - Lower"
+ },
+ {
+  "flag": 59,
+  "rom": 856196,
+  "where": "Catacomb: Earth Demon bone pit - Upper"
+ },
+ {
+  "flag": 60,
+  "rom": 856424,
+  "where": "Catacomb: Muddy Mudman platforms room - Lower"
+ },
+ {
+  "flag": 61,
+  "rom": 856436,
+  "where": "Catacomb: Muddy Mudman platforms room - Upper"
+ },
+ {
+  "flag": 62,
+  "rom": 855104,
+  "where": "Catacomb: Slide space zone"
+ },
+ {
+  "flag": 63,
+  "rom": 853952,
+  "where": "Catacomb: Pre-Cerberus Hopper treasure room"
+ },
+ {
+  "flag": 64,
+  "rom": 855956,
+  "where": "Catacomb: Below right column save room"
+ },
+ {
+  "flag": 65,
+  "rom": 855464,
+  "where": "Catacomb: Right column Spirit room"
+ },
+ {
+  "flag": 66,
+  "rom": 856124,
+  "where": "Catacomb: Pre-Cerberus lone Skeleton room"
+ },
+ {
+  "flag": 67,
+  "rom": 852848,
+  "where": "Catacomb: Fleamen brain room - Lower"
+ },
+ {
+  "flag": 68,
+  "rom": 856736,
+  "where": "Catacomb: Mummies' fake wall"
+ },
+ {
+  "flag": 69,
+  "rom": 857972,
+  "where": "Abyss Staircase: Loopback drop"
+ },
+ {
+  "flag": 70,
+  "rom": 857720,
+  "where": "Abyss Staircase: Roc ledge"
+ },
+ {
+  "flag": 71,
+  "rom": 858140,
+  "where": "Abyss Staircase: Lower fake wall"
+ },
+ {
+  "flag": 72,
+  "rom": 858092,
+  "where": "Abyss Staircase: Upper fake wall"
+ },
+ {
+  "flag": 73,
+  "rom": 859736,
+  "where": "Audience Room: Tackle block gallery"
+ },
+ {
+  "flag": 74,
+  "rom": 859616,
+  "where": "Audience Room: Past coyote jump"
+ },
+ {
+  "flag": 75,
+  "rom": 859676,
+  "where": "Audience Room: Push crate gallery"
+ },
+ {
+  "flag": 76,
+  "rom": 860492,
+  "where": "Audience Room: Wicked roc chamber - Upper"
+ },
+ {
+  "flag": 77,
+  "rom": 860504,
+  "where": "Audience Room: Wicked roc chamber - Lower"
+ },
+ {
+  "flag": 78,
+  "rom": 860072,
+  "where": "Audience Room: Right exterior fake wall"
+ },
+ {
+  "flag": 79,
+  "rom": 860804,
+  "where": "Audience Room: Right exterior - Upper"
+ },
+ {
+  "flag": 80,
+  "rom": 860816,
+  "where": "Audience Room: Right exterior - Lower"
+ },
+ {
+  "flag": 81,
+  "rom": 859124,
+  "where": "Audience Room: Below coyote jump"
+ },
+ {
+  "flag": 82,
+  "rom": 860348,
+  "where": "Audience Room: Upper Devil Tower hallway"
+ },
+ {
+  "flag": 83,
+  "rom": 860996,
+  "where": "Audience Room: Skeleton foyer fake wall"
+ },
+ {
+  "flag": 84,
+  "rom": 861032,
+  "where": "Audience Room: Main gallery fake wall"
+ },
+ {
+  "flag": 85,
+  "rom": 861068,
+  "where": "Audience Room: Lower Devil Tower hallway fake wall"
+ },
+ {
+  "flag": 86,
+  "rom": 861128,
+  "where": "Triumph Hallway: Entrance Flame Armor climb"
+ },
+ {
+  "flag": 87,
+  "rom": 861908,
+  "where": "Triumph Hallway: Skeleton slopes fake wall"
+ },
+ {
+  "flag": 88,
+  "rom": 865508,
+  "where": "Audience Room: Below Machine Tower push crate room"
+ },
+ {
+  "flag": 89,
+  "rom": 865136,
+  "where": "Audience Room: Below Machine Tower roc ledge"
+ },
+ {
+  "flag": 90,
+  "rom": 864764,
+  "where": "Machine Tower: Foxy fake wall"
+ },
+ {
+  "flag": 91,
+  "rom": 864836,
+  "where": "Machine Tower: Boneheaded argument wall kicks room"
+ },
+ {
+  "flag": 92,
+  "rom": 865664,
+  "where": "Machine Tower: Top lone Stone Armor room"
+ },
+ {
+  "flag": 93,
+  "rom": 863624,
+  "where": "Machine Tower: Thunderous zone lone Stone Armor room"
+ },
+ {
+  "flag": 94,
+  "rom": 863936,
+  "where": "Machine Tower: Fake Lilim wall"
+ },
+ {
+  "flag": 95,
+  "rom": 864056,
+  "where": "Machine Tower: Skelly-rang wall kicks room"
+ },
+ {
+  "flag": 96,
+  "rom": 862820,
+  "where": "Machine Tower: Stone fox hallway"
+ },
+ {
+  "flag": 97,
+  "rom": 864380,
+  "where": "Machine Tower: Foxy platforms ledge"
+ },
+ {
+  "flag": 98,
+  "rom": 864932,
+  "where": "Machine Tower: Knight fox meeting room"
+ },
+ {
+  "flag": 99,
+  "rom": 865616,
+  "where": "Machine Tower: Thunderous zone fake wall"
+ },
+ {
+  "flag": 100,
+  "rom": 865568,
+  "where": "Machine Tower: Pre-Iron Golem fake wall"
+ },
+ {
+  "flag": 101,
+  "rom": 866960,
+  "where": "Eternal Corridor: Skelly-rang wall kicks room"
+ },
+ {
+  "flag": 102,
+  "rom": 867152,
+  "where": "Eternal Corridor: Midway fake wall"
+ },
+ {
+  "flag": 103,
+  "rom": 867224,
+  "where": "Eternal Corridor: Skelly-rang fake wall"
+ },
+ {
+  "flag": 104,
+  "rom": 868592,
+  "where": "Chapel Tower: Flame Armor climb room"
+ },
+ {
+  "flag": 105,
+  "rom": 869936,
+  "where": "Chapel Tower: Lower chapel push crate room"
+ },
+ {
+  "flag": 106,
+  "rom": 869540,
+  "where": "Audience Room: 100 meter skelly dash hallway"
+ },
+ {
+  "flag": 107,
+  "rom": 869012,
+  "where": "Chapel Tower: Beastly wall kicks room - Brain side"
+ },
+ {
+  "flag": 108,
+  "rom": 869024,
+  "where": "Chapel Tower: Beastly wall kicks room - Brawn side"
+ },
+ {
+  "flag": 109,
+  "rom": 869168,
+  "where": "Chapel Tower: Middle chapel fake wall"
+ },
+ {
+  "flag": 110,
+  "rom": 868700,
+  "where": "Chapel Tower: Middle chapel push crate room"
+ },
+ {
+  "flag": 111,
+  "rom": 868448,
+  "where": "Chapel Tower: Sharp mind climb room"
+ },
+ {
+  "flag": 112,
+  "rom": 867752,
+  "where": "Chapel Tower: Upper chapel Marionette wall kicks"
+ },
+ {
+  "flag": 113,
+  "rom": 867572,
+  "where": "Chapel Tower: Behind Adramelech iron maiden"
+ },
+ {
+  "flag": 114,
+  "rom": 870428,
+  "where": "Chapel Tower: Lower chapel fake wall"
+ },
+ {
+  "flag": 115,
+  "rom": 870392,
+  "where": "Chapel Tower: Upper chapel fake wall"
+ },
+ {
+  "flag": 116,
+  "rom": 870344,
+  "where": "Chapel Tower: Upper belfry fake wall"
+ },
+ {
+  "flag": 117,
+  "rom": 870620,
+  "where": "Underground Warehouse: Entrance push crate room"
+ },
+ {
+  "flag": 118,
+  "rom": 871712,
+  "where": "Underground Warehouse: Forever pushing room"
+ },
+ {
+  "flag": 119,
+  "rom": 871328,
+  "where": "Underground Warehouse: Crate-nudge fox room"
+ },
+ {
+  "flag": 120,
+  "rom": 871556,
+  "where": "Underground Warehouse: Succubus shaft roc ledge"
+ },
+ {
+  "flag": 121,
+  "rom": 872132,
+  "where": "Underground Warehouse: Fake Lilith wall"
+ },
+ {
+  "flag": 122,
+  "rom": 872528,
+  "where": "Underground Warehouse: Holy fox hideout - Left"
+ },
+ {
+  "flag": 123,
+  "rom": 872540,
+  "where": "Underground Warehouse: Holy fox hideout - Right roc ledge"
+ },
+ {
+  "flag": 124,
+  "rom": 873284,
+  "where": "Underground Warehouse: Forest Armor's domain fake wall"
+ },
+ {
+  "flag": 125,
+  "rom": 872384,
+  "where": "Underground Warehouse: Dryad expulsion chamber"
+ },
+ {
+  "flag": 126,
+  "rom": 873452,
+  "where": "Underground Warehouse: Crate-nudge fake wall"
+ },
+ {
+  "flag": 127,
+  "rom": 873488,
+  "where": "Underground Warehouse: Optional puzzle ceiling fake wall"
+ },
+ {
+  "flag": 128,
+  "rom": 873524,
+  "where": "Underground Warehouse: Behind Death fake wall"
+ },
+ {
+  "flag": 129,
+  "rom": 875036,
+  "where": "Underground Gallery: Conveyor lower push crate room"
+ },
+ {
+  "flag": 130,
+  "rom": 874820,
+  "where": "Underground Gallery: Conveyor platform ride"
+ },
+ {
+  "flag": 131,
+  "rom": 874640,
+  "where": "Underground Gallery: Conveyor upper push crate room"
+ },
+ {
+  "flag": 132,
+  "rom": 874136,
+  "where": "Underground Gallery: Harpy climb room - Upper"
+ },
+ {
+  "flag": 133,
+  "rom": 874148,
+  "where": "Underground Gallery: Harpy climb room - Lower"
+ },
+ {
+  "flag": 134,
+  "rom": 876080,
+  "where": "Underground Gallery: Harpy mantis tackle hallway"
+ },
+ {
+  "flag": 135,
+  "rom": 876392,
+  "where": "Underground Gallery: Handy bee hallway"
+ },
+ {
+  "flag": 136,
+  "rom": 875192,
+  "where": "Underground Gallery: Myconid fake wall"
+ },
+ {
+  "flag": 137,
+  "rom": 875480,
+  "where": "Underground Gallery: Crumble bridge fake wall"
+ },
+ {
+  "flag": 138,
+  "rom": 876512,
+  "where": "Underground Waterway: Beyond illusory wall"
+ },
+ {
+  "flag": 139,
+  "rom": 876524,
+  "where": "Underground Waterway: Before illusory wall"
+ },
+ {
+  "flag": 140,
+  "rom": 877076,
+  "where": "Underground Waterway: Brain freeze room"
+ },
+ {
+  "flag": 141,
+  "rom": 877988,
+  "where": "Underground Waterway: Middle lone Ice Armor room"
+ },
+ {
+  "flag": 142,
+  "rom": 877580,
+  "where": "Underground Waterway: Wicked Fishhead moat - Bottom"
+ },
+ {
+  "flag": 143,
+  "rom": 877592,
+  "where": "Underground Waterway: Wicked Fishhead moat - Top"
+ },
+ {
+  "flag": 144,
+  "rom": 878384,
+  "where": "Underground Waterway: Lizard-man turf - Bottom"
+ },
+ {
+  "flag": 145,
+  "rom": 878396,
+  "where": "Underground Waterway: Lizard-man turf - Top"
+ },
+ {
+  "flag": 146,
+  "rom": 878684,
+  "where": "Underground Waterway: Roc exit shaft"
+ },
+ {
+  "flag": 147,
+  "rom": 876440,
+  "where": "Underground Waterway: Entrance fake wall"
+ },
+ {
+  "flag": 148,
+  "rom": 878972,
+  "where": "Underground Waterway: Ice Armor's domain fake wall"
+ },
+ {
+  "flag": 149,
+  "rom": 879008,
+  "where": "Underground Waterway: Roc fake ceiling"
+ },
+ {
+  "flag": 150,
+  "rom": 879044,
+  "where": "Underground Waterway: Roc exit shaft fake wall"
+ },
+ {
+  "flag": 151,
+  "rom": 879596,
+  "where": "Outer Wall: Left roc ledge"
+ },
+ {
+  "flag": 152,
+  "rom": 879848,
+  "where": "Outer Wall: Right-brained ledge"
+ },
+ {
+  "flag": 153,
+  "rom": 879140,
+  "where": "Audience Room: Roc horse jaguar armory - Left"
+ },
+ {
+  "flag": 154,
+  "rom": 879152,
+  "where": "Audience Room: Roc horse jaguar armory - Right"
+ },
+ {
+  "flag": 155,
+  "rom": 879296,
+  "where": "Chapel Tower: Outside Battle Arena - Lower"
+ },
+ {
+  "flag": 156,
+  "rom": 879308,
+  "where": "Chapel Tower: Outside Battle Arena - Upper"
+ },
+ {
+  "flag": 157,
+  "rom": 879416,
+  "where": "Observation Tower: Wind Armor rampart"
+ },
+ {
+  "flag": 158,
+  "rom": 880100,
+  "where": "Outer Wall: Fake Nightmare floor"
+ },
+ {
+  "flag": 159,
+  "rom": 881384,
+  "where": "Observation Tower: Legion plaza Minotaur hallway"
+ },
+ {
+  "flag": 160,
+  "rom": 881132,
+  "where": "Observation Tower: Evil Pillar pit fake wall"
+ },
+ {
+  "flag": 161,
+  "rom": 881948,
+  "where": "Observation Tower: Near warp room fake wall"
+ },
+ {
+  "flag": 162,
+  "rom": 880616,
+  "where": "Observation Tower: Alraune garden"
+ },
+ {
+  "flag": 163,
+  "rom": 880484,
+  "where": "Observation Tower: Catoblepeas hallway"
+ },
+ {
+  "flag": 164,
+  "rom": 882188,
+  "where": "Observation Tower: Legion plaza fake wall"
+ },
+ {
+  "flag": 165,
+  "rom": 882152,
+  "where": "Observation Tower: Siren balcony fake wall"
+ },
+ {
+  "flag": 166,
+  "rom": 882116,
+  "where": "Observation Tower: Dark Armor's domain fake wall"
+ },
+ {
+  "flag": 167,
+  "rom": 882320,
+  "where": "Ceremonial Room: Fake floor"
+ },
+ {
+  "flag": 168,
+  "rom": 854324,
+  "where": "Catacomb: Earth Demon dash room"
+ },
+ {
+  "flag": 169,
+  "rom": 856712,
+  "where": "Catacomb: Behind Cerberus"
+ },
+ {
+  "flag": 170,
+  "rom": 859652,
+  "where": "Audience Room: Behind Necromancer"
+ },
+ {
+  "flag": 171,
+  "rom": 862268,
+  "where": "Machine Tower: Behind Iron Golem"
+ },
+ {
+  "flag": 172,
+  "rom": 873584,
+  "where": "Underground Gallery: Behind Dragon Zombies"
+ },
+ {
+  "flag": 174,
+  "rom": 873392,
+  "where": "Underground Warehouse: Behind Death"
+ },
+ {
+  "flag": 175,
+  "rom": 878912,
+  "where": "Underground Waterway: Behind Camilla"
+ },
+ {
+  "flag": 176,
+  "rom": 880160,
+  "where": "Observation Tower: Behind Hugh"
+ },
+ {
+  "flag": 178,
+  "rom": 884000,
+  "where": "Battle Arena: End reward"
+ }
+]

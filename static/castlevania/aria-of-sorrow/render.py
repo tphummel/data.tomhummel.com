@@ -1,0 +1,102 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["markdown"]
+# ///
+"""Build index.html and report.md from data/save.json and METHODOLOGY.md.
+
+Usage: uv run render.py
+"""
+import json
+import sys
+from html import escape
+from pathlib import Path
+
+HERE = Path(__file__).parent
+sys.path.insert(0, str(HERE.parent))
+from report import Doc  # noqa: E402
+
+yes = lambda v: "yes" if v else "no"
+have = lambda d: sum(1 for v in d.values() if v)
+missing = lambda d: ", ".join(k for k, v in d.items() if not v) or "nothing"
+def main():
+    data = json.loads((HERE / "data/save.json").read_text())
+    files = data["files"]
+    top = max(files, key=lambda f: f["level"])
+    doc = Doc()
+    soul_groups = [("Bullet souls", "red"), ("Guardian souls", "blue"), ("Enchanted souls", "yellow"),
+                   ("Ability souls", "ability")]
+    kinds = lambda f: f"{sum(have(f[k]) for _, k in soul_groups)}/{sum(len(f[k]) for _, k in soul_groups)}"
+    doc.hero("Castlevania: Aria of Sorrow", "Aria of Sorrow", f"{len(files)} save file{'s' if len(files) > 1 else ''}; headline figures are {top['name']}'s",
+             [("Play time", top["play_time"]), ("Level", top["level"]), ("Map", f"{top['completion']}%"),
+              ("Souls", kinds(top)),
+              ("Bestiary", f"{sum(e['defeated'] for e in top['bestiary'])}/{len(top['bestiary'])}"), ("Gold", f"{top['gold']:,}"),
+              ("Mode", "Hard" if top["hard_mode"] else "Normal")])
+    head = [f"File {f['file']}: {f['name']}" for f in files]
+    num = range(1, len(files) + 1)
+
+    doc.heading(2, "The files")
+    rows = [["Character", *[f["character"] for f in files]],
+            ["Mode", *["Hard" if f["hard_mode"] else "Normal" for f in files]],
+            ["Play time", *[f["play_time"] for f in files]],
+            ["Map", *[f"{f['completion']}%" for f in files]]]
+    for label, key in (("Level", "level"), ("EXP", "exp"), ("Gold", "gold"), ("HP", "hp"), ("MP", "mp"),
+                       ("STR", "str"), ("CON", "con"), ("INT", "int"), ("LCK", "lck"),
+                       ("Souls gained, lifetime counter", "souls_total")):
+        rows.append([label, *[f"{f[key]:,}" for f in files]])
+    rows.append(["Soul kinds held", *[kinds(f) for f in files]])
+    for slot in top["equipped"]:
+        rows.append([f"Equipped: {slot.lower()}", *[f["equipped"][slot] for f in files]])
+    doc.table(["", *head], rows, numeric=num)
+
+    doc.heading(2, "Bosses")
+    doc.para("Defeat flags from the save. No file has the flag for Chaos, the final boss; that may be because the game does not save after that fight.")
+    doc.table(["Boss", *head], [[b, *[yes(f["bosses"][b]) for f in files]] for b in top["bosses"]])
+
+    doc.heading(2, "Souls")
+    doc.para("The number held of each soul. A dash means none.")
+    for title, key in soul_groups:
+        doc.heading(3, f"{title} ({top['name']}: {have(top[key])}/{len(top[key])})")
+        doc.table(["#", "Soul", *head],
+                  [[i + 1, n, *[f[key][n] or "–" for f in files]] for i, n in enumerate(top[key])],
+                  numeric=(0, *range(2, len(files) + 2)))
+
+    doc.heading(2, "Inventory")
+    doc.para("The number held of each item at the time of saving. Items never found and items used up or "
+             "sold look the same here.")
+    for title, key in (("Weapons", "weapons"), ("Armor and accessories", "armor"), ("Consumables and key items", "consumables")):
+        doc.heading(3, f"{title} ({top['name']}: {have(top[key])}/{len(top[key])} kinds)")
+        doc.table(["Item", *head], [[n, *[f[key][n] or "–" for f in files]]
+                                    for n in top[key] if any(f[key][n] for f in files)], numeric=num)
+        doc.para(f"Not held by {top['name']}: {missing(top[key])}.")
+    doc.heading(2, "Castle map")
+    doc.para("Visited squares are filled; red squares are save rooms, yellow squares warp rooms, dashed edges "
+             "doors. Dots mark pickups not yet collected (hover for the name).")
+    cells = {(x, y): v for x, y, v in data["map"]["cells"]}
+    for f in files:
+        seen = {tuple(c) for c in f["visited"]}
+        doc.heading(3, f"{f['name']}: {f['completion']}% ({len(seen)} squares)")
+        doc.svg(f"{f['name']}'s map",
+                {c: ("s" if v & 0x8000 else "w" if v & 0x4000 else "v") if c in seen else "u" for c, v in cells.items()},
+                data["map"]["edges"],
+                [(p["x"], p["y"], f"{p['what']} ({p['where']})") for p in f["pickups_missing"]])
+        doc.heading(3, f"Pickups not collected ({len(f['pickups_missing'])} of {f['pickups_total']})")
+        doc.table(["Pickup", "Where", "Needs"],
+                  [[p["what"], p["where"], p["needs"] or "–"] for p in f["pickups_missing"]])
+        doc.para(f"Warp rooms opened: {f['warps_open']}. Breakable walls broken: {f['walls_broken']} of 13.")
+
+    doc.heading(2, "Bestiary")
+    doc.para("Enemy figures come from the game; the Defeated and drop columns from the save. A dash means the "
+             "enemy has no such drop or soul.")
+    for f in files:
+        b = f["bestiary"]
+        doc.heading(3, f"{f['name']}: {sum(e['defeated'] for e in b)} of {len(b)} defeated")
+        got = lambda e, k, g: f"{e[k]} ✓" if e[g] else e[k] or "–"
+        doc.table(["#", "Enemy", "Defeated", "HP", "EXP", "ATK", "DEF", "Soul", "Drop 1 (✓ obtained)", "Drop 2"],
+                  [[e["id"] + 1, e["name"], yes(e["defeated"]), e["hp"], e["exp"], e["attack"], e["defense"],
+                    e["soul"] or "–", got(e, "drop1", "got1"), got(e, "drop2", "got2")] for e in b],
+                  numeric=(0, 3, 4, 5, 6))
+    doc.write(HERE, "Aria of Sorrow")
+
+
+if __name__ == "__main__":
+    main()
