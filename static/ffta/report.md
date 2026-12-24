@@ -13,6 +13,28 @@
 | Distinct items | 282 |
 | Areas placed | 30/30 |
 
+## From the game
+
+![A battle against the Bloodthirsters, paused mid-fight in the quicksave. Liza's turn.](screens/battle.png)
+
+*A battle against the Bloodthirsters, paused mid-fight in the quicksave. Liza's turn.*
+
+![The regular save on the load screen.](screens/file.png)
+
+*The regular save on the load screen.*
+
+![Ivalice on Madmoon 15, with the clan at Jagd Ahli.](screens/map.png)
+
+*Ivalice on Madmoon 15, with the clan at Jagd Ahli.*
+
+![The clan's status and eight skill levels.](screens/clan.png)
+
+*The clan's status and eight skill levels.*
+
+![Marche, level 50 Paladin.](screens/unit.png)
+
+*Marche, level 50 Paladin.*
+
 ## Career
 
 | Achievement | Total |
@@ -1791,7 +1813,7 @@ Of the 3,666 non-zero bytes in the save, 3,068 (84%) are decoded. The other 598 
 |---|---|---|---|
 | 9 | 9, 8, 7, 6 | 307 | ok |
 
-The file also holds a quicksave. It is a snapshot of a session in progress, and this report ignores it.
+The file also holds a quicksave, a snapshot of a battle in progress. None of the data in this report comes from it; only the battle screenshot does.
 
 ## Appendix: files and methodology
 
@@ -1809,6 +1831,7 @@ All paths are relative to `static/ffta/`.
 | `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
 | `verify.py` | Re-runs the consistency checks listed below. |
 | `emu.c` | A small driver for the mGBA emulator: presses buttons, takes screenshots, reads and changes memory. |
+| `screens/`, `screens.py` | The five screenshots, and the script that captures them from the save. |
 | `input/screen.json` | Values read from the game's own screens, which `verify.py` compares with the decoding. |
 | `disasm.py` | Disassembles a range of the ROM, to check the code references below. |
 | `xref.py` | Lists the ROM instructions that touch a given save offset, to find routines worth reading. |
@@ -1826,6 +1849,13 @@ The game ROM is **not** in the repository. It supplies all names, item statistic
 uv run decode.py input/ffta.sav --rom /path/to/ffta.gba
 uv run render.py
 uv run verify.py --rom /path/to/ffta.gba
+```
+
+The screenshots need the emulator driver built first:
+
+```
+cc -O2 emu.c -o emu -lmgba
+uv run screens.py --rom /path/to/ffta.gba --emu ./emu
 ```
 
 To investigate an undecoded offset, list the code that touches it, then read that code:
@@ -1903,7 +1933,7 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 ### Running the game
 
-The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. Screenshots are not included, since they are the game's artwork.
+The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.
 
 | Experiment | Result |
 |---|---|

@@ -14,6 +14,7 @@ All paths are relative to `static/ffta/`.
 | `render.py` | Reads `data/save.json` and `METHODOLOGY.md`, writes both reports. |
 | `verify.py` | Re-runs the consistency checks listed below. |
 | `emu.c` | A small driver for the mGBA emulator: presses buttons, takes screenshots, reads and changes memory. |
+| `screens/`, `screens.py` | The five screenshots, and the script that captures them from the save. |
 | `input/screen.json` | Values read from the game's own screens, which `verify.py` compares with the decoding. |
 | `disasm.py` | Disassembles a range of the ROM, to check the code references below. |
 | `xref.py` | Lists the ROM instructions that touch a given save offset, to find routines worth reading. |
@@ -31,6 +32,13 @@ The game ROM is **not** in the repository. It supplies all names, item statistic
 uv run decode.py input/ffta.sav --rom /path/to/ffta.gba
 uv run render.py
 uv run verify.py --rom /path/to/ffta.gba
+```
+
+The screenshots need the emulator driver built first:
+
+```
+cc -O2 emu.c -o emu -lmgba
+uv run screens.py --rom /path/to/ffta.gba --emu ./emu
 ```
 
 To investigate an undecoded offset, list the code that touches it, then read that code:
@@ -108,7 +116,7 @@ The antilaw label (`Anti: Swords`) is this report's wording for card IDs 86 to 1
 
 ### Running the game
 
-The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. Screenshots are not included, since they are the game's artwork.
+The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the ROM and save. Screens were captured and read, memory was compared with the file, and single bytes were changed to see what moved. The five screenshots near the top are from these sessions, shown at twice the original size. The game's artwork belongs to Square Enix.
 
 | Experiment | Result |
 |---|---|

@@ -6,6 +6,7 @@
 
 Usage: uv run render.py
 """
+import base64
 import json
 import re
 from collections import Counter
@@ -138,6 +139,26 @@ def in_force(doc, d):
 def laws(doc, d):
     doc.heading(2, f"Law cards ({len(d['law_cards'])} of 20 slots)", "law-cards")
     doc.table(["Card", "Kind"], [[c["name"], c["kind"]] for c in d["law_cards"]])
+
+
+SCREENS = [  # file, caption
+    ("battle", "A battle against the Bloodthirsters, paused mid-fight in the quicksave. Liza's turn."),
+    ("file", "The regular save on the load screen."),
+    ("map", "Ivalice on Madmoon 15, with the clan at Jagd Ahli."),
+    ("clan", "The clan's status and eight skill levels."),
+    ("unit", "Marche, level 50 Paladin."),
+]
+
+
+def screens(doc, d):
+    doc.heading(2, "From the game", "screens")
+    md, figures = [], []
+    for name, caption in SCREENS:
+        data = base64.b64encode((HERE / f"screens/{name}.png").read_bytes()).decode()
+        md.append(f"![{caption}](screens/{name}.png)\n\n*{caption}*\n")
+        figures.append(f'<figure><img src="data:image/png;base64,{data}" width="480" height="320" '
+                       f'alt="{escape(caption)}"><figcaption>{escape(caption)}</figcaption></figure>')
+    doc.both("\n".join(md), '<div class="screens">' + "".join(figures) + "</div>")
 
 
 def career(doc, d):
@@ -346,8 +367,8 @@ def save_file(doc, save):
     doc.table(["Header sector", "Sector chain", "Write counter", "Checksum"],
               [[c["sector"], ", ".join(map(str, c["chain"])), c["counter"],
                 "ok" if c["crc_ok"] else "does not match"]], numeric=(0, 2))
-    doc.para("The file also holds a quicksave. It is a snapshot of a session in progress, and this "
-             "report ignores it.")
+    doc.para("The file also holds a quicksave, a snapshot of a battle in progress. None of the data "
+             "in this report comes from it; only the battle screenshot does.")
 
 
 CSS = """
@@ -366,6 +387,10 @@ dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12p
 dl div{border-left:3px solid var(--accent);padding-left:10px}
 dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
 dd{margin:0;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.screens{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.screens figure{margin:0;width:min(480px,100%)}
+.screens img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
+.screens figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
 nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;background:var(--card);margin:.6em 0;font-size:.9rem}
@@ -395,7 +420,7 @@ def main():
     doc = Doc()
     hero(doc, d)
     nav_at = len(doc.html)
-    for section in (career, clan, rewards, roster, units, world, missions, uncounted, quests, in_force, laws, armory, collections):
+    for section in (screens, career, clan, rewards, roster, units, world, missions, uncounted, quests, in_force, laws, armory, collections):
         section(doc, d)
     save_file(doc, save)
 
