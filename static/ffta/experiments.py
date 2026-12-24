@@ -165,6 +165,24 @@ def main():
                                       for i in range(24)) if taken else 0,
     }
 
+    # Meet a clan on the road, set the enemies' health to zero, and see what winning changes.
+    e.run(["restore map.st", "tap RIGHT 50 30", "tap A 6 400", "tap B 6 90", "tap LEFT 50 20",
+           "tap UP 15 40", "tap A 6 600", "run 300", "dump meet.ram"]
+          + ["tap A 6 120"] * 3 + ["tap A 6 90"] * 14
+          + ["tap START 6 90", "tap A 6 600", "run 600", "tap A 6 600", "tap A 6 600"]
+          + [f"poke {0x02002FC4 + n * 0x108 + 0x18 + b:x} 0" for n in range(6) for b in (0, 1)]
+          + ["tap A 6 300"] * 6 + ["run 300", "dump won.ram"])
+    met, won = e.read("meet.ram"), e.read("won.ram")
+    out["win_a_battle"] = {
+        "battle_counter_0x1F6C": [met[0x1F6C], won[0x1F6C]],
+        "units_whose_turn_count_reset": sum(met[at + 0x101] > 0 and won[at + 0x101] == 0
+                                            for at in range(0x80, 0x80 + 24 * 0x108, 0x108)),
+        "bytes_changed_in_the_saved_area": sum(a != b for a, b in zip(met[:0x2FC4], won[:0x2FC4])),
+        "gil_gained": struct.unpack_from("<I", won, 0x1F64)[0] - struct.unpack_from("<I", met, 0x1F64)[0],
+        "units_with_changed_bytes_0x0C_to_0x14": sum(met[at + 0x0C:at + 0x15] != won[at + 0x0C:at + 0x15]
+                                                    for at in range(0x80, 0x80 + 24 * 0x108, 0x108)),
+    }
+
     shutil.rmtree(e.dir)
     (HERE / "data/experiments.json").write_text(json.dumps(out, indent=1) + "\n")
     print("wrote data/experiments.json")

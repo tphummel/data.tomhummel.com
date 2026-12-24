@@ -26956,6 +26956,7 @@
      "Silvril"
     ],
     "status": "on offer",
+    "clear_count": 0,
     "days_left": 27,
     "law_cards": [
      "Anti: Addle"
@@ -26967,6 +26968,7 @@
     "name": "Demon Redux",
     "reward_items": [],
     "status": "on offer",
+    "clear_count": 0,
     "days_left": null,
     "law_cards": [],
     "raw": "6f 01 08 ff 00 00 d0 00 00 00 00 00 00 00 00 00"
@@ -26979,6 +26981,7 @@
      "Ninja Gear"
     ],
     "status": "on offer",
+    "clear_count": 5,
     "days_left": 28,
     "law_cards": [
      "Stop",
@@ -26994,6 +26997,7 @@
      "Javelin"
     ],
     "status": "waiting to return",
+    "clear_count": 10,
     "days_left": 2,
     "law_cards": [
      "Steal"
@@ -27008,6 +27012,7 @@
      "Shamshir"
     ],
     "status": "waiting to return",
+    "clear_count": 5,
     "days_left": 12,
     "law_cards": [
      "Color Magic",
@@ -27023,6 +27028,7 @@
      "Flurry Robe"
     ],
     "status": "on offer",
+    "clear_count": 4,
     "days_left": 2,
     "law_cards": [
      "Aim",
@@ -27038,6 +27044,7 @@
      "Flame Shield"
     ],
     "status": "on offer",
+    "clear_count": 15,
     "days_left": 2,
     "law_cards": [
      "Anti: Greatswords",
@@ -27053,6 +27060,7 @@
      "Master Bow"
     ],
     "status": "waiting to return",
+    "clear_count": 10,
     "days_left": 14,
     "law_cards": [
      "Anti: Sabers",
@@ -27068,6 +27076,7 @@
      "Aegis Shield"
     ],
     "status": "waiting to return",
+    "clear_count": 2,
     "days_left": 16,
     "law_cards": [
      "Anti: Ice",
@@ -27083,6 +27092,7 @@
      "Lohengrin"
     ],
     "status": "on offer",
+    "clear_count": 10,
     "days_left": 37,
     "law_cards": [
      "Anti: Steal",
@@ -27095,6 +27105,7 @@
     "name": "Newbie Hunt",
     "reward_items": [],
     "status": "on offer",
+    "clear_count": 1,
     "days_left": null,
     "law_cards": [],
     "raw": "70 05 08 ff 00 00 0f 00 00 00 00 00 00 00 00 00"
@@ -27107,6 +27118,7 @@
      "Scarab"
     ],
     "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 8,
     "law_cards": [
      "Silence",
@@ -27122,6 +27134,7 @@
      "Death Claws"
     ],
     "status": "on offer",
+    "clear_count": 5,
     "days_left": 40,
     "law_cards": [
      "Anti: Dmg2: Animal",
@@ -27134,6 +27147,7 @@
     "name": "Ezel's Letter",
     "reward_items": [],
     "status": "on offer",
+    "clear_count": 2,
     "days_left": null,
     "law_cards": [],
     "raw": "73 09 08 ff 00 00 ca 00 00 00 00 00 00 00 00 00"
@@ -27146,6 +27160,7 @@
      "Pearl Blade"
     ],
     "status": "waiting to return",
+    "clear_count": 20,
     "days_left": 15,
     "law_cards": [
      "Anti: Silence",
@@ -27161,6 +27176,7 @@
      "SaveTheQueen"
     ],
     "status": "on offer",
+    "clear_count": 1,
     "days_left": 1,
     "law_cards": [
      "Anti: Charm"
@@ -27175,6 +27191,7 @@
      "Kain's Lance"
     ],
     "status": "waiting to return",
+    "clear_count": 10,
     "days_left": 10,
     "law_cards": [
      "Broadswords",
@@ -27189,6 +27206,7 @@
      "Jerky"
     ],
     "status": "waiting to return",
+    "clear_count": 5,
     "days_left": 2,
     "law_cards": [
      "Anti: Rapiers"
@@ -27200,6 +27218,7 @@
     "name": "Expert Hunt",
     "reward_items": [],
     "status": "on offer",
+    "clear_count": 1,
     "days_left": null,
     "law_cards": [],
     "raw": "72 05 08 ff 00 00 b2 00 00 00 00 00 00 00 00 00"
@@ -27212,6 +27231,7 @@
      "Lost Gun"
     ],
     "status": "waiting to return",
+    "clear_count": 10,
     "days_left": 10,
     "law_cards": [
      "Sabers",
@@ -27224,6 +27244,7 @@
     "name": "Dark Wanderer",
     "reward_items": [],
     "status": "on offer",
+    "clear_count": 0,
     "days_left": null,
     "law_cards": [],
     "raw": "6e 01 08 ff 00 00 72 00 00 00 00 00 00 00 00 00"
@@ -27233,6 +27254,7 @@
     "name": "Real Hunt",
     "reward_items": [],
     "status": "on offer",
+    "clear_count": 1,
     "days_left": null,
     "law_cards": [],
     "raw": "71 05 08 ff 00 00 51 00 00 00 00 00 00 00 00 00"
@@ -27245,6 +27267,7 @@
      "Heal Chime"
     ],
     "status": "on offer",
+    "clear_count": 2,
     "days_left": 1,
     "law_cards": [
      "Blades"
@@ -27259,6 +27282,7 @@
      "Char Bow"
     ],
     "status": "on offer",
+    "clear_count": 1,
     "days_left": 1,
     "law_cards": [],
     "raw": "17 05 08 01 00 00 0d 01 0a 00 a3 00 00 00 00 00"
@@ -27270,6 +27294,7 @@
      "Chill Rod"
     ],
     "status": "on offer",
+    "clear_count": 15,
     "days_left": 1,
     "law_cards": [
      "Charm"
@@ -27284,6 +27309,7 @@
      "El Cid Sword"
     ],
     "status": "waiting to return",
+    "clear_count": 2,
     "days_left": 16,
     "law_cards": [],
     "raw": "fe 08 0c 10 00 00 46 00 ed 01 42 00 00 00 00 00"
@@ -27296,6 +27322,7 @@
      "Magic Ring"
     ],
     "status": "on offer",
+    "clear_count": 30,
     "days_left": 9,
     "law_cards": [
      "Anti: Haste",
@@ -27311,6 +27338,7 @@
      "Bless Staff"
     ],
     "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 2,
     "law_cards": [],
     "raw": "db 3c 0c 02 00 00 fc 00 90 01 7e 00 00 00 00 00"
@@ -27323,6 +27351,7 @@
      "Blood Sword"
     ],
     "status": "on offer",
+    "clear_count": 1,
     "days_left": 6,
     "law_cards": [
      "Knightswords"
@@ -27337,6 +27366,7 @@
      "Heal Chime"
     ],
     "status": "on offer",
+    "clear_count": 10,
     "days_left": 1,
     "law_cards": [
      "Haste"
@@ -27351,6 +27381,7 @@
      "Perseus Bow"
     ],
     "status": "waiting to return",
+    "clear_count": 0,
     "days_left": 6,
     "law_cards": [
      "Anti: Poison"
@@ -27365,6 +27396,7 @@
      "Red Boots"
     ],
     "status": "on offer",
+    "clear_count": 15,
     "days_left": 38,
     "law_cards": [
      "Anti: Color Magic",
@@ -27380,6 +27412,7 @@
      "Force Rod"
     ],
     "status": "on offer",
+    "clear_count": 1,
     "days_left": 39,
     "law_cards": [
      "Anti: Steal",
@@ -27395,6 +27428,7 @@
      "Target Bow"
     ],
     "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 12,
     "law_cards": [
      "Rapiers",
@@ -27410,6 +27444,7 @@
      "Petalchaser"
     ],
     "status": "on offer",
+    "clear_count": 20,
     "days_left": 11,
     "law_cards": [
      "Berserk",
@@ -27425,6 +27460,7 @@
      "Terre Rod"
     ],
     "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 20,
     "law_cards": [
      "Anti: Petrify"
@@ -27438,6 +27474,7 @@
      "Vigilante"
     ],
     "status": "accepted",
+    "clear_count": 2,
     "days_left": null,
     "law_cards": [
      "Anti: Chivalry"
@@ -27449,6 +27486,7 @@
     "name": "Pam Le Fey",
     "reward_items": [],
     "status": "on offer",
+    "clear_count": 0,
     "days_left": null,
     "law_cards": [],
     "raw": "6d 01 08 ff 00 00 2e 01 00 00 00 00 00 00 00 00"
@@ -27460,6 +27498,7 @@
      "Gysahl Greens"
     ],
     "status": "on offer",
+    "clear_count": 10,
     "days_left": 1,
     "law_cards": [
      "Defend"
@@ -27474,6 +27513,7 @@
      "Defender"
     ],
     "status": "on offer",
+    "clear_count": 1,
     "days_left": 27,
     "law_cards": [
      "Steal",
@@ -27489,6 +27529,7 @@
      "Feather Boots"
     ],
     "status": "waiting to return",
+    "clear_count": 1,
     "days_left": 10,
     "law_cards": [
      "Knives",
@@ -27504,6 +27545,7 @@
      "Nike Bow"
     ],
     "status": "on offer",
+    "clear_count": 0,
     "days_left": 6,
     "law_cards": [
      "Anti: Charge"
@@ -27517,6 +27559,7 @@
      "Outsider"
     ],
     "status": "on offer",
+    "clear_count": 0,
     "days_left": 6,
     "law_cards": [
      "Dmg2: Bangaa"
@@ -27531,6 +27574,7 @@
      "Kain's Lance"
     ],
     "status": "waiting to return",
+    "clear_count": 15,
     "days_left": 12,
     "law_cards": [
      "Spears",
@@ -27545,6 +27589,7 @@
      "Aegis Shield"
     ],
     "status": "on offer",
+    "clear_count": 10,
     "days_left": 1,
     "law_cards": [
      "Anti: Ice"
@@ -27558,6 +27603,7 @@
      "Scorpion Tail"
     ],
     "status": "on offer",
+    "clear_count": 10,
     "days_left": 1,
     "law_cards": [
      "Target Area"
@@ -27571,6 +27617,7 @@
      "Fairy Shoes"
     ],
     "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Berserk"
@@ -27584,6 +27631,7 @@
      "Perseus Bow"
     ],
     "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Blades"
@@ -27597,6 +27645,7 @@
      "Harpe"
     ],
     "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Copycat"
@@ -27610,6 +27659,7 @@
      "Wizard Hat"
     ],
     "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [],
     "raw": "ff 0c 08 01 00 00 0f 00 19 01 00 00 00 00 00 00"
@@ -27621,6 +27671,7 @@
      "Ice Shield"
     ],
     "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "Missile"
@@ -27634,6 +27685,7 @@
      "Shamshir"
     ],
     "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "Status"
@@ -27645,6 +27697,7 @@
     "name": "Ritz's Letter",
     "reward_items": [],
     "status": "on offer",
+    "clear_count": 2,
     "days_left": null,
     "law_cards": [],
     "raw": "74 09 08 ff 00 00 2b 00 00 00 00 00 00 00 00 00"
@@ -27656,6 +27709,7 @@
      "Survivor"
     ],
     "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "Ice"
@@ -27669,6 +27723,7 @@
      "Cure Staff"
     ],
     "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "R6 Antilaw"
@@ -27682,6 +27737,7 @@
      "Cure Staff"
     ],
     "status": "on offer",
+    "clear_count": 3,
     "days_left": 1,
     "law_cards": [
      "Control"
@@ -27695,6 +27751,7 @@
      "Diamond Helm"
     ],
     "status": "on offer",
+    "clear_count": 5,
     "days_left": 1,
     "law_cards": [
      "Anti: Broadswords"
@@ -27706,6 +27763,7 @@
     "name": "Cid's Letter",
     "reward_items": [],
     "status": "on offer",
+    "clear_count": 2,
     "days_left": null,
     "law_cards": [],
     "raw": "75 09 08 ff 00 00 09 01 00 00 00 00 00 00 00 00"
@@ -27717,6 +27775,7 @@
      "Mirror Mail"
     ],
     "status": "on offer",
+    "clear_count": 5,
     "days_left": 1,
     "law_cards": [
      "Color Magic"
@@ -27730,6 +27789,7 @@
      "Zorlin Shape"
     ],
     "status": "on offer",
+    "clear_count": 5,
     "days_left": 1,
     "law_cards": [
      "Corner"
@@ -27743,6 +27803,7 @@
      "Giot Gun"
     ],
     "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Anti: Control"
@@ -27756,6 +27817,7 @@
      "Fey Bow"
     ],
     "status": "on offer",
+    "clear_count": 7,
     "days_left": 1,
     "law_cards": [
      "Sharpshoot"
@@ -27770,6 +27832,7 @@
      "Artemis Bow"
     ],
     "status": "waiting to return",
+    "clear_count": 20,
     "days_left": 16,
     "law_cards": [
      "Slow",
@@ -27992,7 +28055,7 @@
   ],
   "undecoded": {
    "nonzero_bytes": 3666,
-   "unexplained_bytes": 590,
+   "unexplained_bytes": 534,
    "other_flags_set": 158,
    "entries": [
     {
@@ -28075,7 +28138,7 @@
     {
      "where": "0x2E54 to 0x2E70",
      "status": "Likely purpose",
-     "note": "Code picks some of these at random from 1 to 9 and compares them with law records. Changing them in the emulator did not alter the Law screen.",
+     "note": "Rewritten by one battle. Code picks some at random from 1 to 9 and compares them with law records; changing them did not alter the Law screen.",
      "count": 19,
      "bytes": "05 00 00 00 0b 00 00 00 00 00 01 02 06 02 00 00 21 97 58 48 a1 48 7b 76 57 7c 4c 11 66"
     },
@@ -28103,22 +28166,15 @@
     {
      "where": "Unit records: 0x104",
      "status": "Likely purpose",
-     "note": "Unit state. A community tool reads 0xFF as ready.",
+     "note": "A per-battle number. It was reset when a battle started in the emulator; its meaning is not confirmed.",
      "count": 24,
      "bytes": ""
     },
     {
      "where": "Unit records: 0x3D, 0xFB, 0x107",
      "status": "Unresolved",
-     "note": "No confirmed meaning. 0xFB counts 0 to 5 across the six main units.",
+     "note": "No confirmed meaning. 0xFB changes from battle to battle and may be the unit's number in the last one.",
      "count": 19,
-     "bytes": ""
-    },
-    {
-     "where": "Quest list: 0x01",
-     "status": "Unresolved",
-     "note": "Bit 0 is part of the mission ID. The meaning of the other bits is unknown.",
-     "count": 56,
      "bytes": ""
     },
     {

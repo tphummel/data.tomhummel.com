@@ -472,5 +472,15 @@
    }
   ],
   "units_dispatched_to_it": 1
+ },
+ "win_a_battle": {
+  "battle_counter_0x1F6C": [
+   212,
+   213
+  ],
+  "units_whose_turn_count_reset": 6,
+  "bytes_changed_in_the_saved_area": 78,
+  "gil_gained": 2789,
+  "units_with_changed_bytes_0x0C_to_0x14": 0
  }
 }

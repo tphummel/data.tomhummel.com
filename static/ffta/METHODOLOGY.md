@@ -104,7 +104,7 @@ uv run romtools.py /path/to/ffta.gba fields
 | `0x1940` | Inventory: item ID, quantity, equipped count |
 | `0x1F3C` | Law cards, 20 two-byte slots |
 | `0x1F6A`, `0x1F6B` | Law set in force, and the day counted from zero |
-| `0x1F6C` | Battle counter (inferred) |
+| `0x1F6C` | Battle counter |
 | `0x1F70` | Event flag bits, including cleared missions |
 | `0x2030` | Event variables, one byte each |
 | `0x1F1C`, `0x1F64` | Player name, gil |
@@ -148,7 +148,7 @@ Offsets are from the start of each record. Fields not listed are undecoded.
 | Record | Fields |
 |---|---|
 | Inventory (4 bytes) | item ID (two bytes), quantity, number equipped |
-| Quest (16 bytes) | `0x0` mission ID in the low 9 bits, `0x2` status (`0x08` on offer, `0x04` on offer and seen in a pub list, `0x0C` waiting to return, `0x00` accepted), `0x3` days (`0xFF` none), `0x8` and `0xA` item rewards, `0xC` and `0xE` law card rewards |
+| Quest (16 bytes) | `0x0` mission ID in the low 9 bits, the 6 bits above it the number of days, battles or enemies the mission asks for (what remains once accepted), `0x2` status (`0x08` on offer, `0x04` on offer and seen in a pub list, `0x0C` waiting to return, `0x00` accepted), `0x3` days (`0xFF` none), `0x8` and `0xA` item rewards, `0xC` and `0xE` law card rewards |
 | Map area (12 bytes, in area-name order) | `0x0` flag (3 = freed), `0x2` position from 1 to 30 |
 | Monster pen (16 bytes) | `0x0` name ID, `0x5` level, `0x7` affection, `0x8` to `0xF` six stats of 10 bits each |
 
@@ -221,6 +221,8 @@ The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the R
 | Travel two days to Muscadet and compare the quest entries | 24 entries went from `0x08` to `0x0C`, with 19 or 4 days to go after the two-day trip; `0x0C` entries that had 2 days were dropped. Memory holds the list at the same offset as the save |
 | Open the pub's mission list | It showed 14 missions, and exactly 14 entries went from `0x08` to `0x04` |
 | Accept "You, Immortal" | Its entry's status became `0x00`, days `0xFF`, byte `0x4` `0x6A` and bytes `0x6` and `0x7` `0x0001`; one unit's `0x16` took the mission ID |
+| Read the clear condition of eight missions in the pub, plus two already seen | All ten match byte `0x1` divided by four, as days, battles or enemies |
+| Meet a clan on the road, set the enemies' health to zero and finish the battle | The battle was won, paying gil, an item, a law card and 50 AP. `0x1F6C` went from 212 to 213, the turn counts were cleared and the nine bytes at `0x0C` did not change |
 | Compare memory after loading with the file | Differences are name pointers, a few header bytes, the seconds and short runs near `0x2C10` and `0x2F38` |
 
 ### Leads for the open items
@@ -231,11 +233,10 @@ For anyone who picks this up again. Values are from this save.
 |---|---|
 | Unit `0x0C` to `0x14` | Nine bytes, all 1 for every unit but Liza. ffta-tool calls them job mastery markers. |
 | Unit `0x3D` | 5 for Shara and Littlevili, 6 for Nina, otherwise 0. |
-| Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. Possibly deployment order. |
+| Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. In an emulator battle against six enemies, the one unit deployed went from 1 to 6, so it may be a unit's number in the last battle. |
 | Unit `0xFC`, `0xFD` | `0xFC` is 1 except Nina (3). `0xFD` is mostly 2, 3 for both Snipers, 1 for Babus. Likely movement type and leap distance. |
-| Unit `0x104` | 255 for everyone outside the six main units. |
+| Unit `0x104` | 255 for everyone outside the six main units. Reset when a battle starts. |
 | Unit `0xF2` | Counts knockouts of targets lacking battle flag 4 (at `0xE8` in battle memory). What that flag marks is unknown. |
-| Quest byte `0x1` | Bit 0 belongs to the mission ID. The higher bits take values such as `0x04`, `0x14`, `0x28`, `0x3C` and `0x78`, and did not change with status. |
 | Quest byte `0x4` | Zero while on offer. `0x6A` just after accepting a dispatch; zero on the accepted Jagd Helje. |
 | Quest bytes `0x6`, `0x7` | Non-zero in all 63 entries and unchanged by days passing. Rewritten on acceptance. |
 | Event flags | `0x200` upward appear in mission records as conditions. `romtools.py flags` lists the numbers code passes as constants. |
@@ -243,7 +244,8 @@ For anyone who picks this up again. Values are from this save.
 ### Not tried
 
 - Visiting a second pub, to see whether they all list the same quests.
-- Playing turns of the paused battle and watching counters change.
+- Fighting a battle with real attacks and abilities, to watch knockout counters and per-unit bytes. The one battle run here was won by editing enemy health.
+- Mastering an ability or changing a job, to watch the bytes at `0x0C`.
 - Longer stretches of travel, to watch dispatches finish and waiting quests return.
 - Dumping the cartridge again after playing, to see which bytes move.
 - Comparing knockouts, ability points and the armory with their screens.
@@ -280,9 +282,9 @@ These statuses are judgements and are weaker than the decoded values. Most have 
 
 ### Confidence
 
-- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards, laws in force, freed areas, Move, Jump and Evade. Cross-checked above, or read from the game's own code.
+- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards, the battle counter, quest clear counts, laws in force, freed areas, Move, Jump and Evade. Cross-checked above, or read from the game's own code.
 - **Reasonable:** quest status and days (watched in the emulator over one trip), monster bank.
-- **Inferred:** that `0x1F6C` counts battles (it is added to during battle set-up), and the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
+- **Inferred:** the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
 - **Not established:** what the second knockout counter's targets have in common, most remaining event flags, and everything listed under "Not yet decoded". Each entry there carries a status and what is known.
 
@@ -292,6 +294,7 @@ Some layouts were first worked out on the European release. Values listed under 
 
 - **A false list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, not flags. The real flags were found later, in the game's code.
 - **A wrong unit name.** One recruit was listed as Elvos. The game shows Littlevili: that name comes from the story table, not the recruit table. Running the game caught it.
+- **A half-decoded byte counted as decoded.** Quest byte `0x1` holds the top bit of the mission ID, so it was counted as understood while its other bits, the clear count, were not.
 - **Quest days misread.** Every entry's day count was first reported as days left to take the quest. For entries with status `0x0C` it is a countdown until the entry is dropped. A community list's reading of byte `0x2` as an information fee status did not match either.
 - **A unit misidentified as Cid.** An earlier pass guessed from the job number. The ROM shows the job is Runeseeker, which makes the unit Babus.
 - **Abilities mastered without the AP.** 16 mastered flags have less stored AP than the ability costs, mostly on recruited units. The flag is treated as authoritative, on the assumption that they joined with the ability.

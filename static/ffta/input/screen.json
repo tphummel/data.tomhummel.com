@@ -431,5 +431,47 @@
    "Swap Meet",
    "Conundrum"
   ]
+ },
+ "clear_conditions": {
+  "You, Immortal": [
+   30,
+   "days"
+  ],
+  "Clocktower": [
+   20,
+   "days"
+  ],
+  "Sprohm Meet": [
+   1,
+   "battles"
+  ],
+  "Run For Fun": [
+   1,
+   "battles"
+  ],
+  "Coo's Break": [
+   5,
+   "days"
+  ],
+  "Crusite Alloy": [
+   10,
+   "days"
+  ],
+  "A Worthy Eye": [
+   15,
+   "enemies"
+  ],
+  "Darn Kids": [
+   1,
+   "battles"
+  ],
+  "On The Waves": [
+   5,
+   "enemies"
+  ],
+  "Jagd Helje": [
+   2,
+   "enemies"
+  ]
  }
 }

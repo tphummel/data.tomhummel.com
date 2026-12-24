@@ -52,6 +52,10 @@ def main():
 
     screen = json.loads((HERE / "input/screen.json").read_text())
     print("\nAgainst what the game showed (input/screen.json):")
+    counts = {q["name"]: q["clear_count"] for q in d["quests"]}
+    check("the number of days, battles or enemies each quest asks for",
+          all(counts[n] == v[0] for n, v in screen["clear_conditions"].items()),
+          f"{len(screen['clear_conditions'])} quests")
     status = {q["name"]: q["status"] for q in d["quests"]}
     seen = [n for n in screen["pub_visit"]["missions"] if n in status]
     check("every saved quest the pub listed was marked as on offer",

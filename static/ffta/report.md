@@ -119,7 +119,7 @@ These are on the quest list but cannot be taken yet. The number counts down as d
 | Achievement | Total |
 |---|---|
 | Missions cleared | 191 of 300 |
-| Battles fought (inferred) | 212 |
+| Battles fought | 212 |
 | Clan skill rewards received | 60 of 63 |
 | Knockouts dealt by the clan | 889 |
 | Abilities mastered across all units | 280 |
@@ -144,7 +144,7 @@ Knockouts and cards are both confirmed from the game's code. Knockout counts sto
 
 ### Last battle
 
-What the save still holds from a fight: turns each unit had taken and the grid tile last recorded for it. That this is the most recent battle is an inference from how small the turn counts are.
+What the save still holds from a fight: turns each unit had taken and the grid tile last recorded for it. The game clears the turn counts when a battle starts, so these are from the most recent one.
 
 | Unit | Turns | Tile (X, Y) |
 |---|---|---|
@@ -1171,73 +1171,73 @@ Also flagged as done, but not among the missions the game counts: story scenes, 
 
 ## Quest list
 
-The 63 entries in the clan's quest list at the time of saving. For a quest on offer, Days is how long it stays. For one waiting to return, it is the countdown until the entry is dropped.
+The 63 entries in the clan's quest list at the time of saving. For a quest on offer, Days is how long it stays. For one waiting to return, it is the countdown until the entry is dropped. Needs is the number of days, battles or enemies the mission asks for, or what remains once accepted.
 
-| Quest | Status | Days | Item rewards | Law card rewards |
-|---|---|---|---|---|
-| Mythril Rush | on offer | 27 | Silvril | Anti: Addle |
-| Demon Redux | on offer | no limit | none | none |
-| Coo's Break | on offer | 28 | Bent Sword, Ninja Gear | Stop, Knives |
-| Materite | waiting to return | 2 | Materite, Javelin | Steal |
-| Earthy Colors | waiting to return | 12 | Ancient Text, Shamshir | Color Magic, Ice |
-| Alba Cave | on offer | 2 | Beastsword, Flurry Robe | Aim, Anti: Frog |
-| The Performer | on offer | 2 | Tonberrian, Flame Shield | Anti: Greatswords, Techniques |
-| Novel Ascent | waiting to return | 14 | Runba's Tale, Master Bow | Anti: Sabers, Anti: Stop |
-| Alchemist Boy | waiting to return | 16 | Insignia, Aegis Shield | Anti: Ice, Summon |
-| Crusite Alloy | on offer | 37 | Crusite Alloy, Lohengrin | Anti: Steal, Holy |
-| Newbie Hunt | on offer | no limit | none | none |
-| Seven Nights | waiting to return | 8 | Goldcap, Scarab | Silence, Anti: Haste |
-| On The Waves | on offer | 40 | Skull, Death Claws | Anti: Dmg2: Animal, Anti: Shell |
-| Ezel's Letter | on offer | no limit | none | none |
-| Bread Woes | waiting to return | 15 | Kiddy Bread, Pearl Blade | Anti: Silence, Anti: Target All |
-| Dig Dig Dig | on offer | 1 | Zodiac Ore, SaveTheQueen | Anti: Charm |
-| Falcon Flown | waiting to return | 10 | Dame's Blush, Kain's Lance | Broadswords, Anti: Addle |
-| Jerky Days | waiting to return | 2 | Jerky | Anti: Rapiers |
-| Expert Hunt | on offer | no limit | none | none |
-| Powder Worries | waiting to return | 10 | Gun Gear, Lost Gun | Sabers, Gunmanship |
-| Dark Wanderer | on offer | no limit | none | none |
-| Real Hunt | on offer | no limit | none | none |
-| Water City | on offer | 1 | Water Sigil, Heal Chime | Blades |
-| Swords In Cyril | on offer | 1 | Victor Sword, Char Bow | none |
-| Jagd Ahli | on offer | 1 | Chill Rod | Charm |
-| For A Flower | waiting to return | 16 | Telaq Flower, El Cid Sword | none |
-| You, Immortal | on offer | 9 | Stradivari, Magic Ring | Anti: Haste, Anti: Rapiers |
-| Seeking Silver | waiting to return | 2 | Silvril, Bless Staff | none |
-| Sprohm Meet | on offer | 6 | Fight Trophy, Blood Sword | Knightswords |
-| One More Tail | on offer | 1 | Rabbit Tail, Heal Chime | Haste |
-| Battle Tourney | waiting to return | 6 | Sequence, Perseus Bow | Anti: Poison |
-| A Worthy Eye | on offer | 38 | Insignia, Red Boots | Anti: Color Magic, Anti: Chivalry |
-| Darn Kids | on offer | 39 | Ally Finder2, Force Rod | Anti: Steal, Anti: Greatswords |
-| Mama's Taste | waiting to return | 12 | Choco Gratin, Target Bow | Rapiers, Anti: Ice |
-| Clocktower | on offer | 11 | Clock Post, Petalchaser | Berserk, Call |
-| Metal Hunt | waiting to return | 20 | Adamantite, Terre Rod | Anti: Petrify |
-| Jagd Helje | accepted | no limit | Vigilante | Anti: Chivalry |
-| Pam Le Fey | on offer | no limit | none | none |
-| New Fields | on offer | 1 | Gysahl Greens | Defend |
-| Run For Fun | on offer | 27 | Sport Trophy, Defender | Steal, Holy |
-| Soldier's Wish | waiting to return | 10 | Power Fruit, Feather Boots | Knives, Fire |
-| Prison Break | on offer | 6 | Helje Key, Nike Bow | Anti: Charge |
-| Yellow Powerz | on offer | 6 | Outsider | Dmg2: Bangaa |
-| The Well Maze | waiting to return | 12 | Grownup Bread, Kain's Lance | Spears, Addle |
-| Siena Gorge | on offer | 1 | Aegis Shield | Anti: Ice |
-| Deti Plains | on offer | 1 | Scorpion Tail | Target Area |
-| Tubola Cave | on offer | 1 | Fairy Shoes | Berserk |
-| Bugbusters | on offer | 1 | Perseus Bow | Blades |
-| Delia Dunes | on offer | 1 | Harpe | Copycat |
-| Giza Plains | on offer | 1 | Wizard Hat | none |
-| Lutia Pass | on offer | 1 | Ice Shield | Missile |
-| Eluut Sands | on offer | 1 | Shamshir | Status |
-| Ritz's Letter | on offer | no limit | none | none |
-| Ulei River | on offer | 1 | Survivor | Ice |
-| Aisenfield | on offer | 1 | Cure Staff | R6 Antilaw |
-| Roda Volcano | on offer | 1 | Cure Staff | Control |
-| Travel Aid | on offer | 1 | Diamond Helm | Anti: Broadswords |
-| Cid's Letter | on offer | no limit | none | none |
-| Kudik Peaks | on offer | 1 | Mirror Mail | Color Magic |
-| Jeraw Sands | on offer | 1 | Zorlin Shape | Corner |
-| Uladon Bog | on offer | 1 | Giot Gun | Anti: Control |
-| Gotor Sands | on offer | 1 | Fey Bow | Sharpshoot |
-| Food For Truth | waiting to return | 16 | Rhomphaia, Artemis Bow | Slow, Anti: Control |
+| Quest | Status | Needs | Days | Item rewards | Law card rewards |
+|---|---|---|---|---|---|
+| Mythril Rush | on offer | - | 27 | Silvril | Anti: Addle |
+| Demon Redux | on offer | - | no limit | none | none |
+| Coo's Break | on offer | 5 | 28 | Bent Sword, Ninja Gear | Stop, Knives |
+| Materite | waiting to return | 10 | 2 | Materite, Javelin | Steal |
+| Earthy Colors | waiting to return | 5 | 12 | Ancient Text, Shamshir | Color Magic, Ice |
+| Alba Cave | on offer | 4 | 2 | Beastsword, Flurry Robe | Aim, Anti: Frog |
+| The Performer | on offer | 15 | 2 | Tonberrian, Flame Shield | Anti: Greatswords, Techniques |
+| Novel Ascent | waiting to return | 10 | 14 | Runba's Tale, Master Bow | Anti: Sabers, Anti: Stop |
+| Alchemist Boy | waiting to return | 2 | 16 | Insignia, Aegis Shield | Anti: Ice, Summon |
+| Crusite Alloy | on offer | 10 | 37 | Crusite Alloy, Lohengrin | Anti: Steal, Holy |
+| Newbie Hunt | on offer | 1 | no limit | none | none |
+| Seven Nights | waiting to return | 15 | 8 | Goldcap, Scarab | Silence, Anti: Haste |
+| On The Waves | on offer | 5 | 40 | Skull, Death Claws | Anti: Dmg2: Animal, Anti: Shell |
+| Ezel's Letter | on offer | 2 | no limit | none | none |
+| Bread Woes | waiting to return | 20 | 15 | Kiddy Bread, Pearl Blade | Anti: Silence, Anti: Target All |
+| Dig Dig Dig | on offer | 1 | 1 | Zodiac Ore, SaveTheQueen | Anti: Charm |
+| Falcon Flown | waiting to return | 10 | 10 | Dame's Blush, Kain's Lance | Broadswords, Anti: Addle |
+| Jerky Days | waiting to return | 5 | 2 | Jerky | Anti: Rapiers |
+| Expert Hunt | on offer | 1 | no limit | none | none |
+| Powder Worries | waiting to return | 10 | 10 | Gun Gear, Lost Gun | Sabers, Gunmanship |
+| Dark Wanderer | on offer | - | no limit | none | none |
+| Real Hunt | on offer | 1 | no limit | none | none |
+| Water City | on offer | 2 | 1 | Water Sigil, Heal Chime | Blades |
+| Swords In Cyril | on offer | 1 | 1 | Victor Sword, Char Bow | none |
+| Jagd Ahli | on offer | 15 | 1 | Chill Rod | Charm |
+| For A Flower | waiting to return | 2 | 16 | Telaq Flower, El Cid Sword | none |
+| You, Immortal | on offer | 30 | 9 | Stradivari, Magic Ring | Anti: Haste, Anti: Rapiers |
+| Seeking Silver | waiting to return | 15 | 2 | Silvril, Bless Staff | none |
+| Sprohm Meet | on offer | 1 | 6 | Fight Trophy, Blood Sword | Knightswords |
+| One More Tail | on offer | 10 | 1 | Rabbit Tail, Heal Chime | Haste |
+| Battle Tourney | waiting to return | - | 6 | Sequence, Perseus Bow | Anti: Poison |
+| A Worthy Eye | on offer | 15 | 38 | Insignia, Red Boots | Anti: Color Magic, Anti: Chivalry |
+| Darn Kids | on offer | 1 | 39 | Ally Finder2, Force Rod | Anti: Steal, Anti: Greatswords |
+| Mama's Taste | waiting to return | 15 | 12 | Choco Gratin, Target Bow | Rapiers, Anti: Ice |
+| Clocktower | on offer | 20 | 11 | Clock Post, Petalchaser | Berserk, Call |
+| Metal Hunt | waiting to return | 15 | 20 | Adamantite, Terre Rod | Anti: Petrify |
+| Jagd Helje | accepted | 2 | no limit | Vigilante | Anti: Chivalry |
+| Pam Le Fey | on offer | - | no limit | none | none |
+| New Fields | on offer | 10 | 1 | Gysahl Greens | Defend |
+| Run For Fun | on offer | 1 | 27 | Sport Trophy, Defender | Steal, Holy |
+| Soldier's Wish | waiting to return | 1 | 10 | Power Fruit, Feather Boots | Knives, Fire |
+| Prison Break | on offer | - | 6 | Helje Key, Nike Bow | Anti: Charge |
+| Yellow Powerz | on offer | - | 6 | Outsider | Dmg2: Bangaa |
+| The Well Maze | waiting to return | 15 | 12 | Grownup Bread, Kain's Lance | Spears, Addle |
+| Siena Gorge | on offer | 10 | 1 | Aegis Shield | Anti: Ice |
+| Deti Plains | on offer | 10 | 1 | Scorpion Tail | Target Area |
+| Tubola Cave | on offer | 7 | 1 | Fairy Shoes | Berserk |
+| Bugbusters | on offer | 7 | 1 | Perseus Bow | Blades |
+| Delia Dunes | on offer | 7 | 1 | Harpe | Copycat |
+| Giza Plains | on offer | 3 | 1 | Wizard Hat | none |
+| Lutia Pass | on offer | 3 | 1 | Ice Shield | Missile |
+| Eluut Sands | on offer | 3 | 1 | Shamshir | Status |
+| Ritz's Letter | on offer | 2 | no limit | none | none |
+| Ulei River | on offer | 3 | 1 | Survivor | Ice |
+| Aisenfield | on offer | 3 | 1 | Cure Staff | R6 Antilaw |
+| Roda Volcano | on offer | 3 | 1 | Cure Staff | Control |
+| Travel Aid | on offer | 5 | 1 | Diamond Helm | Anti: Broadswords |
+| Cid's Letter | on offer | 2 | no limit | none | none |
+| Kudik Peaks | on offer | 5 | 1 | Mirror Mail | Color Magic |
+| Jeraw Sands | on offer | 5 | 1 | Zorlin Shape | Corner |
+| Uladon Bog | on offer | 7 | 1 | Giot Gun | Anti: Control |
+| Gotor Sands | on offer | 7 | 1 | Fey Bow | Sharpshoot |
+| Food For Truth | waiting to return | 20 | 16 | Rhomphaia, Artemis Bow | Slow, Anti: Control |
 
 ## Laws in force
 
@@ -1820,13 +1820,13 @@ Equipment in the ROM that is not in the inventory now. This does not show whethe
 
 ## Not yet decoded
 
-Of the 3,666 non-zero bytes in the save, 3,076 (84%) are decoded. The other 590 are listed below with what is known about each. Zero bytes are not counted.
+Of the 3,666 non-zero bytes in the save, 3,132 (85%) are decoded. The other 534 are listed below with what is known about each. Zero bytes are not counted.
 
 | Status | Bytes | Meaning |
 |---|---|---|
 | Working data | 40 | The game's own bookkeeping, not a record of play |
 | Likely purpose | 170 | A lead from the game code or a community source; values not decoded |
-| Unresolved | 380 | No confirmed meaning |
+| Unresolved | 324 | No confirmed meaning |
 
 | Where | Status | Bytes | What is known |
 |---|---|---|---|
@@ -1841,13 +1841,12 @@ Of the 3,666 non-zero bytes in the save, 3,076 (84%) are decoded. The other 590 
 | 0x2C10 to 0x2C2F | Working data | 15 | Zero or different in the file and filled in when the game loads it. |
 | 0x2C74 to 0x2CBB | Working data | 10 | Memory pointers and engine values. |
 | 0x2E3A to 0x2E3F | Likely purpose | 5 | Bit fields used by quest and rumour code. |
-| 0x2E54 to 0x2E70 | Likely purpose | 19 | Code picks some of these at random from 1 to 9 and compares them with law records. Changing them in the emulator did not alter the Law screen. |
+| 0x2E54 to 0x2E70 | Likely purpose | 19 | Rewritten by one battle. Code picks some at random from 1 to 9 and compares them with law records; changing them did not alter the Law screen. |
 | 0x2FC0 to 0x2FC3 | Unresolved | 2 | Values read by many routines. |
 | Unit records: 0x0C, 0x0D, 0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x14 | Unresolved | 168 | A community tool calls these job mastery markers. No screen showed them, and changing equipment did not alter them. |
 | Unit records: 0xFC, 0xFD | Likely purpose | 38 | Movement data read by battle code, next to Jump. |
-| Unit records: 0x104 | Likely purpose | 24 | Unit state. A community tool reads 0xFF as ready. |
-| Unit records: 0x3D, 0xFB, 0x107 | Unresolved | 19 | No confirmed meaning. 0xFB counts 0 to 5 across the six main units. |
-| Quest list: 0x01 | Unresolved | 56 | Bit 0 is part of the mission ID. The meaning of the other bits is unknown. |
+| Unit records: 0x104 | Likely purpose | 24 | A per-battle number. It was reset when a battle started in the emulator; its meaning is not confirmed. |
+| Unit records: 0x3D, 0xFB, 0x107 | Unresolved | 19 | No confirmed meaning. 0xFB changes from battle to battle and may be the unit's number in the last one. |
 | Quest list: 0x06, 0x07 | Unresolved | 74 | Rewritten when a quest is accepted, so probably progress from then on. What they hold while on offer is unknown. |
 | World map: 0x07, 0x08, 0x09 | Unresolved | 58 | A Japanese address list puts buried treasure near here, but these bytes are only 0x00 or 0xFF and do not look like item IDs. |
 | Monster bank: 0x04 | Unresolved | 2 | One pen byte with no known use. |
@@ -2000,7 +1999,7 @@ uv run romtools.py /path/to/ffta.gba fields
 | `0x1940` | Inventory: item ID, quantity, equipped count |
 | `0x1F3C` | Law cards, 20 two-byte slots |
 | `0x1F6A`, `0x1F6B` | Law set in force, and the day counted from zero |
-| `0x1F6C` | Battle counter (inferred) |
+| `0x1F6C` | Battle counter |
 | `0x1F70` | Event flag bits, including cleared missions |
 | `0x2030` | Event variables, one byte each |
 | `0x1F1C`, `0x1F64` | Player name, gil |
@@ -2044,7 +2043,7 @@ Offsets are from the start of each record. Fields not listed are undecoded.
 | Record | Fields |
 |---|---|
 | Inventory (4 bytes) | item ID (two bytes), quantity, number equipped |
-| Quest (16 bytes) | `0x0` mission ID in the low 9 bits, `0x2` status (`0x08` on offer, `0x04` on offer and seen in a pub list, `0x0C` waiting to return, `0x00` accepted), `0x3` days (`0xFF` none), `0x8` and `0xA` item rewards, `0xC` and `0xE` law card rewards |
+| Quest (16 bytes) | `0x0` mission ID in the low 9 bits, the 6 bits above it the number of days, battles or enemies the mission asks for (what remains once accepted), `0x2` status (`0x08` on offer, `0x04` on offer and seen in a pub list, `0x0C` waiting to return, `0x00` accepted), `0x3` days (`0xFF` none), `0x8` and `0xA` item rewards, `0xC` and `0xE` law card rewards |
 | Map area (12 bytes, in area-name order) | `0x0` flag (3 = freed), `0x2` position from 1 to 30 |
 | Monster pen (16 bytes) | `0x0` name ID, `0x5` level, `0x7` affection, `0x8` to `0xF` six stats of 10 bits each |
 
@@ -2117,6 +2116,8 @@ The save was loaded into mGBA 0.10.2 through `emu.c`, working on copies of the R
 | Travel two days to Muscadet and compare the quest entries | 24 entries went from `0x08` to `0x0C`, with 19 or 4 days to go after the two-day trip; `0x0C` entries that had 2 days were dropped. Memory holds the list at the same offset as the save |
 | Open the pub's mission list | It showed 14 missions, and exactly 14 entries went from `0x08` to `0x04` |
 | Accept "You, Immortal" | Its entry's status became `0x00`, days `0xFF`, byte `0x4` `0x6A` and bytes `0x6` and `0x7` `0x0001`; one unit's `0x16` took the mission ID |
+| Read the clear condition of eight missions in the pub, plus two already seen | All ten match byte `0x1` divided by four, as days, battles or enemies |
+| Meet a clan on the road, set the enemies' health to zero and finish the battle | The battle was won, paying gil, an item, a law card and 50 AP. `0x1F6C` went from 212 to 213, the turn counts were cleared and the nine bytes at `0x0C` did not change |
 | Compare memory after loading with the file | Differences are name pointers, a few header bytes, the seconds and short runs near `0x2C10` and `0x2F38` |
 
 ### Leads for the open items
@@ -2127,11 +2128,10 @@ For anyone who picks this up again. Values are from this save.
 |---|---|
 | Unit `0x0C` to `0x14` | Nine bytes, all 1 for every unit but Liza. ffta-tool calls them job mastery markers. |
 | Unit `0x3D` | 5 for Shara and Littlevili, 6 for Nina, otherwise 0. |
-| Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. Possibly deployment order. |
+| Unit `0xFB` | 0 to 5 across the six main units in slot order; 10 for Ritz. In an emulator battle against six enemies, the one unit deployed went from 1 to 6, so it may be a unit's number in the last battle. |
 | Unit `0xFC`, `0xFD` | `0xFC` is 1 except Nina (3). `0xFD` is mostly 2, 3 for both Snipers, 1 for Babus. Likely movement type and leap distance. |
-| Unit `0x104` | 255 for everyone outside the six main units. |
+| Unit `0x104` | 255 for everyone outside the six main units. Reset when a battle starts. |
 | Unit `0xF2` | Counts knockouts of targets lacking battle flag 4 (at `0xE8` in battle memory). What that flag marks is unknown. |
-| Quest byte `0x1` | Bit 0 belongs to the mission ID. The higher bits take values such as `0x04`, `0x14`, `0x28`, `0x3C` and `0x78`, and did not change with status. |
 | Quest byte `0x4` | Zero while on offer. `0x6A` just after accepting a dispatch; zero on the accepted Jagd Helje. |
 | Quest bytes `0x6`, `0x7` | Non-zero in all 63 entries and unchanged by days passing. Rewritten on acceptance. |
 | Event flags | `0x200` upward appear in mission records as conditions. `romtools.py flags` lists the numbers code passes as constants. |
@@ -2139,7 +2139,8 @@ For anyone who picks this up again. Values are from this save.
 ### Not tried
 
 - Visiting a second pub, to see whether they all list the same quests.
-- Playing turns of the paused battle and watching counters change.
+- Fighting a battle with real attacks and abilities, to watch knockout counters and per-unit bytes. The one battle run here was won by editing enemy health.
+- Mastering an ability or changing a job, to watch the bytes at `0x0C`.
 - Longer stretches of travel, to watch dispatches finish and waiting quests return.
 - Dumping the cartridge again after playing, to see which bytes move.
 - Comparing knockouts, ability points and the armory with their screens.
@@ -2176,9 +2177,9 @@ These statuses are judgements and are weaker than the decoded values. Most have 
 
 ### Confidence
 
-- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards, laws in force, freed areas, Move, Jump and Evade. Cross-checked above, or read from the game's own code.
+- **Solid:** gil, play time, date, unit records, abilities, inventory, map positions, cleared missions, law cards, knockout totals, card counts, clan skills and their rewards, the battle counter, quest clear counts, laws in force, freed areas, Move, Jump and Evade. Cross-checked above, or read from the game's own code.
 - **Reasonable:** quest status and days (watched in the emulator over one trip), monster bank.
-- **Inferred:** that `0x1F6C` counts battles (it is added to during battle set-up), and the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
+- **Inferred:** the missions done outside the counted list (same flag rule, `ID + 0x2FF`).
 - **A disagreement with a source:** [ffta-tool](https://github.com/izaac/ffta-tool) treats `0xF1` onward as a job-menu cache, but the game code uses `0xF1` and `0xF2` as knockout counters. It calls `0x101` a jail sentence, but the game code counts turns with it.
 - **Not established:** what the second knockout counter's targets have in common, most remaining event flags, and everything listed under "Not yet decoded". Each entry there carries a status and what is known.
 
@@ -2188,6 +2189,7 @@ Some layouts were first worked out on the European release. Values listed under 
 
 - **A false list of cleared missions.** An array at `0x25C8` has exactly 191 non-zero entries, matching the cleared counter, and it first looked like one flag per mission. It is not: the entries are memory pointers, not flags. The real flags were found later, in the game's code.
 - **A wrong unit name.** One recruit was listed as Elvos. The game shows Littlevili: that name comes from the story table, not the recruit table. Running the game caught it.
+- **A half-decoded byte counted as decoded.** Quest byte `0x1` holds the top bit of the mission ID, so it was counted as understood while its other bits, the clear count, were not.
 - **Quest days misread.** Every entry's day count was first reported as days left to take the quest. For entries with status `0x0C` it is a countdown until the entry is dropped. A community list's reading of byte `0x2` as an information fee status did not match either.
 - **A unit misidentified as Cid.** An earlier pass guessed from the job number. The ROM shows the job is Runeseeker, which makes the unit Babus.
 - **Abilities mastered without the AP.** 16 mastered flags have less stored AP than the ability costs, mostly on recruited units. The flag is treated as authoritative, on the assumption that they joined with the ability.

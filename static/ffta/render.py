@@ -239,7 +239,7 @@ def career(doc, d):
     listed = d["missions"]["listed"]
     doc.table(["Achievement", "Total"], [
         ["Missions cleared", f"{d['missions']['count']} of {len(listed)}"],
-        ["Battles fought (inferred)", d["battles"]],
+        ["Battles fought", d["battles"]],
         ["Clan skill rewards received", f"{sum(r['received'] for r in d['clan_rewards'])} of {len(d['clan_rewards'])}"],
         ["Knockouts dealt by the clan", f"{sum(u['knockouts'] for u in units):,}"],
         ["Abilities mastered across all units", mastered],
@@ -265,8 +265,8 @@ def career(doc, d):
     if last:
         doc.heading(3, "Last battle", "last-battle")
         doc.para("What the save still holds from a fight: turns each unit had taken and the grid tile "
-                 "last recorded for it. That this is the most recent battle is an inference from how "
-                 "small the turn counts are.")
+                 "last recorded for it. The game clears the turn counts when a battle starts, so these "
+                 "are from the most recent one.")
         doc.table(["Unit", "Turns", "Tile (X, Y)"],
                   [[u["name"], u["turns"], f"{u['tile'][0]}, {u['tile'][1]}"] for u in last], numeric=(1,))
 
@@ -367,9 +367,11 @@ def quests(doc, d):
     doc.heading(2, "Quest list", "quests")
     doc.para(f"The {len(d['quests'])} entries in the clan's quest list at the time of saving. "
              "For a quest on offer, Days is how long it stays. For one waiting to return, it is the "
-             "countdown until the entry is dropped.")
-    doc.table(["Quest", "Status", "Days", "Item rewards", "Law card rewards"],
-              [[q["name"], q["status"], q["days_left"] if q["days_left"] is not None else "no limit",
+             "countdown until the entry is dropped. "
+             "Needs is the number of days, battles or enemies the mission asks for, or what remains "
+             "once accepted.")
+    doc.table(["Quest", "Status", "Needs", "Days", "Item rewards", "Law card rewards"],
+              [[q["name"], q["status"], q["clear_count"] or "-", q["days_left"] if q["days_left"] is not None else "no limit",
                 ", ".join(q["reward_items"]) or "none",
                 ", ".join(q["law_cards"]) or "none"] for q in d["quests"]])
 

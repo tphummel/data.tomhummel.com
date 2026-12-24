@@ -19,7 +19,7 @@ Final Fantasy Tactics Advance. [Open the full FFTA report](/ffta/) for every tab
 | Play time | 95:07:34 |
 | In-game date | Madmoon 15 |
 | Missions cleared | 191 |
-| Battles fought (inferred) | 212 |
+| Battles fought | 212 |
 | Knockouts dealt | 889 |
 | Gil | 1,582,070 |
 | Clan level | 51 |
@@ -42,7 +42,7 @@ Final Fantasy Tactics Advance. [Open the full FFTA report](/ffta/) for every tab
 
 A unit's knockout count stops at 255, so Marche was three short of the limit. Card counts stop at 9. All three counters are confirmed from the game's code.
 
-The save also keeps traces of a last battle: Marche, Montblanc and Liza had taken 10 turns, Gilbert 8, and Galor and Benton 7.
+The save also keeps traces of the last battle: Marche, Montblanc and Liza had taken 10 turns, Gilbert 8, and Galor and Benton 7.
 
 The three clan rewards never received are Zanmato, Ribbon and Caligula: they need Smithing or Craft higher than the clan reached.
 
@@ -64,18 +64,18 @@ All 24 story missions are done. Jagd Helje is in progress, 45 quests are on offe
 
 ### What is not yet decoded
 
-More than four fifths of the non-zero bytes in the save are decoded. The [report lists every remaining byte](/ffta/#not-decoded) with what is known about it. Of the 590 left:
+More than four fifths of the non-zero bytes in the save are decoded. The [report lists every remaining byte](/ffta/#not-decoded) with what is known about it. Of the 534 left:
 
 | Status | Bytes | What it means |
 |---|---|---|
 | Likely purpose | 170 | The game code or a community source hints at what it is for. |
-| Unresolved | 380 | No confirmed meaning. |
+| Unresolved | 324 | No confirmed meaning. |
 | Working data | 40 | The game's own bookkeeping, not a record of play. |
 
 The largest open items:
 
 - **Unit records:** nine bytes that may mark job mastery, and a few single bytes.
-- **Quest list:** three unknown bytes in each entry.
+- **Quest list:** two unknown bytes in each entry.
 - **World map:** a few bytes in each area with no known meaning.
 - **Event flags:** 158 set flags have no names. Some appear to be mission unlock conditions.
 
