@@ -8,6 +8,12 @@ Data decoded from my Game Boy save files.
 
 <!--more-->
 
+## Advance Wars
+
+Twelve of 20 War Room maps have a record, the Normal campaign is finished, all 14 Field Training lessons are ranked, and three battles are suspended mid-fight.
+
+The [full Advance Wars report](/advance-wars/) covers the saved battles with their maps, campaign ranks, War Room records and what is left to buy.
+
 ## Tetris DX
 
 A used cartridge, so most likely an earlier owner's data: one profile, with no lines cleared in any finished game. A second used cartridge had lost its save.

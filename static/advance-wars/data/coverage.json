@@ -1,0 +1,415 @@
+{
+ "kinds": {
+  "progress": "Progress, decoded in this report",
+  "check": "Sector headers, directory, checksums and build stamp",
+  "history": "Older saves, decoded in this report",
+  "state": "Named, but not progress (cursors, camera, engine objects)",
+  "leftover": "Left over: unused slots and padding",
+  "unknown": "Not identified"
+ },
+ "totals": {
+  "progress": 1333,
+  "check": 775,
+  "history": 5391,
+  "state": 32,
+  "leftover": 601,
+  "unknown": 351
+ },
+ "regions": [
+  {
+   "name": "War Room battle: units",
+   "kind": "progress",
+   "bytes": 381
+  },
+  {
+   "name": "Vs. battle: units",
+   "kind": "progress",
+   "bytes": 188
+  },
+  {
+   "name": "War Room battle: captured properties and changed cells",
+   "kind": "progress",
+   "bytes": 115
+  },
+  {
+   "name": "Campaign battle: units",
+   "kind": "progress",
+   "bytes": 114
+  },
+  {
+   "name": "Profile: War Room records",
+   "kind": "progress",
+   "bytes": 88
+  },
+  {
+   "name": "Profile: Campaign mission log",
+   "kind": "progress",
+   "bytes": 69
+  },
+  {
+   "name": "Vs. battle: captured properties and changed cells",
+   "kind": "progress",
+   "bytes": 40
+  },
+  {
+   "name": "Campaign battle: units deployed and lost",
+   "kind": "progress",
+   "bytes": 35
+  },
+  {
+   "name": "War Room battle: units deployed and lost",
+   "kind": "progress",
+   "bytes": 33
+  },
+  {
+   "name": "Profile: Campaign mission ranks",
+   "kind": "progress",
+   "bytes": 29
+  },
+  {
+   "name": "Vs. battle: units deployed and lost",
+   "kind": "progress",
+   "bytes": 29
+  },
+  {
+   "name": "Profile: Field Training ranks",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "Profile: Unlock flags",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "Vs. battle: funds and income",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "War Room battle: funds and income",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "Campaign battle: funds and income",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "Vs. battle: colours, players, officers and teams",
+   "kind": "progress",
+   "bytes": 13
+  },
+  {
+   "name": "War Room battle: colours, players, officers and teams",
+   "kind": "progress",
+   "bytes": 12
+  },
+  {
+   "name": "Campaign battle: colours, players, officers and teams",
+   "kind": "progress",
+   "bytes": 12
+  },
+  {
+   "name": "Campaign battle: captured properties and changed cells",
+   "kind": "progress",
+   "bytes": 12
+  },
+  {
+   "name": "War Room battle: power uses and team",
+   "kind": "progress",
+   "bytes": 10
+  },
+  {
+   "name": "Campaign battle: power uses and team",
+   "kind": "progress",
+   "bytes": 10
+  },
+  {
+   "name": "Vs. battle: power uses and team",
+   "kind": "progress",
+   "bytes": 9
+  },
+  {
+   "name": "Profile: Name, coins, rank points",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "Campaign battle: rules",
+   "kind": "progress",
+   "bytes": 5
+  },
+  {
+   "name": "War Room battle: power charge",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "War Room battle: second passenger",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "Vs. battle: rules",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "War Room battle: rules",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "Profile: Campaign score",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Vs. battle: property count",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Vs. battle: power charge",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Vs. battle: mode and map",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Vs. battle: funds per property",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Vs. battle: map size",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: property count",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: mode and map",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: funds per property",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: map size",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: property count",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: power charge",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: mode and map",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: funds per property",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: map size",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Profile: Unlock stage",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Profile: Campaign position",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Vs. battle: day",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Vs. battle: whose turn",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Vs. battle: neutral properties",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "War Room battle: day",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "War Room battle: whose turn",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Campaign battle: day",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Campaign battle: whose turn",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Sector headers",
+   "kind": "check",
+   "bytes": 714
+  },
+  {
+   "name": "Sector directory and end marker",
+   "kind": "check",
+   "bytes": 28
+  },
+  {
+   "name": "Vs. battle: build stamp",
+   "kind": "check",
+   "bytes": 11
+  },
+  {
+   "name": "War Room battle: build stamp",
+   "kind": "check",
+   "bytes": 11
+  },
+  {
+   "name": "Campaign battle: build stamp",
+   "kind": "check",
+   "bytes": 11
+  },
+  {
+   "name": "Older save: Vs. battle",
+   "kind": "history",
+   "bytes": 4152
+  },
+  {
+   "name": "Older save: Profile",
+   "kind": "history",
+   "bytes": 699
+  },
+  {
+   "name": "Older save: Field Training battle",
+   "kind": "history",
+   "bytes": 540
+  },
+  {
+   "name": "Campaign battle: engine objects",
+   "kind": "state",
+   "bytes": 22
+  },
+  {
+   "name": "Vs. battle: map cursor",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: map cursor",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: map cursor",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "Profile: menu cursor",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Vs. battle: camera",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "War Room battle: camera",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Campaign battle: camera",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Campaign battle: old entries after the changed-cell list",
+   "kind": "leftover",
+   "bytes": 164
+  },
+  {
+   "name": "Vs. battle: old entries after the changed-cell list",
+   "kind": "leftover",
+   "bytes": 134
+  },
+  {
+   "name": "Campaign battle: empty unit slots",
+   "kind": "leftover",
+   "bytes": 112
+  },
+  {
+   "name": "War Room battle: empty unit slots",
+   "kind": "leftover",
+   "bytes": 99
+  },
+  {
+   "name": "War Room battle: old entries after the changed-cell list",
+   "kind": "leftover",
+   "bytes": 64
+  },
+  {
+   "name": "Vs. battle: empty unit slots",
+   "kind": "leftover",
+   "bytes": 28
+  },
+  {
+   "name": "War Room battle: not identified",
+   "kind": "unknown",
+   "bytes": 165
+  },
+  {
+   "name": "Vs. battle: not identified",
+   "kind": "unknown",
+   "bytes": 94
+  },
+  {
+   "name": "Campaign battle: not identified",
+   "kind": "unknown",
+   "bytes": 84
+  },
+  {
+   "name": "Profile: not identified",
+   "kind": "unknown",
+   "bytes": 8
+  }
+ ]
+}
