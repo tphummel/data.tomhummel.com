@@ -2,8 +2,7 @@
  "note": "Values read from the game's screens in mGBA.",
  "cart1": {
   "profile 1": {"name": "ZZZZZZZZ", "power_shown": 0, "total_lines": 0, "percentages": {"single": 0.0, "double": 0.0, "triple": 0.0, "tetris": 0.0}},
-  "Marathon level 0": [["ZZZZZZZZ", 134], ["ZZZZZZZZ", 112], ["ZZZZZZZZ", 100]],
-  "continued game (resume flag set on a copy)": {"mode": "Marathon", "score": 933, "lines": 7, "level": 0}
+  "Marathon level 0": [["ZZZZZZZZ", 134], ["ZZZZZZZZ", 112], ["ZZZZZZZZ", 100]]
  },
  "crafted": {
   "note": "Known values written into a copy (see verify.py), then read off the screens.",

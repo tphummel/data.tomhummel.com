@@ -13,10 +13,6 @@ MAGIC = b"TETRISDXCOLOR200"
 SIZE = 0x2000
 CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ. !?/-"   # 0x80..0x9F; 0xA0..0xA9 are digits
 BLANK = 0x7F
-PIECES = "ITZSJLO"
-TILES = {0x80: "O", 0x88: "L", 0x90: "J", 0x98: "T", 0xA0: "Z", 0xA8: "S",
-         0xB0: "I", 0xB1: "I", 0xB2: "I", 0xB3: "I"}
-MODES = ["Marathon", "Ultra", "40 Lines", "VS. COM"]
 CLEARS = ["single", "double", "triple", "tetris"]
 TICK = 64 / 59.7275   # the game's clock counts units of 64 frames
 
@@ -132,57 +128,7 @@ def tables(d):
     return out
 
 
-def queue_start(queue, rom_table):
-    """Where in the ROM's piece order the queue begins (None if it does not)."""
-    n = len(rom_table)
-    for start in range(n):
-        head = min(128, n - start)
-        if queue[:head] == rom_table[start:start + head]:
-            return start
-    return None
-
-
-def last_game(d, rom_table, profiles):
-    """The game left in working memory, whether or not it was finished."""
-    if not any(d[0xC20:0xC22]) and not any(d[0xC26:0xC2A]):
-        return None
-    live = stats(d, 0xC10)
-    who = d[0xC09] & 0x0F
-    score = int.from_bytes(d[0xC26:0xC2A], "little")
-    lines = word(d, 0xC24)
-    soft = word(d, 0xFB2)
-    mode = d[0xC0A]
-    level = d[0xC0B]
-    by_clear = {k: live["clears"][k] * p * (level + 1) for k, p in zip(CLEARS, (40, 100, 300, 1200))}
-    recorded = who < 4 and any(
-        (g["pieces"], g["ticks"]) == (live["pieces"], live["ticks"]) for g in profiles[who]["history"])
-    board = []
-    for row in range(1, 19):   # row 0 is the hidden spawn row
-        cells = d[0xD00 + 16 * row + 2:0xD00 + 16 * row + 12]
-        board.append("".join(TILES.get(c, ".") for c in cells))
-    queue = list(d[0xF00:0xF80])
-    checks = d[0x8FF], d[0x9FF], d[0xAFF]
-    want = sum(d[0xB00:0x1000]) & 0xFF
-    return {
-        "by_player": bool(d[0xC09] & 0x80), "profile": "Guest" if who == 3 else str(who + 1),
-        "mode": MODES[mode] if mode < 4 else f"mode {mode}", "level": level, "height": d[0xC0C],
-        "score": score, "score_shown": bcd(d[0xF89:0xF8D][::-1]), "lines": lines, "soft_drop": soft,
-        "clear_points_at_start_level": by_clear,
-        "clear_points": score - soft,
-        **live,
-        "clock_ticks": word(d, 0xC01), "clock_seconds": round((word(d, 0xC01) * 64 + d[0xC00]) / 59.7275, 1),
-        "recorded_in_history": recorded,
-        "resume_flag": d[0xC05],
-        "resume_checksum_ok": bool(d[0xC05]) and set(checks) == {want},
-        "current_piece": PIECES[d[0xF85]] if d[0xF85] < 7 else None,
-        "next_piece": PIECES[d[0xF84]] if d[0xF84] < 7 else None,
-        "board": board,
-        "queue": "".join(PIECES[p] if p < 7 else "?" for p in queue),
-        "queue_start": queue_start(queue, rom_table),
-    }
-
-
-def decode(data, rom_tables, source="save"):
+def decode(data, source="save"):
     d = bytes(data)
     assert len(d) >= SIZE and d[:16] == MAGIC, "no Tetris DX header"
     d = d[:SIZE]
@@ -195,7 +141,6 @@ def decode(data, rom_tables, source="save"):
         "profiles": profiles,
         "vs_records": [vs_record(d, i, names) for i in range(6)],
         "tables": tables(d),
-        "last_game": last_game(d, rom_tables["queue_table"], profiles),
     }
 
 
@@ -217,9 +162,8 @@ def examine_unformatted(data):
 
 
 def main():
-    rom_tables = json.loads((HERE / "data/tables.json").read_text())
     first = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "input/cart1.sav"
-    save = decode(first.read_bytes(), rom_tables, first.name)
+    save = decode(first.read_bytes(), first.name)
     second = HERE / "input/cart2.sav"
     save["second_cartridge"] = examine_unformatted(second.read_bytes())
     (HERE / "data/save.json").write_text(json.dumps(save, indent=1) + "\n")

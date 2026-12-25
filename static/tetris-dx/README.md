@@ -10,10 +10,9 @@ uv run render.py     # data/ -> report.md, index.html
 uv run verify.py     # checks
 ```
 
-These two need your own copy of the ROM:
+These need your own copy of the ROM:
 
 ```sh
-uv run tables.py --rom GAME.gb                  # -> data/tables.json
 cc emu.c -o emu -lmgba
 uv run screens.py --rom GAME.gb --emu ./emu     # -> screens/
 ```

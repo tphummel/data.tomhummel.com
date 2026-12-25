@@ -1,11 +1,8 @@
 """What the browser page calls: decode an uploaded save and render its report."""
 import json
-from pathlib import Path
 
 import decode
 import render
-
-TABLES = Path(decode.__file__).parent / "data/tables.json"
 
 
 def build(data, name):
@@ -15,7 +12,7 @@ def build(data, name):
     if len(data) < decode.SIZE:
         return fail("That file is too small to be a Tetris DX save, which is 8 KB.")
     try:
-        save = decode.decode(data, json.loads(TABLES.read_text()), name)
+        save = decode.decode(data, name)
     except AssertionError:
         return fail("No Tetris DX save was found in that file. If it is a dump of a Tetris DX cartridge, "
                     "the cartridge has probably lost its saved data (often a flat battery).")

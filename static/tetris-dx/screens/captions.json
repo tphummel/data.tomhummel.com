@@ -1,18 +1,10 @@
 [
  [
-  "continue",
-  "The unfinished game, brought back by setting the resume flag on a copy of the save"
- ],
- [
   "data",
   "Profile 1 and its DATA panel"
  ],
  [
   "records",
   "The only record table with anything in it"
- ],
- [
-  "prompt",
-  "What the cartridge would have asked, had the game been paused"
  ]
 ]

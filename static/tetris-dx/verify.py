@@ -10,7 +10,6 @@ import account, decode
 
 HERE = Path(__file__).parent
 SCREEN = json.loads((HERE / "input/screen.json").read_text())
-ROM = json.loads((HERE / "data/tables.json").read_text())
 failures = []
 
 
@@ -55,27 +54,16 @@ def rows(save, mode, level, height=None):
 
 def main():
     data = (HERE / "input/cart1.sav").read_bytes()
-    save = decode.decode(data, ROM, "cart1.sav")
-    seen, first, g = SCREEN["cart1"], save["profiles"][0], save["last_game"]
+    save = decode.decode(data, "cart1.sav")
+    seen, first = SCREEN["cart1"], save["profiles"][0]
     for k, v in seen["profile 1"].items():
         check(f"profile 1 {k}", first[k], v)
     check("Marathon level 0", [[r["name"], r["score"]] for r in rows(save, "Marathon", 0)], seen["Marathon level 0"])
-    for k, v in seen["continued game (resume flag set on a copy)"].items():
-        check(f"continued {k}", g[k], v)
-
     # the save agrees with itself
     vs = save["vs_records"][0]["totals"]
     check("VS record pieces = history", vs["pieces"], sum(h["pieces"] for h in first["history"]))
     check("VS record time = history", vs["ticks"], sum(h["ticks"] for h in first["history"]))
-    check("score = clears + soft drop", g["score"], g["clear_points"] + g["soft_drop"])
-    check("binary and displayed score", g["score"], g["score_shown"])
-    check("lines = clears", g["lines"], sum(n * i for i, n in enumerate(g["clears"].values(), 1)))
-    check("queue is from the ROM's order", g["queue_start"] is not None, True)
-    check("unfinished game not in history", g["recorded_in_history"], False)
-    for i in range(10):
-        check(f"board row width {i}", len(g["board"][i]), 10)
-
-    made = decode.decode(crafted(data), ROM, "crafted")
+    made = decode.decode(crafted(data), "crafted")
     want = SCREEN["crafted"]
     for k in ("power_shown", "total_lines", "percentages"):
         check(f"crafted {k}", made["profiles"][0][k], want[k])
@@ -87,7 +75,7 @@ def main():
     check("cart 2 has no header", second["header_present"], False)
     check("cart 2 valid blocks", second["blocks_passing"], 0)
     check("every byte has one kind", sum(account.account(data)["totals"].values()), decode.SIZE)
-    check("save.json is current", json.loads((HERE / "data/save.json").read_text())["last_game"], g)
+    check("save.json is current", json.loads((HERE / "data/save.json").read_text())["profiles"], save["profiles"])
 
     print("\n".join(failures) or "all checks pass")
     raise SystemExit(bool(failures))

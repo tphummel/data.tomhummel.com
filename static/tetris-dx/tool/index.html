@@ -15,7 +15,7 @@ a{color:var(--accent)}
 </style>
 <body>
 <h1>Tetris DX save report builder</h1>
-<p>Turn a <em>Tetris DX</em> cartridge save into a report: profiles, recent games, record tables and the last game left in memory, board and all.
+<p>Turn a <em>Tetris DX</em> cartridge save into a report: profiles, the last five games and the record tables.
 <a href="../">See an example.</a></p>
 <div class="box">
   <p><label for="save">Choose a <code>.sav</code> file</label></p>
@@ -35,8 +35,8 @@ let build, urls = [];
 
 async function start() {
   const python = await loadPyodide();
-  python.FS.mkdirTree("/app/data");
-  for (const file of ["decode.py", "render.py", "data/tables.json"]) {
+  python.FS.mkdirTree("/app");
+  for (const file of ["decode.py", "render.py"]) {
     const reply = await fetch("../" + file);
     if (!reply.ok) throw new Error(`could not load ${file}`);
     python.FS.writeFile("/app/" + file, await reply.text());

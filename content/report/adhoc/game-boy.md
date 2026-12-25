@@ -10,9 +10,9 @@ Data decoded from my Game Boy save files.
 
 ## Tetris DX
 
-One profile, named ZZZZZZZZ, with no lines cleared in any finished game and a best recorded Marathon score of 134. The cartridge's working memory still holds a game that was never finished: 7 lines and 933 points. A second cartridge had lost its save.
+A used cartridge, so most likely an earlier owner's data: one profile, with no lines cleared in any finished game. A second used cartridge had lost its save.
 
-The [full Tetris DX report](/tetris-dx/) covers the profile's recent games and record tables, and [recovers that unfinished board](/tetris-dx/#last-game).
+The [full Tetris DX report](/tetris-dx/) explains [what the game records in a profile](/tetris-dx/#tracked), and shows the recent games and record tables.
 
 ## Fire Emblem
 

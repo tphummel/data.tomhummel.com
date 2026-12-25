@@ -809,68 +809,6 @@
    "rows": []
   }
  ],
- "last_game": {
-  "by_player": true,
-  "profile": "1",
-  "mode": "Marathon",
-  "level": 0,
-  "height": 0,
-  "score": 933,
-  "score_shown": 933,
-  "lines": 7,
-  "soft_drop": 293,
-  "clear_points_at_start_level": {
-   "single": 40,
-   "double": 0,
-   "triple": 600,
-   "tetris": 0
-  },
-  "clear_points": 640,
-  "clears": {
-   "single": 1,
-   "double": 0,
-   "triple": 2,
-   "tetris": 0
-  },
-  "last_clear_ticks": {
-   "single": 52,
-   "double": 0,
-   "triple": 49,
-   "tetris": 0
-  },
-  "pieces": 23,
-  "ticks": 54,
-  "seconds": 57.9,
-  "clock_ticks": 56,
-  "clock_seconds": 61.1,
-  "recorded_in_history": false,
-  "resume_flag": 0,
-  "resume_checksum_ok": false,
-  "current_piece": "T",
-  "next_piece": "T",
-  "board": [
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "..........",
-   "...S......",
-   "...SS.T.T.",
-   "T.LJSTTTT.",
-   "I.ZTTSSLLI"
-  ],
-  "queue": "ILTOLJTSTZSSJTIISJZOLJOTOSTZSTIOJOZTSZILOLSZTTILSJOLJOJSZISLLJLLJZSTJITLIOZZIOZIZSTIOLLJZTZLLOJOSTZSTIOJOZTSZILOLSZTTILSJOLJOJSZ",
-  "queue_start": 17
- },
  "second_cartridge": {
   "sha256": "e6b95d6f29075c2271e155f111c672566b013cc1cc85e2706d381c1cd73f3f0a",
   "size": 8192,

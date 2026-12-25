@@ -12,8 +12,8 @@ from pathlib import Path
 HERE = Path(__file__).parent
 TITLE = "Tetris DX"
 CSS = """
-:root{--bg:#eef0f7;--card:#fff;--ink:#1d2033;--mute:#66698a;--line:#d5d8ea;--accent:#2a2fb8;--gold:#b0247f;--well:#ffef9e}
-@media (prefers-color-scheme:dark){:root{--bg:#11121c;--card:#1a1c2b;--ink:#e4e5f2;--mute:#9497b4;--line:#31344c;--accent:#8f96ff;--gold:#ff7ac6;--well:#26283a}}
+:root{--bg:#eef0f7;--card:#fff;--ink:#1d2033;--mute:#66698a;--line:#d5d8ea;--accent:#2a2fb8;--gold:#b0247f}
+@media (prefers-color-scheme:dark){:root{--bg:#11121c;--card:#1a1c2b;--ink:#e4e5f2;--mute:#9497b4;--line:#31344c;--accent:#8f96ff;--gold:#ff7ac6}}
 *{box-sizing:border-box}
 body{margin:0 auto;max-width:1080px;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
 h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.2}
@@ -35,12 +35,10 @@ thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:va
 .screens figure{margin:0;width:min(400px,100%)}
 .screens img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
 figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
-.board{display:block;margin:12px auto;width:min(240px,100%);height:auto;border:6px solid var(--accent);border-radius:4px;background:var(--well)}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em;overflow-wrap:anywhere}
 """
-COLOURS = {"I": "#ff7b31", "T": "#3fd63f", "Z": "#ffa508", "S": "#e400e4", "J": "#00c4e0", "L": "#e81010", "O": "#c9b800"}
 
 
 class Doc:
@@ -71,72 +69,42 @@ def plural(n, word):
     return f"{n:,} {word}{'' if n == 1 else 's'}"
 
 
-def board_svg(rows):
-    cells = "".join(f'<rect x="{x}" y="{y}" width=".92" height=".92" rx=".12" fill="{COLOURS[c]}"><title>{c}</title></rect>'
-                    for y, row in enumerate(rows) for x, c in enumerate(row) if c != ".")
-    return f'<svg class="board" viewBox="0 0 10 18" role="img" aria-label="The board as it was left">{cells}</svg>'
-
-
 def table_label(t):
     return f'{t["mode"]}, level {t["level"]}' + ("" if t["height"] is None else f', height {t["height"]}')
 
 
-def recorded_scores(save, mode, level=None):
-    return [r["score"] for t in save["tables"] if t["mode"] == mode and level in (None, t["level"])
-            for r in t["rows"] if r.get("score")]
+def recorded_scores(save, mode):
+    return [r["score"] for t in save["tables"] if t["mode"] == mode for r in t["rows"] if r.get("score")]
 
 
-def last_game_section(doc, save):
-    g = save["last_game"]
-    if not g:
-        return
-    finished = g["recorded_in_history"]
-    if not g["by_player"]:
-        title = "The last game in memory"
-    elif finished:
-        title = "The last game played"
-    else:
-        title = "The game that was never finished"
-    doc.heading(2, title, "last-game")
-    if not g["by_player"]:
-        doc.para("No profile is marked against this game, which is how the title screen's demonstration games "
-                 "look. It is probably a demo and not yours.")
-    elif not finished:
-        state = ("The game was paused, so the cartridge offers to continue it." if g["resume_checksum_ok"] else
-                 "It was not paused, so the game will not offer to continue it. The board is still in memory.")
-        doc.para(f"Profile {g['profile']} was {plural(g['lines'], 'line')} into a {g['mode']} game that has no entry "
-                 f"in the profile's history, so it never reached the game over screen. {state}")
-        best = max(recorded_scores(save, g["mode"], g["level"]), default=0)
-        if g["mode"] == "Marathon" and g["score"] > best:
-            doc.para(f"Its {g['score']:,} points would have been first in the level {g['level']} records, where the "
-                     f"best score saved is {best:,}.")
-    doc.table(["Figure", "Value"], [
-        ["Mode and starting level", f"{g['mode']}, level {g['level']}" + (f", height {g['height']}" if g["mode"] == "40 Lines" else "")],
-        ["Score", f"{g['score']:,}"], ["Lines", g["lines"]], ["Pieces placed", g["pieces"]],
-        ["Game clock", f"{g['clock_seconds']} seconds"],
-        ["Pieces per minute", round(g["pieces"] * 60 / g["seconds"]) if g["seconds"] else "-"],
-        ["Falling piece and next", f"{g['current_piece']}, then {g['next_piece']}"],
+def tracked_section(doc):
+    doc.heading(2, "What a profile records", "tracked")
+    doc.table(["Kept", "What it is", "Shown by the game"], [
+        ["Name", "Up to 8 characters", "Yes"],
+        ["Total lines", "Lines from every finished Marathon, Ultra and 40 Lines game", "Yes"],
+        ["Power", "A skill rating that leans towards recent games", "Last four digits"],
+        ["Games counted", "Stops at 5, so it is not a lifetime total", "No"],
+        ["Singles, doubles, triples, tetrises", "For each of the last five games", "As shares of all clears (DATA)"],
+        ["When each kind of clear last happened", "For each of the last five games", "No"],
+        ["Pieces placed", "For each of the last five games", "No"],
+        ["Time the last piece locked", "For each of the last five games, in steps of about 1.07 s", "No"],
     ])
-    doc.raw(board_svg(g["board"]), "```\n" + "\n".join(g["board"]) + "\n```")
-    doc.heading(3, "Where the points came from")
-    pts = g["clear_points_at_start_level"]
-    rows = [[f"{k.title()}s", g["clears"][k], f"{pts[k]:,}"] for k in g["clears"] if g["clears"][k]]
-    rows.append(["Soft drop", "-", f"{g['soft_drop']:,}"])
-    total = sum(pts.values()) + g["soft_drop"]
-    rows.append(["Total", "", f"{total:,}"])
-    doc.table(["Source", "Times", "Points"], rows)
-    if total == g["score"]:
-        doc.para("This adds up to the saved score exactly, using the standard Nintendo values of 40, 100, 300 "
-                 f"and 1,200 points times one more than the level (level {g['level']}).")
-    else:
-        doc.para(f"The saved score is {g['score']:,}. The difference comes from lines cleared after the level rose.")
-    moments = sorted((t, f"last {k}") for k, t in g["last_clear_ticks"].items() if g["clears"][k])
-    moments += [(g["ticks"], "last piece locked")]
-    doc.heading(3, "The final moments")
-    doc.table(["About", "Event"], [[f"{round(t * 64 / 59.7275)} s", what] for t, what in moments]
-              + [[f"{round(g['clock_seconds'])} s", "where the clock stopped"]])
-    doc.para("The game keeps time in steps of 64 frames (about 1.07 seconds), and only the latest time for "
-             "each kind of clear.")
+    doc.para("Not kept in a profile: scores, mode, starting level, height, dates, wins and losses, or anything "
+             "about games older than the last five beyond their lines and their effect on power. Scores and times "
+             "go to the record tables, which all profiles share.")
+    doc.heading(3, "Which games count")
+    doc.table(["Game", "Written to the profile"], [
+        ["Marathon, Ultra, 40 Lines", "Yes, at game over"],
+        ["VS. COM", "No: a lost match changed nothing"],
+        ["Left unfinished", "No"],
+        ["Two players by link cable", "Not tested"],
+        ["As Guest", "Yes, but erased at the next power-on"],
+    ])
+    doc.heading(3, "How power works")
+    doc.para("A game is worth its score (less most of the soft-drop points) divided by its lines. That is cut to "
+             "nothing with no lines, a quarter for 1 to 10, half for 11 to 15 and three quarters for 16 to 20. "
+             "The new power is the average of the old power, counted once for each earlier game up to five, and "
+             "this game.")
 
 
 def profiles_section(doc, save):
@@ -218,36 +186,26 @@ def second_cartridge_section(doc, c):
              "switch on again.")
 
 
-def internals_section(doc, save):
-    g = save["last_game"]
-    doc.heading(2, "Under the hood", "internals")
-    if g and g["queue_start"] is not None:
-        doc.heading(3, "The piece queue")
-        doc.para("The save holds a queue of 128 pieces, copied at the start of the game from a fixed order of 112 in "
-                 f"the game's program, beginning here at position {g['queue_start']}. In solo games only the first "
-                 "of them is used; the rest of the pieces are drawn from the hardware timer as you play.")
-        doc.raw(f"<p><code>{g['queue']}</code></p>", f"`{g['queue']}`")
-    doc.heading(3, "A hidden erase button")
+def erase_section(doc):
+    doc.heading(2, "A hidden erase button", "erase")
     doc.para("On the title screen, pressing Up, Left, Right, Select, B, A erases every profile and record, with no "
              "question asked. It was found in the game's code and tried on a copy of the save. Do not try it on "
-             "the cartridge.")
+             "a cartridge you care about.")
 
 
 def build(save, appendix, screens=True, coverage=None):
     doc = Doc()
-    g = save["last_game"]
     first = save["profiles"][0]
     best = max(recorded_scores(save, "Marathon"), default=0)
     counted = first["games_counted"]
     stats = [("Profile", first["name"] or "none"), ("Power", first["power_shown"]),
              ("Total lines", f"{first['total_lines'] or 0:,}"),
              ("Finished games", "5 or more" if counted == 5 else counted), ("Best Marathon", f"{best:,}")]
-    if g and g["by_player"] and not g["recorded_in_history"]:
-        stats.append(("Unfinished game", f"{g['score']:,}"))
     doc.raw(f'<header><p class="kicker">Cartridge save report</p><h1>{TITLE}</h1><dl>'
             + "".join(f"<div><dt>{k}</dt><dd>{html.escape(str(v))}</dd></div>" for k, v in stats) + "</dl></header>",
             f"# {TITLE}\n\n" + " · ".join(f"**{k}:** {v}" for k, v in stats))
     if appendix:
+        doc.para("This came from a used cartridge, so the games in it were most likely played by an earlier owner.")
         doc.raw('<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>',
                 "Have a save of your own? [Build a report from it](tool/index.html).")
     shots_file = HERE / "screens/captions.json"
@@ -258,15 +216,15 @@ def build(save, appendix, screens=True, coverage=None):
             f'<figure><img src="screens/{n}.png" width="480" height="432" alt="{html.escape(c)}">'
             f"<figcaption>{html.escape(c)}</figcaption></figure>" for n, c in shots) + "</div>",
             "\n\n".join(f"![{c}](screens/{n}.png)" for n, c in shots))
-        doc.para("Tetris © Elorg and The Tetris Company. Tetris DX © Nintendo. Screenshots are from my own cartridge's game.")
+        doc.para("Tetris © Elorg and The Tetris Company. Tetris DX © Nintendo. Screenshots are of the game running this save.")
 
-    last_game_section(doc, save)
+    tracked_section(doc)
     profiles_section(doc, save)
     records_section(doc, save)
     left_section(doc, save)
     if save.get("second_cartridge"):
         second_cartridge_section(doc, save["second_cartridge"])
-    internals_section(doc, save)
+    erase_section(doc)
 
     if coverage:
         doc.heading(2, "Every byte", "bytes")
