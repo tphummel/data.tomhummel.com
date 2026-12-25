@@ -38,7 +38,7 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
 svg.map{display:block;width:100%;max-width:720px;height:auto;margin:.6em auto;border:1px solid var(--line);border-radius:6px}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
-code{font-size:.9em}
+code{font-size:.9em;overflow-wrap:anywhere}
 """
 # terrain code: (name, fill, mark)
 TERRAIN = {1: ("Plain", "#a9d86e", ""), 2: ("River", "#6fc3e8", ""), 3: ("Mountain", "#b08a55", "▲"),
@@ -98,7 +98,7 @@ def svg(battle):
             out.append(f'<text x="{x + 10}" y="{y + 15}" font-size="13" fill="{ink}">{mark}</text>')
     for army in battle["armies"]:
         for u in army["units"]:
-            if u["x"] >= w or u["y"] >= h:
+            if u["aboard"] or u["x"] >= w or u["y"] >= h:
                 continue
             x, y = u["x"] * size + 10, u["y"] * size + 10
             label = html.escape(f'{u["type"]}, {u["hp"]} HP')
@@ -122,19 +122,35 @@ def verdict(g):
             f'{them["officer"]} had {len(them["units"])} units worth {them["value"]:,} and {them["properties"]} properties.')
 
 
-def battle_section(doc, label, g):
-    doc.heading(3, f'{label.replace(" battle", "")}: {g["map"]}, day {g["day"]}')
+def status(u):
+    words = []
+    if u["aboard"]:
+        words.append(f'aboard a {u["carrier"]["type"]}' if "carrier" in u else "aboard")
+    if u["cargo"]:
+        words.append("carrying " + " and ".join(u["cargo"]))
+    words += [w for key, w in (("moved", "moved"), ("submerged", "submerged")) if u[key]]
+    return ", ".join(words) or "-"
+
+
+def battle_section(doc, label, g, heading=True):
+    if heading:
+        doc.heading(3, f'{label.replace(" battle", "")}: {g["map"]}, day {g["day"]}')
     if verdict(g):
         doc.para(verdict(g))
     doc.raw(svg(g))
-    doc.table(["Army", "Officer", "Funds", "Income per turn", "Income to date", "Properties", "Units", "Unit value"],
+    doc.table(["Army", "Officer", "Funds", "Income per turn", "Income to date", "Properties", "Units", "Unit value",
+               "Deployed", "Lost", "Power charge"],
               [[SIDES[a["army"]][0], a["officer"], f'{a["funds"]:,}', f'{a["income"]:,}', f'{a["total_income"]:,}',
-                a["properties"], len(a["units"]), f'{a["value"]:,}'] for a in g["armies"]])
+                a["properties"], len(a["units"]), f'{a["value"]:,}', sum(d["deployed"] for d in a["deployment"]),
+                sum(d["lost"] for d in a["deployment"]), f'{a["power"]:,}'] for a in g["armies"]])
     doc.para(f'{g["funds_per_property"]:,} funds per property, {g["neutral"]} neutral properties, {g["width"]}×{g["height"]} map.')
     for army in g["armies"]:
-        doc.fold(f'{side(army)}: {len(army["units"])} units', ["Unit", "HP", "Fuel", "Ammo", "Column, row"],
+        doc.fold(f'{side(army)}: deployed and lost', ["Unit", "Deployed", "Lost", "On the map or aboard"],
+                 [[d["type"], d["deployed"], d["lost"], d["alive"]] for d in army["deployment"]])
+        doc.fold(f'{side(army)}: {len(army["units"])} units', ["Unit", "HP", "Fuel", "Ammo", "Column, row", "Status"],
                  [[u["type"], u["hp"], f'{u["fuel"]}/{u["max_fuel"]}',
-                   f'{u["ammo"]}/{u["max_ammo"]}' if u["max_ammo"] else "-", f'{u["x"] + 1}, {u["y"] + 1}']
+                   f'{u["ammo"]}/{u["max_ammo"]}' if u["max_ammo"] else "-",
+                   "-" if u["aboard"] else f'{u["x"] + 1}, {u["y"] + 1}', status(u)]
                   for u in army["units"]])
 
 
@@ -182,17 +198,84 @@ def war_section(doc, p):
     doc.table(["Officer", "Records held"], sorted(counts.items(), key=lambda x: -x[1]))
 
 
+def unlock_section(doc, p):
+    u, r = p["unlocks"], p["rank"]
+    doc.heading(2, "Rank and unlocks", "unlocks")
+    text = f'Rank {r["number"]}, {r["title"]}, on {p["rank_points"]} points.'
+    if r["points_to_next"]:
+        text += f' The next rank is {r["points_to_next"]} points away, and rank 1 is the top.'
+    if r["insignia"]:
+        text += " Insignia earned: " + ", ".join(r["insignia"]) + "."
+    doc.para(text)
+    doc.heading(3, "Officers")
+    doc.table(["Officer", "Playable"], [[o["name"], "yes" if o["unlocked"] else "locked"] for o in u["officers"]])
+    doc.heading(3, "Battle Maps shop")
+    items = u["shop"]
+    maps = [i for i in items if i["kind"] == "map"]
+    left = [i for i in maps if i["state"] != "owned"]
+    cost = sum(i["price"] for i in left)
+    doc.para(f'{len(maps) - len(left)} of {len(maps)} maps bought. The other {len(left)} cost {cost} coins, and '
+             f'{p["coins"]} are in hand. The shop shows two unbought maps from each group at a time.')
+    words = {"on sale": "on sale now", "queued": "after buying others", "locked": "locked", "owned": "bought"}
+    order = list(words)
+    doc.table(["Item", "Coins", "State"], [[i["name"], i["price"], words[i["state"]]]
+              for i in sorted(left, key=lambda i: order.index(i["state"]))])
+    rest = [i for i in items if i["kind"] != "map"]
+    doc.fold("Officers and modes sold in the shop", ["Item", "Coins", "State"],
+             [[i["name"], i["price"], words[i["state"]]] for i in rest])
+    doc.fold(f"Maps bought ({len(maps) - len(left)})", ["Map", "Coins"],
+             [[i["name"], i["price"]] for i in maps if i["state"] == "owned"])
+
+
+def history_section(doc, save):
+    if not save["history"]:
+        return
+    doc.heading(2, "Older saves still on the cartridge", "history")
+    doc.para("The game writes each save to a different flash sector, so sectors not yet reused still hold earlier "
+             "ones. They are listed oldest first by write number; the cartridge has no clock, so they carry no dates.")
+
+    def what(r):
+        if "battle" in r:
+            return f'{r["map"]}, day {r["day"]}: ' + "; ".join(
+                f'{a["officer"]} {len(a["units"])} units, {a["properties"]} {"property" if a["properties"] == 1 else "properties"}' for a in r["battle"]["armies"])
+        if "coins" in r:
+            return (f'{r["coins"]} coins, {r["rank_points"]} rank points, campaign at {r["mission"]}, '
+                    f'{r["war_records"]} War Room records; {r["bytes_changed"]} bytes differ from today\'s')
+        return "not decoded"
+
+    doc.table(["Write", "What it holds", "Contents"], [[r["sequence"], r["name"], what(r)] for r in save["history"]])
+
+    battles = [r for r in save["history"] if "battle" in r]
+    runs = {}
+    for r in battles:
+        officers = tuple(a["officer"] for a in r["battle"]["armies"])
+        runs.setdefault((r["name"], r["map"], officers), []).append(r)
+    for (name, map_name, officers), rows in runs.items():
+        if len({r["day"] for r in rows}) < 2:
+            continue
+        doc.heading(3, f"How the game on {map_name} developed")
+        doc.table(["Write", "Day"] + [f"{o}: units, properties, lost, funds" for o in officers],
+                  [[r["sequence"], r["day"]] + [f'{len(a["units"])}, {a["properties"]}, '
+                   f'{sum(d["lost"] for d in a["deployment"])}, {a["funds"]:,}' for a in r["battle"]["armies"]]
+                   for r in rows])
+    for r in battles:
+        label = f'Write {r["sequence"]}: {r["name"]}, {r["map"]}, day {r["day"]}'
+        doc.raw(f"<details><summary>{html.escape(label)}</summary>", f"**{label}**")
+        battle_section(doc, r["name"], r["battle"], heading=False)
+        doc.raw("</details>")
+
+
 def build(save, appendix, screen=None):
     p = save["profile"]
     doc = Doc()
     played = sum(bool(m["records"]) for m in p["war_room"])
-    a_ranks = sum(l["rank"] is not None for l in p["training"])
-    stats = [("Player", p["name"]), ("Campaign score", p["campaign_score"]), ("War Room", f"{played} of {len(p['war_room'])} maps"),
-             ("Field Training", f"{a_ranks} of {len(p['training'])}"), ("Coins", p["coins"]), ("Saves written", save["writes"])]
-    if not screen:
-        stats.insert(1, ("Rank points", p["rank_points"]))
-    else:
-        stats.insert(1, ("Rank", f'{screen["rank"]["number"]} {screen["rank"]["title"]}'))
+    ranked = sum(l["rank"] is not None for l in p["training"])
+    officers = p["unlocks"]["officers"]
+    stats = [("Player", p["name"]), ("Rank", f'{p["rank"]["number"]} {p["rank"]["title"]}'),
+             ("Campaign score", p["campaign_score"]), ("War Room", f"{played} of {len(p['war_room'])} maps"),
+             ("Field Training", f"{ranked} of {len(p['training'])}"),
+             ("Officers", f'{sum(o["unlocked"] for o in officers)} of {len(officers)}'), ("Coins", p["coins"]),
+             ("Saves written", save["writes"])]
     doc.raw(f'<header><p class="kicker">Cartridge save report</p><h1>{TITLE}</h1><dl>'
             + "".join(f"<div><dt>{k}</dt><dd>{html.escape(str(v))}</dd></div>" for k, v in stats) + "</dl></header>",
             f"# {TITLE}\n\n" + " · ".join(f"**{k}:** {v}" for k, v in stats))
@@ -223,6 +306,7 @@ def build(save, appendix, screen=None):
     doc.heading(2, "Field Training", "training")
     doc.table(["#", "Lesson", "Best rank"], [[i + 1, l["name"], l["rank"] or "-"] for i, l in enumerate(p["training"])])
 
+    unlock_section(doc, p)
     doc.heading(2, "What is left", "left")
     rows = [["War Room maps with no record", ", ".join(m["map"] for m in p["war_room"] if not m["records"]) or "none"],
             ["Field Training below A", ", ".join(l["name"] for l in p["training"] if l["rank"] != "A") or "none"]]
@@ -231,26 +315,15 @@ def build(save, appendix, screen=None):
         rows.append([f"{label} campaign missions with no rank",
                      f"{len(missing)} of {len(p['ranks'][key])}: " + ", ".join(f'{r["mission"] + 1} {r["name"]}' for r in missing)
                      if missing else "none"])
+    locked = [o["name"] for o in officers if not o["unlocked"]]
+    unbought = [i for i in p["unlocks"]["shop"] if i["kind"] == "map" and i["state"] != "owned"]
+    rows.append(["Officers still locked", ", ".join(locked) or "none"])
+    rows.append(["Maps still to buy", f'{len(unbought)}, for {sum(i["price"] for i in unbought)} coins'
+                 if unbought else "none"])
+    if screen and screen.get("designed_maps") == 0:
+        rows.append(["Design Maps", "none saved"])
     doc.table(["", "Remaining"], rows)
-    if screen:
-        cost = sum(c for _, c in screen["shop"])
-        doc.heading(3, f'Still for sale in Battle Maps ({len(screen["shop"])} maps, {cost} coins)')
-        doc.para(f'Read from the shop screen. {p["coins"]} coins in hand, {max(cost - p["coins"], 0)} short of buying everything.')
-        doc.table(["Map", "Coins"], screen["shop"])
-
-    if save["history"]:
-        doc.heading(2, "Older saves still on the cartridge", "history")
-        doc.para("The game never overwrites the newest copy of anything: each save goes to a different flash sector. "
-                 "Sectors not yet reused still hold earlier saves. They are listed oldest first by write number; the "
-                 "cartridge has no clock, so they carry no dates.")
-        def what(r):
-            if "map" in r:
-                who = "; ".join(f'{a["officer"]} {a["units"]} units, {a["properties"]} properties' for a in r["armies"])
-                return f'{r["map"]}, day {r["day"]}: {who}'
-            if "coins" in r:
-                return f'{r["coins"]} coins, {r["rank_points"]} rank points, campaign at {r["mission"]}, {r["war_records"]} War Room records'
-            return "not decoded"
-        doc.table(["Write", "What it holds", "Contents"], [[r["sequence"], r["name"], what(r)] for r in save["history"]])
+    history_section(doc, save)
 
     if appendix and (HERE / "data/coverage.json").exists():
         c = json.loads((HERE / "data/coverage.json").read_text())

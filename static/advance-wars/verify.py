@@ -12,6 +12,9 @@ HERE = Path(__file__).parent
 failures = 0
 
 
+CAPACITY = {"APC": 1, "T Cptr": 1, "Lander": 2, "Cruiser": 2}
+
+
 def check(label, ok):
     global failures
     failures += not ok
@@ -49,6 +52,29 @@ def main():
             check(f"{label}: unit count matches", len(g["armies"][0]["units"]) == seen["unit_count"])
         if "funds_per_property" in seen:
             check(f"{label}: funds per property matches the rules screen", g["funds_per_property"] == seen["funds_per_property"])
+    check("rank number, title and insignia match the Rank screen",
+          all(p["rank"][k] == screen["rank"][k] for k in ("number", "title", "insignia")))
+    check("playable officers match the officer selection screen",
+          sorted(o["name"] for o in p["unlocks"]["officers"] if o["unlocked"]) == sorted(screen["officers"]))
+    check("maps on sale match the shop screen",
+          [[i["name"], i["price"]] for i in p["unlocks"]["shop"] if i["state"] == "on sale" and i["kind"] == "map"]
+          == screen["shop"])
+    deployed = {d["type"]: [d["deployed"], d["lost"]] for d in save["battles"]["Campaign battle"]["armies"][0]["deployment"]}
+    check("Campaign deployment counts match the Unit status screen",
+          all(deployed[k] == v for k, v in screen["campaign_deployment"].items()))
+    everything = list(save["battles"].values()) + [r["battle"] for r in save["history"] if "battle" in r]
+    check(f"in all {len(everything)} battles, no army has more units than deployed minus lost",
+          all(d["alive"] <= d["deployed"] - d["lost"] for g in everything for a in g["armies"] for d in a["deployment"]))
+    check("in all battles, property counts agree with the map cells",
+          all(a["properties"] == a["owned_on_map"] for g in everything for a in g["armies"]))
+    check("in all battles, every unit aboard is named by exactly one transport in its army",
+          all("carrier" in u for g in everything for a in g["armies"] for u in a["units"] if u["aboard"])
+          and all(sum(len(u["cargo"]) for u in a["units"]) == sum(u["aboard"] for u in a["units"])
+                  for g in everything for a in g["armies"]))
+    check("in all battles, only transports carry, and no more than they hold",
+          all(len(u["cargo"]) <= CAPACITY.get(u["type"], 0) for g in everything for a in g["armies"] for u in a["units"]))
+    check("in all battles, only Subs are submerged",
+          all(u["type"] == "Sub" for g in everything for a in g["armies"] for u in a["units"] if u["submerged"]))
     for label, g in save["battles"].items():
         check(f"{label}: property counts agree with the map cells",
               all(a["properties"] == a["owned_on_map"] for a in g["armies"]))

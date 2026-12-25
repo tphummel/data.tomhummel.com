@@ -2,20 +2,24 @@
  "kinds": {
   "progress": "Progress, decoded in this report",
   "check": "Sector headers, directory, checksums and build stamp",
-  "leftover": "Left over: older copies and unused slots",
+  "history": "Older saves, decoded in this report",
+  "state": "Named, but not progress (menu cursor)",
+  "leftover": "Left over: unused slots and padding",
   "unknown": "Not identified"
  },
  "totals": {
-  "progress": 1108,
+  "progress": 1255,
   "check": 775,
-  "leftover": 5992,
-  "unknown": 608
+  "history": 5391,
+  "state": 1,
+  "leftover": 601,
+  "unknown": 460
  },
  "regions": [
   {
    "name": "War Room battle: units",
    "kind": "progress",
-   "bytes": 363
+   "bytes": 381
   },
   {
    "name": "Vs. battle: units",
@@ -30,7 +34,7 @@
   {
    "name": "Campaign battle: units",
    "kind": "progress",
-   "bytes": 109
+   "bytes": 114
   },
   {
    "name": "Profile: War Room records",
@@ -48,12 +52,32 @@
    "bytes": 40
   },
   {
+   "name": "Campaign battle: units deployed and lost",
+   "kind": "progress",
+   "bytes": 35
+  },
+  {
+   "name": "War Room battle: units deployed and lost",
+   "kind": "progress",
+   "bytes": 33
+  },
+  {
    "name": "Profile: Campaign mission ranks",
    "kind": "progress",
    "bytes": 29
   },
   {
+   "name": "Vs. battle: units deployed and lost",
+   "kind": "progress",
+   "bytes": 29
+  },
+  {
    "name": "Profile: Field Training ranks",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "Profile: Unlock flags",
    "kind": "progress",
    "bytes": 14
   },
@@ -88,12 +112,27 @@
    "bytes": 4
   },
   {
+   "name": "War Room battle: power charge",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "War Room battle: second passenger",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
    "name": "Profile: Campaign score",
    "kind": "progress",
    "bytes": 2
   },
   {
    "name": "Vs. battle: property count",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Vs. battle: power charge",
    "kind": "progress",
    "bytes": 2
   },
@@ -133,6 +172,11 @@
    "bytes": 2
   },
   {
+   "name": "Campaign battle: power charge",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
    "name": "Campaign battle: mode and map",
    "kind": "progress",
    "bytes": 2
@@ -146,6 +190,11 @@
    "name": "Campaign battle: officers",
    "kind": "progress",
    "bytes": 2
+  },
+  {
+   "name": "Profile: Unlock stage",
+   "kind": "progress",
+   "bytes": 1
   },
   {
    "name": "Profile: Campaign position",
@@ -198,19 +247,24 @@
    "bytes": 11
   },
   {
-   "name": "Older copy: Vs. battle",
-   "kind": "leftover",
+   "name": "Older save: Vs. battle",
+   "kind": "history",
    "bytes": 4152
   },
   {
-   "name": "Older copy: Profile",
-   "kind": "leftover",
+   "name": "Older save: Profile",
+   "kind": "history",
    "bytes": 699
   },
   {
-   "name": "Older copy: Field Training battle",
-   "kind": "leftover",
+   "name": "Older save: Field Training battle",
+   "kind": "history",
    "bytes": 540
+  },
+  {
+   "name": "Profile: menu cursor",
+   "kind": "state",
+   "bytes": 1
   },
   {
    "name": "Campaign battle: old entries after the changed-cell list",
@@ -245,22 +299,22 @@
   {
    "name": "War Room battle: not identified",
    "kind": "unknown",
-   "bytes": 253
+   "bytes": 194
   },
   {
    "name": "Campaign battle: not identified",
    "kind": "unknown",
-   "bytes": 179
+   "bytes": 137
   },
   {
    "name": "Vs. battle: not identified",
    "kind": "unknown",
-   "bytes": 152
+   "bytes": 121
   },
   {
    "name": "Profile: not identified",
    "kind": "unknown",
-   "bytes": 24
+   "bytes": 8
   }
  ]
 }

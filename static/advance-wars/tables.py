@@ -12,6 +12,15 @@ UNITS = 0x282FCC          # 0x70-byte records, id 0 first
 OFFICERS = 0x284980       # 0x124-byte records, id 0 first
 TERRAIN = 0x0E39C8        # one terrain code per map tile number
 MAPS = range(1, 164)      # versus, War Room, Field Training and Campaign maps
+SHOP, SHOP_ITEMS = 0x2E7B80, 80   # 24 bytes: picture, name, price, condition, flag setter, argument
+ICONS = "\t " + "".join(map(chr, range(0x80, 0xA0)))   # leading picture byte of a name
+MAP_DATA = 0x2873F0       # map table seen from its data pointers, map 0 first
+# the setter says which flag array an item uses, the condition when the shop offers it
+ARRAYS = {0x803EF14: "officer", 0x803EEB4: "map", 0x803EEE8: "case", 0x803EF6C: "mode"}
+CONDITIONS = {0x803EA60: "nell", 0x803EA98: "grit", 0x803EAD0: "kanbei", 0x803EAFC: "sonja", 0x803EB6C: "eagle",
+              0x803EB34: "drake", 0x803EBA4: "sturm", 0x803E9BC: "case 2", 0x803E98C: "case 7",
+              0x803E9EC: "case 3", 0x803E95C: "case 5", 0x803E92C: "open a", 0x803E944: "open b",
+              0x803EA48: "open case", 0x803EA1C: "advance"}
 
 
 def lz77(rom, at):
@@ -61,7 +70,14 @@ def main():
         tiles = struct.unpack_from(f"<{width * height}H", data, 4)
         maps[n] = {"name": text(at), "width": width, "height": height,
                    "terrain": bytes(rom[TERRAIN + t] for t in tiles).hex()}
-    out = {"rom_sha256": hashlib.sha256(rom).hexdigest(),
+    map_of = {word(MAP_DATA + 60 * n): n for n in range(1, 176)}
+    shop = []
+    for n in range(SHOP_ITEMS):
+        _, name, price, condition, setter, argument = struct.unpack_from("<6I", rom, SHOP + 24 * n)
+        array = ARRAYS[setter & ~1]
+        shop.append({"name": text(SHOP + 24 * n + 4).lstrip(ICONS).strip(), "price": price, "condition": CONDITIONS[condition & ~1],
+                     "array": array, "id": map_of[argument] if array == "map" else argument})
+    out = {"shop": shop, "rom_sha256": hashlib.sha256(rom).hexdigest(),
            "officers": {n: text(OFFICERS + n * 0x124) for n in range(12)},
            "units": units, "tiles": rom[TERRAIN:TERRAIN + 512].hex(), "maps": maps}
     (HERE / "data/tables.json").write_text(json.dumps(out, separators=(",", ":")) + "\n")

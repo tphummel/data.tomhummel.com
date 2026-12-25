@@ -15,6 +15,13 @@ FIRST_WAR_MAP, FIRST_LESSON, FIRST_MISSION, MISSIONS = 96, 116, 130, 34
 WAR_MAPS, LESSONS = 20, 14
 RANKS = "EDCBAS"                       # rank codes 0-5
 CAMPAIGN_OFFICERS = ["Andy", "Max", "Sami"]
+# rank: one level per 20 points, 96 levels, shown as 97 - level; six metals for each of sixteen animals
+METALS = ["Gray", "Opal", "Jade", "Ebon", "Rose", "Gold"]
+ANIMALS = ["Rat", "Hen", "Hare", "Cat", "Dog", "Ape", "Ram", "Topi", "Steed", "Wolf", "Bull", "Puma", "Bear",
+           "Tiger", "Lion", "Dragon"]
+# five bit arrays at 0x4F4: (offset, bytes)
+FLAGS = {"case": (0, 3), "map": (3, 23), "officer": (0x1A, 3), "other": (0x1D, 4), "mode": (0x21, 3)}
+OFFICER_ORDER = [1, 4, 2, 3, 5, 6, 9, 7, 8, 0, 11]
 
 u16 = lambda b, at: struct.unpack_from("<H", b, at)[0]
 u32 = lambda b, at: struct.unpack_from("<I", b, at)[0]
@@ -42,6 +49,45 @@ def container(data):
     by_sector = {s["sector"]: s for s in good}
     live = {block: by_sector[n] for n, block in enumerate(newest["directory"]) if block != 0xFF and n in by_sector}
     return found, live
+
+
+def rank(points):
+    level = min(points // 20 + 1, 96)
+    animal = (level - 1) // 6
+    return {"number": 97 - level, "title": f"{METALS[(level - 1) % 6]} {ANIMALS[animal]}", "insignia": ANIMALS[:animal],
+            "points_to_next": None if level == 96 else level * 20 - points}
+
+
+def unlocks(b, tables):
+    """What is owned, on sale or locked, from the flag bits and the ROM's shop table."""
+    flags = b[0x4F4:0x518]
+    stage = b[0x33D]
+
+    def bit(array, n):
+        start, length = FLAGS[array]
+        return n // 8 < length and bool(flags[start + n // 8] >> (n % 8) & 1)
+
+    def met(rule):
+        officer = lambda n: bit("officer", n)
+        later = stage > 2
+        if rule.startswith("case "):
+            return bit("case", int(rule[5:]))
+        return {"nell": officer(11) and stage > 3, "grit": later and bit("mode", 1), "kanbei": later,
+                "sonja": later and bit("mode", 3), "eagle": later and bit("mode", 5),
+                "drake": later and bit("mode", 4), "sturm": all(officer(n) for n in range(5, 10)),
+                "open a": True, "open b": True, "open case": True, "advance": later}[rule]
+
+    items, offered = [], {}
+    for item in tables["shop"]:
+        state = "owned" if bit(item["array"], item["id"]) else "locked" if not met(item["condition"]) else "on sale"
+        if state == "on sale" and item["array"] == "map":
+            offered[item["condition"]] = offered.get(item["condition"], 0) + 1
+            if offered[item["condition"]] > 2:      # the shop lists two unbought maps from each group
+                state = "queued"
+        items.append({"name": item["name"], "price": item["price"], "kind": item["array"], "state": state})
+    officers = [{"name": tables["officers"][str(n)], "unlocked": bit("officer", n)} for n in OFFICER_ORDER]
+    owned = [m for m in tables["maps"] if int(m) < FIRST_WAR_MAP and bit("map", int(m))]
+    return {"officers": officers, "shop": items, "stage": stage, "versus_maps_open": len(owned)}
 
 
 def log_entry(word):
@@ -74,7 +120,7 @@ def profile(b, tables):
                for i, c in enumerate(b[0x4E4:0x4E4 + LESSONS])]
     current = b[0x340]
     return {"name": b[0x320:0x330].split(b"\0")[0].decode("latin1"), "coins": u32(b, 0x330),
-            "rank_points": u32(b, 0x334), "campaign_score": u32(b, 0x3CC),
+            "rank_points": u32(b, 0x334), "rank": rank(u32(b, 0x334)), "unlocks": unlocks(b, tables), "campaign_score": u32(b, 0x3CC),
             "campaign": {"mission": current, "mission_name": mission_name(current) if current < MISSIONS else None,
                          "advance": bool(b[0x341]), "log": [named(e) for e in log[:end]],
                          "leftover_log": [named(e) for e in log[end + 1:] if e["days"] and e["mission"] < MISSIONS]},
@@ -104,13 +150,28 @@ def battle(b, tables):
             if not kind:
                 continue
             health, gas = u16(b, at + 4), u16(b, at + 6)
+            state = b[at + 1]
             units.append({"slot": slot, "type": kind["name"], "x": b[at + 2], "y": b[at + 3],
                           "hp": ((health & 0x7F) + 9) // 10, "ammo": health >> 7 & 0xF, "max_ammo": kind["ammo"],
-                          "fuel": gas & 0x7F, "max_fuel": kind["fuel"], "cost": kind["cost"]})
+                          "moved": bool(state & 1), "aboard": bool(state & 8), "slot": slot, "cargo_ids": [n for n in b[at + 7:at + 9] if n],
+                          "submerged": bool(state & 32), "fuel": gas & 0x7F, "max_fuel": kind["fuel"], "cost": kind["cost"]})
         owned = sum(1 for t in terrain if t >> 5 == a)
         if not units and not owned:
             continue
-        armies.append({"army": a, "officer": tables["officers"][str(b[0x259 + a])], "funds": u32(b, base),
+        # a passenger is named by (army - 1) * 64 + slot, and keeps the cell it boarded on
+        by_id = {(a - 1) * 64 + u["slot"]: u for u in units}
+        for u in units:
+            u["cargo"] = []
+        for u in units:
+            for n in u.pop("cargo_ids"):
+                if n in by_id and by_id[n]["aboard"]:
+                    u["cargo"].append(by_id[n]["type"])
+                    by_id[n]["carrier"] = {"type": u["type"], "slot": u["slot"]}
+        deployed = [{"type": v["name"], "deployed": b[base + 0x36 + int(k)], "lost": b[base + 0x4F + int(k)],
+                     "alive": sum(u["type"] == v["name"] for u in units)} for k, v in tables["units"].items()
+                    if b[base + 0x36 + int(k)]]
+        armies.append({"power": u16(b, base + 0x20), "deployment": deployed,
+                       "army": a, "officer": tables["officers"][str(b[0x259 + a])], "funds": u32(b, base),
                        "total_income": u32(b, base + 4), "income": u32(b, base + 8), "properties": b[base + 0x10],
                        "owned_on_map": owned, "units": units,
                        "value": sum(u["cost"] * u["hp"] // 10 for u in units)})
@@ -135,12 +196,11 @@ def history(sectors, live, tables):
         if s["block"] == PROFILE and s["length"] == PROFILE_SIZE:
             p = profile(s["data"], tables)
             row.update(coins=p["coins"], rank_points=p["rank_points"], mission=p["campaign"]["mission_name"],
-                       war_records=sum(len(m["records"]) for m in p["war_room"]))
+                       war_records=sum(len(m["records"]) for m in p["war_room"]),
+                       bytes_changed=sum(a != b for a, b in zip(s["data"], live[PROFILE]["data"])))
         elif s["length"] == BATTLE_SIZE and known_map(s["data"], tables):
             g = battle(s["data"], tables)
-            row.update(map=g["map"], day=g["day"],
-                       armies=[{"officer": a["officer"], "funds": a["funds"], "properties": a["properties"],
-                                "units": len(a["units"])} for a in g["armies"]])
+            row.update(map=g["map"], day=g["day"], battle=g)
         out.append(row)
     return out
 

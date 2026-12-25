@@ -1,6 +1,6 @@
 # Advance Wars
 
-**Player:** Tom · **Rank:** 64 Jade Ape · **Campaign score:** 739 · **War Room:** 12 of 20 maps · **Field Training:** 14 of 14 · **Coins:** 169 · **Saves written:** 571
+**Player:** Tom · **Rank:** 64 Jade Ape · **Campaign score:** 739 · **War Room:** 12 of 20 maps · **Field Training:** 14 of 14 · **Officers:** 7 of 11 · **Coins:** 169 · **Saves written:** 571
 
 Have a save of your own? [Build a report from it](tool/index.html).
 
@@ -26,179 +26,264 @@ The cartridge holds one suspended battle per mode. On the maps, circles are unit
 
 Andy had 4 units worth 48,200 and 9 properties; Olaf had 15 units worth 106,600 and 10 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Andy | 11,300 | 9,000 | 94,400 | 9 | 4 | 48,200 |
-| blue | Olaf | 2,800 | 10,000 | 114,200 | 10 | 15 | 106,600 |
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Andy | 11,300 | 9,000 | 94,400 | 9 | 4 | 48,200 | 17 | 12 | 21,925 |
+| blue | Olaf | 2,800 | 10,000 | 114,200 | 10 | 15 | 106,600 | 27 | 9 | 0 |
 
 1,000 funds per property, 0 neutral properties, 19×12 map.
 
+**Andy (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 2 | 1 | 0 |
+| Mech | 2 | 2 | 0 |
+| Md Tank | 4 | 2 | 2 |
+| Tank | 2 | 1 | 1 |
+| APC | 1 | 1 | 0 |
+| Artlry | 1 | 1 | 0 |
+| Rockets | 1 | 1 | 0 |
+| B Ship | 1 | 1 | 0 |
+| Lander | 1 | 1 | 0 |
+| Sub | 2 | 1 | 1 |
+
 **Andy (red): 4 units**
 
-| Unit | HP | Fuel | Ammo | Column, row |
-| --- | --- | --- | --- | --- |
-| Sub | 10 | 48/60 | 5/6 | 6, 7 |
-| Md Tank | 10 | 45/50 | 8/8 | 2, 4 |
-| Md Tank | 5 | 45/50 | 5/8 | 9, 2 |
-| Tank | 6 | 70/70 | 9/9 | 3, 5 |
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Sub | 10 | 48/60 | 5/6 | 6, 7 | moved |
+| Md Tank | 10 | 45/50 | 8/8 | 2, 4 | moved |
+| Md Tank | 5 | 45/50 | 5/8 | 9, 2 | - |
+| Tank | 6 | 70/70 | 9/9 | 3, 5 | moved |
+
+**Olaf (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 7 | 2 | 2 |
+| Mech | 2 | 0 | 2 |
+| Md Tank | 3 | 2 | 1 |
+| Tank | 4 | 3 | 1 |
+| Recon | 1 | 0 | 1 |
+| APC | 1 | 0 | 1 |
+| Artlry | 3 | 1 | 2 |
+| Rockets | 1 | 0 | 1 |
+| B Ship | 3 | 1 | 2 |
+| Lander | 2 | 0 | 2 |
 
 **Olaf (blue): 15 units**
 
-| Unit | HP | Fuel | Ammo | Column, row |
-| --- | --- | --- | --- | --- |
-| Infantry | 10 | 96/99 | - | 14, 4 |
-| B Ship | 3 | 73/99 | 0/9 | 7, 7 |
-| B Ship | 9 | 99/99 | 9/9 | 13, 6 |
-| Infantry | 10 | 92/99 | - | 7, 4 |
-| Rockets | 10 | 45/50 | 5/6 | 12, 3 |
-| Tank | 10 | 70/70 | 9/9 | 18, 4 |
-| APC | 8 | 70/70 | - | 14, 4 |
-| Recon | 3 | 66/80 | - | 8, 3 |
-| Mech | 10 | 62/70 | 3/3 | 8, 4 |
-| Artlry | 10 | 47/50 | 9/9 | 13, 3 |
-| Artlry | 5 | 50/50 | 9/9 | 14, 2 |
-| Mech | 10 | 64/70 | 3/3 | 10, 4 |
-| Md Tank | 3 | 39/50 | 5/8 | 10, 2 |
-| Lander | 10 | 75/99 | - | 9, 6 |
-| Lander | 10 | 90/99 | - | 12, 6 |
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 96/99 | - | - | aboard a APC, moved |
+| B Ship | 3 | 73/99 | 0/9 | 7, 7 | - |
+| B Ship | 9 | 99/99 | 9/9 | 13, 6 | - |
+| Infantry | 10 | 92/99 | - | 7, 4 | - |
+| Rockets | 10 | 45/50 | 5/6 | 12, 3 | - |
+| Tank | 10 | 70/70 | 9/9 | 18, 4 | - |
+| APC | 8 | 70/70 | - | 14, 4 | carrying Infantry |
+| Recon | 3 | 66/80 | - | 8, 3 | - |
+| Mech | 10 | 62/70 | 3/3 | 8, 4 | - |
+| Artlry | 10 | 47/50 | 9/9 | 13, 3 | - |
+| Artlry | 5 | 50/50 | 9/9 | 14, 2 | - |
+| Mech | 10 | 64/70 | 3/3 | 10, 4 | - |
+| Md Tank | 3 | 39/50 | 5/8 | 10, 2 | - |
+| Lander | 10 | 75/99 | - | 9, 6 | - |
+| Lander | 10 | 90/99 | - | 12, 6 | - |
 
 ### War Room: Bounty River, day 37
 
 Andy had 15 units worth 288,600 and 24 properties; Sonja had 48 units worth 510,000 and 29 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Andy | 30,800 | 24,000 | 719,000 | 24 | 15 | 288,600 |
-| blue | Sonja | 50,700 | 29,000 | 869,300 | 29 | 48 | 510,000 |
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Andy | 30,800 | 24,000 | 719,000 | 24 | 15 | 288,600 | 53 | 27 | 3,000 |
+| blue | Sonja | 50,700 | 29,000 | 869,300 | 29 | 48 | 510,000 | 68 | 20 | 17,000 |
 
 1,000 funds per property, 0 neutral properties, 28×22 map.
 
+**Andy (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 16 | 11 | 1 |
+| Rockets | 1 | 1 | 0 |
+| A-Air | 2 | 2 | 0 |
+| B Ship | 3 | 1 | 2 |
+| Cruiser | 1 | 1 | 0 |
+| Lander | 4 | 4 | 0 |
+| Sub | 26 | 7 | 12 |
+
 **Andy (red): 15 units**
 
-| Unit | HP | Fuel | Ammo | Column, row |
-| --- | --- | --- | --- | --- |
-| Sub | 10 | 60/60 | 6/6 | 3, 20 |
-| Sub | 10 | 48/60 | 6/6 | 12, 20 |
-| B Ship | 10 | 93/99 | 8/9 | 7, 19 |
-| Sub | 10 | 18/60 | 6/6 | 23, 13 |
-| Sub | 10 | 36/60 | 6/6 | 22, 20 |
-| Sub | 10 | 24/60 | 6/6 | 26, 15 |
-| Sub | 10 | 54/60 | 6/6 | 7, 20 |
-| Sub | 10 | 24/60 | 6/6 | 25, 14 |
-| Sub | 10 | 60/60 | 6/6 | 3, 18 |
-| Infantry | 6 | 99/99 | - | 3, 16 |
-| Sub | 10 | 13/60 | 6/6 | 25, 15 |
-| B Ship | 10 | 80/99 | 8/9 | 22, 12 |
-| Sub | 10 | 30/60 | 6/6 | 26, 18 |
-| Sub | 10 | 54/60 | 6/6 | 26, 17 |
-| Sub | 6 | 51/60 | 5/6 | 18, 11 |
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Sub | 10 | 60/60 | 6/6 | 3, 20 | - |
+| Sub | 10 | 48/60 | 6/6 | 12, 20 | - |
+| B Ship | 10 | 93/99 | 8/9 | 7, 19 | moved |
+| Sub | 10 | 18/60 | 6/6 | 23, 13 | - |
+| Sub | 10 | 36/60 | 6/6 | 22, 20 | - |
+| Sub | 10 | 24/60 | 6/6 | 26, 15 | - |
+| Sub | 10 | 54/60 | 6/6 | 7, 20 | - |
+| Sub | 10 | 24/60 | 6/6 | 25, 14 | - |
+| Sub | 10 | 60/60 | 6/6 | 3, 18 | - |
+| Infantry | 6 | 99/99 | - | 3, 16 | - |
+| Sub | 10 | 13/60 | 6/6 | 25, 15 | - |
+| B Ship | 10 | 80/99 | 8/9 | 22, 12 | - |
+| Sub | 10 | 30/60 | 6/6 | 26, 18 | - |
+| Sub | 10 | 54/60 | 6/6 | 26, 17 | - |
+| Sub | 6 | 51/60 | 5/6 | 18, 11 | - |
+
+**Sonja (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 8 | 2 | 6 |
+| Mech | 6 | 1 | 5 |
+| Md Tank | 6 | 3 | 3 |
+| Tank | 10 | 2 | 8 |
+| APC | 1 | 0 | 1 |
+| Artlry | 3 | 0 | 3 |
+| Rockets | 5 | 0 | 5 |
+| B Ship | 6 | 1 | 5 |
+| Cruiser | 7 | 4 | 3 |
+| Lander | 9 | 3 | 6 |
+| Sub | 7 | 4 | 3 |
 
 **Sonja (blue): 48 units**
 
-| Unit | HP | Fuel | Ammo | Column, row |
-| --- | --- | --- | --- | --- |
-| Infantry | 10 | 96/99 | - | 2, 4 |
-| Infantry | 1 | 98/99 | - | 12, 15 |
-| Mech | 10 | 62/70 | 3/3 | 4, 2 |
-| Infantry | 10 | 98/99 | - | 25, 8 |
-| Cruiser | 10 | 80/99 | 9/9 | 11, 12 |
-| Lander | 10 | 78/99 | - | 25, 7 |
-| APC | 10 | 17/70 | - | 23, 8 |
-| Lander | 10 | 86/99 | - | 23, 6 |
-| Rockets | 10 | 46/50 | 6/6 | 6, 6 |
-| Lander | 10 | 55/99 | - | 11, 3 |
-| Tank | 10 | 58/70 | 9/9 | 2, 4 |
-| Artlry | 10 | 44/50 | 9/9 | 25, 7 |
-| Tank | 10 | 42/70 | 9/9 | 13, 2 |
-| Lander | 10 | 93/99 | - | 3, 9 |
-| Tank | 10 | 59/70 | 9/9 | 25, 7 |
-| Mech | 10 | 69/70 | 3/3 | 1, 2 |
-| Sub | 10 | 49/60 | 6/6 | 4, 12 |
-| B Ship | 10 | 61/99 | 6/9 | 11, 11 |
-| Rockets | 10 | 46/50 | 6/6 | 2, 1 |
-| B Ship | 10 | 1/99 | 9/9 | 24, 7 |
-| Md Tank | 10 | 37/50 | 8/8 | 2, 4 |
-| Tank | 10 | 48/70 | 9/9 | 2, 19 |
-| Artlry | 3 | 3/50 | 0/9 | 25, 8 |
-| Sub | 10 | 22/60 | 6/6 | 9, 13 |
-| Mech | 10 | 67/70 | 3/3 | 2, 5 |
-| Tank | 1 | 55/70 | 9/9 | 13, 15 |
-| Md Tank | 10 | 47/50 | 8/8 | 2, 4 |
-| Artlry | 10 | 46/50 | 9/9 | 5, 3 |
-| Rockets | 10 | 48/50 | 6/6 | 3, 1 |
-| Infantry | 10 | 93/99 | - | 3, 3 |
-| Lander | 1 | 66/99 | - | 5, 6 |
-| Cruiser | 10 | 99/99 | 9/9 | 2, 4 |
-| B Ship | 10 | 38/99 | 0/9 | 3, 7 |
-| Md Tank | 10 | 45/50 | 8/8 | 3, 15 |
-| Mech | 10 | 67/70 | 3/3 | 2, 3 |
-| Tank | 10 | 62/70 | 9/9 | 4, 3 |
-| Rockets | 10 | 47/50 | 6/6 | 4, 1 |
-| Rockets | 10 | 42/50 | 6/6 | 5, 1 |
-| B Ship | 4 | 60/99 | 2/9 | 16, 12 |
-| Infantry | 10 | 99/99 | - | 3, 2 |
-| Lander | 10 | 82/99 | - | 6, 4 |
-| Tank | 10 | 68/70 | 9/9 | 11, 3 |
-| Infantry | 10 | 96/99 | - | 1, 4 |
-| Tank | 10 | 69/70 | 9/9 | 11, 3 |
-| B Ship | 10 | 59/99 | 9/9 | 5, 12 |
-| Cruiser | 10 | 68/99 | 8/9 | 17, 11 |
-| Sub | 10 | 33/60 | 6/6 | 13, 11 |
-| Mech | 10 | 66/70 | 3/3 | 7, 2 |
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 96/99 | - | - | aboard a Lander, moved |
+| Infantry | 1 | 98/99 | - | 12, 15 | - |
+| Mech | 10 | 62/70 | 3/3 | 4, 2 | - |
+| Infantry | 10 | 98/99 | - | - | aboard a APC, moved |
+| Cruiser | 10 | 80/99 | 9/9 | 11, 12 | - |
+| Lander | 10 | 78/99 | - | 25, 7 | carrying Artlry and Tank |
+| APC | 10 | 17/70 | - | - | aboard a Lander, carrying Infantry, moved |
+| Lander | 10 | 86/99 | - | 23, 6 | carrying APC |
+| Rockets | 10 | 46/50 | 6/6 | 6, 6 | - |
+| Lander | 10 | 55/99 | - | 11, 3 | carrying Tank and Tank |
+| Tank | 10 | 58/70 | 9/9 | - | aboard a Lander, moved |
+| Artlry | 10 | 44/50 | 9/9 | - | aboard a Lander, moved |
+| Tank | 10 | 42/70 | 9/9 | 13, 2 | - |
+| Lander | 10 | 93/99 | - | 3, 9 | carrying Tank and Infantry |
+| Tank | 10 | 59/70 | 9/9 | - | aboard a Lander, moved |
+| Mech | 10 | 69/70 | 3/3 | 1, 2 | - |
+| Sub | 10 | 49/60 | 6/6 | 4, 12 | submerged |
+| B Ship | 10 | 61/99 | 6/9 | 11, 11 | - |
+| Rockets | 10 | 46/50 | 6/6 | 2, 1 | - |
+| B Ship | 10 | 1/99 | 9/9 | 24, 7 | - |
+| Md Tank | 10 | 37/50 | 8/8 | - | aboard a Lander, moved |
+| Tank | 10 | 48/70 | 9/9 | 2, 19 | - |
+| Artlry | 3 | 3/50 | 0/9 | 25, 8 | - |
+| Sub | 10 | 22/60 | 6/6 | 9, 13 | - |
+| Mech | 10 | 67/70 | 3/3 | 2, 5 | - |
+| Tank | 1 | 55/70 | 9/9 | 13, 15 | - |
+| Md Tank | 10 | 47/50 | 8/8 | - | aboard a Lander, moved |
+| Artlry | 10 | 46/50 | 9/9 | 5, 3 | - |
+| Rockets | 10 | 48/50 | 6/6 | 3, 1 | - |
+| Infantry | 10 | 93/99 | - | 3, 3 | - |
+| Lander | 1 | 66/99 | - | 5, 6 | - |
+| Cruiser | 10 | 99/99 | 9/9 | 2, 4 | - |
+| B Ship | 10 | 38/99 | 0/9 | 3, 7 | - |
+| Md Tank | 10 | 45/50 | 8/8 | 3, 15 | - |
+| Mech | 10 | 67/70 | 3/3 | 2, 3 | - |
+| Tank | 10 | 62/70 | 9/9 | 4, 3 | - |
+| Rockets | 10 | 47/50 | 6/6 | 4, 1 | - |
+| Rockets | 10 | 42/50 | 6/6 | 5, 1 | - |
+| B Ship | 4 | 60/99 | 2/9 | 16, 12 | - |
+| Infantry | 10 | 99/99 | - | 3, 2 | - |
+| Lander | 10 | 82/99 | - | 6, 4 | carrying Md Tank and Md Tank |
+| Tank | 10 | 68/70 | 9/9 | - | aboard a Lander, moved |
+| Infantry | 10 | 96/99 | - | 1, 4 | - |
+| Tank | 10 | 69/70 | 9/9 | - | aboard a Lander, moved |
+| B Ship | 10 | 59/99 | 9/9 | 5, 12 | - |
+| Cruiser | 10 | 68/99 | 8/9 | 17, 11 | - |
+| Sub | 10 | 33/60 | 6/6 | 13, 11 | submerged |
+| Mech | 10 | 66/70 | 3/3 | 7, 2 | - |
 
 ### Vs.: Coral Lagoon, day 13
 
 Sami had 16 units worth 133,600 and 10 properties; Max had 17 units worth 129,800 and 10 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Sami | 35,100 | 25,000 | 197,400 | 10 | 16 | 133,600 |
-| blue | Max | 1,600 | 25,000 | 215,900 | 10 | 17 | 129,800 |
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Sami | 35,100 | 25,000 | 197,400 | 10 | 16 | 133,600 | 34 | 16 | 26,450 |
+| blue | Max | 1,600 | 25,000 | 215,900 | 10 | 17 | 129,800 | 29 | 11 | 0 |
 
 2,500 funds per property, 2 neutral properties, 16×15 map.
 
+**Sami (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 15 | 6 | 7 |
+| Mech | 4 | 4 | 0 |
+| Md Tank | 6 | 0 | 6 |
+| Tank | 3 | 2 | 1 |
+| Recon | 1 | 1 | 0 |
+| APC | 1 | 1 | 0 |
+| Artlry | 1 | 1 | 0 |
+| Rockets | 2 | 0 | 2 |
+| A-Air | 1 | 1 | 0 |
+
 **Sami (red): 16 units**
 
-| Unit | HP | Fuel | Ammo | Column, row |
-| --- | --- | --- | --- | --- |
-| Md Tank | 10 | 41/50 | 8/8 | 3, 6 |
-| Md Tank | 10 | 40/50 | 8/8 | 3, 5 |
-| Md Tank | 6 | 26/50 | 6/8 | 9, 3 |
-| Infantry | 10 | 99/99 | - | 9, 5 |
-| Md Tank | 10 | 30/50 | 7/8 | 10, 6 |
-| Rockets | 10 | 40/50 | 6/6 | 3, 7 |
-| Md Tank | 10 | 45/50 | 8/8 | 5, 8 |
-| Infantry | 10 | 96/99 | - | 4, 9 |
-| Infantry | 10 | 96/99 | - | 3, 10 |
-| Infantry | 10 | 96/99 | - | 4, 11 |
-| Infantry | 10 | 99/99 | - | 4, 12 |
-| Infantry | 10 | 99/99 | - | 3, 13 |
-| Infantry | 10 | 99/99 | - | 5, 13 |
-| Rockets | 10 | 37/50 | 4/6 | 8, 12 |
-| Md Tank | 10 | 50/50 | 8/8 | 4, 14 |
-| Tank | 10 | 70/70 | 9/9 | 8, 6 |
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Md Tank | 10 | 41/50 | 8/8 | 3, 6 | - |
+| Md Tank | 10 | 40/50 | 8/8 | 3, 5 | - |
+| Md Tank | 6 | 26/50 | 6/8 | 9, 3 | - |
+| Infantry | 10 | 99/99 | - | 9, 5 | - |
+| Md Tank | 10 | 30/50 | 7/8 | 10, 6 | - |
+| Rockets | 10 | 40/50 | 6/6 | 3, 7 | - |
+| Md Tank | 10 | 45/50 | 8/8 | 5, 8 | - |
+| Infantry | 10 | 96/99 | - | 4, 9 | - |
+| Infantry | 10 | 96/99 | - | 3, 10 | - |
+| Infantry | 10 | 96/99 | - | 4, 11 | - |
+| Infantry | 10 | 99/99 | - | 4, 12 | - |
+| Infantry | 10 | 99/99 | - | 3, 13 | - |
+| Infantry | 10 | 99/99 | - | 5, 13 | - |
+| Rockets | 10 | 37/50 | 4/6 | 8, 12 | - |
+| Md Tank | 10 | 50/50 | 8/8 | 4, 14 | - |
+| Tank | 10 | 70/70 | 9/9 | 8, 6 | - |
+
+**Max (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 6 | 4 | 2 |
+| Mech | 3 | 0 | 3 |
+| Md Tank | 2 | 1 | 1 |
+| Tank | 6 | 2 | 3 |
+| APC | 1 | 0 | 1 |
+| Artlry | 2 | 1 | 1 |
+| Rockets | 5 | 0 | 5 |
+| A-Air | 4 | 3 | 1 |
 
 **Max (blue): 17 units**
 
-| Unit | HP | Fuel | Ammo | Column, row |
-| --- | --- | --- | --- | --- |
-| Mech | 10 | 68/70 | 3/3 | 12, 10 |
-| Infantry | 10 | 97/99 | - | 10, 3 |
-| Mech | 10 | 69/70 | 3/3 | 12, 11 |
-| Infantry | 10 | 99/99 | - | 11, 3 |
-| Mech | 10 | 66/70 | 3/3 | 11, 6 |
-| APC | 4 | 35/70 | - | 11, 7 |
-| Rockets | 10 | 39/50 | 0/6 | 13, 4 |
-| Rockets | 10 | 45/50 | 6/6 | 13, 8 |
-| Md Tank | 6 | 33/50 | 6/8 | 8, 3 |
-| Tank | 10 | 70/70 | 9/9 | 13, 11 |
-| A-Air | 10 | 59/60 | 9/9 | 10, 7 |
-| Rockets | 10 | 44/50 | 6/6 | 13, 7 |
-| Tank | 6 | 64/70 | 8/9 | 11, 2 |
-| Tank | 10 | 70/70 | 9/9 | 12, 12 |
-| Rockets | 10 | 50/50 | 6/6 | 14, 12 |
-| Artlry | 10 | 38/50 | 9/9 | 12, 3 |
-| Rockets | 10 | 48/50 | 5/6 | 12, 7 |
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Mech | 10 | 68/70 | 3/3 | 12, 10 | - |
+| Infantry | 10 | 97/99 | - | 10, 3 | - |
+| Mech | 10 | 69/70 | 3/3 | 12, 11 | - |
+| Infantry | 10 | 99/99 | - | 11, 3 | - |
+| Mech | 10 | 66/70 | 3/3 | 11, 6 | - |
+| APC | 4 | 35/70 | - | 11, 7 | - |
+| Rockets | 10 | 39/50 | 0/6 | 13, 4 | - |
+| Rockets | 10 | 45/50 | 6/6 | 13, 8 | - |
+| Md Tank | 6 | 33/50 | 6/8 | 8, 3 | - |
+| Tank | 10 | 70/70 | 9/9 | 13, 11 | - |
+| A-Air | 10 | 59/60 | 9/9 | 10, 7 | - |
+| Rockets | 10 | 44/50 | 6/6 | 13, 7 | - |
+| Tank | 6 | 64/70 | 8/9 | 11, 2 | - |
+| Tank | 10 | 70/70 | 9/9 | 12, 12 | - |
+| Rockets | 10 | 50/50 | 6/6 | 14, 12 | - |
+| Artlry | 10 | 38/50 | 9/9 | 12, 3 | - |
+| Rockets | 10 | 48/50 | 5/6 | 12, 7 | - |
 
 ## Campaign
 
@@ -327,6 +412,123 @@ Some missions share a name because they are different versions of the same battl
 | 13 | Fog of War | A |
 | 14 | Special Intel | A |
 
+## Rank and unlocks
+
+Rank 64, Jade Ape, on 640 points. The next rank is 20 points away, and rank 1 is the top. Insignia earned: Rat, Hen, Hare, Cat, Dog.
+
+### Officers
+
+| Officer | Playable |
+| --- | --- |
+| Andy | yes |
+| Sami | yes |
+| Max | yes |
+| Olaf | yes |
+| Grit | yes |
+| Kanbei | yes |
+| Drake | yes |
+| Sonja | locked |
+| Eagle | locked |
+| Nell | locked |
+| Sturm | locked |
+
+### Battle Maps shop
+
+33 of 69 maps bought. The other 36 cost 472 coins, and 169 are in hand. The shop shows two unbought maps from each group at a time.
+
+| Item | Coins | State |
+| --- | --- | --- |
+| Shark Strait | 100 | on sale now |
+| Royal Channel | 100 | on sale now |
+| Rivers Four | 8 | on sale now |
+| Last Mission | 10 | on sale now |
+| Ruby Keys | 6 | on sale now |
+| Rainy Haven | 6 | on sale now |
+| Devil's Inlet | 6 | on sale now |
+| Shear Port | 6 | on sale now |
+| Web River | 6 | on sale now |
+| Cap Narrows | 6 | on sale now |
+| Pointing River | 6 | on sale now |
+| Liaison Wood | 8 | on sale now |
+| Rail Strait | 8 | after buying others |
+| Tribe Islands | 8 | after buying others |
+| Piston Dam | 8 | after buying others |
+| Hat Harbor | 8 | after buying others |
+| Swan Cove | 10 | after buying others |
+| Go Islands | 10 | after buying others |
+| Liar's Cove | 8 | after buying others |
+| Nail Canal | 8 | after buying others |
+| Atlas River | 8 | after buying others |
+| Eel Channels | 8 | after buying others |
+| Jab Peninsula | 10 | after buying others |
+| Thorn Islands | 10 | after buying others |
+| Jay Islands | 6 | after buying others |
+| Spring Lakes | 6 | after buying others |
+| Tatter River | 8 | after buying others |
+| Island X | 8 | after buying others |
+| Traitor River | 8 | after buying others |
+| Fable Hills | 8 | after buying others |
+| South Cape | 10 | after buying others |
+| Glory Islands | 10 | after buying others |
+| Poem Cape | 8 | after buying others |
+| Blue Lake | 8 | after buying others |
+| Leaf Haven | 10 | after buying others |
+| Battle Cube | 10 | after buying others |
+
+**Officers and modes sold in the shop**
+
+| Item | Coins | State |
+| --- | --- | --- |
+| Nell | 80 | locked |
+| Grit | 50 | bought |
+| Kanbei | 50 | bought |
+| Sonja | 60 | locked |
+| Eagle | 80 | locked |
+| Drake | 50 | bought |
+| Sturm | 100 | locked |
+| Special Map | 100 | bought |
+| Vs. Map | 50 | bought |
+| 3-Player Map | 50 | bought |
+| Advance Campaign | 1 | bought |
+
+**Maps bought (33)**
+
+| Map | Coins |
+| --- | --- |
+| Moji Island | 4 |
+| Pivot Isle | 4 |
+| Kita Straight | 4 |
+| Ridge Island | 4 |
+| Mial's Hope | 6 |
+| Bounty River | 6 |
+| Toil Ferry | 6 |
+| Twin Isle | 6 |
+| Egg Islands | 8 |
+| Terra Maw | 8 |
+| Stamp Islands | 8 |
+| Ring Islands | 10 |
+| Star Islands | 4 |
+| Eon Springs | 4 |
+| Sabre Range | 4 |
+| Asphalt Maze | 4 |
+| Zero Wood | 6 |
+| Switchback | 6 |
+| Clover Keys | 4 |
+| Keyhole Cove | 4 |
+| Fork River | 4 |
+| Channel City | 4 |
+| Shield Hills | 6 |
+| Peril Maze | 6 |
+| Crop River | 4 |
+| Loop Road | 4 |
+| Plus Canal | 4 |
+| Patriot Cove | 4 |
+| Moon Isle | 4 |
+| Mint Plateau | 4 |
+| Wrench Island | 4 |
+| Rapid Ferry | 6 |
+| Scarab Road | 6 |
+
 ## What is left
 
 |  | Remaining |
@@ -335,44 +537,756 @@ Some missions share a name because they are different versions of the same battl
 | Field Training below A | Tank Ops, Climate Status |
 | Normal campaign missions with no rank | 13 of 34: 7 Olaf's Sea Strike!, 16 Divide & Conquer!, 17 Sami Marches On!, 18 Sonja's Goal!, 20 Captain Drake!, 21 Captain Drake!, 23 Naval Clash!, 24 Naval Clash!, 26 Wings of Victory!, 27 Wings of Victory!, 29 Battle Mystery!, 30 Battle Mystery!, 34 Rivals! |
 | Advance campaign missions with no rank | 28 of 34: 7 Olaf's Sea Strike!, 8 Max Strikes!, 9 Sniper!, 10 Blizzard Battle!, 11 History Lesson!, 12 Sami's Debut!, 13 Kanbei Arrives!, 14 Mighty Kanbei!, 15 Kanbei's Error?, 16 Divide & Conquer!, 17 Sami Marches On!, 18 Sonja's Goal!, 19 Captain Drake!, 20 Captain Drake!, 21 Captain Drake!, 22 Naval Clash!, 23 Naval Clash!, 24 Naval Clash!, 25 Wings of Victory!, 26 Wings of Victory!, 27 Wings of Victory!, 28 Battle Mystery!, 29 Battle Mystery!, 30 Battle Mystery!, 31 Andy Times Two!, 32 Enigma, 33 The Final Battle!, 34 Rivals! |
-
-### Still for sale in Battle Maps (12 maps, 268 coins)
-
-Read from the shop screen. 169 coins in hand, 99 short of buying everything.
-
-| Map | Coins |
-| --- | --- |
-| Shark Strait | 100 |
-| Royal Channel | 100 |
-| Rivers Four | 8 |
-| Last Mission | 10 |
-| Ruby Keys | 6 |
-| Rainy Haven | 6 |
-| Devil's Inlet | 6 |
-| Shear Port | 6 |
-| Web River | 6 |
-| Cap Narrows | 6 |
-| Pointing River | 6 |
-| Liaison Wood | 8 |
+| Officers still locked | Sonja, Eagle, Nell, Sturm |
+| Maps still to buy | 36, for 472 coins |
+| Design Maps | none saved |
 
 ## Older saves still on the cartridge
 
-The game never overwrites the newest copy of anything: each save goes to a different flash sector. Sectors not yet reused still hold earlier saves. They are listed oldest first by write number; the cartridge has no clock, so they carry no dates.
+The game writes each save to a different flash sector, so sectors not yet reused still hold earlier ones. They are listed oldest first by write number; the cartridge has no clock, so they carry no dates.
 
 | Write | What it holds | Contents |
 | --- | --- | --- |
 | 551 | Vs. battle | Stamp Islands, day 6: Andy 13 units, 15 properties; Drake 11 units, 15 properties; Max 12 units, 14 properties |
 | 553 | Field Training battle | Base Capture, day 5: Nell 6 units, 6 properties; Olaf 8 units, 3 properties |
 | 555 | Vs. battle | Chain Canal, day 5: Andy 7 units, 14 properties; Max 8 units, 12 properties; Sami 10 units, 13 properties; Olaf 8 units, 13 properties |
-| 557 | Profile | 169 coins, 640 rank points, campaign at Max Strikes!, 22 War Room records |
-| 558 | Vs. battle | Jewel Canal, day 2: Max 18 units, 1 properties; Max 15 units, 1 properties |
+| 557 | Profile | 169 coins, 640 rank points, campaign at Max Strikes!, 22 War Room records; 3 bytes differ from today's |
+| 558 | Vs. battle | Jewel Canal, day 2: Max 18 units, 1 property; Max 15 units, 1 property |
 | 560 | Vs. battle | Keyhole Cove, day 2: Max 10 units, 9 properties; Sami 8 units, 9 properties; Olaf 6 units, 9 properties |
-| 561 | Profile | 169 coins, 640 rank points, campaign at Max Strikes!, 22 War Room records |
+| 561 | Profile | 169 coins, 640 rank points, campaign at Max Strikes!, 22 War Room records; 0 bytes differ from today's |
 | 562 | Vs. battle | Keyhole Cove, day 2: Max 10 units, 9 properties; Sami 8 units, 9 properties; Olaf 6 units, 9 properties |
 | 564 | Vs. battle | Ink Canal, day 3: Max 6 units, 10 properties; Sami 7 units, 10 properties; Olaf 8 units, 12 properties |
 | 566 | Vs. battle | Ink Canal, day 3: Max 6 units, 10 properties; Sami 8 units, 10 properties; Olaf 8 units, 12 properties |
 | 568 | Vs. battle | Ink Canal, day 7: Max 12 units, 13 properties; Sami 15 units, 13 properties; Olaf 15 units, 17 properties |
-| 569 | Profile | 169 coins, 640 rank points, campaign at Max Strikes!, 22 War Room records |
+| 569 | Profile | 169 coins, 640 rank points, campaign at Max Strikes!, 22 War Room records; 0 bytes differ from today's |
+
+### How the game on Ink Canal developed
+
+| Write | Day | Max: units, properties, lost, funds | Sami: units, properties, lost, funds | Olaf: units, properties, lost, funds |
+| --- | --- | --- | --- | --- |
+| 564 | 3 | 6, 10, 0, 9,000 | 7, 10, 0, 2,000 | 8, 12, 0, 5,000 |
+| 566 | 3 | 6, 10, 0, 9,000 | 8, 10, 0, 11,000 | 8, 12, 0, 17,000 |
+| 568 | 7 | 12, 13, 0, 10,000 | 15, 13, 2, 0 | 15, 17, 0, 26,000 |
+
+**Write 551: Vs. battle, Stamp Islands, day 6**
+
+Andy had 13 units worth 72,000 and 15 properties; Max had 12 units worth 68,000 and 14 properties.
+
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Andy | 6,000 | 15,000 | 72,000 | 15 | 13 | 72,000 | 13 | 0 | 0 |
+| blue | Drake | 19,000 | 15,000 | 67,000 | 15 | 11 | 67,000 | 11 | 0 | 0 |
+| green | Max | 1,000 | 14,000 | 68,000 | 14 | 12 | 68,000 | 12 | 0 | 0 |
+
+1,000 funds per property, 28 neutral properties, 27×22 map.
+
+**Andy (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 5 | 0 | 5 |
+| Tank | 1 | 0 | 1 |
+| APC | 1 | 0 | 1 |
+| Artlry | 1 | 0 | 1 |
+| A-Air | 1 | 0 | 1 |
+| T Cptr | 1 | 0 | 1 |
+| Lander | 3 | 0 | 3 |
+
+**Andy (red): 13 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 98/99 | - | - | aboard a APC, moved |
+| Infantry | 10 | 91/99 | - | 5, 11 | - |
+| Infantry | 10 | 97/99 | - | 7, 12 | - |
+| Infantry | 10 | 94/99 | - | 4, 9 | - |
+| Infantry | 10 | 94/99 | - | - | aboard a Lander, moved |
+| Lander | 10 | 81/99 | - | 6, 4 | - |
+| Lander | 10 | 93/99 | - | 11, 4 | carrying Tank and Infantry |
+| APC | 10 | 70/70 | - | 1, 3 | carrying Infantry |
+| T Cptr | 10 | 83/99 | - | 7, 11 | - |
+| Artlry | 10 | 46/50 | 9/9 | - | aboard a Lander, moved |
+| Lander | 10 | 96/99 | - | 7, 2 | carrying Artlry |
+| Tank | 10 | 66/70 | 9/9 | - | aboard a Lander, moved |
+| A-Air | 10 | 60/60 | 9/9 | 3, 2 | - |
+
+**Drake (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 4 | 0 | 4 |
+| Md Tank | 1 | 0 | 1 |
+| Rockets | 1 | 0 | 1 |
+| T Cptr | 4 | 0 | 4 |
+| Lander | 1 | 0 | 1 |
+
+**Drake (blue): 11 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| T Cptr | 10 | 76/99 | - | 12, 13 | - |
+| Infantry | 10 | 91/99 | - | 20, 12 | - |
+| T Cptr | 10 | 76/99 | - | 24, 3 | - |
+| Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
+| Infantry | 10 | 97/99 | - | 25, 3 | - |
+| Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
+| Lander | 10 | 99/99 | - | 23, 19 | - |
+| Md Tank | 10 | 48/50 | 8/8 | 23, 18 | - |
+| T Cptr | 10 | 86/99 | - | 24, 12 | carrying Infantry |
+| T Cptr | 10 | 91/99 | - | 20, 18 | carrying Infantry |
+| Rockets | 10 | 50/50 | 6/6 | 24, 20 | - |
+
+**Max (green): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 5 | 0 | 5 |
+| Md Tank | 1 | 0 | 1 |
+| Rockets | 1 | 0 | 1 |
+| T Cptr | 4 | 0 | 4 |
+| Lander | 1 | 0 | 1 |
+
+**Max (green): 12 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 95/99 | - | 18, 7 | - |
+| T Cptr | 10 | 87/99 | - | 17, 7 | - |
+| T Cptr | 10 | 75/99 | - | 18, 3 | - |
+| Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
+| Infantry | 10 | 97/99 | - | 11, 3 | - |
+| Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
+| Lander | 10 | 99/99 | - | 23, 5 | carrying Md Tank |
+| Md Tank | 10 | 45/50 | 8/8 | - | aboard a Lander, moved |
+| T Cptr | 10 | 93/99 | - | 17, 2 | carrying Infantry |
+| T Cptr | 10 | 93/99 | - | 17, 4 | carrying Infantry |
+| Rockets | 10 | 50/50 | 6/6 | 25, 4 | - |
+| Infantry | 10 | 99/99 | - | 25, 2 | - |
+
+**Write 553: Field Training battle, Base Capture, day 5**
+
+Nell had 6 units worth 9,300 and 6 properties; Olaf had 8 units worth 33,000 and 3 properties.
+
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Nell | 15,000 | 6,000 | 0 | 6 | 6 | 9,300 | 6 | 0 | 0 |
+| blue | Olaf | 16,000 | 3,000 | 0 | 3 | 8 | 33,000 | 8 | 0 | 0 |
+
+1,000 funds per property, 0 neutral properties, 15×10 map.
+
+**Nell (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 4 | 0 | 4 |
+| Mech | 2 | 0 | 2 |
+
+**Nell (red): 6 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 7 | 95/99 | - | 7, 6 | moved |
+| Infantry | 10 | 99/99 | - | 5, 7 | - |
+| Infantry | 6 | 98/99 | - | 7, 5 | - |
+| Infantry | 10 | 99/99 | - | 7, 4 | - |
+| Mech | 10 | 70/70 | 3/3 | 6, 7 | - |
+| Mech | 10 | 62/70 | 3/3 | 7, 10 | - |
+
+**Olaf (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 2 | 0 | 2 |
+| Mech | 2 | 0 | 2 |
+| Tank | 4 | 0 | 4 |
+
+**Olaf (blue): 8 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Tank | 10 | 70/70 | 9/9 | 13, 2 | - |
+| Tank | 10 | 70/70 | 9/9 | 14, 3 | - |
+| Tank | 10 | 70/70 | 9/9 | 11, 2 | - |
+| Tank | 10 | 70/70 | 9/9 | 10, 3 | - |
+| Infantry | 7 | 91/99 | - | 7, 3 | - |
+| Infantry | 4 | 88/99 | - | 6, 8 | - |
+| Mech | 7 | 67/70 | 3/3 | 8, 4 | - |
+| Mech | 6 | 63/70 | 3/3 | 7, 7 | - |
+
+**Write 555: Vs. battle, Chain Canal, day 5**
+
+Andy had 7 units worth 46,000 and 14 properties; Sami had 10 units worth 36,000 and 13 properties.
+
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Andy | 4,000 | 14,000 | 46,000 | 14 | 7 | 46,000 | 7 | 0 | 0 |
+| blue | Max | 20,000 | 12,000 | 30,000 | 12 | 8 | 30,000 | 8 | 0 | 0 |
+| green | Sami | 2,000 | 13,000 | 36,000 | 13 | 10 | 36,000 | 10 | 0 | 0 |
+| yellow | Olaf | 4,000 | 13,000 | 34,000 | 13 | 8 | 34,000 | 8 | 0 | 0 |
+
+1,000 funds per property, 18 neutral properties, 19×26 map.
+
+**Andy (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 4 | 0 | 4 |
+| B Cptr | 1 | 0 | 1 |
+| T Cptr | 1 | 0 | 1 |
+| B Ship | 1 | 0 | 1 |
+
+**Andy (red): 7 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 92/99 | - | 1, 11 | - |
+| Infantry | 10 | 97/99 | - | 3, 8 | - |
+| Infantry | 10 | 97/99 | - | 10, 10 | - |
+| Infantry | 10 | 96/99 | - | 1, 7 | - |
+| T Cptr | 10 | 73/99 | - | 7, 6 | - |
+| B Cptr | 10 | 77/99 | 6/6 | 12, 9 | - |
+| B Ship | 10 | 99/99 | 9/9 | 6, 6 | - |
+
+**Max (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 5 | 0 | 5 |
+| A-Air | 1 | 0 | 1 |
+| T Cptr | 1 | 0 | 1 |
+| Lander | 1 | 0 | 1 |
+
+**Max (blue): 8 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 93/99 | - | 19, 10 | - |
+| Infantry | 10 | 97/99 | - | 17, 8 | - |
+| Infantry | 10 | 97/99 | - | 11, 14 | moved |
+| Infantry | 10 | 99/99 | - | 19, 4 | - |
+| T Cptr | 10 | 80/99 | - | 11, 13 | moved |
+| A-Air | 10 | 59/60 | 9/9 | - | aboard a Lander, moved |
+| Infantry | 10 | 93/99 | - | 18, 7 | - |
+| Lander | 10 | 99/99 | - | 14, 6 | carrying A-Air |
+
+**Sami (green): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 7 | 0 | 7 |
+| APC | 1 | 0 | 1 |
+| Lander | 2 | 0 | 2 |
+
+**Sami (green): 10 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 93/99 | - | 1, 17 | - |
+| Infantry | 10 | 97/99 | - | 2, 14 | - |
+| Infantry | 10 | 93/99 | - | 3, 19 | - |
+| Infantry | 10 | 95/99 | - | 1, 23 | - |
+| Infantry | 10 | 96/99 | - | 1, 19 | - |
+| Infantry | 10 | 93/99 | - | 7, 23 | - |
+| Infantry | 10 | 94/99 | - | 9, 24 | - |
+| Lander | 10 | 95/99 | - | 7, 19 | - |
+| APC | 10 | 63/70 | - | 2, 15 | - |
+| Lander | 10 | 99/99 | - | 4, 17 | - |
+
+**Olaf (yellow): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 5 | 0 | 5 |
+| APC | 1 | 0 | 1 |
+| Lander | 2 | 0 | 2 |
+
+**Olaf (yellow): 8 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 93/99 | - | 19, 17 | - |
+| Infantry | 10 | 96/99 | - | 19, 20 | - |
+| Infantry | 10 | 93/99 | - | 17, 19 | - |
+| Infantry | 10 | 95/99 | - | 19, 23 | - |
+| Infantry | 10 | 95/99 | - | 19, 19 | - |
+| Lander | 10 | 92/99 | - | 14, 20 | - |
+| Lander | 10 | 99/99 | - | 16, 17 | - |
+| APC | 10 | 70/70 | - | 16, 20 | - |
+
+**Write 558: Vs. battle, Jewel Canal, day 2**
+
+Max had 18 units worth 145,000 and 1 properties; Max had 15 units worth 122,000 and 1 properties.
+
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | 2,000 | 1,000 | 0 | 1 | 18 | 145,000 | 18 | 0 | 5,500 |
+| blue | Max | 1,000 | 1,000 | 0 | 1 | 15 | 122,000 | 18 | 3 | 22,000 |
+
+1,000 funds per property, 8 neutral properties, 19×12 map.
+
+**Max (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 4 | 0 | 4 |
+| Mech | 2 | 0 | 2 |
+| Md Tank | 1 | 0 | 1 |
+| Tank | 2 | 0 | 2 |
+| Recon | 1 | 0 | 1 |
+| A-Air | 1 | 0 | 1 |
+| Missiles | 1 | 0 | 1 |
+| Fighter | 2 | 0 | 2 |
+| Bomber | 1 | 0 | 1 |
+| B Cptr | 1 | 0 | 1 |
+| T Cptr | 2 | 0 | 2 |
+
+**Max (red): 18 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 96/99 | - | 4, 8 | - |
+| Infantry | 10 | 96/99 | - | 4, 7 | - |
+| Infantry | 10 | 97/99 | - | 6, 12 | - |
+| Infantry | 10 | 97/99 | - | 7, 11 | - |
+| Mech | 10 | 68/70 | 3/3 | 4, 9 | - |
+| Mech | 10 | 67/70 | 3/3 | 8, 12 | moved |
+| Recon | 10 | 76/80 | - | 6, 7 | - |
+| Md Tank | 10 | 42/50 | 8/8 | 11, 11 | moved |
+| Tank | 10 | 64/70 | 9/9 | 8, 7 | - |
+| Tank | 10 | 64/70 | 9/9 | 7, 7 | - |
+| A-Air | 10 | 54/60 | 9/9 | 6, 11 | - |
+| Missiles | 10 | 46/50 | 6/6 | 2, 7 | - |
+| T Cptr | 10 | 95/99 | - | 3, 8 | - |
+| T Cptr | 10 | 92/99 | - | 3, 7 | - |
+| Fighter | 10 | 77/99 | 8/9 | 15, 8 | moved |
+| Fighter | 10 | 77/99 | 8/9 | 15, 9 | moved |
+| Bomber | 10 | 91/99 | 9/9 | 5, 11 | - |
+| B Cptr | 10 | 91/99 | 6/6 | 9, 5 | - |
+
+**Max (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 4 | 2 | 2 |
+| Mech | 2 | 0 | 2 |
+| Md Tank | 1 | 0 | 1 |
+| Tank | 2 | 0 | 2 |
+| Recon | 1 | 0 | 1 |
+| A-Air | 1 | 0 | 1 |
+| Missiles | 1 | 0 | 1 |
+| Fighter | 2 | 0 | 2 |
+| Bomber | 1 | 0 | 1 |
+| B Cptr | 1 | 0 | 1 |
+| T Cptr | 2 | 1 | 1 |
+
+**Max (blue): 15 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 96/99 | - | 13, 11 | - |
+| Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
+| Mech | 10 | 69/70 | 3/3 | 14, 10 | - |
+| Mech | 10 | 68/70 | 3/3 | 13, 12 | - |
+| Recon | 10 | 72/80 | - | 13, 7 | - |
+| Md Tank | 10 | 46/50 | 8/8 | 14, 11 | - |
+| Tank | 10 | 64/70 | 9/9 | 16, 11 | - |
+| Tank | 10 | 64/70 | 9/9 | 15, 11 | - |
+| A-Air | 10 | 54/60 | 9/9 | 16, 7 | - |
+| Missiles | 10 | 46/50 | 6/6 | 19, 7 | - |
+| T Cptr | 10 | 93/99 | - | 14, 12 | carrying Infantry |
+| Fighter | 2 | 91/99 | 8/9 | 15, 7 | - |
+| Fighter | 10 | 93/99 | 9/9 | 17, 11 | - |
+| Bomber | 10 | 99/99 | 9/9 | 18, 11 | - |
+| B Cptr | 10 | 95/99 | 6/6 | 17, 7 | - |
+
+**Write 560: Vs. battle, Keyhole Cove, day 2**
+
+Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 and 9 properties.
+
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | 0 | 9,000 | 18,000 | 9 | 10 | 18,000 | 10 | 0 | 0 |
+| blue | Sami | 2,000 | 9,000 | 16,000 | 9 | 8 | 16,000 | 8 | 0 | 0 |
+| green | Olaf | 0 | 9,000 | 18,000 | 9 | 6 | 18,000 | 6 | 0 | 0 |
+
+1,000 funds per property, 33 neutral properties, 18×25 map.
+
+**Max (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 8 | 0 | 8 |
+| T Cptr | 2 | 0 | 2 |
+
+**Max (red): 10 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 97/99 | - | 5, 9 | - |
+| Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
+| Infantry | 10 | 96/99 | - | 3, 12 | - |
+| Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
+| T Cptr | 10 | 93/99 | - | 5, 13 | carrying Infantry |
+| T Cptr | 10 | 99/99 | - | 6, 8 | carrying Infantry |
+| Infantry | 10 | 99/99 | - | 6, 9 | - |
+| Infantry | 10 | 99/99 | - | 4, 9 | - |
+| Infantry | 10 | 99/99 | - | 3, 9 | - |
+| Infantry | 10 | 99/99 | - | 7, 9 | - |
+
+**Sami (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 6 | 0 | 6 |
+| T Cptr | 2 | 0 | 2 |
+
+**Sami (blue): 8 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 96/99 | - | 13, 10 | - |
+| Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
+| Infantry | 10 | 96/99 | - | 16, 3 | - |
+| Infantry | 10 | 97/99 | - | 16, 11 | - |
+| T Cptr | 10 | 93/99 | - | 16, 10 | - |
+| T Cptr | 10 | 99/99 | - | 14, 4 | carrying Infantry |
+| Infantry | 10 | 99/99 | - | 13, 5 | - |
+| Infantry | 10 | 99/99 | - | 15, 5 | - |
+
+**Olaf (green): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 4 | 0 | 4 |
+| B Cptr | 1 | 0 | 1 |
+| T Cptr | 1 | 0 | 1 |
+
+**Olaf (green): 6 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
+| Infantry | 10 | 99/99 | - | 9, 15 | - |
+| Infantry | 10 | 99/99 | - | 10, 14 | - |
+| Infantry | 10 | 99/99 | - | 11, 15 | - |
+| T Cptr | 10 | 93/99 | - | 7, 12 | carrying Infantry, moved |
+| B Cptr | 10 | 99/99 | 6/6 | 9, 16 | moved |
+
+**Write 562: Vs. battle, Keyhole Cove, day 2**
+
+Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 and 9 properties.
+
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | 0 | 9,000 | 18,000 | 9 | 10 | 18,000 | 10 | 0 | 0 |
+| blue | Sami | 2,000 | 9,000 | 16,000 | 9 | 8 | 16,000 | 8 | 0 | 0 |
+| green | Olaf | 0 | 9,000 | 18,000 | 9 | 6 | 18,000 | 6 | 0 | 0 |
+
+1,000 funds per property, 33 neutral properties, 18×25 map.
+
+**Max (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 8 | 0 | 8 |
+| T Cptr | 2 | 0 | 2 |
+
+**Max (red): 10 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 97/99 | - | 5, 9 | - |
+| Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
+| Infantry | 10 | 96/99 | - | 3, 12 | - |
+| Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
+| T Cptr | 10 | 93/99 | - | 5, 13 | carrying Infantry |
+| T Cptr | 10 | 99/99 | - | 6, 8 | carrying Infantry |
+| Infantry | 10 | 99/99 | - | 6, 9 | - |
+| Infantry | 10 | 99/99 | - | 4, 9 | - |
+| Infantry | 10 | 99/99 | - | 3, 9 | - |
+| Infantry | 10 | 99/99 | - | 7, 9 | - |
+
+**Sami (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 6 | 0 | 6 |
+| T Cptr | 2 | 0 | 2 |
+
+**Sami (blue): 8 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 96/99 | - | 13, 10 | - |
+| Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
+| Infantry | 10 | 96/99 | - | 16, 3 | - |
+| Infantry | 10 | 97/99 | - | 16, 11 | - |
+| T Cptr | 10 | 93/99 | - | 16, 10 | - |
+| T Cptr | 10 | 99/99 | - | 14, 4 | carrying Infantry |
+| Infantry | 10 | 99/99 | - | 13, 5 | - |
+| Infantry | 10 | 99/99 | - | 15, 5 | - |
+
+**Olaf (green): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 4 | 0 | 4 |
+| B Cptr | 1 | 0 | 1 |
+| T Cptr | 1 | 0 | 1 |
+
+**Olaf (green): 6 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
+| Infantry | 10 | 99/99 | - | 9, 15 | - |
+| Infantry | 10 | 99/99 | - | 10, 14 | - |
+| Infantry | 10 | 99/99 | - | 11, 15 | - |
+| T Cptr | 10 | 93/99 | - | 7, 12 | carrying Infantry, moved |
+| B Cptr | 10 | 99/99 | 6/6 | 9, 16 | moved |
+
+**Write 564: Vs. battle, Ink Canal, day 3**
+
+Max had 6 units worth 21,000 and 10 properties; Olaf had 8 units worth 19,000 and 12 properties.
+
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | 9,000 | 10,000 | 21,000 | 10 | 6 | 21,000 | 6 | 0 | 0 |
+| blue | Sami | 2,000 | 10,000 | 18,000 | 10 | 7 | 18,000 | 7 | 0 | 0 |
+| green | Olaf | 5,000 | 12,000 | 19,000 | 12 | 8 | 19,000 | 8 | 0 | 0 |
+
+1,000 funds per property, 22 neutral properties, 21×20 map.
+
+**Max (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 3 | 0 | 3 |
+| A-Air | 1 | 0 | 1 |
+| T Cptr | 2 | 0 | 2 |
+
+**Max (red): 6 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 97/99 | - | 8, 4 | moved |
+| Infantry | 10 | 93/99 | - | 10, 2 | moved |
+| Infantry | 10 | 93/99 | - | 10, 3 | moved |
+| T Cptr | 10 | 89/99 | - | 9, 2 | moved |
+| A-Air | 10 | 54/60 | 9/9 | 8, 5 | moved |
+| T Cptr | 10 | 99/99 | - | 4, 5 | moved |
+
+**Sami (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 6 | 0 | 6 |
+| Lander | 1 | 0 | 1 |
+
+**Sami (blue): 7 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 96/99 | - | 16, 4 | - |
+| Infantry | 10 | 97/99 | - | 17, 4 | - |
+| Infantry | 10 | 96/99 | - | 17, 5 | - |
+| Infantry | 10 | 99/99 | - | 18, 3 | - |
+| Infantry | 10 | 99/99 | - | 19, 4 | - |
+| Infantry | 10 | 99/99 | - | 20, 5 | - |
+| Lander | 10 | 99/99 | - | 16, 9 | - |
+
+**Olaf (green): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 7 | 0 | 7 |
+| Lander | 1 | 0 | 1 |
+
+**Olaf (green): 8 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 96/99 | - | 14, 16 | - |
+| Infantry | 10 | 96/99 | - | 9, 19 | - |
+| Infantry | 10 | 96/99 | - | 7, 19 | - |
+| Lander | 10 | 99/99 | - | 13, 16 | - |
+| Infantry | 10 | 99/99 | - | 9, 18 | - |
+| Infantry | 10 | 99/99 | - | 13, 18 | - |
+| Infantry | 10 | 99/99 | - | 12, 19 | - |
+| Infantry | 10 | 99/99 | - | 10, 19 | - |
+
+**Write 566: Vs. battle, Ink Canal, day 3**
+
+Max had 6 units worth 21,000 and 10 properties; Sami had 8 units worth 19,000 and 10 properties.
+
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | 9,000 | 10,000 | 21,000 | 10 | 6 | 21,000 | 6 | 0 | 0 |
+| blue | Sami | 11,000 | 10,000 | 19,000 | 10 | 8 | 19,000 | 8 | 0 | 0 |
+| green | Olaf | 17,000 | 12,000 | 19,000 | 12 | 8 | 19,000 | 8 | 0 | 0 |
+
+1,000 funds per property, 22 neutral properties, 21×20 map.
+
+**Max (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 3 | 0 | 3 |
+| A-Air | 1 | 0 | 1 |
+| T Cptr | 2 | 0 | 2 |
+
+**Max (red): 6 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 97/99 | - | 8, 4 | - |
+| Infantry | 10 | 93/99 | - | 10, 2 | - |
+| Infantry | 10 | 93/99 | - | 10, 3 | - |
+| T Cptr | 10 | 89/99 | - | 9, 2 | - |
+| A-Air | 10 | 54/60 | 9/9 | 8, 5 | - |
+| T Cptr | 10 | 99/99 | - | 4, 5 | - |
+
+**Sami (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 7 | 0 | 7 |
+| Lander | 1 | 0 | 1 |
+
+**Sami (blue): 8 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 94/99 | - | 14, 4 | - |
+| Infantry | 10 | 97/99 | - | 15, 4 | - |
+| Infantry | 10 | 93/99 | - | 14, 5 | - |
+| Infantry | 10 | 96/99 | - | 15, 3 | - |
+| Infantry | 10 | 96/99 | - | 16, 4 | - |
+| Infantry | 10 | 96/99 | - | 17, 5 | - |
+| Lander | 10 | 98/99 | - | 16, 10 | - |
+| Infantry | 10 | 99/99 | - | 18, 3 | - |
+
+**Olaf (green): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 7 | 0 | 7 |
+| Lander | 1 | 0 | 1 |
+
+**Olaf (green): 8 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 96/99 | - | 14, 16 | - |
+| Infantry | 10 | 96/99 | - | 9, 19 | - |
+| Infantry | 10 | 96/99 | - | 7, 19 | - |
+| Lander | 10 | 99/99 | - | 13, 16 | - |
+| Infantry | 10 | 99/99 | - | 9, 18 | - |
+| Infantry | 10 | 99/99 | - | 13, 18 | - |
+| Infantry | 10 | 99/99 | - | 12, 19 | - |
+| Infantry | 10 | 99/99 | - | 10, 19 | - |
+
+**Write 568: Vs. battle, Ink Canal, day 7**
+
+Max had 12 units worth 67,000 and 13 properties; Sami had 15 units worth 73,600 and 13 properties.
+
+| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | 10,000 | 13,000 | 67,000 | 13 | 12 | 67,000 | 12 | 0 | 500 |
+| blue | Sami | 0 | 13,000 | 76,000 | 13 | 15 | 73,600 | 17 | 2 | 2,450 |
+| green | Olaf | 26,000 | 17,000 | 62,000 | 17 | 15 | 61,800 | 15 | 0 | 300 |
+
+1,000 funds per property, 11 neutral properties, 21×20 map.
+
+**Max (red): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 6 | 0 | 6 |
+| Md Tank | 1 | 0 | 1 |
+| Rockets | 1 | 0 | 1 |
+| A-Air | 1 | 0 | 1 |
+| T Cptr | 2 | 0 | 2 |
+| Lander | 1 | 0 | 1 |
+
+**Max (red): 12 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 97/99 | - | 2, 12 | - |
+| Infantry | 10 | 99/99 | - | 10, 2 | - |
+| Infantry | 10 | 99/99 | - | 10, 4 | - |
+| T Cptr | 10 | 64/99 | - | 4, 4 | - |
+| A-Air | 10 | 35/60 | 7/9 | 9, 5 | - |
+| T Cptr | 10 | 81/99 | - | 2, 11 | - |
+| Md Tank | 10 | 42/50 | 8/8 | - | aboard a Lander, moved |
+| Lander | 10 | 93/99 | - | 10, 9 | carrying Md Tank |
+| Rockets | 10 | 46/50 | 6/6 | 6, 4 | - |
+| Infantry | 10 | 99/99 | - | 3, 4 | - |
+| Infantry | 10 | 99/99 | - | 2, 5 | - |
+| Infantry | 10 | 99/99 | - | 4, 3 | - |
+
+**Sami (blue): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 9 | 2 | 7 |
+| Tank | 1 | 0 | 1 |
+| APC | 1 | 0 | 1 |
+| Artlry | 1 | 0 | 1 |
+| A-Air | 1 | 0 | 1 |
+| T Cptr | 1 | 0 | 1 |
+| Lander | 3 | 0 | 3 |
+
+**Sami (blue): 15 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 10 | 93/99 | - | 10, 3 | - |
+| Infantry | 10 | 99/99 | - | 12, 4 | - |
+| Infantry | 10 | 99/99 | - | 12, 2 | - |
+| Infantry | 6 | 97/99 | - | 20, 11 | - |
+| Infantry | 10 | 87/99 | - | 10, 5 | - |
+| Infantry | 10 | 99/99 | - | 18, 3 | - |
+| Lander | 10 | 94/99 | - | 16, 10 | - |
+| Infantry | 10 | 98/99 | - | - | aboard a APC, moved |
+| Lander | 10 | 93/99 | - | 16, 11 | - |
+| APC | 10 | 63/70 | - | 13, 1 | carrying Infantry |
+| Lander | 10 | 96/99 | - | 17, 10 | - |
+| T Cptr | 10 | 92/99 | - | 20, 10 | - |
+| Tank | 10 | 64/70 | 9/9 | 17, 8 | - |
+| A-Air | 10 | 60/60 | 9/9 | 19, 4 | - |
+| Artlry | 10 | 50/50 | 9/9 | 20, 5 | - |
+
+**Olaf (green): deployed and lost**
+
+| Unit | Deployed | Lost | On the map or aboard |
+| --- | --- | --- | --- |
+| Infantry | 9 | 0 | 9 |
+| Tank | 1 | 0 | 1 |
+| APC | 1 | 0 | 1 |
+| T Cptr | 1 | 0 | 1 |
+| Lander | 3 | 0 | 3 |
+
+**Olaf (green): 15 units**
+
+| Unit | HP | Fuel | Ammo | Column, row | Status |
+| --- | --- | --- | --- | --- | --- |
+| Infantry | 8 | 94/99 | - | 19, 11 | moved |
+| Infantry | 10 | 98/99 | - | - | aboard a APC, moved |
+| Infantry | 10 | 98/99 | - | 6, 13 | moved |
+| Lander | 10 | 73/99 | - | 9, 13 | moved |
+| Infantry | 10 | 99/99 | - | 6, 16 | - |
+| Infantry | 10 | 99/99 | - | 15, 13 | - |
+| Infantry | 10 | 94/99 | - | 20, 12 | moved |
+| Infantry | 10 | 95/99 | - | 13, 8 | moved |
+| Infantry | 10 | 99/99 | - | 16, 16 | - |
+| Lander | 10 | 87/99 | - | 13, 9 | moved |
+| APC | 10 | 68/70 | - | 14, 9 | carrying Infantry, moved |
+| Lander | 10 | 97/99 | - | 13, 14 | moved |
+| T Cptr | 10 | 99/99 | - | 11, 18 | - |
+| Infantry | 10 | 99/99 | - | 10, 19 | - |
+| Tank | 10 | 70/70 | 9/9 | 12, 19 | - |
 
 ## Every byte
 
@@ -380,32 +1294,41 @@ The save has 8,483 bytes that are neither 0x00 nor 0xFF. This is what each of th
 
 | Kind | Bytes | Share |
 | --- | --- | --- |
-| Progress, decoded in this report | 1,108 | 13.1% |
+| Progress, decoded in this report | 1,255 | 14.8% |
 | Sector headers, directory, checksums and build stamp | 775 | 9.1% |
-| Left over: older copies and unused slots | 5,992 | 70.6% |
-| Not identified | 608 | 7.2% |
+| Older saves, decoded in this report | 5,391 | 63.6% |
+| Named, but not progress (menu cursor) | 1 | 0.0% |
+| Left over: unused slots and padding | 601 | 7.1% |
+| Not identified | 460 | 5.4% |
 
 **Every region**
 
 | Region | Kind | Bytes |
 | --- | --- | --- |
-| War Room battle: units | Progress, decoded in this report | 363 |
+| War Room battle: units | Progress, decoded in this report | 381 |
 | Vs. battle: units | Progress, decoded in this report | 188 |
 | War Room battle: captured properties and changed cells | Progress, decoded in this report | 115 |
-| Campaign battle: units | Progress, decoded in this report | 109 |
+| Campaign battle: units | Progress, decoded in this report | 114 |
 | Profile: War Room records | Progress, decoded in this report | 88 |
 | Profile: Campaign mission log | Progress, decoded in this report | 69 |
 | Vs. battle: captured properties and changed cells | Progress, decoded in this report | 40 |
+| Campaign battle: units deployed and lost | Progress, decoded in this report | 35 |
+| War Room battle: units deployed and lost | Progress, decoded in this report | 33 |
 | Profile: Campaign mission ranks | Progress, decoded in this report | 29 |
+| Vs. battle: units deployed and lost | Progress, decoded in this report | 29 |
 | Profile: Field Training ranks | Progress, decoded in this report | 14 |
+| Profile: Unlock flags | Progress, decoded in this report | 14 |
 | Vs. battle: funds and income | Progress, decoded in this report | 14 |
 | War Room battle: funds and income | Progress, decoded in this report | 14 |
 | Campaign battle: funds and income | Progress, decoded in this report | 14 |
 | Campaign battle: captured properties and changed cells | Progress, decoded in this report | 12 |
 | Profile: Name, coins, rank points | Progress, decoded in this report | 6 |
 | Vs. battle: officers | Progress, decoded in this report | 4 |
+| War Room battle: power charge | Progress, decoded in this report | 4 |
+| War Room battle: second passenger | Progress, decoded in this report | 4 |
 | Profile: Campaign score | Progress, decoded in this report | 2 |
 | Vs. battle: property count | Progress, decoded in this report | 2 |
+| Vs. battle: power charge | Progress, decoded in this report | 2 |
 | Vs. battle: mode and map | Progress, decoded in this report | 2 |
 | Vs. battle: funds per property | Progress, decoded in this report | 2 |
 | War Room battle: property count | Progress, decoded in this report | 2 |
@@ -413,9 +1336,11 @@ The save has 8,483 bytes that are neither 0x00 nor 0xFF. This is what each of th
 | War Room battle: funds per property | Progress, decoded in this report | 2 |
 | War Room battle: officers | Progress, decoded in this report | 2 |
 | Campaign battle: property count | Progress, decoded in this report | 2 |
+| Campaign battle: power charge | Progress, decoded in this report | 2 |
 | Campaign battle: mode and map | Progress, decoded in this report | 2 |
 | Campaign battle: funds per property | Progress, decoded in this report | 2 |
 | Campaign battle: officers | Progress, decoded in this report | 2 |
+| Profile: Unlock stage | Progress, decoded in this report | 1 |
 | Profile: Campaign position | Progress, decoded in this report | 1 |
 | Vs. battle: day | Progress, decoded in this report | 1 |
 | Vs. battle: neutral properties | Progress, decoded in this report | 1 |
@@ -426,19 +1351,20 @@ The save has 8,483 bytes that are neither 0x00 nor 0xFF. This is what each of th
 | Vs. battle: build stamp | Sector headers, directory, checksums and build stamp | 11 |
 | War Room battle: build stamp | Sector headers, directory, checksums and build stamp | 11 |
 | Campaign battle: build stamp | Sector headers, directory, checksums and build stamp | 11 |
-| Older copy: Vs. battle | Left over: older copies and unused slots | 4,152 |
-| Older copy: Profile | Left over: older copies and unused slots | 699 |
-| Older copy: Field Training battle | Left over: older copies and unused slots | 540 |
-| Campaign battle: old entries after the changed-cell list | Left over: older copies and unused slots | 164 |
-| Vs. battle: old entries after the changed-cell list | Left over: older copies and unused slots | 134 |
-| Campaign battle: empty unit slots | Left over: older copies and unused slots | 112 |
-| War Room battle: empty unit slots | Left over: older copies and unused slots | 99 |
-| War Room battle: old entries after the changed-cell list | Left over: older copies and unused slots | 64 |
-| Vs. battle: empty unit slots | Left over: older copies and unused slots | 28 |
-| War Room battle: not identified | Not identified | 253 |
-| Campaign battle: not identified | Not identified | 179 |
-| Vs. battle: not identified | Not identified | 152 |
-| Profile: not identified | Not identified | 24 |
+| Older save: Vs. battle | Older saves, decoded in this report | 4,152 |
+| Older save: Profile | Older saves, decoded in this report | 699 |
+| Older save: Field Training battle | Older saves, decoded in this report | 540 |
+| Profile: menu cursor | Named, but not progress (menu cursor) | 1 |
+| Campaign battle: old entries after the changed-cell list | Left over: unused slots and padding | 164 |
+| Vs. battle: old entries after the changed-cell list | Left over: unused slots and padding | 134 |
+| Campaign battle: empty unit slots | Left over: unused slots and padding | 112 |
+| War Room battle: empty unit slots | Left over: unused slots and padding | 99 |
+| War Room battle: old entries after the changed-cell list | Left over: unused slots and padding | 64 |
+| Vs. battle: empty unit slots | Left over: unused slots and padding | 28 |
+| War Room battle: not identified | Not identified | 194 |
+| Campaign battle: not identified | Not identified | 137 |
+| Vs. battle: not identified | Not identified | 121 |
+| Profile: not identified | Not identified | 8 |
 
 ## Save file
 
@@ -501,11 +1427,13 @@ Blocks: 0 profile, 1 Field Training battle, 2 Campaign battle, 3 War Room battle
 | `0x000` | War Room: 20 maps × 5 records of officer, days, points |
 | `0x320` | Name |
 | `0x330`, `0x334` | Coins; rank points |
+| `0x33D` | How far the unlocks have got: some shop items need more than 2 here |
 | `0x340`, `0x341` | Campaign mission; Normal or Advance |
 | `0x344` | 34 log entries: mission (8 bits), days (12), score (12). A zero day count ends the run |
 | `0x3CC` | Campaign score |
 | `0x3D0`, `0x458` | Best rank per mission (Normal, Advance) for Andy, Max and Sami |
 | `0x4E4` | Field Training ranks, one byte per lesson |
+| `0x4F4` | 36 bytes of bit flags: map cases (3), maps by number (23), officers (3), unused (4), modes (3) |
 
 Rank codes: 2 C, 3 B, 4 A, 5 S. The game's score thresholds are 250, 450, 650, 850 and 950.
 
@@ -515,37 +1443,72 @@ Rank codes: 2 C, 3 B, 4 A, 5 S. The game's score thresholds are 250, 450, 650, 8
 | --- | --- |
 | `0x000` | Day |
 | `0x014` | Five army records of 104 bytes: neutral, then four armies |
+| army `+0x00`, `+0x04`, `+0x08` | Funds; income to date; income per turn |
+| army `+0x10`, `+0x20` | Properties; CO power charge |
+| army `+0x36`, `+0x4F` | 25 bytes each, by unit type: units deployed; units lost |
 | `0x21D`, `0x21E` | Mode; map number |
 | `0x244` | Funds per property |
 | `0x25A` | Officers |
-| `0x264` | 4 armies × 51 unit slots of 12 bytes: type, state, column, row, HP and ammo, fuel |
+| `0x264` | 4 armies × 51 unit slots of 12 bytes: type, state, column, row, HP and ammo, fuel, passengers |
+| unit `+1` | State bits: 1 moved, 8 aboard, 16 a transport's flag, 32 submerged |
+| unit `+7`, `+8` | A transport's passengers, each (army − 1) × 64 + slot; 0 is none |
 | `0xDB8` | Cells that differ from the ROM's map, ending with tile `FFFF` |
 | `0xF28` | Build stamp |
+
+A unit aboard a transport keeps the column and row where it boarded, so it is not drawn on the map.
+
+### Rank, officers and shop
+
+The rank is one level for every 20 rank points, 96 levels, shown as 97 minus the level. The titles are six
+metals (Gray, Opal, Jade, Ebon, Rose, Gold) for each of sixteen animals. All 96 were read off the Rank
+screen by changing the points on a copy of the save.
+
+The shop is a table of 80 entries of 24 bytes at ROM address `0x082E7B80`: picture, name, price, the
+routine that decides whether it is offered, the routine that marks it bought, and which flag to set. The
+report evaluates the same conditions on the save. The screen lists only the first two unbought maps of
+each group; that limit is taken from the screen, not from the code.
 
 Maps are LZ77-compressed tile grids in the ROM, listed in a table of 60-byte entries. A byte table at
 `0x080E39C8` gives each tile's terrain and owner.
 
 ### Checks
 
-`verify.py` compares with the Rank, Records, lesson list, shop, status, unit list and rules screens.
+`verify.py` compares with the Rank, Records, lesson list, shop, officer selection, status, unit status,
+unit list and rules screens. Across every saved battle, old and current, it also checks that each unit
+aboard is named by exactly one transport, that no transport holds more than it can, and that no army has
+more units than it deployed minus those it lost.
+
+The map editor's Load entry is greyed out ("There's no data"), so no designed map is stored.
 All 16 checksums pass. In every saved battle, the property count the game stores equals the count of
 that army's cells on the rebuilt map.
 
 ### How sure
 
 - **Seen on screen:** name, coins, campaign score, War Room points and officers, saved battles' day,
-  map, funds, income, properties and the listed units, Field Training ranks.
-- **Changed and looked:** rank points (`0x334`). Raising it changed the rank number, title and insignia.
-- **From the game's code:** the sector format, the campaign log, the rank tables and thresholds.
+  map, funds, income, properties and the listed units, Field Training ranks, rank number and title,
+  playable officers, maps on sale, units deployed and lost (Campaign), and a moved unit drawn greyed.
+- **Changed and looked:** rank points (`0x334`), and the CO power charge, which put Power in the map menu
+  when raised far enough.
+- **From the game's code:** the sector format, the campaign log, the rank tables and thresholds, the
+  unlock flags and the shop's conditions.
+- **From consistency across the saved battles:** transport passengers.
 - **Inferred:** that the second rank table is the Advance Campaign, and that the second number in a War
-  Room record is days. Neither has been seen on a screen. Ranks D and E never occur here.
+  Room record is days; that state bit 32 means submerged (only Subs carry it). None has been seen on a screen. Ranks D and E never occur here.
+
+### Deployed and lost
+
+These are the game's own counts, as on the Unit status screen. Deployed less lost is never below the
+number of units left, but can be above it. Joining two damaged units may be why; that was not tested.
 
 ### Not decoded
 
-- Most of each 104-byte army record, the battle setup, byte 1 and bytes 8 to 11 of a unit.
-- The profile's bytes from `0x338` to `0x33F`, `0x4E0` to `0x4E3` and the flags from `0x4F2`.
-- How rank points turn into the rank number and title, so the upload tool shows the points instead.
-- How the shop's stock is stored, so the list of maps for sale was read off its screen.
+460 bytes are not identified; `data/coverage.json` counts them by block.
+
+- The rest of each 104-byte army record and of the battle setup.
+- Unit state bit 2, and bytes 9 to 11 of a unit.
+- A few profile bytes between `0x338` and `0x33F` and at `0x4E0`.
+- The star and number at the corner of the rank card. Blanking the records, ranks, flags, log and score
+  one at a time left it unchanged.
 
 ### Dead ends
 
@@ -553,6 +1516,8 @@ that army's cells on the rebuilt map.
   entries; the rest are leftovers from earlier runs.
 - The map table's data pointer sits before each name, not after it. The first reading gave every map
   its neighbour's terrain.
+- Bit 16 of a unit's state looked like "carrying", but transports keep it when empty. The passenger
+  bytes are what say who is aboard.
 
 ### Rebuild
 

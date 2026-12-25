@@ -48,11 +48,13 @@ Blocks: 0 profile, 1 Field Training battle, 2 Campaign battle, 3 War Room battle
 | `0x000` | War Room: 20 maps × 5 records of officer, days, points |
 | `0x320` | Name |
 | `0x330`, `0x334` | Coins; rank points |
+| `0x33D` | How far the unlocks have got: some shop items need more than 2 here |
 | `0x340`, `0x341` | Campaign mission; Normal or Advance |
 | `0x344` | 34 log entries: mission (8 bits), days (12), score (12). A zero day count ends the run |
 | `0x3CC` | Campaign score |
 | `0x3D0`, `0x458` | Best rank per mission (Normal, Advance) for Andy, Max and Sami |
 | `0x4E4` | Field Training ranks, one byte per lesson |
+| `0x4F4` | 36 bytes of bit flags: map cases (3), maps by number (23), officers (3), unused (4), modes (3) |
 
 Rank codes: 2 C, 3 B, 4 A, 5 S. The game's score thresholds are 250, 450, 650, 850 and 950.
 
@@ -62,37 +64,72 @@ Rank codes: 2 C, 3 B, 4 A, 5 S. The game's score thresholds are 250, 450, 650, 8
 | --- | --- |
 | `0x000` | Day |
 | `0x014` | Five army records of 104 bytes: neutral, then four armies |
+| army `+0x00`, `+0x04`, `+0x08` | Funds; income to date; income per turn |
+| army `+0x10`, `+0x20` | Properties; CO power charge |
+| army `+0x36`, `+0x4F` | 25 bytes each, by unit type: units deployed; units lost |
 | `0x21D`, `0x21E` | Mode; map number |
 | `0x244` | Funds per property |
 | `0x25A` | Officers |
-| `0x264` | 4 armies × 51 unit slots of 12 bytes: type, state, column, row, HP and ammo, fuel |
+| `0x264` | 4 armies × 51 unit slots of 12 bytes: type, state, column, row, HP and ammo, fuel, passengers |
+| unit `+1` | State bits: 1 moved, 8 aboard, 16 a transport's flag, 32 submerged |
+| unit `+7`, `+8` | A transport's passengers, each (army − 1) × 64 + slot; 0 is none |
 | `0xDB8` | Cells that differ from the ROM's map, ending with tile `FFFF` |
 | `0xF28` | Build stamp |
+
+A unit aboard a transport keeps the column and row where it boarded, so it is not drawn on the map.
+
+## Rank, officers and shop
+
+The rank is one level for every 20 rank points, 96 levels, shown as 97 minus the level. The titles are six
+metals (Gray, Opal, Jade, Ebon, Rose, Gold) for each of sixteen animals. All 96 were read off the Rank
+screen by changing the points on a copy of the save.
+
+The shop is a table of 80 entries of 24 bytes at ROM address `0x082E7B80`: picture, name, price, the
+routine that decides whether it is offered, the routine that marks it bought, and which flag to set. The
+report evaluates the same conditions on the save. The screen lists only the first two unbought maps of
+each group; that limit is taken from the screen, not from the code.
 
 Maps are LZ77-compressed tile grids in the ROM, listed in a table of 60-byte entries. A byte table at
 `0x080E39C8` gives each tile's terrain and owner.
 
 ## Checks
 
-`verify.py` compares with the Rank, Records, lesson list, shop, status, unit list and rules screens.
+`verify.py` compares with the Rank, Records, lesson list, shop, officer selection, status, unit status,
+unit list and rules screens. Across every saved battle, old and current, it also checks that each unit
+aboard is named by exactly one transport, that no transport holds more than it can, and that no army has
+more units than it deployed minus those it lost.
+
+The map editor's Load entry is greyed out ("There's no data"), so no designed map is stored.
 All 16 checksums pass. In every saved battle, the property count the game stores equals the count of
 that army's cells on the rebuilt map.
 
 ## How sure
 
 - **Seen on screen:** name, coins, campaign score, War Room points and officers, saved battles' day,
-  map, funds, income, properties and the listed units, Field Training ranks.
-- **Changed and looked:** rank points (`0x334`). Raising it changed the rank number, title and insignia.
-- **From the game's code:** the sector format, the campaign log, the rank tables and thresholds.
+  map, funds, income, properties and the listed units, Field Training ranks, rank number and title,
+  playable officers, maps on sale, units deployed and lost (Campaign), and a moved unit drawn greyed.
+- **Changed and looked:** rank points (`0x334`), and the CO power charge, which put Power in the map menu
+  when raised far enough.
+- **From the game's code:** the sector format, the campaign log, the rank tables and thresholds, the
+  unlock flags and the shop's conditions.
+- **From consistency across the saved battles:** transport passengers.
 - **Inferred:** that the second rank table is the Advance Campaign, and that the second number in a War
-  Room record is days. Neither has been seen on a screen. Ranks D and E never occur here.
+  Room record is days; that state bit 32 means submerged (only Subs carry it). None has been seen on a screen. Ranks D and E never occur here.
+
+## Deployed and lost
+
+These are the game's own counts, as on the Unit status screen. Deployed less lost is never below the
+number of units left, but can be above it. Joining two damaged units may be why; that was not tested.
 
 ## Not decoded
 
-- Most of each 104-byte army record, the battle setup, byte 1 and bytes 8 to 11 of a unit.
-- The profile's bytes from `0x338` to `0x33F`, `0x4E0` to `0x4E3` and the flags from `0x4F2`.
-- How rank points turn into the rank number and title, so the upload tool shows the points instead.
-- How the shop's stock is stored, so the list of maps for sale was read off its screen.
+460 bytes are not identified; `data/coverage.json` counts them by block.
+
+- The rest of each 104-byte army record and of the battle setup.
+- Unit state bit 2, and bytes 9 to 11 of a unit.
+- A few profile bytes between `0x338` and `0x33F` and at `0x4E0`.
+- The star and number at the corner of the rank card. Blanking the records, ranks, flags, log and score
+  one at a time left it unchanged.
 
 ## Dead ends
 
@@ -100,6 +137,8 @@ that army's cells on the rebuilt map.
   entries; the rest are leftovers from earlier runs.
 - The map table's data pointer sits before each name, not after it. The first reading gave every map
   its neighbour's terrain.
+- Bit 16 of a unit's state looked like "carrying", but transports keep it when empty. The passenger
+  bytes are what say who is aboard.
 
 ## Rebuild
 

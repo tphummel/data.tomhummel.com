@@ -13,12 +13,15 @@ import decode
 HERE = Path(__file__).parent
 KINDS = {"progress": "Progress, decoded in this report",
          "check": "Sector headers, directory, checksums and build stamp",
-         "leftover": "Left over: older copies and unused slots",
+         "history": "Older saves, decoded in this report",
+         "state": "Named, but not progress (menu cursor)",
+         "leftover": "Left over: unused slots and padding",
          "unknown": "Not identified"}
 
 
 def profile_regions():
-    return [(0x000, 0x320, "War Room records"), (0x320, 0x18, "Name, coins, rank points"), (0x340, 2, "Campaign position"),
+    return [(0x000, 0x320, "War Room records"), (0x320, 0x18, "Name, coins, rank points"), (0x33D, 1, "Unlock stage"),
+            (0x4F4, 36, "Unlock flags"), (0x340, 2, "Campaign position"),
             (0x344, 0x88, "Campaign mission log"), (0x3CC, 4, "Campaign score"),
             *((0x3D0 + 4 * i, 3, "Campaign mission ranks") for i in range(68)), (0x4E4, 14, "Field Training ranks")]
 
@@ -29,11 +32,14 @@ def battle_regions(b):
            (0xF28, 12, "check", "build stamp")]
     for a in range(1, 5):
         base = 0x14 + 0x68 * a
-        out += [(base, 12, "progress", "funds and income"), (base + 0x10, 1, "progress", "property count")]
+        out += [(base, 12, "progress", "funds and income"), (base + 0x10, 1, "progress", "property count"),
+                (base + 0x20, 2, "progress", "power charge"), (base + 0x36, 50, "progress", "units deployed and lost")]
         for slot in range(51):
             at = 0x264 + (a - 1) * 612 + slot * 12
             if b[at]:
-                out += [(at, 1, "progress", "units"), (at + 2, 6, "progress", "units")]
+                out.append((at, 8, "progress", "units"))
+                if b[at + 8]:
+                    out.append((at + 8, 1, "progress", "second passenger"))
             else:
                 out.append((at, 12, "leftover", "empty unit slots"))
     end = next((at for at in range(0xDB8, 0xF28, 4) if b[at + 2:at + 4] == b"\xff\xff"), 0xF28)
@@ -58,12 +64,14 @@ def tally(data):
         label = decode.BLOCK_NAMES.get(s["block"], "?")
         at = base + 0x52
         if s["sector"] not in current:
-            mark(at, 0xFEF - 0x52, "leftover", f"Older copy: {label}")
+            mark(at, s["length"], "history", f"Older save: {label}")
+            mark(at + s["length"], 0xFEF - 0x52 - s["length"], "leftover", "Padding after a block")
             continue
         mark(at, s["length"], "unknown", f"{label}: not identified")
         if s["block"] == decode.PROFILE:
             for start, length, n in profile_regions():
                 mark(at + start, length, "progress", f"{label}: {n}")
+            mark(at + 0x338, 1, "state", f"{label}: menu cursor")
         else:
             for start, length, k, n in battle_regions(s["data"]):
                 mark(at + start, length, k, f"{label}: {n}")
