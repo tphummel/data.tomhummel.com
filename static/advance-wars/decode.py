@@ -171,7 +171,7 @@ def battle(b, tables):
                 if n in by_id and by_id[n]["aboard"]:
                     u["cargo"].append(by_id[n]["type"])
                     by_id[n]["carrier"] = {"type": u["type"], "slot": u["slot"]}
-        deployed = [{"type": v["name"], "deployed": b[base + 0x36 + int(k)], "lost": b[base + 0x4F + int(k)],
+        deployed = [{"type": v["name"], "cost": v["cost"], "deployed": b[base + 0x36 + int(k)], "lost": b[base + 0x4F + int(k)],
                      "alive": sum(u["type"] == v["name"] for u in units)} for k, v in tables["units"].items()
                     if b[base + 0x36 + int(k)]]
         armies.append({"power": u16(b, base + 0x20), "power_uses": b[base + 0x25], "deployment": deployed,

@@ -1463,60 +1463,70 @@
      "deployment": [
       {
        "type": "Infantry",
+       "cost": 1000,
        "deployed": 2,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "Mech",
+       "cost": 3000,
        "deployed": 2,
        "lost": 2,
        "alive": 0
       },
       {
        "type": "Md Tank",
+       "cost": 16000,
        "deployed": 4,
        "lost": 2,
        "alive": 2
       },
       {
        "type": "Tank",
+       "cost": 7000,
        "deployed": 2,
        "lost": 1,
        "alive": 1
       },
       {
        "type": "APC",
+       "cost": 5000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "Artlry",
+       "cost": 6000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "Rockets",
+       "cost": 15000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "B Ship",
+       "cost": 28000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "Lander",
+       "cost": 12000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "Sub",
+       "cost": 20000,
        "deployed": 2,
        "lost": 1,
        "alive": 1
@@ -1610,60 +1620,70 @@
      "deployment": [
       {
        "type": "Infantry",
+       "cost": 1000,
        "deployed": 7,
        "lost": 2,
        "alive": 2
       },
       {
        "type": "Mech",
+       "cost": 3000,
        "deployed": 2,
        "lost": 0,
        "alive": 2
       },
       {
        "type": "Md Tank",
+       "cost": 16000,
        "deployed": 3,
        "lost": 2,
        "alive": 1
       },
       {
        "type": "Tank",
+       "cost": 7000,
        "deployed": 4,
        "lost": 3,
        "alive": 1
       },
       {
        "type": "Recon",
+       "cost": 4000,
        "deployed": 1,
        "lost": 0,
        "alive": 1
       },
       {
        "type": "APC",
+       "cost": 5000,
        "deployed": 1,
        "lost": 0,
        "alive": 1
       },
       {
        "type": "Artlry",
+       "cost": 6000,
        "deployed": 3,
        "lost": 1,
        "alive": 2
       },
       {
        "type": "Rockets",
+       "cost": 15000,
        "deployed": 1,
        "lost": 0,
        "alive": 1
       },
       {
        "type": "B Ship",
+       "cost": 28000,
        "deployed": 3,
        "lost": 1,
        "alive": 2
       },
       {
        "type": "Lander",
+       "cost": 12000,
        "deployed": 2,
        "lost": 0,
        "alive": 2
@@ -1978,42 +1998,49 @@
      "deployment": [
       {
        "type": "Infantry",
+       "cost": 1000,
        "deployed": 16,
        "lost": 11,
        "alive": 1
       },
       {
        "type": "Rockets",
+       "cost": 15000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "A-Air",
+       "cost": 8000,
        "deployed": 2,
        "lost": 2,
        "alive": 0
       },
       {
        "type": "B Ship",
+       "cost": 28000,
        "deployed": 3,
        "lost": 1,
        "alive": 2
       },
       {
        "type": "Cruiser",
+       "cost": 18000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "Lander",
+       "cost": 12000,
        "deployed": 4,
        "lost": 4,
        "alive": 0
       },
       {
        "type": "Sub",
+       "cost": 20000,
        "deployed": 26,
        "lost": 7,
        "alive": 12
@@ -2294,66 +2321,77 @@
      "deployment": [
       {
        "type": "Infantry",
+       "cost": 1000,
        "deployed": 8,
        "lost": 2,
        "alive": 6
       },
       {
        "type": "Mech",
+       "cost": 3000,
        "deployed": 6,
        "lost": 1,
        "alive": 5
       },
       {
        "type": "Md Tank",
+       "cost": 16000,
        "deployed": 6,
        "lost": 3,
        "alive": 3
       },
       {
        "type": "Tank",
+       "cost": 7000,
        "deployed": 10,
        "lost": 2,
        "alive": 8
       },
       {
        "type": "APC",
+       "cost": 5000,
        "deployed": 1,
        "lost": 0,
        "alive": 1
       },
       {
        "type": "Artlry",
+       "cost": 6000,
        "deployed": 3,
        "lost": 0,
        "alive": 3
       },
       {
        "type": "Rockets",
+       "cost": 15000,
        "deployed": 5,
        "lost": 0,
        "alive": 5
       },
       {
        "type": "B Ship",
+       "cost": 28000,
        "deployed": 6,
        "lost": 1,
        "alive": 5
       },
       {
        "type": "Cruiser",
+       "cost": 18000,
        "deployed": 7,
        "lost": 4,
        "alive": 3
       },
       {
        "type": "Lander",
+       "cost": 12000,
        "deployed": 9,
        "lost": 3,
        "alive": 6
       },
       {
        "type": "Sub",
+       "cost": 20000,
        "deployed": 7,
        "lost": 4,
        "alive": 3
@@ -3279,54 +3317,63 @@
      "deployment": [
       {
        "type": "Infantry",
+       "cost": 1000,
        "deployed": 15,
        "lost": 6,
        "alive": 7
       },
       {
        "type": "Mech",
+       "cost": 3000,
        "deployed": 4,
        "lost": 4,
        "alive": 0
       },
       {
        "type": "Md Tank",
+       "cost": 16000,
        "deployed": 6,
        "lost": 0,
        "alive": 6
       },
       {
        "type": "Tank",
+       "cost": 7000,
        "deployed": 3,
        "lost": 2,
        "alive": 1
       },
       {
        "type": "Recon",
+       "cost": 4000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "APC",
+       "cost": 5000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "Artlry",
+       "cost": 6000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
       },
       {
        "type": "Rockets",
+       "cost": 15000,
        "deployed": 2,
        "lost": 0,
        "alive": 2
       },
       {
        "type": "A-Air",
+       "cost": 8000,
        "deployed": 1,
        "lost": 1,
        "alive": 0
@@ -3624,48 +3671,56 @@
      "deployment": [
       {
        "type": "Infantry",
+       "cost": 1000,
        "deployed": 6,
        "lost": 4,
        "alive": 2
       },
       {
        "type": "Mech",
+       "cost": 3000,
        "deployed": 3,
        "lost": 0,
        "alive": 3
       },
       {
        "type": "Md Tank",
+       "cost": 16000,
        "deployed": 2,
        "lost": 1,
        "alive": 1
       },
       {
        "type": "Tank",
+       "cost": 7000,
        "deployed": 6,
        "lost": 2,
        "alive": 3
       },
       {
        "type": "APC",
+       "cost": 5000,
        "deployed": 1,
        "lost": 0,
        "alive": 1
       },
       {
        "type": "Artlry",
+       "cost": 6000,
        "deployed": 2,
        "lost": 1,
        "alive": 1
       },
       {
        "type": "Rockets",
+       "cost": 15000,
        "deployed": 5,
        "lost": 0,
        "alive": 5
       },
       {
        "type": "A-Air",
+       "cost": 8000,
        "deployed": 4,
        "lost": 3,
        "alive": 1
@@ -4018,42 +4073,49 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 5,
         "lost": 0,
         "alive": 5
        },
        {
         "type": "Tank",
+        "cost": 7000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "APC",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Artlry",
+        "cost": 6000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "A-Air",
+        "cost": 8000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 3,
         "lost": 0,
         "alive": 3
@@ -4323,30 +4385,35 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 4,
         "lost": 0,
         "alive": 4
        },
        {
         "type": "Md Tank",
+        "cost": 16000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Rockets",
+        "cost": 15000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 4,
         "lost": 0,
         "alive": 4
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -4571,30 +4638,35 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 5,
         "lost": 0,
         "alive": 5
        },
        {
         "type": "Md Tank",
+        "cost": 16000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Rockets",
+        "cost": 15000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 4,
         "lost": 0,
         "alive": 4
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -4878,12 +4950,14 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 4,
         "lost": 0,
         "alive": 4
        },
        {
         "type": "Mech",
+        "cost": 3000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -5011,18 +5085,21 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
        },
        {
         "type": "Mech",
+        "cost": 3000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
        },
        {
         "type": "Tank",
+        "cost": 7000,
         "deployed": 4,
         "lost": 0,
         "alive": 4
@@ -5220,24 +5297,28 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 4,
         "lost": 0,
         "alive": 4
        },
        {
         "type": "B Cptr",
+        "cost": 9000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "B Ship",
+        "cost": 28000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -5382,24 +5463,28 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 5,
         "lost": 0,
         "alive": 5
        },
        {
         "type": "A-Air",
+        "cost": 8000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -5567,18 +5652,21 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 7,
         "lost": 0,
         "alive": 7
        },
        {
         "type": "APC",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -5774,18 +5862,21 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 5,
         "lost": 0,
         "alive": 5
        },
        {
         "type": "APC",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -5994,66 +6085,77 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 4,
         "lost": 0,
         "alive": 4
        },
        {
         "type": "Mech",
+        "cost": 3000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
        },
        {
         "type": "Md Tank",
+        "cost": 16000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Tank",
+        "cost": 7000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
        },
        {
         "type": "Recon",
+        "cost": 4000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "A-Air",
+        "cost": 8000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Missiles",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Fighter",
+        "cost": 20000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
        },
        {
         "type": "Bomber",
+        "cost": 22000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "B Cptr",
+        "cost": 9000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -6385,66 +6487,77 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 4,
         "lost": 2,
         "alive": 2
        },
        {
         "type": "Mech",
+        "cost": 3000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
        },
        {
         "type": "Md Tank",
+        "cost": 16000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Tank",
+        "cost": 7000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
        },
        {
         "type": "Recon",
+        "cost": 4000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "A-Air",
+        "cost": 8000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Missiles",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Fighter",
+        "cost": 20000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
        },
        {
         "type": "Bomber",
+        "cost": 22000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "B Cptr",
+        "cost": 9000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 2,
         "lost": 1,
         "alive": 1
@@ -6767,12 +6880,14 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 8,
         "lost": 0,
         "alive": 8
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -6980,12 +7095,14 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 6,
         "lost": 0,
         "alive": 6
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -7153,18 +7270,21 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 4,
         "lost": 0,
         "alive": 4
        },
        {
         "type": "B Cptr",
+        "cost": 9000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -7345,12 +7465,14 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 8,
         "lost": 0,
         "alive": 8
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -7558,12 +7680,14 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 6,
         "lost": 0,
         "alive": 6
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -7731,18 +7855,21 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 4,
         "lost": 0,
         "alive": 4
        },
        {
         "type": "B Cptr",
+        "cost": 9000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -7912,18 +8039,21 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 3,
         "lost": 0,
         "alive": 3
        },
        {
         "type": "A-Air",
+        "cost": 8000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -8051,12 +8181,14 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 6,
         "lost": 0,
         "alive": 6
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -8201,12 +8333,14 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 7,
         "lost": 0,
         "alive": 7
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -8404,18 +8538,21 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 3,
         "lost": 0,
         "alive": 3
        },
        {
         "type": "A-Air",
+        "cost": 8000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
@@ -8543,12 +8680,14 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 7,
         "lost": 0,
         "alive": 7
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -8710,12 +8849,14 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 7,
         "lost": 0,
         "alive": 7
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -8913,36 +9054,42 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 6,
         "lost": 0,
         "alive": 6
        },
        {
         "type": "Md Tank",
+        "cost": 16000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Rockets",
+        "cost": 15000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "A-Air",
+        "cost": 8000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 2,
         "lost": 0,
         "alive": 2
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
@@ -9178,42 +9325,49 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 9,
         "lost": 2,
         "alive": 7
        },
        {
         "type": "Tank",
+        "cost": 7000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "APC",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Artlry",
+        "cost": 6000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "A-Air",
+        "cost": 8000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 3,
         "lost": 0,
         "alive": 3
@@ -9500,30 +9654,35 @@
       "deployment": [
        {
         "type": "Infantry",
+        "cost": 1000,
         "deployed": 9,
         "lost": 0,
         "alive": 9
        },
        {
         "type": "Tank",
+        "cost": 7000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "APC",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "T Cptr",
+        "cost": 5000,
         "deployed": 1,
         "lost": 0,
         "alive": 1
        },
        {
         "type": "Lander",
+        "cost": 12000,
         "deployed": 3,
         "lost": 0,
         "alive": 3

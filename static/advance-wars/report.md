@@ -397,6 +397,62 @@ Some missions share a name because they are different versions of the same battl
 | Grit | 2 |
 | Olaf | 1 |
 
+## How you play
+
+### Officers you chose
+
+Some Vs. games had more than one player army, so not every choice there was necessarily yours.
+
+| Officer | War Room records | Vs. armies under player control |
+| --- | --- | --- |
+| Andy | 13 | 1 |
+| Max | 6 | 6 |
+| Olaf | 1 | 2 |
+| Grit | 2 | 0 |
+| Sami | 0 | 2 |
+| Drake | 0 | 1 |
+
+### Losses in the saved battles
+
+Units fielded include any the map started with. Value lost is the full price of each unit destroyed.
+
+| Battle | You lost | Value you lost | Opponent lost | Value they lost |
+| --- | --- | --- | --- | --- |
+| Campaign: Max Strikes! (Andy) | 12 of 17 (70%) | 132,000 | 9 of 27 (33%) | 89,000 |
+| War Room: Bounty River (Andy) | 27 of 53 (50%) | 276,000 | 20 of 68 (29%) | 283,000 |
+| Vs.: Coral Lagoon (Sami) | 16 of 34 (47%) | 55,000 | 11 of 29 (37%) | 64,000 |
+
+Max Strikes!: the other side had 2.2 times your unit value on the map, after earning 1.2 times your income over the battle. You had 11,300 unspent.
+
+Bounty River: the other side had 1.8 times your unit value on the map, after earning 1.2 times your income over the battle. You had 30,800 unspent.
+
+### What you field, and what you lose
+
+In these battles, every one of these was destroyed: Mech (6), Lander (5), A-Air (3).
+
+| Unit | Fielded | Lost |
+| --- | --- | --- |
+| Infantry | 33 | 18 of 33 (54%) |
+| Sub | 28 | 8 of 28 (28%) |
+| Md Tank | 10 | 2 of 10 (20%) |
+| Mech | 6 | 6 of 6 (100%) |
+| Tank | 5 | 3 of 5 (60%) |
+| Lander | 5 | 5 of 5 (100%) |
+| Rockets | 4 | 2 of 4 (50%) |
+| B Ship | 4 | 2 of 4 (50%) |
+| A-Air | 3 | 3 of 3 (100%) |
+| APC | 2 | 2 of 2 (100%) |
+| Artlry | 2 | 2 of 2 (100%) |
+| Cruiser | 1 | 1 of 1 (100%) |
+| Recon | 1 | 1 of 1 (100%) |
+
+### War Room maps you have won with more than one officer
+
+| Map | Officer | Fewest days | Best score |
+| --- | --- | --- | --- |
+| Spann Island | Andy | 13 | 950 |
+| Spann Island | Max | 18 | 855 |
+
 ## Field Training
 
 | # | Lesson | Best rank |

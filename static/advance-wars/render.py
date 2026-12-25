@@ -309,6 +309,71 @@ def history_section(doc, save):
         doc.raw("</details>")
 
 
+def style_section(doc, save):
+    """What the save says about how the player played."""
+    p = save["profile"]
+    doc.heading(2, "How you play", "style")
+
+    # one row per game: the latest save of each map and line-up
+    games = {}
+    for label, g in ([(r["name"], r["battle"]) for r in save["history"] if "battle" in r] + list(save["battles"].items())):
+        games[(label, g["map"], tuple(a["officer"] for a in g["armies"]))] = (label, g)
+    records = [r["officer"] for m in p["war_room"] for r in m["records"]]
+    versus = [a["officer"] for label, g in games.values() if label == "Vs. battle"
+              for a in g["armies"] if a["player"] == "player"]
+    doc.heading(3, "Officers you chose")
+    doc.para("Some Vs. games had more than one player army, so not every choice there was necessarily yours.")
+    doc.table(["Officer", "War Room records", "Vs. armies under player control"],
+              [[o, records.count(o), versus.count(o)]
+               for o in sorted(set(records + versus), key=lambda o: (-records.count(o) - versus.count(o), o))])
+
+    # the saved battles with exactly one human army
+    fights = []
+    for label, g in save["battles"].items():
+        yours = [a for a in g["armies"] if a["player"] == "player"]
+        theirs = [a for a in g["armies"] if a["team"] != yours[0]["team"]] if len(yours) == 1 else []
+        if theirs:
+            fights.append((label.replace(" battle", ""), g, yours[0], theirs))
+    if not fights:
+        return
+    total = lambda armies, key: sum(d[key] for a in armies for d in a["deployment"])
+    spent = lambda armies: sum(d["lost"] * d["cost"] for a in armies for d in a["deployment"])
+    share = lambda a, b: f"{a} of {b} ({a * 100 // b if b else 0}%)"
+    doc.heading(3, "Losses in the saved battles")
+    doc.para("Units fielded include any the map started with. Value lost is the full price of each unit destroyed.")
+    doc.table(["Battle", "You lost", "Value you lost", "Opponent lost", "Value they lost"],
+              [[f'{mode}: {g["map"]} ({you["officer"]})', share(total([you], "lost"), total([you], "deployed")),
+                f'{spent([you]):,}', share(total(them, "lost"), total(them, "deployed")), f'{spent(them):,}']
+               for mode, g, you, them in fights])
+    for mode, g, you, them in fights:
+        value, income = sum(a["value"] for a in them), sum(a["total_income"] for a in them)
+        if you["value"] < value:
+            doc.para(f'{g["map"]}: the other side had {value / max(you["value"], 1):.1f} times your unit value on '
+                     f'the map, after earning {income / max(you["total_income"], 1):.1f} times your income over the '
+                     f'battle. You had {you["funds"]:,} unspent.')
+
+    kinds = {}
+    for _, _, you, _ in fights:
+        for d in you["deployment"]:
+            k = kinds.setdefault(d["type"], [0, 0])
+            k[0] += d["deployed"]
+            k[1] += d["lost"]
+    doc.heading(3, "What you field, and what you lose")
+    wiped = [f"{name} ({n})" for name, (n, lost) in kinds.items() if n == lost and n >= 3]
+    if wiped:
+        doc.para("In these battles, every one of these was destroyed: " + ", ".join(wiped) + ".")
+    doc.table(["Unit", "Fielded", "Lost"],
+              [[name, n, share(lost, n)] for name, (n, lost) in sorted(kinds.items(), key=lambda k: -k[1][0])])
+
+    shared = [m for m in p["war_room"] if len({r["officer"] for r in m["records"]}) > 1]
+    if shared:
+        doc.heading(3, "War Room maps you have won with more than one officer")
+        doc.table(["Map", "Officer", "Fewest days", "Best score"],
+                  [[m["map"], o, min(r["days"] for r in m["records"] if r["officer"] == o),
+                    max(r["points"] for r in m["records"] if r["officer"] == o)]
+                   for m in shared for o in dict.fromkeys(r["officer"] for r in m["records"])])
+
+
 def build(save, appendix, screen=None):
     p = save["profile"]
     doc = Doc()
@@ -346,6 +411,7 @@ def build(save, appendix, screen=None):
         doc.para("Not shown, because the map is not one of the game's own: " + ", ".join(save["skipped_battles"]) + ".")
     campaign_section(doc, p)
     war_section(doc, p)
+    style_section(doc, save)
 
     doc.heading(2, "Field Training", "training")
     doc.table(["#", "Lesson", "Best rank"], [[i + 1, l["name"], l["rank"] or "-"] for i, l in enumerate(p["training"])])
