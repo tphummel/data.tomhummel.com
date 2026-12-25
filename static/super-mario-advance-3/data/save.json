@@ -1,0 +1,2719 @@
+{
+ "source": "sma3.sav",
+ "sha256": "7623395919b554a77fc5599afe9d42da7db16022b09ced2820e3cf766ea622c5",
+ "header": {
+  "copies_ok": [
+   true,
+   true
+  ],
+  "record_location": [
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "global": {
+  "ok": true,
+  "mario_bros": {
+   "high_score": 44250,
+   "best_phase": 8
+  },
+  "sleep": {
+   "basic": false,
+   "auto": true
+  },
+  "last_file": "B",
+  "unnamed": 0,
+  "best_stars": [],
+  "best_death_count": 0,
+  "copies_ok": [
+   true,
+   true
+  ],
+  "copies_identical": true
+ },
+ "slots": [
+  {
+   "slot": "A",
+   "used": true,
+   "copies_ok": {
+    "main": true,
+    "backup": true
+   },
+   "copies_identical": true,
+   "checksum": "0xC329",
+   "lives": 50,
+   "coins": 4,
+   "controls": "Patient",
+   "tutorial_messages": {
+    "grab Baby Mario": true,
+    "first flower": true,
+    "first checkpoint": true
+   },
+   "inventory": [
+    "Winged Cloud",
+    "Full Eggs",
+    "POW Block",
+    "Winged Cloud",
+    "+20 Stars",
+    "Winged Cloud",
+    "Winged Cloud",
+    "+10 Stars",
+    "Winged Cloud",
+    "+10 Stars",
+    "Magnifying Glass",
+    "POW Block",
+    "+10 Stars",
+    "Winged Cloud",
+    "Magnifying Glass",
+    "+20 Stars",
+    "Green Watermelon",
+    "Magnifying Glass",
+    "POW Block",
+    "Winged Cloud",
+    "+10 Stars",
+    "Full Eggs"
+   ],
+   "eggs_carried": [],
+   "deaths": 107,
+   "perfect_cutscene_seen": false,
+   "last_level": "2-1: Visit Koopa And Para-Koopa",
+   "map_cursor": {
+    "world": 2,
+    "position": 1
+   },
+   "intro_cleared": true,
+   "worlds": [
+    {
+     "number": 1,
+     "total": 742,
+     "levels": [
+      {
+       "id": 0,
+       "world": 1,
+       "kind": "level",
+       "name": "1-1: Make Eggs, Throw Eggs",
+       "label": "1-1",
+       "score": 94,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        5,
+        5
+       ]
+      },
+      {
+       "id": 1,
+       "world": 1,
+       "kind": "level",
+       "name": "1-2: Watch Out Below!",
+       "label": "1-2",
+       "score": 100,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        5,
+        5
+       ]
+      },
+      {
+       "id": 2,
+       "world": 1,
+       "kind": "level",
+       "name": "1-3: The Cave Of Chomp Rock",
+       "label": "1-3",
+       "score": 97,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        5,
+        5
+       ]
+      },
+      {
+       "id": 3,
+       "world": 1,
+       "kind": "level",
+       "name": "1-4: Burt The Bashful's Fort",
+       "label": "1-4",
+       "score": 90,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        4,
+        5
+       ]
+      },
+      {
+       "id": 4,
+       "world": 1,
+       "kind": "level",
+       "name": "1-5: Hop! Hop! Donut Lifts",
+       "label": "1-5",
+       "score": 99,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        5,
+        5
+       ]
+      },
+      {
+       "id": 5,
+       "world": 1,
+       "kind": "level",
+       "name": "1-6: Shy-Guys On Stilts",
+       "label": "1-6",
+       "score": 78,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        3,
+        5
+       ]
+      },
+      {
+       "id": 6,
+       "world": 1,
+       "kind": "level",
+       "name": "1-7: Touch Fuzzy Get Dizzy",
+       "label": "1-7",
+       "score": 84,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        4,
+        5
+       ]
+      },
+      {
+       "id": 7,
+       "world": 1,
+       "kind": "level",
+       "name": "1-8: Salvo The Slime's Castle",
+       "label": "1-8",
+       "score": 100,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        5,
+        5
+       ]
+      },
+      {
+       "id": 8,
+       "world": 1,
+       "kind": "secret",
+       "name": "Secret 1: Exercise in the Skies",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 9,
+       "world": 1,
+       "kind": "extra",
+       "name": "Extra 1: Poochy Ain't Stupid",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 10,
+       "world": 1,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 128,
+       "unlocked": true,
+       "cleared": false
+      },
+      {
+       "id": 11,
+       "world": 1,
+       "kind": "intro",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "total": 0,
+     "levels": [
+      {
+       "id": 12,
+       "world": 2,
+       "kind": "level",
+       "name": "2-1: Visit Koopa And Para-Koopa",
+       "label": "2-1",
+       "score": 0,
+       "flags": 128,
+       "unlocked": true,
+       "cleared": false
+      },
+      {
+       "id": 13,
+       "world": 2,
+       "kind": "level",
+       "name": "2-2: The Baseball Boys",
+       "label": "2-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 14,
+       "world": 2,
+       "kind": "level",
+       "name": "2-3: What's Gusty Taste Like?",
+       "label": "2-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 15,
+       "world": 2,
+       "kind": "level",
+       "name": "2-4: Bigger Boo's Fort",
+       "label": "2-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 16,
+       "world": 2,
+       "kind": "level",
+       "name": "2-5: Watch Out For Lakitu",
+       "label": "2-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 17,
+       "world": 2,
+       "kind": "level",
+       "name": "2-6: The Cave Of The Mystery Maze",
+       "label": "2-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 18,
+       "world": 2,
+       "kind": "level",
+       "name": "2-7: Lakitu's Wall",
+       "label": "2-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 19,
+       "world": 2,
+       "kind": "level",
+       "name": "2-8: The Potted Ghost's Castle",
+       "label": "2-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 20,
+       "world": 2,
+       "kind": "secret",
+       "name": "Secret 2: Mystery of the Castle?",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 21,
+       "world": 2,
+       "kind": "extra",
+       "name": "Extra 2: Hit That Switch!!",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 22,
+       "world": 2,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 23,
+       "world": 2,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "total": 0,
+     "levels": [
+      {
+       "id": 24,
+       "world": 3,
+       "kind": "level",
+       "name": "3-1: Welcome To Monkey World!",
+       "label": "3-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 25,
+       "world": 3,
+       "kind": "level",
+       "name": "3-2: Jungle Rhythm...",
+       "label": "3-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 26,
+       "world": 3,
+       "kind": "level",
+       "name": "3-3: Nep-Enuts' Domain",
+       "label": "3-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 27,
+       "world": 3,
+       "kind": "level",
+       "name": "3-4: Prince Froggy's Fort",
+       "label": "3-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 28,
+       "world": 3,
+       "kind": "level",
+       "name": "3-5: Jammin' Through The Trees",
+       "label": "3-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 29,
+       "world": 3,
+       "kind": "level",
+       "name": "3-6: The Cave Of Harry Hedgehog",
+       "label": "3-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 30,
+       "world": 3,
+       "kind": "level",
+       "name": "3-7: Monkeys' Favorite Lake",
+       "label": "3-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 31,
+       "world": 3,
+       "kind": "level",
+       "name": "3-8: Naval Piranha's Castle",
+       "label": "3-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 32,
+       "world": 3,
+       "kind": "secret",
+       "name": "Secret 3: Go! Go! Morphing!",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 33,
+       "world": 3,
+       "kind": "extra",
+       "name": "Extra 3: More Monkey Madness",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 34,
+       "world": 3,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 35,
+       "world": 3,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "total": 0,
+     "levels": [
+      {
+       "id": 36,
+       "world": 4,
+       "kind": "level",
+       "name": "4-1: GO! GO! MARIO!!",
+       "label": "4-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 37,
+       "world": 4,
+       "kind": "level",
+       "name": "4-2: The Cave Of The Lakitus",
+       "label": "4-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 38,
+       "world": 4,
+       "kind": "level",
+       "name": "4-3: Don't Look Back!",
+       "label": "4-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 39,
+       "world": 4,
+       "kind": "level",
+       "name": "4-4: Marching Milde's Fort",
+       "label": "4-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 40,
+       "world": 4,
+       "kind": "level",
+       "name": "4-5: Chomp Rock Zone",
+       "label": "4-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 41,
+       "world": 4,
+       "kind": "level",
+       "name": "4-6: Lake Shore Paradise",
+       "label": "4-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 42,
+       "world": 4,
+       "kind": "level",
+       "name": "4-7: Ride Like The Wind",
+       "label": "4-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 43,
+       "world": 4,
+       "kind": "level",
+       "name": "4-8: Hookbill The Koopa's Castle",
+       "label": "4-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 44,
+       "world": 4,
+       "kind": "secret",
+       "name": "Secret 4: Fight Toadies w/ Toadies",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 45,
+       "world": 4,
+       "kind": "extra",
+       "name": "Extra 4: The Impossible? Maze",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 46,
+       "world": 4,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 47,
+       "world": 4,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "total": 0,
+     "levels": [
+      {
+       "id": 48,
+       "world": 5,
+       "kind": "level",
+       "name": "5-1: BLIZZARD!!!",
+       "label": "5-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 49,
+       "world": 5,
+       "kind": "level",
+       "name": "5-2: Ride The Ski Lifts",
+       "label": "5-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 50,
+       "world": 5,
+       "kind": "level",
+       "name": "5-3: Danger - Icy Conditions Ahead",
+       "label": "5-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 51,
+       "world": 5,
+       "kind": "level",
+       "name": "5-4: Sluggy The Unshaven's Fort",
+       "label": "5-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 52,
+       "world": 5,
+       "kind": "level",
+       "name": "5-5: Goonie Rides!",
+       "label": "5-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 53,
+       "world": 5,
+       "kind": "level",
+       "name": "5-6: Welcome To Cloud World",
+       "label": "5-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 54,
+       "world": 5,
+       "kind": "level",
+       "name": "5-7: Shifting Platforms Ahead",
+       "label": "5-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 55,
+       "world": 5,
+       "kind": "level",
+       "name": "5-8: Raphael The Raven's Castle",
+       "label": "5-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 56,
+       "world": 5,
+       "kind": "secret",
+       "name": "Secret 5: Items are fun!",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 57,
+       "world": 5,
+       "kind": "extra",
+       "name": "Extra 5: Kamek's Revenge",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 58,
+       "world": 5,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 59,
+       "world": 5,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "total": 0,
+     "levels": [
+      {
+       "id": 60,
+       "world": 6,
+       "kind": "level",
+       "name": "6-1: Scary Skeleton Goonies!",
+       "label": "6-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 61,
+       "world": 6,
+       "kind": "level",
+       "name": "6-2: The Cave Of The Bandits",
+       "label": "6-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 62,
+       "world": 6,
+       "kind": "level",
+       "name": "6-3: Beware The Spinning Logs",
+       "label": "6-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 63,
+       "world": 6,
+       "kind": "level",
+       "name": "6-4: Tap-Tap The Red Nose's Fort",
+       "label": "6-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 64,
+       "world": 6,
+       "kind": "level",
+       "name": "6-5: The Very Loooooong Cave",
+       "label": "6-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 65,
+       "world": 6,
+       "kind": "level",
+       "name": "6-6: The Deep, Underground Maze",
+       "label": "6-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 66,
+       "world": 6,
+       "kind": "level",
+       "name": "6-7: KEEP MOVING!!!!",
+       "label": "6-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 67,
+       "world": 6,
+       "kind": "level",
+       "name": "6-8: King Bowser's Castle",
+       "label": "6-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 68,
+       "world": 6,
+       "kind": "secret",
+       "name": "Secret 6: Endless World of Yoshis",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 69,
+       "world": 6,
+       "kind": "extra",
+       "name": "Extra 6: Ultimate Castle Challenge",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 70,
+       "world": 6,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 71,
+       "world": 6,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    }
+   ],
+   "cleared_counts": {
+    "level": 8,
+    "secret": 0,
+    "extra": 0
+   },
+   "perfect_levels": 2,
+   "total_points": 742
+  },
+  {
+   "slot": "B",
+   "used": true,
+   "copies_ok": {
+    "main": true,
+    "backup": true
+   },
+   "copies_identical": true,
+   "checksum": "0x11B2",
+   "lives": 4,
+   "coins": 89,
+   "controls": "Patient",
+   "tutorial_messages": {
+    "grab Baby Mario": true,
+    "first flower": true,
+    "first checkpoint": true
+   },
+   "inventory": [],
+   "eggs_carried": [
+    "green egg",
+    "green egg",
+    "green egg",
+    "green egg",
+    "green egg",
+    "green egg"
+   ],
+   "deaths": 14,
+   "perfect_cutscene_seen": false,
+   "last_level": "1-1: Make Eggs, Throw Eggs",
+   "map_cursor": {
+    "world": 1,
+    "position": 1
+   },
+   "intro_cleared": true,
+   "worlds": [
+    {
+     "number": 1,
+     "total": 246,
+     "levels": [
+      {
+       "id": 0,
+       "world": 1,
+       "kind": "level",
+       "name": "1-1: Make Eggs, Throw Eggs",
+       "label": "1-1",
+       "score": 75,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        3,
+        5
+       ]
+      },
+      {
+       "id": 1,
+       "world": 1,
+       "kind": "level",
+       "name": "1-2: Watch Out Below!",
+       "label": "1-2",
+       "score": 46,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        0,
+        4
+       ]
+      },
+      {
+       "id": 2,
+       "world": 1,
+       "kind": "level",
+       "name": "1-3: The Cave Of Chomp Rock",
+       "label": "1-3",
+       "score": 49,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        0,
+        4
+       ]
+      },
+      {
+       "id": 3,
+       "world": 1,
+       "kind": "level",
+       "name": "1-4: Burt The Bashful's Fort",
+       "label": "1-4",
+       "score": 76,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        3,
+        5
+       ]
+      },
+      {
+       "id": 4,
+       "world": 1,
+       "kind": "level",
+       "name": "1-5: Hop! Hop! Donut Lifts",
+       "label": "1-5",
+       "score": 0,
+       "flags": 128,
+       "unlocked": true,
+       "cleared": false
+      },
+      {
+       "id": 5,
+       "world": 1,
+       "kind": "level",
+       "name": "1-6: Shy-Guys On Stilts",
+       "label": "1-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 6,
+       "world": 1,
+       "kind": "level",
+       "name": "1-7: Touch Fuzzy Get Dizzy",
+       "label": "1-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 7,
+       "world": 1,
+       "kind": "level",
+       "name": "1-8: Salvo The Slime's Castle",
+       "label": "1-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 8,
+       "world": 1,
+       "kind": "secret",
+       "name": "Secret 1: Exercise in the Skies",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 9,
+       "world": 1,
+       "kind": "extra",
+       "name": "Extra 1: Poochy Ain't Stupid",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 10,
+       "world": 1,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 11,
+       "world": 1,
+       "kind": "intro",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "total": 0,
+     "levels": [
+      {
+       "id": 12,
+       "world": 2,
+       "kind": "level",
+       "name": "2-1: Visit Koopa And Para-Koopa",
+       "label": "2-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 13,
+       "world": 2,
+       "kind": "level",
+       "name": "2-2: The Baseball Boys",
+       "label": "2-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 14,
+       "world": 2,
+       "kind": "level",
+       "name": "2-3: What's Gusty Taste Like?",
+       "label": "2-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 15,
+       "world": 2,
+       "kind": "level",
+       "name": "2-4: Bigger Boo's Fort",
+       "label": "2-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 16,
+       "world": 2,
+       "kind": "level",
+       "name": "2-5: Watch Out For Lakitu",
+       "label": "2-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 17,
+       "world": 2,
+       "kind": "level",
+       "name": "2-6: The Cave Of The Mystery Maze",
+       "label": "2-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 18,
+       "world": 2,
+       "kind": "level",
+       "name": "2-7: Lakitu's Wall",
+       "label": "2-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 19,
+       "world": 2,
+       "kind": "level",
+       "name": "2-8: The Potted Ghost's Castle",
+       "label": "2-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 20,
+       "world": 2,
+       "kind": "secret",
+       "name": "Secret 2: Mystery of the Castle?",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 21,
+       "world": 2,
+       "kind": "extra",
+       "name": "Extra 2: Hit That Switch!!",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 22,
+       "world": 2,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 23,
+       "world": 2,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "total": 0,
+     "levels": [
+      {
+       "id": 24,
+       "world": 3,
+       "kind": "level",
+       "name": "3-1: Welcome To Monkey World!",
+       "label": "3-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 25,
+       "world": 3,
+       "kind": "level",
+       "name": "3-2: Jungle Rhythm...",
+       "label": "3-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 26,
+       "world": 3,
+       "kind": "level",
+       "name": "3-3: Nep-Enuts' Domain",
+       "label": "3-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 27,
+       "world": 3,
+       "kind": "level",
+       "name": "3-4: Prince Froggy's Fort",
+       "label": "3-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 28,
+       "world": 3,
+       "kind": "level",
+       "name": "3-5: Jammin' Through The Trees",
+       "label": "3-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 29,
+       "world": 3,
+       "kind": "level",
+       "name": "3-6: The Cave Of Harry Hedgehog",
+       "label": "3-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 30,
+       "world": 3,
+       "kind": "level",
+       "name": "3-7: Monkeys' Favorite Lake",
+       "label": "3-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 31,
+       "world": 3,
+       "kind": "level",
+       "name": "3-8: Naval Piranha's Castle",
+       "label": "3-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 32,
+       "world": 3,
+       "kind": "secret",
+       "name": "Secret 3: Go! Go! Morphing!",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 33,
+       "world": 3,
+       "kind": "extra",
+       "name": "Extra 3: More Monkey Madness",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 34,
+       "world": 3,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 35,
+       "world": 3,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "total": 0,
+     "levels": [
+      {
+       "id": 36,
+       "world": 4,
+       "kind": "level",
+       "name": "4-1: GO! GO! MARIO!!",
+       "label": "4-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 37,
+       "world": 4,
+       "kind": "level",
+       "name": "4-2: The Cave Of The Lakitus",
+       "label": "4-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 38,
+       "world": 4,
+       "kind": "level",
+       "name": "4-3: Don't Look Back!",
+       "label": "4-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 39,
+       "world": 4,
+       "kind": "level",
+       "name": "4-4: Marching Milde's Fort",
+       "label": "4-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 40,
+       "world": 4,
+       "kind": "level",
+       "name": "4-5: Chomp Rock Zone",
+       "label": "4-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 41,
+       "world": 4,
+       "kind": "level",
+       "name": "4-6: Lake Shore Paradise",
+       "label": "4-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 42,
+       "world": 4,
+       "kind": "level",
+       "name": "4-7: Ride Like The Wind",
+       "label": "4-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 43,
+       "world": 4,
+       "kind": "level",
+       "name": "4-8: Hookbill The Koopa's Castle",
+       "label": "4-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 44,
+       "world": 4,
+       "kind": "secret",
+       "name": "Secret 4: Fight Toadies w/ Toadies",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 45,
+       "world": 4,
+       "kind": "extra",
+       "name": "Extra 4: The Impossible? Maze",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 46,
+       "world": 4,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 47,
+       "world": 4,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "total": 0,
+     "levels": [
+      {
+       "id": 48,
+       "world": 5,
+       "kind": "level",
+       "name": "5-1: BLIZZARD!!!",
+       "label": "5-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 49,
+       "world": 5,
+       "kind": "level",
+       "name": "5-2: Ride The Ski Lifts",
+       "label": "5-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 50,
+       "world": 5,
+       "kind": "level",
+       "name": "5-3: Danger - Icy Conditions Ahead",
+       "label": "5-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 51,
+       "world": 5,
+       "kind": "level",
+       "name": "5-4: Sluggy The Unshaven's Fort",
+       "label": "5-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 52,
+       "world": 5,
+       "kind": "level",
+       "name": "5-5: Goonie Rides!",
+       "label": "5-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 53,
+       "world": 5,
+       "kind": "level",
+       "name": "5-6: Welcome To Cloud World",
+       "label": "5-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 54,
+       "world": 5,
+       "kind": "level",
+       "name": "5-7: Shifting Platforms Ahead",
+       "label": "5-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 55,
+       "world": 5,
+       "kind": "level",
+       "name": "5-8: Raphael The Raven's Castle",
+       "label": "5-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 56,
+       "world": 5,
+       "kind": "secret",
+       "name": "Secret 5: Items are fun!",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 57,
+       "world": 5,
+       "kind": "extra",
+       "name": "Extra 5: Kamek's Revenge",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 58,
+       "world": 5,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 59,
+       "world": 5,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "total": 0,
+     "levels": [
+      {
+       "id": 60,
+       "world": 6,
+       "kind": "level",
+       "name": "6-1: Scary Skeleton Goonies!",
+       "label": "6-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 61,
+       "world": 6,
+       "kind": "level",
+       "name": "6-2: The Cave Of The Bandits",
+       "label": "6-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 62,
+       "world": 6,
+       "kind": "level",
+       "name": "6-3: Beware The Spinning Logs",
+       "label": "6-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 63,
+       "world": 6,
+       "kind": "level",
+       "name": "6-4: Tap-Tap The Red Nose's Fort",
+       "label": "6-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 64,
+       "world": 6,
+       "kind": "level",
+       "name": "6-5: The Very Loooooong Cave",
+       "label": "6-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 65,
+       "world": 6,
+       "kind": "level",
+       "name": "6-6: The Deep, Underground Maze",
+       "label": "6-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 66,
+       "world": 6,
+       "kind": "level",
+       "name": "6-7: KEEP MOVING!!!!",
+       "label": "6-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 67,
+       "world": 6,
+       "kind": "level",
+       "name": "6-8: King Bowser's Castle",
+       "label": "6-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 68,
+       "world": 6,
+       "kind": "secret",
+       "name": "Secret 6: Endless World of Yoshis",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 69,
+       "world": 6,
+       "kind": "extra",
+       "name": "Extra 6: Ultimate Castle Challenge",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 70,
+       "world": 6,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 71,
+       "world": 6,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    }
+   ],
+   "cleared_counts": {
+    "level": 4,
+    "secret": 0,
+    "extra": 0
+   },
+   "perfect_levels": 0,
+   "total_points": 246
+  },
+  {
+   "slot": "C",
+   "used": true,
+   "copies_ok": {
+    "main": true,
+    "backup": true
+   },
+   "copies_identical": true,
+   "checksum": "0x0DE6",
+   "lives": 2,
+   "coins": 54,
+   "controls": "Patient",
+   "tutorial_messages": {
+    "grab Baby Mario": true,
+    "first flower": true,
+    "first checkpoint": true
+   },
+   "inventory": [],
+   "eggs_carried": [],
+   "deaths": 3,
+   "perfect_cutscene_seen": false,
+   "last_level": "1-1: Make Eggs, Throw Eggs",
+   "map_cursor": {
+    "world": 1,
+    "position": 1
+   },
+   "intro_cleared": true,
+   "worlds": [
+    {
+     "number": 1,
+     "total": 68,
+     "levels": [
+      {
+       "id": 0,
+       "world": 1,
+       "kind": "level",
+       "name": "1-1: Make Eggs, Throw Eggs",
+       "label": "1-1",
+       "score": 29,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        0,
+        2
+       ]
+      },
+      {
+       "id": 1,
+       "world": 1,
+       "kind": "level",
+       "name": "1-2: Watch Out Below!",
+       "label": "1-2",
+       "score": 39,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true,
+       "flowers_between": [
+        0,
+        3
+       ]
+      },
+      {
+       "id": 2,
+       "world": 1,
+       "kind": "level",
+       "name": "1-3: The Cave Of Chomp Rock",
+       "label": "1-3",
+       "score": 0,
+       "flags": 128,
+       "unlocked": true,
+       "cleared": false
+      },
+      {
+       "id": 3,
+       "world": 1,
+       "kind": "level",
+       "name": "1-4: Burt The Bashful's Fort",
+       "label": "1-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 4,
+       "world": 1,
+       "kind": "level",
+       "name": "1-5: Hop! Hop! Donut Lifts",
+       "label": "1-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 5,
+       "world": 1,
+       "kind": "level",
+       "name": "1-6: Shy-Guys On Stilts",
+       "label": "1-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 6,
+       "world": 1,
+       "kind": "level",
+       "name": "1-7: Touch Fuzzy Get Dizzy",
+       "label": "1-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 7,
+       "world": 1,
+       "kind": "level",
+       "name": "1-8: Salvo The Slime's Castle",
+       "label": "1-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 8,
+       "world": 1,
+       "kind": "secret",
+       "name": "Secret 1: Exercise in the Skies",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 9,
+       "world": 1,
+       "kind": "extra",
+       "name": "Extra 1: Poochy Ain't Stupid",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 10,
+       "world": 1,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 11,
+       "world": 1,
+       "kind": "intro",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 1,
+       "unlocked": true,
+       "cleared": true
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "total": 0,
+     "levels": [
+      {
+       "id": 12,
+       "world": 2,
+       "kind": "level",
+       "name": "2-1: Visit Koopa And Para-Koopa",
+       "label": "2-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 13,
+       "world": 2,
+       "kind": "level",
+       "name": "2-2: The Baseball Boys",
+       "label": "2-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 14,
+       "world": 2,
+       "kind": "level",
+       "name": "2-3: What's Gusty Taste Like?",
+       "label": "2-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 15,
+       "world": 2,
+       "kind": "level",
+       "name": "2-4: Bigger Boo's Fort",
+       "label": "2-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 16,
+       "world": 2,
+       "kind": "level",
+       "name": "2-5: Watch Out For Lakitu",
+       "label": "2-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 17,
+       "world": 2,
+       "kind": "level",
+       "name": "2-6: The Cave Of The Mystery Maze",
+       "label": "2-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 18,
+       "world": 2,
+       "kind": "level",
+       "name": "2-7: Lakitu's Wall",
+       "label": "2-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 19,
+       "world": 2,
+       "kind": "level",
+       "name": "2-8: The Potted Ghost's Castle",
+       "label": "2-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 20,
+       "world": 2,
+       "kind": "secret",
+       "name": "Secret 2: Mystery of the Castle?",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 21,
+       "world": 2,
+       "kind": "extra",
+       "name": "Extra 2: Hit That Switch!!",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 22,
+       "world": 2,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 23,
+       "world": 2,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "total": 0,
+     "levels": [
+      {
+       "id": 24,
+       "world": 3,
+       "kind": "level",
+       "name": "3-1: Welcome To Monkey World!",
+       "label": "3-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 25,
+       "world": 3,
+       "kind": "level",
+       "name": "3-2: Jungle Rhythm...",
+       "label": "3-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 26,
+       "world": 3,
+       "kind": "level",
+       "name": "3-3: Nep-Enuts' Domain",
+       "label": "3-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 27,
+       "world": 3,
+       "kind": "level",
+       "name": "3-4: Prince Froggy's Fort",
+       "label": "3-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 28,
+       "world": 3,
+       "kind": "level",
+       "name": "3-5: Jammin' Through The Trees",
+       "label": "3-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 29,
+       "world": 3,
+       "kind": "level",
+       "name": "3-6: The Cave Of Harry Hedgehog",
+       "label": "3-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 30,
+       "world": 3,
+       "kind": "level",
+       "name": "3-7: Monkeys' Favorite Lake",
+       "label": "3-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 31,
+       "world": 3,
+       "kind": "level",
+       "name": "3-8: Naval Piranha's Castle",
+       "label": "3-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 32,
+       "world": 3,
+       "kind": "secret",
+       "name": "Secret 3: Go! Go! Morphing!",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 33,
+       "world": 3,
+       "kind": "extra",
+       "name": "Extra 3: More Monkey Madness",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 34,
+       "world": 3,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 35,
+       "world": 3,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "total": 0,
+     "levels": [
+      {
+       "id": 36,
+       "world": 4,
+       "kind": "level",
+       "name": "4-1: GO! GO! MARIO!!",
+       "label": "4-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 37,
+       "world": 4,
+       "kind": "level",
+       "name": "4-2: The Cave Of The Lakitus",
+       "label": "4-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 38,
+       "world": 4,
+       "kind": "level",
+       "name": "4-3: Don't Look Back!",
+       "label": "4-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 39,
+       "world": 4,
+       "kind": "level",
+       "name": "4-4: Marching Milde's Fort",
+       "label": "4-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 40,
+       "world": 4,
+       "kind": "level",
+       "name": "4-5: Chomp Rock Zone",
+       "label": "4-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 41,
+       "world": 4,
+       "kind": "level",
+       "name": "4-6: Lake Shore Paradise",
+       "label": "4-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 42,
+       "world": 4,
+       "kind": "level",
+       "name": "4-7: Ride Like The Wind",
+       "label": "4-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 43,
+       "world": 4,
+       "kind": "level",
+       "name": "4-8: Hookbill The Koopa's Castle",
+       "label": "4-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 44,
+       "world": 4,
+       "kind": "secret",
+       "name": "Secret 4: Fight Toadies w/ Toadies",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 45,
+       "world": 4,
+       "kind": "extra",
+       "name": "Extra 4: The Impossible? Maze",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 46,
+       "world": 4,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 47,
+       "world": 4,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "total": 0,
+     "levels": [
+      {
+       "id": 48,
+       "world": 5,
+       "kind": "level",
+       "name": "5-1: BLIZZARD!!!",
+       "label": "5-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 49,
+       "world": 5,
+       "kind": "level",
+       "name": "5-2: Ride The Ski Lifts",
+       "label": "5-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 50,
+       "world": 5,
+       "kind": "level",
+       "name": "5-3: Danger - Icy Conditions Ahead",
+       "label": "5-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 51,
+       "world": 5,
+       "kind": "level",
+       "name": "5-4: Sluggy The Unshaven's Fort",
+       "label": "5-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 52,
+       "world": 5,
+       "kind": "level",
+       "name": "5-5: Goonie Rides!",
+       "label": "5-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 53,
+       "world": 5,
+       "kind": "level",
+       "name": "5-6: Welcome To Cloud World",
+       "label": "5-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 54,
+       "world": 5,
+       "kind": "level",
+       "name": "5-7: Shifting Platforms Ahead",
+       "label": "5-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 55,
+       "world": 5,
+       "kind": "level",
+       "name": "5-8: Raphael The Raven's Castle",
+       "label": "5-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 56,
+       "world": 5,
+       "kind": "secret",
+       "name": "Secret 5: Items are fun!",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 57,
+       "world": 5,
+       "kind": "extra",
+       "name": "Extra 5: Kamek's Revenge",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 58,
+       "world": 5,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 59,
+       "world": 5,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "total": 0,
+     "levels": [
+      {
+       "id": 60,
+       "world": 6,
+       "kind": "level",
+       "name": "6-1: Scary Skeleton Goonies!",
+       "label": "6-1",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 61,
+       "world": 6,
+       "kind": "level",
+       "name": "6-2: The Cave Of The Bandits",
+       "label": "6-2",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 62,
+       "world": 6,
+       "kind": "level",
+       "name": "6-3: Beware The Spinning Logs",
+       "label": "6-3",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 63,
+       "world": 6,
+       "kind": "level",
+       "name": "6-4: Tap-Tap The Red Nose's Fort",
+       "label": "6-4",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 64,
+       "world": 6,
+       "kind": "level",
+       "name": "6-5: The Very Loooooong Cave",
+       "label": "6-5",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 65,
+       "world": 6,
+       "kind": "level",
+       "name": "6-6: The Deep, Underground Maze",
+       "label": "6-6",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 66,
+       "world": 6,
+       "kind": "level",
+       "name": "6-7: KEEP MOVING!!!!",
+       "label": "6-7",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 67,
+       "world": 6,
+       "kind": "level",
+       "name": "6-8: King Bowser's Castle",
+       "label": "6-8",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 68,
+       "world": 6,
+       "kind": "secret",
+       "name": "Secret 6: Endless World of Yoshis",
+       "label": "Secret",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 69,
+       "world": 6,
+       "kind": "extra",
+       "name": "Extra 6: Ultimate Castle Challenge",
+       "label": "Extra",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 70,
+       "world": 6,
+       "kind": "bonus",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Bonus",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      },
+      {
+       "id": 71,
+       "world": 6,
+       "kind": "controls",
+       "name": "Welcome To Yoshi's Island",
+       "label": "Controls",
+       "score": 0,
+       "flags": 0,
+       "unlocked": false,
+       "cleared": false
+      }
+     ]
+    }
+   ],
+   "cleared_counts": {
+    "level": 2,
+    "secret": 0,
+    "extra": 0
+   },
+   "perfect_levels": 0,
+   "total_points": 68
+  }
+ ]
+}

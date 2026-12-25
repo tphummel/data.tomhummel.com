@@ -76,6 +76,12 @@ The bestiary is one short: the Rare Ghost. Both castles are fully mapped. The re
 
 The one soul TOM's file lacks is the Hippogryph ability, still waiting on the Top Floor. The bestiary has 112 of 113: only Chaos, the final boss, is unrecorded. The best Boss Rush time is 5:42.76, and the report lists [what is left to collect](/castlevania/aria-of-sorrow/#what-is-left-for-100).
 
+## Super Mario Advance 3: Yoshi's Island
+
+Three save files. The furthest has cleared World 1, with 742 of its 800 points, and stands at the start of World 2 holding 50 lives and 22 items. It is 58 points short of opening World 1's Extra level.
+
+The [full Yoshi's Island report](/super-mario-advance-3/) covers each file's level scores, items, eggs and death count, plus the Mario Bros. records.
+
 ## F-Zero: Maximum Velocity
 
 [Open the full F-Zero report](/fzero/), with the racing line of the record run, course records, Grand Prix clears and every ranking table.
