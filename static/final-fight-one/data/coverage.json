@@ -1,0 +1,90 @@
+{
+ "kinds": {
+  "progress": "Progress and settings, decoded in this report",
+  "check": "Marker, checksum and counter",
+  "copy": "Backup of a value above",
+  "zero": "Zero, no use found",
+  "filler": "Filler (0xE5), never used by the game"
+ },
+ "totals": {
+  "progress": 218,
+  "check": 12,
+  "copy": 8,
+  "zero": 2,
+  "filler": 272
+ },
+ "regions": [
+  {
+   "offset": "0x00",
+   "name": "Write counter",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "offset": "0x02",
+   "name": "Opponents defeated",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "offset": "0x04",
+   "name": "Ranking table",
+   "kind": "progress",
+   "bytes": 80
+  },
+  {
+   "offset": "0x54",
+   "name": "Options",
+   "kind": "progress",
+   "bytes": 15
+  },
+  {
+   "offset": "0x63",
+   "name": "Last game: score",
+   "kind": "progress",
+   "bytes": 8
+  },
+  {
+   "offset": "0x6B",
+   "name": "Last game: stage, continues, character, lives",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "offset": "0x6F",
+   "name": "Unused",
+   "kind": "zero",
+   "bytes": 1
+  },
+  {
+   "offset": "0x70",
+   "name": "Opponents defeated, backup",
+   "kind": "copy",
+   "bytes": 4
+  },
+  {
+   "offset": "0x74",
+   "name": "Filler",
+   "kind": "filler",
+   "bytes": 136
+  },
+  {
+   "offset": "0xFC",
+   "name": "Marker",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "offset": "0xFE",
+   "name": "Checksum",
+   "kind": "check",
+   "bytes": 2
+  }
+ ],
+ "differs": [
+  "0x00",
+  "0x6B",
+  "0xFE",
+  "0xFF"
+ ]
+}

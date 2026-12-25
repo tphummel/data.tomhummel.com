@@ -1,0 +1,131 @@
+{
+ "source": "final-fight-one.sav",
+ "sha256": "86bd3499380264ebbdea711111353ee307a25632ab6766371b03c0944295e2d4",
+ "size": 512,
+ "copies_ok": [
+  true,
+  true
+ ],
+ "current_copy": 0,
+ "write_count": 206,
+ "defeated": 4517,
+ "defeated_backup": 4517,
+ "ranking": [
+  {
+   "score": 1977432,
+   "name": "TOM",
+   "character": "Guy"
+  },
+  {
+   "score": 1646691,
+   "name": "TOM",
+   "character": "Haggar"
+  },
+  {
+   "score": 1577143,
+   "name": "TOM",
+   "character": "Haggar"
+  },
+  {
+   "score": 1471040,
+   "name": "TOM",
+   "character": "Haggar"
+  },
+  {
+   "score": 1389220,
+   "name": "TOM",
+   "character": "Haggar"
+  }
+ ],
+ "options": {
+  "difficulty": "Very Easy",
+  "extend": "200000 EVR",
+  "players": 6,
+  "stage_select": 1,
+  "area_select": 0,
+  "buttons": {
+   "A": "Jump",
+   "B": "Attack",
+   "L": "(blank)",
+   "R": "Ex Joy"
+  },
+  "rapid_punch": false,
+  "colours": {
+   "Guy": 1,
+   "Cody": 1,
+   "Haggar": 1,
+   "Alpha Guy": 1,
+   "Alpha Cody": 1
+  }
+ },
+ "game": {
+  "score": 0,
+  "suspended": false,
+  "stage": null,
+  "continues": 3,
+  "character": "Haggar",
+  "lives": 6
+ },
+ "unlocked": 6,
+ "previous": {
+  "write_count": 205,
+  "defeated": 4517,
+  "defeated_backup": 4517,
+  "ranking": [
+   {
+    "score": 1977432,
+    "name": "TOM",
+    "character": "Guy"
+   },
+   {
+    "score": 1646691,
+    "name": "TOM",
+    "character": "Haggar"
+   },
+   {
+    "score": 1577143,
+    "name": "TOM",
+    "character": "Haggar"
+   },
+   {
+    "score": 1471040,
+    "name": "TOM",
+    "character": "Haggar"
+   },
+   {
+    "score": 1389220,
+    "name": "TOM",
+    "character": "Haggar"
+   }
+  ],
+  "options": {
+   "difficulty": "Very Easy",
+   "extend": "200000 EVR",
+   "players": 6,
+   "stage_select": 1,
+   "area_select": 0,
+   "buttons": {
+    "A": "Jump",
+    "B": "Attack",
+    "L": "(blank)",
+    "R": "Ex Joy"
+   },
+   "rapid_punch": false,
+   "colours": {
+    "Guy": 1,
+    "Cody": 1,
+    "Haggar": 1,
+    "Alpha Guy": 1,
+    "Alpha Cody": 1
+   }
+  },
+  "game": {
+   "score": 0,
+   "suspended": true,
+   "stage": "Slum",
+   "continues": 3,
+   "character": "Haggar",
+   "lives": 6
+  }
+ }
+}
