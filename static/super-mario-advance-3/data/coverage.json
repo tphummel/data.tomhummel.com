@@ -7,10 +7,10 @@
   "unknown": "Not identified"
  },
  "totals": {
-  "progress": 85,
+  "progress": 86,
   "check": 32,
   "copy": 122,
-  "state": 5,
+  "state": 4,
   "unknown": 0
  },
  "regions": [
@@ -58,6 +58,11 @@
    "name": "File C: lives and coins",
    "kind": "progress",
    "bytes": 2
+  },
+  {
+   "name": "Shared: sleep settings",
+   "kind": "progress",
+   "bytes": 1
   },
   {
    "name": "Shared: last file played",
@@ -183,11 +188,6 @@
    "name": "Header: where each record is stored",
    "kind": "state",
    "bytes": 4
-  },
-  {
-   "name": "Shared: front-end flags",
-   "kind": "state",
-   "bytes": 1
   }
  ]
 }

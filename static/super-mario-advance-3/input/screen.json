@@ -1,5 +1,6 @@
 {
  "choose_a_game": {"high_score": 44250, "best_phase": 8},
+ "options": {"basic": false, "auto": true},
  "file_menu": {"A": 2, "B": 1, "C": 1},
  "file_menu_cursor": "B",
  "world_1_scores": {

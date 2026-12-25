@@ -47,6 +47,7 @@ def main():
     screen = json.loads((HERE / "input/screen.json").read_text())
     mb = save["global"]["mario_bros"]
     check("Choose a Game screen, Mario Bros. records", mb == screen["choose_a_game"])
+    check("Options screen, sleep settings", save["global"]["sleep"] == screen["options"])
     check("file menu, world shown on each file",
           {k: max(w["number"] for w in s["worlds"] if any(e["unlocked"] for e in w["levels"][:8]))
            for k, s in files.items()} == screen["file_menu"])

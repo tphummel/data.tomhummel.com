@@ -19,7 +19,10 @@
    "high_score": 44250,
    "best_phase": 8
   },
-  "front_end_flags": 2,
+  "sleep": {
+   "basic": false,
+   "auto": true
+  },
   "last_file": "B",
   "unnamed": 0,
   "best_stars": [],

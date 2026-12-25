@@ -199,6 +199,8 @@ World 1 is the only world any file has scores in.
 | Mario Bros. high score | 44,250 (a fresh cartridge shows 20,000) |
 | Mario Bros. best phase | 8 (a fresh cartridge shows 3) |
 | Last file played | B |
+| Basic Sleep | off |
+| Auto Sleep | on |
 | Worlds ever completed at 1,000 points | none |
 | Fewest deaths on a perfect file | no record yet |
 
@@ -209,6 +211,8 @@ World 1 is the only world any file has scores in.
 | A | 40 of 48 | 6 of 6 | 6 of 6 | 5,258 | 0 |
 | B | 44 of 48 | 6 of 6 | 6 of 6 | 5,754 | 0 |
 | C | 46 of 48 | 6 of 6 | 6 of 6 | 5,932 | 0 |
+
+A world's Extra level opens at 800 points. The six Secret levels all open together, the first time 6-8, King Bowser's Castle, is cleared.
 
 | Level | File A |
 | --- | --- |
@@ -279,10 +283,10 @@ The save has 244 bytes that are neither 0x00 nor 0xFF. This is what each of them
 
 | Kind | Bytes | Share |
 | --- | --- | --- |
-| Progress, decoded in this report | 85 | 34.8% |
+| Progress, decoded in this report | 86 | 35.2% |
 | Text markers and checksums | 32 | 13.1% |
 | Identical second copy of the above | 122 | 50.0% |
-| Named, but not progress | 5 | 2.0% |
+| Named, but not progress | 4 | 1.6% |
 | Not identified | 0 | 0.0% |
 
 | Block | Kind | Bytes |
@@ -296,6 +300,7 @@ The save has 244 bytes that are neither 0x00 nor 0xFF. This is what each of them
 | File A: lives and coins | Progress, decoded in this report | 2 |
 | File B: lives and coins | Progress, decoded in this report | 2 |
 | File C: lives and coins | Progress, decoded in this report | 2 |
+| Shared: sleep settings | Progress, decoded in this report | 1 |
 | Shared: last file played | Progress, decoded in this report | 1 |
 | File A: tutorial messages seen | Progress, decoded in this report | 1 |
 | File A: last level entered | Progress, decoded in this report | 1 |
@@ -321,7 +326,6 @@ The save has 244 bytes that are neither 0x00 nor 0xFF. This is what each of them
 | File C: checksum | Text markers and checksums | 2 |
 | Second copies | Identical second copy of the above | 122 |
 | Header: where each record is stored | Named, but not progress | 4 |
-| Shared: front-end flags | Named, but not progress | 1 |
 
 ## Save file
 
@@ -408,7 +412,7 @@ and one for the controls icon. World 1's last slot holds the introduction.
 | Offset in the shared record | Content |
 |---|---|
 | `0x0C`, `0x10` | Mario Bros. high score and best phase. |
-| `0x11` | Front-end flags. |
+| `0x11` | Sleep Mode settings: bit 0 Basic Sleep, bit 1 Auto Sleep. |
 | `0x12` | Last file played. |
 | `0x14` | Worlds completed at 1,000 points, one bit each. |
 | `0x16` | Fewest deaths on a perfect file, less one. |
@@ -422,6 +426,9 @@ counts that the total allows.
 The rewards at 200, 300, 500, 700 and 800 world points come from `WorldScore_GiveBonus` in the
 disassembly.
 
+On the first clear of 6-8, the level select code (`asm/WorldLevelSelect.asm`, around `0x08005DD6`)
+opens the Secret level of all six worlds. This was read from the code and not played.
+
 ### Checks
 
 Run `uv run verify.py`. Beyond it, in mGBA:
@@ -434,15 +441,16 @@ Run `uv run verify.py`. Beyond it, in mGBA:
 - **Change and look.** In a copy of the save, the ninth and tenth level slots of World 1 were given
   scores of 11 and 22 and the checksum fixed. The score screen showed 11 under "Secret" and 22 under
   "Extra".
+- **Sleep settings.** In copies of the save, the byte at `0x11` was set to 0, 1, 2 and 3. The Options
+  screen showed Basic Sleep on for 1 and 3, and Auto Sleep on for 2 and 3.
 
 Not checked on screen: the death count, the control setting and the two "best 100%" records. The
 first two were matched in working memory, and their meanings come from the disassembly.
 
 ### What is not known
 
-- One byte at `0x13` of the shared record, which is 0 here.
-- What the individual front-end flag bits mean.
-- What opens a world's Secret level. It was not traced in the code.
+- One byte at `0x13` of the shared record. The game copies it to memory after reading the files, and no
+  use of it was found. It is 0 here.
 
 ### Dead ends
 

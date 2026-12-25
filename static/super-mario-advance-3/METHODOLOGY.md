@@ -71,7 +71,7 @@ and one for the controls icon. World 1's last slot holds the introduction.
 | Offset in the shared record | Content |
 |---|---|
 | `0x0C`, `0x10` | Mario Bros. high score and best phase. |
-| `0x11` | Front-end flags. |
+| `0x11` | Sleep Mode settings: bit 0 Basic Sleep, bit 1 Auto Sleep. |
 | `0x12` | Last file played. |
 | `0x14` | Worlds completed at 1,000 points, one bit each. |
 | `0x16` | Fewest deaths on a perfect file, less one. |
@@ -85,6 +85,9 @@ counts that the total allows.
 The rewards at 200, 300, 500, 700 and 800 world points come from `WorldScore_GiveBonus` in the
 disassembly.
 
+On the first clear of 6-8, the level select code (`asm/WorldLevelSelect.asm`, around `0x08005DD6`)
+opens the Secret level of all six worlds. This was read from the code and not played.
+
 ## Checks
 
 Run `uv run verify.py`. Beyond it, in mGBA:
@@ -97,15 +100,16 @@ Run `uv run verify.py`. Beyond it, in mGBA:
 - **Change and look.** In a copy of the save, the ninth and tenth level slots of World 1 were given
   scores of 11 and 22 and the checksum fixed. The score screen showed 11 under "Secret" and 22 under
   "Extra".
+- **Sleep settings.** In copies of the save, the byte at `0x11` was set to 0, 1, 2 and 3. The Options
+  screen showed Basic Sleep on for 1 and 3, and Auto Sleep on for 2 and 3.
 
 Not checked on screen: the death count, the control setting and the two "best 100%" records. The
 first two were matched in working memory, and their meanings come from the disassembly.
 
 ## What is not known
 
-- One byte at `0x13` of the shared record, which is 0 here.
-- What the individual front-end flag bits mean.
-- What opens a world's Secret level. It was not traced in the code.
+- One byte at `0x13` of the shared record. The game copies it to memory after reading the files, and no
+  use of it was found. It is 0 here.
 
 ## Dead ends
 

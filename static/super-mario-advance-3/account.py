@@ -28,7 +28,7 @@ FILE_SPANS = [
 ]
 GLOBAL_SPANS = [
     (0x00, 8, C, "text marker"), (0x08, 2, C, "checksum"), (0x0A, 2, S, "padding"),
-    (0x0C, 5, P, "Mario Bros. records"), (0x11, 1, S, "front-end flags"), (0x12, 1, P, "last file played"),
+    (0x0C, 5, P, "Mario Bros. records"), (0x11, 1, P, "sleep settings"), (0x12, 1, P, "last file played"),
     (0x13, 1, S, "unnamed"), (0x14, 4, P, "best 100% records"),
 ]
 RECORD = {P: "copy"}

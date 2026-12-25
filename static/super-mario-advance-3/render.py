@@ -215,6 +215,8 @@ def build(save, appendix, screens=True):
         ["Mario Bros. high score", f'{mb["high_score"]:,} (a fresh cartridge shows 20,000)'],
         ["Mario Bros. best phase", f'{mb["best_phase"]} (a fresh cartridge shows 3)'],
         ["Last file played", g["last_file"] or "not recorded"],
+        ["Basic Sleep", "on" if g["sleep"]["basic"] else "off"],
+        ["Auto Sleep", "on" if g["sleep"]["auto"] else "off"],
         ["Worlds ever completed at 1,000 points",
          ", ".join(map(str, g["best_stars"])) or "none"],
         ["Fewest deaths on a perfect file",
@@ -225,6 +227,8 @@ def build(save, appendix, screens=True):
         [s["slot"], f'{48 - s["cleared_counts"]["level"]} of 48', f'{6 - s["cleared_counts"]["extra"]} of 6',
          f'{6 - s["cleared_counts"]["secret"]} of 6', f'{6000 - s["total_points"]:,}',
          sum(w["total"] == 1000 for w in s["worlds"])] for s in used])
+    doc.para("A world's Extra level opens at 800 points. The six Secret levels all open together, the first time "
+             "6-8, King Bowser's Castle, is cleared.")
     doc.raw("<details><summary>All 60 levels, with file " + main["slot"] + "'s scores</summary>"
             + '<div class="scroll"><table><thead><tr><th>Level</th><th>Best score</th></tr></thead><tbody>'
             + "".join(f'<tr><td>{html.escape(e["name"])}</td><td>{e["score"] if e["cleared"] else ""}</td></tr>'

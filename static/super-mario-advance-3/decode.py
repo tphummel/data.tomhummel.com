@@ -43,7 +43,7 @@ def global_record(mem, at):
     phase, flags, last, spare, stars = r[0x10:0x15]
     deaths, = struct.unpack_from("<H", r, 0x16)
     return {"ok": ok, "mario_bros": {"high_score": high, "best_phase": phase},
-            "front_end_flags": flags, "last_file": "ABC"[last] if last < 3 else None, "unnamed": spare,
+            "sleep": {"basic": bool(flags & 1), "auto": bool(flags & 2)}, "last_file": "ABC"[last] if last < 3 else None, "unnamed": spare,
             "best_stars": [w + 1 for w in range(6) if stars >> w & 1], "best_death_count": deaths}
 
 
