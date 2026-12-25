@@ -25,18 +25,19 @@ FILE_FIELDS = [
     (0x00, 4, "check", "Marker AWE0"), (0x04, 2, "check", "Checksum"),
     (0x06, 0x60, "progress", "Level flags"), (0x68, 4, "progress", "Score"),
     (0x6C, 0x20, "progress", "Special Zone scores"), (0x8C, 0x10, "state", "Player positions on the map"),
-    (0x9C, 2, "progress", "Lives"), (0x9E, 2, "progress", "Clock: days"),
+    (0x9C, 2, "progress", "Lives"), (0x9E, 2, "progress", "Clock: whole days, hours / 24"),
     (0xA0, 2, "state", "Last level"), (0xA2, 0x0E, "progress", "Castle destruction counts"),
-    (0xB0, 2, "progress", "Bowser wins"), (0xB2, 0x10, "progress", "Exit flags"),
+    (0xB0, 2, "progress", "Times Bowser has been beaten"), (0xB2, 0x10, "progress", "Exit flags"),
     (0xC2, 0x10, "progress", "Exit flags found by Luigi"), (0xD2, 2, "state", "Map poses"),
     (0xD4, 1, "progress", "Switch palaces"), (0xD5, 1, "progress", "Exit count"),
     (0xD6, 1, "progress", "Dragon coin sets"), (0xD7, 1, "progress", "Yoshis rescued"),
-    (0xD8, 4, "progress", "Clock"), (0xDC, 1, "progress", "Character"),
+    (0xD8, 4, "progress", "Clock: total hours, minutes, seconds, hundredths"), (0xDC, 1, "progress", "Character"),
     (0xDD, 1, "progress", "Goal stars"), (0xDE, 1, "state", "Map region"),
     (0xDF, 4, "progress", "Coins, power, reserve item, riding Yoshi"),
     (0xE3, 1, "progress", "Yoshi colour"), (0xE4, 1, "state", "Set on every file (sprites enabled)"),
     (0xE6, 2, "progress", "Exits by Mario and by Luigi"), (0xE8, 1, "progress", "Special Zone scores by Luigi"),
-    (0xEA, 2, "progress", "96-exit and all-dragon-coin scenes seen")]
+    (0xE9, 1, "state", "Opening scene still to play"),
+    (0xEA, 2, "progress", "All-goals and all-dragon-coin scenes")]
 
 
 def account(raw):

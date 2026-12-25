@@ -361,6 +361,7 @@ SHA-256 of the ROM (US release, `AA2E`, not included):
 | `account.py` | Byte accounting to `data/coverage.json` |
 | `render.py` | `index.html` and `report.md` |
 | `verify.py` | Checks |
+| `experiments.py` | Tests of fields the save does not exercise |
 | `tool/` | The same decoder and renderer, run in the browser |
 
 ### The save
@@ -389,10 +390,11 @@ the next when a write fails; here all four are 1, the first place.
 | `0x6C` | Eight Special Zone scores ÷ 10 |
 | `0x8C` | Mario's and Luigi's positions on the map |
 | `0x9C` | Lives − 1 |
-| `0x9E`, `0xD8` | Clock: days, then hours, minutes, seconds, hundredths |
+| `0xD8` | Clock: total hours, minutes, seconds, hundredths |
+| `0x9E` | Whole days on the clock, which is hours ÷ 24 |
 | `0xA0` | Last level |
 | `0xA2` | Times each of the seven castles has been destroyed |
-| `0xB0` | Times Bowser has been beaten (inferred from code; zero in all three files) |
+| `0xB0` | Times Bowser has been beaten (from code; zero in all three files) |
 | `0xB2`, `0xC2` | Exit flags, and which of them Luigi found |
 | `0xD4` | Switch palaces |
 | `0xD5`, `0xD6` | Exit count; levels with dragon coins collected |
@@ -400,10 +402,18 @@ the next when a write fails; here all four are 1, the first place.
 | `0xDC`, `0xDD` | Mario or Luigi; goal stars |
 | `0xDE`-`0xE3` | Map region, coins, power, reserve item, riding Yoshi, Yoshi colour |
 | `0xE6`-`0xE8` | Exits by Mario, by Luigi; which Special Zone scores are Luigi's |
+| `0xE9` | An opening scene still to play; a new file has `E9`, a played one 0 |
+| `0xEA` | All-goals scene: 0 not earned, 1 waiting, 2 played |
+| `0xEB` | All-dragon-coins scene played (from code) |
 
-The clock adds up during play in levels. From the code it skips Special Zone levels and
-stops once Bowser is beaten, which is why the game calls it the time taken to rescue the
-Princess. Neither case arises in these files.
+The clock adds a level's time when the level ends or is left. It does not run in the Special
+Zone and stops once the Front Door is beaten, which is why the game calls it the time taken
+to rescue the Princess. Hours do not wrap at 24: the day count is worked out from them, and
+the status screen subtracts it. The hours byte stops at 239.
+
+The Special Zone scores are each level's best, in the order Gnarly, Tubular, Way Cool,
+Awesome, Groovy, Mondo, Outrageous, Funky. This, and the flag saying Luigi set one, come
+from the code (`0800AC3C`); no screen showing them was reached.
 
 #### Exits, names and dragon coins
 
@@ -431,6 +441,19 @@ A level has dragon coins unless the high nibble of the second byte of its entry 
 - The level list, exit boxes and the 68 dragon coin marks were also compared by eye with
   the status screen of a copy altered to show every exit found.
 
+### Experiments
+
+`experiments.py` sets values the three files never have, in temporary copies, and reads the
+game's memory afterwards. It confirms:
+
+- the clock's behaviour above, including the day count at 24 hours;
+- a file stored in the third or fourth place loads, and the decoder reads it the same way;
+- a waiting opening scene plays and clears `0xE9`;
+- a waiting all-goals scene leaves `0xEA` at 2.
+
+By eye: with a level's halfway flag set, the level starts from the halfway point. Setting
+bit 4 of the same flag byte made no visible difference.
+
 ### Maps
 
 `screens.py` loads each file, takes the terrain and path layers from memory and draws them.
@@ -442,7 +465,8 @@ moving things are not drawn.
 ### Not decoded
 
 - Nothing non-blank is unidentified. Bytes `0x66`, `0xE5` and `0xEC`-`0xEF` of a file are
-  zero in all three and have no known use.
+  zero in all three, and no use for them was found. Bit 4 of a level flag is unexplained.
+- Only the US release was looked at.
 - The save keeps no history: no times per level, no death counts, no record of which
   Yoshi "?" blocks were opened. 3-Up Moons and checkpoint 1-Ups are not saved.
 
@@ -462,6 +486,7 @@ uv run screens.py --rom GAME.gba --emu ./emu
 uv run account.py
 uv run render.py
 uv run verify.py
+uv run experiments.py --rom GAME.gba --emu ./emu
 ```
 
 

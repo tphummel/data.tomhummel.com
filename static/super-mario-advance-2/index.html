@@ -175,6 +175,10 @@ SHA-256 of the ROM (US release, <code>AA2E</code>, not included):
 <td>Checks</td>
 </tr>
 <tr>
+<td><code>experiments.py</code></td>
+<td>Tests of fields the save does not exercise</td>
+</tr>
+<tr>
 <td><code>tool/</code></td>
 <td>The same decoder and renderer, run in the browser</td>
 </tr>
@@ -252,8 +256,12 @@ the next when a write fails; here all four are 1, the first place.</p>
 <td>Lives − 1</td>
 </tr>
 <tr>
-<td><code>0x9E</code>, <code>0xD8</code></td>
-<td>Clock: days, then hours, minutes, seconds, hundredths</td>
+<td><code>0xD8</code></td>
+<td>Clock: total hours, minutes, seconds, hundredths</td>
+</tr>
+<tr>
+<td><code>0x9E</code></td>
+<td>Whole days on the clock, which is hours ÷ 24</td>
 </tr>
 <tr>
 <td><code>0xA0</code></td>
@@ -265,7 +273,7 @@ the next when a write fails; here all four are 1, the first place.</p>
 </tr>
 <tr>
 <td><code>0xB0</code></td>
-<td>Times Bowser has been beaten (inferred from code; zero in all three files)</td>
+<td>Times Bowser has been beaten (from code; zero in all three files)</td>
 </tr>
 <tr>
 <td><code>0xB2</code>, <code>0xC2</code></td>
@@ -295,11 +303,27 @@ the next when a write fails; here all four are 1, the first place.</p>
 <td><code>0xE6</code>-<code>0xE8</code></td>
 <td>Exits by Mario, by Luigi; which Special Zone scores are Luigi's</td>
 </tr>
+<tr>
+<td><code>0xE9</code></td>
+<td>An opening scene still to play; a new file has <code>E9</code>, a played one 0</td>
+</tr>
+<tr>
+<td><code>0xEA</code></td>
+<td>All-goals scene: 0 not earned, 1 waiting, 2 played</td>
+</tr>
+<tr>
+<td><code>0xEB</code></td>
+<td>All-dragon-coins scene played (from code)</td>
+</tr>
 </tbody>
 </table>
-<p>The clock adds up during play in levels. From the code it skips Special Zone levels and
-stops once Bowser is beaten, which is why the game calls it the time taken to rescue the
-Princess. Neither case arises in these files.</p>
+<p>The clock adds a level's time when the level ends or is left. It does not run in the Special
+Zone and stops once the Front Door is beaten, which is why the game calls it the time taken
+to rescue the Princess. Hours do not wrap at 24: the day count is worked out from them, and
+the status screen subtracts it. The hours byte stops at 239.</p>
+<p>The Special Zone scores are each level's best, in the order Gnarly, Tubular, Way Cool,
+Awesome, Groovy, Mondo, Outrageous, Funky. This, and the flag saying Luigi set one, come
+from the code (<code>0800AC3C</code>); no screen showing them was reached.</p>
 <h4>Exits, names and dragon coins</h4>
 <p>The status screen has its own table in the ROM (<code>0812D9B4</code>): a row for each exit with its
 world, line and level. The exit flag for a level's row is the number at <code>080F2008</code>, plus one
@@ -322,6 +346,17 @@ the left-hand box.</p>
 <li>The level list, exit boxes and the 68 dragon coin marks were also compared by eye with
   the status screen of a copy altered to show every exit found.</li>
 </ul>
+<h3>Experiments</h3>
+<p><code>experiments.py</code> sets values the three files never have, in temporary copies, and reads the
+game's memory afterwards. It confirms:</p>
+<ul>
+<li>the clock's behaviour above, including the day count at 24 hours;</li>
+<li>a file stored in the third or fourth place loads, and the decoder reads it the same way;</li>
+<li>a waiting opening scene plays and clears <code>0xE9</code>;</li>
+<li>a waiting all-goals scene leaves <code>0xEA</code> at 2.</li>
+</ul>
+<p>By eye: with a level's halfway flag set, the level starts from the halfway point. Setting
+bit 4 of the same flag byte made no visible difference.</p>
 <h3>Maps</h3>
 <p><code>screens.py</code> loads each file, takes the terrain and path layers from memory and draws them.
 Level positions come from the table the game builds in memory when the map loads. Two
@@ -331,7 +366,8 @@ moving things are not drawn.</p>
 <h3>Not decoded</h3>
 <ul>
 <li>Nothing non-blank is unidentified. Bytes <code>0x66</code>, <code>0xE5</code> and <code>0xEC</code>-<code>0xEF</code> of a file are
-  zero in all three and have no known use.</li>
+  zero in all three, and no use for them was found. Bit 4 of a level flag is unexplained.</li>
+<li>Only the US release was looked at.</li>
 <li>The save keeps no history: no times per level, no death counts, no record of which
   Yoshi "?" blocks were opened. 3-Up Moons and checkpoint 1-Ups are not saved.</li>
 </ul>
@@ -349,5 +385,6 @@ uv run screens.py --rom GAME.gba --emu ./emu
 uv run account.py
 uv run render.py
 uv run verify.py
+uv run experiments.py --rom GAME.gba --emu ./emu
 </code></pre>
 <p class="kicker">Game artwork © Nintendo.</p></body></html>

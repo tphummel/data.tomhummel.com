@@ -29,6 +29,7 @@
    "mario_exits": 9,
    "luigi_exits": 0,
    "exit_flags_set": 9,
+   "clock_days": 0,
    "time": {
     "seconds": 3044,
     "centiseconds": 90,
@@ -1867,6 +1868,7 @@
    "mario_exits": 27,
    "luigi_exits": 0,
    "exit_flags_set": 27,
+   "clock_days": 0,
    "time": {
     "seconds": 5798,
     "centiseconds": 2,
@@ -3705,6 +3707,7 @@
    "mario_exits": 5,
    "luigi_exits": 2,
    "exit_flags_set": 7,
+   "clock_days": 0,
    "time": {
     "seconds": 1553,
     "centiseconds": 20,

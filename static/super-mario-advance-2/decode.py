@@ -80,12 +80,14 @@ def decode_file(block, tables):
                        "dragon_coins": bool(f & 0x20), "midpoint": bool(f & 0x40),
                        "beaten": bool(f & 0x80), "flags": f})
     by_id = {v["id"]: v for v in levels}
-    seconds = u16(0x9E) * 86400 + u8(0xD8) * 3600 + u8(0xD9) * 60 + u8(0xDA)
+    # Hours are the running total; the day count at 0x9E is only hours // 24.
+    seconds = u8(0xD8) * 3600 + u8(0xD9) * 60 + u8(0xDA)
     front_door = bool(flags[0x31] & 0x80)
     zones = [v for v in levels if v["world"] == 8 and v["exits"]]
     return {
         "exits": u8(0xD5), "mario_exits": u8(0xE6), "luigi_exits": u8(0xE7),
         "exit_flags_set": sum(e["found"] for v in levels for e in v["exits"]),
+        "clock_days": u16(0x9E),
         "time": {"seconds": seconds, "centiseconds": u8(0xDB),
                  "text": f"{seconds // 3600}:{seconds // 60 % 60:02}:{seconds % 60:02}"},
         "score": u32(0x68) * 10,

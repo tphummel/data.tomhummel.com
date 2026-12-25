@@ -42,7 +42,7 @@ def run(args, save, commands):
         out = subprocess.run([str(Path(args.emu).resolve()), "game.gba", "play.sav"],
                              input="\n".join(commands).encode() + b"\n", cwd=tmp, check=True,
                              capture_output=True, timeout=600).stdout.decode()
-        return out, {p.name: p.read_bytes() for p in tmp.iterdir() if p.suffix in (".ppm", ".bin")}
+        return out, {p.name: p.read_bytes() for p in tmp.iterdir() if p.suffix in (".ppm", ".bin", ".sav")}
 
 
 def peeks(out):

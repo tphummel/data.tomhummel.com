@@ -142,7 +142,7 @@
    "first": "0x01D7"
   },
   {
-   "name": "File A: Clock",
+   "name": "File A: Clock: total hours, minutes, seconds, hundredths",
    "kind": "progress",
    "bytes": 3,
    "first": "0x01D9"
@@ -262,7 +262,7 @@
    "first": "0x04D7"
   },
   {
-   "name": "File B: Clock",
+   "name": "File B: Clock: total hours, minutes, seconds, hundredths",
    "kind": "progress",
    "bytes": 4,
    "first": "0x04D8"
@@ -388,7 +388,7 @@
    "first": "0x07D7"
   },
   {
-   "name": "File C: Clock",
+   "name": "File C: Clock: total hours, minutes, seconds, hundredths",
    "kind": "progress",
    "bytes": 3,
    "first": "0x07D9"

@@ -42,6 +42,7 @@ def main():
     for letter, f in files.items():
         levels = f["levels"]
         check(f"file {letter}: both copies pass their checksums", all(f["copies_ok"]))
+        check(f"file {letter}: the clock's day count is its hours // 24", f["clock_days"] == f["time"]["seconds"] // 86400)
         check(f"file {letter}: exit flags equal the stored exit count ({f['exits']})", f["exit_flags_set"] == f["exits"])
         check(f"file {letter}: exits by Mario and Luigi add up", f["mario_exits"] + f["luigi_exits"] == f["exits"])
         check(f"file {letter}: Luigi's exit flags match Luigi's count",
