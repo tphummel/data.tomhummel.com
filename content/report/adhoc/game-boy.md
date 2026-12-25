@@ -20,6 +20,12 @@ Three save files. The first run at Eliwood's story stuck at the final boss after
 
 The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, battle records and chapter log, plus the rankings and supports, and [compares the two runs](/fire-emblem/#runs).
 
+## Mario & Luigi: Superstar Saga
+
+File 1 stands at Bowser's Castle Great Door, the last save before the finale, after 30 hours 40 minutes with both brothers at level 45, 9,999 coins and 278 of 472 blocks and bean spots collected. Most of the level-up bonuses and coffee went into HP and BP.
+
+The [full Superstar Saga report](/mario-luigi/) covers its stats, gear, Bros. Attacks and items, and maps what is left to collect.
+
 ## Super Mario Advance 4: Super Mario Bros. 3
 
 One save file has beaten the game, with all 76 stages cleared, 49 lives and a top score of 4,258,510. World-e, the home of the e-Reader card levels, is still empty.

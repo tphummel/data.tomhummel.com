@@ -1,0 +1,18 @@
+{
+  "file_select": {
+    "1": {"coins": 9999, "time": "30:40", "levels": [45, 45], "location": "Bowser's Castle Great Door"},
+    "3": {"coins": 201, "time": "1:55", "levels": [5, 5], "location": "Hoohoo Mountain Watering Hole"}
+  },
+  "file_1_status": [
+    {"name": "Mario", "hp": 124, "bp": 79, "pow": 157, "def": 177, "speed": 113, "stache": 102, "exp": 85941, "next": 1864,
+     "gear": ["Peasley Slacks", "Spiny Badge AA", "Great Force"]},
+    {"name": "Luigi", "hp": 139, "bp": 97, "pow": 153, "def": 196, "speed": 98, "stache": 105, "exp": 86971, "next": 927,
+     "gear": ["Queen B. Jeans", "General Badge", "Bonus Ring"]}
+  ],
+  "file_1_items": {"Mushrooms": 20, "Super Mushrooms": 14, "Ultra Mushrooms": 23, "Max Mushrooms": 2, "Nuts": 25, "Super Nuts": 22},
+  "file_1_beans": {"Woo Beans": 6, "Hoo Beans": 3, "Chuckle Beans": 4, "Hee Beans": 6},
+  "file_1_first_key_items": ["Beanbean Map", "Peasley's Rose", "Beanbean Brooch", "Membership Card", "Winkle Card", "Secret Scroll 1"],
+  "options": {"easy_sleep": true, "rumble": false, "auto_sleep": true},
+  "file_1_attacks": {"Mario": ["Splash Bros.", "Swing Bros.", "Chopper Bros.", "Fire Bros."], "Luigi": ["Bounce Bros.", "Knockback Bros.", "Cyclone Bros.", "Thunder Bros."]},
+  "blocks_hit": {"442": "Super Syrup", "443": "Ultra Mushrooms", "163": "Super Syrup", "436": "1-Up Mushrooms", "116": "Mushrooms", "455": "1-Up Mushrooms", "232": "Mushrooms", "176": "Mushrooms", "230": "Syrup", "229": "Mushrooms", "55": "1-Up Mushrooms", "138": "Hoo Beans", "411": "Mushrooms", "165": "Super Nuts", "201": "Syrup", "104": "Super Mushrooms", "139": "Hoo Beans", "58": "Mushrooms", "231": "Mushrooms"}
+}

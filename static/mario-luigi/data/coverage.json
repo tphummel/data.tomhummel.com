@@ -1,0 +1,220 @@
+{
+ "kinds": {
+  "progress": "Progress, decoded in this report",
+  "check": "Markers and checksums",
+  "state": "Named, but not progress (positions, menu copies)",
+  "unnamed": "Story flags and script variables with no known name",
+  "unknown": "Not identified",
+  "other": "Another file, not covered by this report"
+ },
+ "totals": {
+  "progress": 201,
+  "check": 11,
+  "state": 30,
+  "unnamed": 191,
+  "unknown": 16,
+  "other": 126
+ },
+ "regions": [
+  {
+   "name": "File 1: block and bean flags",
+   "kind": "progress",
+   "bytes": 52
+  },
+  {
+   "name": "File 1: items",
+   "kind": "progress",
+   "bytes": 17
+  },
+  {
+   "name": "File 1: badge counts",
+   "kind": "progress",
+   "bytes": 17
+  },
+  {
+   "name": "File 1: badges in order got",
+   "kind": "progress",
+   "bytes": 16
+  },
+  {
+   "name": "File 1: Mario: stats",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "File 1: Luigi: stats",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "File 1: pants in order got",
+   "kind": "progress",
+   "bytes": 10
+  },
+  {
+   "name": "File 1: pants counts",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "File 1: accessory counts",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "File 1: room object flags",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "File 1: accessories in order got",
+   "kind": "progress",
+   "bytes": 5
+  },
+  {
+   "name": "File 1: Mario: level and gear",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "File 1: Luigi: level and gear",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "File 1: beans",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "Mario Bros. record",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "File 1: Mario: experience",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 1: Mario: ability bits",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 1: Luigi: experience",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 1: Luigi: ability bits",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 1: key items",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 1: play time",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File 1: coins",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Which files exist",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Options",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Game marker",
+   "kind": "check",
+   "bytes": 6
+  },
+  {
+   "name": "File 1: slot number, checksum, marker",
+   "kind": "check",
+   "bytes": 3
+  },
+  {
+   "name": "Options checksum",
+   "kind": "check",
+   "bytes": 1
+  },
+  {
+   "name": "Mario Bros. record checksum",
+   "kind": "check",
+   "bytes": 1
+  },
+  {
+   "name": "File 1: where each brother stands",
+   "kind": "state",
+   "bytes": 12
+  },
+  {
+   "name": "File 1: status shown on the file screen",
+   "kind": "state",
+   "bytes": 8
+  },
+  {
+   "name": "File 1: Mario: copied gear effects",
+   "kind": "state",
+   "bytes": 4
+  },
+  {
+   "name": "File 1: Luigi: copied gear effects",
+   "kind": "state",
+   "bytes": 4
+  },
+  {
+   "name": "File 1: who leads, and field state",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "File 1: story flags",
+   "kind": "unnamed",
+   "bytes": 131
+  },
+  {
+   "name": "File 1: script variables",
+   "kind": "unnamed",
+   "bytes": 60
+  },
+  {
+   "name": "File 1: Mario: unidentified",
+   "kind": "unknown",
+   "bytes": 6
+  },
+  {
+   "name": "File 1: Luigi: unidentified",
+   "kind": "unknown",
+   "bytes": 6
+  },
+  {
+   "name": "File 1: Mario: unidentified word",
+   "kind": "unknown",
+   "bytes": 2
+  },
+  {
+   "name": "File 1: Luigi: unidentified word",
+   "kind": "unknown",
+   "bytes": 2
+  },
+  {
+   "name": "File 3",
+   "kind": "other",
+   "bytes": 126
+  }
+ ]
+}
