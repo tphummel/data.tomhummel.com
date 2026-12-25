@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tetris DX save report</title><style>
+:root{--bg:#eef0f7;--card:#fff;--ink:#1d2033;--mute:#66698a;--line:#d5d8ea;--accent:#2a2fb8;--gold:#b0247f}
+@media (prefers-color-scheme:dark){:root{--bg:#11121c;--card:#1a1c2b;--ink:#e4e5f2;--mute:#9497b4;--line:#31344c;--accent:#8f96ff;--gold:#ff7ac6}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1080px;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.2}
+h1{font-size:2.8rem;margin:.1em 0}
+h2{font-size:1.8rem;margin:2.2em 0 .6em;border-bottom:3px double var(--accent);padding-bottom:.2em}
+h3{font-size:1.2rem;margin:1.8em 0 .4em;color:var(--gold)}
+a{color:var(--accent)}
+header{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--accent);border-radius:8px;padding:28px}
+.kicker{margin:0;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--mute)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:20px 0 0}
+dl div{border-left:3px solid var(--gold);padding-left:10px}
+dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+dd{margin:0;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);margin:.6em 0;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top}
+thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.screens{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:18px}
+.screens figure{margin:0;width:min(400px,100%)}
+.screens img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
+figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
+details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
+pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
+code{font-size:.9em;overflow-wrap:anywhere}
+</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Tetris DX</h1><dl><div><dt>Profile</dt><dd>ZZZZZZZZ</dd></div><div><dt>Power</dt><dd>0</dd></div><div><dt>Total lines</dt><dd>0</dd></div><div><dt>Finished games</dt><dd>5 or more</dd></div><div><dt>Best Marathon</dt><dd>134</dd></div></dl></header>
+<p>This came from a used cartridge, so the games in it were most likely played by an earlier owner.</p>
+<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
+<h2>From the game</h2>
+<div class="screens"><figure><img src="screens/data.png" width="480" height="432" alt="Profile 1 and its DATA panel"><figcaption>Profile 1 and its DATA panel</figcaption></figure><figure><img src="screens/records.png" width="480" height="432" alt="The only record table with anything in it"><figcaption>The only record table with anything in it</figcaption></figure></div>
+<p>Tetris © Elorg and The Tetris Company. Tetris DX © Nintendo. Screenshots are of the game running this save.</p>
+<h2 id="tracked">What a profile records</h2>
+<div class="scroll"><table><thead><tr><th>Kept</th><th>What it is</th><th>Shown by the game</th></tr></thead><tbody><tr><td>Name</td><td>Up to 8 characters</td><td>Yes</td></tr><tr><td>Total lines</td><td>Lines from every finished Marathon, Ultra and 40 Lines game</td><td>Yes</td></tr><tr><td>Power</td><td>A skill rating that leans towards recent games</td><td>Last four digits</td></tr><tr><td>Games counted</td><td>Stops at 5, so it is not a lifetime total</td><td>No</td></tr><tr><td>Singles, doubles, triples, tetrises</td><td>For each of the last five games</td><td>As shares of all clears (DATA)</td></tr><tr><td>When each kind of clear last happened</td><td>For each of the last five games</td><td>No</td></tr><tr><td>Pieces placed</td><td>For each of the last five games</td><td>No</td></tr><tr><td>Time the last piece locked</td><td>For each of the last five games, in steps of about 1.07 s</td><td>No</td></tr></tbody></table></div>
+<p>Not kept in a profile: scores, mode, starting level, height, dates, wins and losses, or anything about games older than the last five beyond their lines and their effect on power. Scores and times go to the record tables, which all profiles share.</p>
+<h3>Which games count</h3>
+<div class="scroll"><table><thead><tr><th>Game</th><th>Written to the profile</th></tr></thead><tbody><tr><td>Marathon, Ultra, 40 Lines</td><td>Yes, at game over</td></tr><tr><td>VS. COM</td><td>No: a lost match changed nothing</td></tr><tr><td>Left unfinished</td><td>No</td></tr><tr><td>Two players by link cable</td><td>Not tested</td></tr><tr><td>As Guest</td><td>Yes, but erased at the next power-on</td></tr></tbody></table></div>
+<h3>How power works</h3>
+<p>A game is worth its score (less most of the soft-drop points) divided by its lines. That is cut to nothing with no lines, a quarter for 1 to 10, half for 11 to 15 and three quarters for 16 to 20. The new power is the average of the old power, counted once for each earlier game up to five, and this game.</p>
+<h2 id="profiles">Profiles</h2>
+<div class="scroll"><table><thead><tr><th>Slot</th><th>Name</th><th>Power</th><th>Total lines</th><th>Games counted</th></tr></thead><tbody><tr><td>1</td><td>ZZZZZZZZ</td><td>0</td><td>0</td><td>5 or more</td></tr><tr><td>2</td><td>not created</td><td>-</td><td>-</td><td>none</td></tr><tr><td>3</td><td>not created</td><td>-</td><td>-</td><td>none</td></tr><tr><td>Guest</td><td>GUEST</td><td>-</td><td>-</td><td>none</td></tr></tbody></table></div>
+<h3>ZZZZZZZZ: the last 5 finished games</h3>
+<div class="scroll"><table><thead><tr><th>Game</th><th>Pieces</th><th>Time</th><th>Pieces per minute</th><th>Singles</th><th>Doubles</th><th>Triples</th><th>Tetrises</th></tr></thead><tbody><tr><td>most recent</td><td>10</td><td>6 s</td><td>94</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>1 before</td><td>11</td><td>15 s</td><td>44</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>2 before</td><td>20</td><td>61 s</td><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>3 before</td><td>12</td><td>29 s</td><td>25</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>4 before</td><td>15</td><td>27 s</td><td>34</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div>
+<p>In all: 68 pieces in 138 seconds.</p>
+<p>The total of lines is zero, so no finished game on this profile has cleared a single line. That is also why its power rating is 0.</p>
+<h3>VS. COM records</h3>
+<p>The computer opponent modelled on a player is built from these: the power rating and the sum of the games in the history.</p>
+<div class="scroll"><table><thead><tr><th>Slot</th><th>Kind</th><th>Name</th><th>Power</th><th>Pieces</th><th>Time</th><th>Clears</th></tr></thead><tbody><tr><td>1</td><td>profile</td><td>ZZZZZZZZ</td><td>0</td><td>68</td><td>138 s</td><td>0</td></tr></tbody></table></div>
+<h2 id="records">Record tables</h2>
+<h3>Marathon, level 0</h3>
+<div class="scroll"><table><thead><tr><th>Place</th><th>Name</th><th>Score</th></tr></thead><tbody><tr><td>1</td><td>ZZZZZZZZ</td><td>134</td></tr><tr><td>2</td><td>ZZZZZZZZ</td><td>112</td></tr><tr><td>3</td><td>ZZZZZZZZ</td><td>100</td></tr></tbody></table></div>
+<p>The cartridge has room for 80 tables: Marathon and Ultra for each starting level 0 to 9, and 40 Lines for each level and each height 0 to 5. 1 table holds anything.</p>
+<h2 id="left">Never tried</h2>
+<div class="scroll"><table><thead><tr><th>What</th><th>Done</th></tr></thead><tbody><tr><td>Marathon tables with a record</td><td>1 of 10</td></tr><tr><td>Ultra tables with a record</td><td>0 of 10</td></tr><tr><td>40 Lines tables with a record</td><td>0 of 60</td></tr><tr><td>Profiles created</td><td>1 of 3</td></tr><tr><td>Friends&#x27; profiles received by link cable</td><td>0 of 3</td></tr></tbody></table></div>
+<h2 id="cart2">The second cartridge</h2>
+<p>The second cartridge&#x27;s dump holds no save. It has no header, and nothing recognisable is left behind:</p>
+<div class="scroll"><table><thead><tr><th>Test</th><th>Result</th><th>Expected of noise</th></tr></thead><tbody><tr><td>Header bits that match</td><td>61 of 128</td><td>about half</td></tr><tr><td>Blocks with a valid checksum</td><td>0 of 90</td><td>none</td></tr><tr><td>Zero bytes (a real save is mostly zero)</td><td>1 of 8,192</td><td>very few</td></tr><tr><td>Even-numbered bits set</td><td>84%</td><td>lopsided, as unpowered memory often is</td></tr><tr><td>Odd-numbered bits set</td><td>23%</td><td>lopsided the other way</td></tr></tbody></table></div>
+<p>This is what memory looks like after it has lost power, most often because the cartridge&#x27;s battery is flat. A poor contact during the dump could also cause it, so cleaning the contacts and dumping again is worth a try. To test the battery, start the game, make a profile, switch off for a few minutes and switch on again.</p>
+<h2 id="erase">A hidden erase button</h2>
+<p>On the title screen, pressing Up, Left, Right, Select, B, A erases every profile and record, with no question asked. It was found in the game&#x27;s code and tried on a copy of the save. Do not try it on a cartridge you care about.</p>
+<h2 id="bytes">Every byte</h2>
+<p>Where each of the 8,192 bytes of the save goes.</p>
+<div class="scroll"><table><thead><tr><th>Kind</th><th>Bytes</th><th>Share</th></tr></thead><tbody><tr><td>Records and history, decoded</td><td>96</td><td>1.2%</td></tr><tr><td>Working memory of the game in progress (not reported)</td><td>624</td><td>7.6%</td></tr><tr><td>Text and figures drawn for the menus (a copy of records above)</td><td>0</td><td>0.0%</td></tr><tr><td>Header and checksums</td><td>16</td><td>0.2%</td></tr><tr><td>Named bookkeeping</td><td>1</td><td>0.0%</td></tr><tr><td>Not identified</td><td>0</td><td>0.0%</td></tr><tr><td>Never written (all zero)</td><td>7,455</td><td>91.0%</td></tr></tbody></table></div>
+<details><summary>Every block that has been written</summary>
+<div class="scroll"><table><thead><tr><th>Offset</th><th>Block</th><th>Kind</th><th>Written</th><th>Size</th></tr></thead><tbody><tr><td>0x0000</td><td>Header text TETRISDXCOLOR200</td><td>check</td><td>16</td><td>16</td></tr><tr><td>0x0010</td><td>Six name slots: three profiles, three received</td><td>progress</td><td>48</td><td>48</td></tr><tr><td>0x0040</td><td>Name lengths and two counts</td><td>state</td><td>1</td><td>8</td></tr><tr><td>0x0b00</td><td>Menu text buffer</td><td>game</td><td>63</td><td>255</td></tr><tr><td>0x0c00</td><td>Game in progress: clock, counters, board, pieces</td><td>game</td><td>561</td><td>1024</td></tr><tr><td>0x1000</td><td>Top three: Marathon level 0</td><td>progress</td><td>31</td><td>38</td></tr><tr><td>0x1c80</td><td>Profile 1</td><td>progress</td><td>13</td><td>128</td></tr><tr><td>0x1e80</td><td>VS. COM record 1</td><td>progress</td><td>4</td><td>32</td></tr></tbody></table></div>
+</details>
+<h2 id="save">Save file</h2>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>File</td><td>cart1.sav</td></tr><tr><td>SHA-256</td><td>e5f64943624f546e4b324cb9d3dad5dc6293e2b6b01185ed8304a15d0a43e5e7</td></tr><tr><td>Header</td><td>present</td></tr><tr><td>Profile checksums</td><td>1 pass</td></tr><tr><td>Record table checksums</td><td>1 pass</td></tr></tbody></table></div>
+<h2 id="appendix">Appendix: files and methodology</h2>
+<h2>Files and methodology</h2>
+<h3>Files</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="input/cart1.sav"><code>input/cart1.sav</code></a></td>
+<td>The cartridge dump this report describes, unmodified</td>
+</tr>
+<tr>
+<td><a href="input/cart2.sav"><code>input/cart2.sav</code></a></td>
+<td>A second cartridge's dump, which holds no save</td>
+</tr>
+<tr>
+<td><a href="input/screen.json"><code>input/screen.json</code></a></td>
+<td>Values read from the game's screens</td>
+</tr>
+<tr>
+<td><a href="decode.py"><code>decode.py</code></a></td>
+<td>Save to <a href="data/save.json"><code>data/save.json</code></a></td>
+</tr>
+<tr>
+<td><a href="account.py"><code>account.py</code></a></td>
+<td>What every byte is, into <a href="data/coverage.json"><code>data/coverage.json</code></a></td>
+</tr>
+<tr>
+<td><a href="render.py"><code>render.py</code></a></td>
+<td><code>index.html</code> and <a href="report.md"><code>report.md</code></a></td>
+</tr>
+<tr>
+<td><a href="verify.py"><code>verify.py</code></a></td>
+<td>Checks</td>
+</tr>
+<tr>
+<td><a href="screens.py"><code>screens.py</code></a>, <a href="emu.c"><code>emu.c</code></a></td>
+<td>Screenshots from power-on, with an mGBA driver</td>
+</tr>
+<tr>
+<td><a href="tool/index.html"><code>tool/</code></a></td>
+<td>The browser upload tool</td>
+</tr>
+</tbody>
+</table>
+<h3>Fingerprints</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ROM, both cartridges (not included)</td>
+<td><code>d349dc93423c6abcd775d3b6a8797df715a44a42ec837afb21bf17ae43b40a9e</code></td>
+</tr>
+<tr>
+<td><code>cart1.sav</code></td>
+<td><code>e5f64943624f546e4b324cb9d3dad5dc6293e2b6b01185ed8304a15d0a43e5e7</code></td>
+</tr>
+<tr>
+<td><code>cart2.sav</code></td>
+<td><code>e6b95d6f29075c2271e155f111c672566b013cc1cc85e2706d381c1cd73f3f0a</code></td>
+</tr>
+</tbody>
+</table>
+<h3>Sources</h3>
+<p>No decompilation of Tetris DX was found, so the save routines were read from the ROM's machine code.</p>
+<ul>
+<li><a href="https://github.com/Dunspixel/tdxpower">Dunspixel/tdxpower</a> at <code>71ffa10</code> (2024-07-19): the profile
+  addresses and the power calculation. A lead, checked against the code.</li>
+<li><a href="https://github.com/lightbulb-sun/tetrisdx-harddrop">lightbulb-sun/tetrisdx-harddrop</a> at <code>1d7e2a8</code>
+  (2025-04-21): the button bit order.</li>
+<li><a href="https://tetris.wiki/Tetris_DX">TetrisWiki</a>: modes and scoring.</li>
+</ul>
+<h3>Layout</h3>
+<p>Offsets are into the file. Add <code>0xA000</code> for the address on the Game Boy.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0000</code></td>
+<td><code>TETRISDXCOLOR200</code>. If it differs at power-on, all 8 KiB are cleared</td>
+</tr>
+<tr>
+<td><code>0010</code></td>
+<td>Six names of 8 bytes: profiles 1 to 3, then three received by link cable</td>
+</tr>
+<tr>
+<td><code>0040</code></td>
+<td>Six name lengths, then two counts</td>
+</tr>
+<tr>
+<td><code>08FF</code>-<code>0FFF</code></td>
+<td>The game in progress and its checksum. Left out of this report</td>
+</tr>
+<tr>
+<td><code>1000</code>, <code>1180</code></td>
+<td>Marathon and Ultra tables, one per starting level</td>
+</tr>
+<tr>
+<td><code>1300</code> + <code>180</code> × height</td>
+<td>40 Lines tables, one per starting level</td>
+</tr>
+<tr>
+<td><code>1C80</code> + <code>80</code> × n</td>
+<td>Profiles 1 to 3 and Guest</td>
+</tr>
+<tr>
+<td><code>1E80</code> + <code>20</code> × n</td>
+<td>VS. COM records: three for profiles, three received</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Blocks</strong> are <code>[sum][0xCB][data]</code>, where the sum is the low byte of everything after it. Profiles are 128
+bytes, VS. COM records 32 and record tables 38. A block that fails is treated as empty. The guest
+profile is cleared at each power-on.</p>
+<p><strong>Profile:</strong> byte 2 is games counted (stops at 5); 3-5 total lines in decimal, lowest first; 7-8 power;
+from byte 9, five games of 20 bytes, newest first. Each game is ten 16-bit values: singles, doubles,
+triples, tetrises, the time of the last of each, pieces placed, and the time the last piece locked.</p>
+<p><strong>VS. COM record:</strong> byte 2-3 power, then the same ten values summed over the games in the history.</p>
+<p><strong>Record table:</strong> three 8-byte names from byte 2, then three 4-byte values. Scores are decimal, highest
+byte first. 40 Lines stores minutes, then seconds.</p>
+<p><strong>Names:</strong> <code>0x80</code> to <code>0x9F</code> are <code>ABCDEFGHIJKLMNOPQRSTUVWXYZ. !?/-</code>, <code>0xA0</code> to <code>0xA9</code> are digits, <code>0x7F</code>
+is blank.</p>
+<p><strong>Clock:</strong> the game counts time in units of 64 frames, about 1.07 seconds.</p>
+<h3>Checks</h3>
+<ul>
+<li>The game showed the same name, power, total lines, clear shares and three Marathon scores.</li>
+<li>The VS. COM record's 68 pieces and 129 clock steps are the sums of the five games in the history.</li>
+<li>Marathon, Ultra and 40 Lines games were topped out in the emulator; each added a game to the profile.
+  A VS. COM match lost 3 to 0 changed neither the profile nor its VS. COM record. Winning one was not tried;
+  the code skips the piece and clear counters in that mode.</li>
+<li>Names, power, total lines, clear shares and the Ultra and 40 Lines table positions were tested by
+  writing known values into a copy and reading the screens. The 40 Lines time was checked only that far,
+  not by finishing a 40 Lines game.</li>
+</ul>
+<h3>What is not known</h3>
+<ul>
+<li>When any of this happened, or who played: the save holds no dates.</li>
+<li>How many games were played beyond five. A record table entry cannot be tied to a game in the history,
+  which keeps no score.</li>
+<li>The power calculation comes from the code and <code>tdxpower</code>; it was not tested value by value.</li>
+<li>Two-player link games were not tried, and no received profile was present to check.</li>
+</ul>
+<h3>Rebuild</h3>
+<p>See <a href="README.md"><code>README.md</code></a>.</p></body></html>

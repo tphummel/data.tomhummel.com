@@ -1,0 +1,384 @@
+{
+ "levels": [
+  {
+   "code": "S01",
+   "name": "Classic World 1-1",
+   "stars": 1,
+   "us_card": true,
+   "time": 300,
+   "advance_coins": 1,
+   "e_coin": 0,
+   "what": "Remake of World 1-1 from the first Super Mario Bros."
+  },
+  {
+   "code": "S02",
+   "name": "Classic World 1-2",
+   "stars": 2,
+   "us_card": false,
+   "time": 300,
+   "advance_coins": 1,
+   "e_coin": 0,
+   "what": "Remake of World 1-2 from the first Super Mario Bros."
+  },
+  {
+   "code": "S03",
+   "name": "Classic World 1-3",
+   "stars": 1,
+   "us_card": false,
+   "time": 300,
+   "advance_coins": 1,
+   "e_coin": 0,
+   "what": "Remake of World 1-3 from the first Super Mario Bros."
+  },
+  {
+   "code": "S04",
+   "name": "Classic World 1-4",
+   "stars": 2,
+   "us_card": false,
+   "time": 300,
+   "advance_coins": 1,
+   "e_coin": 0,
+   "what": "Remake of World 1-4 from the first Super Mario Bros."
+  },
+  {
+   "code": "S05",
+   "name": "Classic World 2-2",
+   "stars": 2,
+   "us_card": false,
+   "time": 300,
+   "advance_coins": 1,
+   "e_coin": 0,
+   "what": "Remake of World 2-2 from the first Super Mario Bros."
+  },
+  {
+   "code": "M01",
+   "name": "Wild Ride in the Sky",
+   "stars": 3,
+   "us_card": true,
+   "time": 300,
+   "advance_coins": 4,
+   "e_coin": 0,
+   "what": "Scrolling sky level on moving platforms"
+  },
+  {
+   "code": "M02",
+   "name": "Slidin' the Slopes",
+   "stars": 2,
+   "us_card": true,
+   "time": 300,
+   "advance_coins": 4,
+   "e_coin": 0,
+   "what": "Desert slopes and triangle blocks"
+  },
+  {
+   "code": "M03",
+   "name": "Vegetable Volley",
+   "stars": 2,
+   "us_card": true,
+   "time": 400,
+   "advance_coins": 5,
+   "e_coin": 7,
+   "what": "Pull up vegetables, as in Super Mario Bros. 2, against Chargin' Chucks"
+  },
+  {
+   "code": "M04",
+   "name": "Doors o' Plenty",
+   "stars": 4,
+   "us_card": true,
+   "time": 400,
+   "advance_coins": 5,
+   "e_coin": 1,
+   "what": "Ghost house maze of doors, Big Boo boss"
+  },
+  {
+   "code": "M05",
+   "name": "Bombarded by Bob-ombs",
+   "stars": 4,
+   "us_card": true,
+   "time": 300,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Scrolling tank with Bob-omb cannons, Boom Boom boss"
+  },
+  {
+   "code": "M06",
+   "name": "Magical Note Blocks",
+   "stars": 3,
+   "us_card": true,
+   "time": 300,
+   "advance_coins": 3,
+   "e_coin": 0,
+   "what": "Climb a cave on note blocks"
+  },
+  {
+   "code": "M07",
+   "name": "The ol' Switcheroo",
+   "stars": 3,
+   "us_card": true,
+   "time": 400,
+   "advance_coins": 5,
+   "e_coin": 2,
+   "what": "Underground; P-Switches turn coins into paths"
+  },
+  {
+   "code": "M08",
+   "name": "Piped Full of Plants",
+   "stars": 4,
+   "us_card": true,
+   "time": 200,
+   "advance_coins": 3,
+   "e_coin": 0,
+   "what": "Pipes full of Piranha Plants"
+  },
+  {
+   "code": "M09",
+   "name": "Swinging Bars of Doom",
+   "stars": 4,
+   "us_card": true,
+   "time": 400,
+   "advance_coins": 4,
+   "e_coin": 0,
+   "what": "Castle of Fire Bars, two Boom Booms"
+  },
+  {
+   "code": "M10",
+   "name": "Para Beetle Challenge",
+   "stars": 5,
+   "us_card": true,
+   "time": 200,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Scrolling sky level riding Para-Beetles"
+  },
+  {
+   "code": "M11",
+   "name": "A Musical Trek",
+   "stars": 3,
+   "us_card": false,
+   "time": 300,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Sky level crossed on note blocks"
+  },
+  {
+   "code": "M12",
+   "name": "Armored Airship",
+   "stars": 2,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 4,
+   "e_coin": 0,
+   "what": "Airship with Lemmy Koopa"
+  },
+  {
+   "code": "M13",
+   "name": "Ice Dungeon",
+   "stars": 4,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 4,
+   "e_coin": 3,
+   "what": "Cave, then ice above ground"
+  },
+  {
+   "code": "M14",
+   "name": "A Sky-High Adventure",
+   "stars": 3,
+   "us_card": false,
+   "time": 500,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Optional maze that needs the Tanooki Suit"
+  },
+  {
+   "code": "M15",
+   "name": "Sea to Sky",
+   "stars": 2,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Shore, underwater, then flight with the Cape"
+  },
+  {
+   "code": "M16",
+   "name": "It's a Shoe-In",
+   "stars": 3,
+   "us_card": false,
+   "time": 300,
+   "advance_coins": 3,
+   "e_coin": 0,
+   "what": "Castle built around Goomba's Shoe"
+  },
+  {
+   "code": "M17",
+   "name": "Slip Slidin' Away",
+   "stars": 4,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Ice, stretch blocks and Bumpties"
+  },
+  {
+   "code": "M18",
+   "name": "Ice Cubed",
+   "stars": 4,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 4,
+   "e_coin": 0,
+   "what": "Ice-block fortress, two Boom Booms"
+  },
+  {
+   "code": "M19",
+   "name": "Puzzling Pipe Maze",
+   "stars": 3,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 2,
+   "e_coin": 8,
+   "what": "Desert pipe maze"
+  },
+  {
+   "code": "M20",
+   "name": "A Towering Tour",
+   "stars": 3,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Snake platforms, then down a tower"
+  },
+  {
+   "code": "M21",
+   "name": "Castle Dash",
+   "stars": 5,
+   "us_card": false,
+   "time": 60,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Castle run on a very short clock"
+  },
+  {
+   "code": "M22",
+   "name": "Rich with Ropes",
+   "stars": 2,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 3,
+   "e_coin": 6,
+   "what": "Desert ropes with Hoopsters"
+  },
+  {
+   "code": "M23",
+   "name": "Vexing Doors",
+   "stars": 4,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Ghost house doors, snake platforms and P-Switches"
+  },
+  {
+   "code": "M24",
+   "name": "Caped Escape",
+   "stars": 3,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 5,
+   "e_coin": 4,
+   "what": "Sky level flown with the Cape"
+  },
+  {
+   "code": "M25",
+   "name": "Ground Work",
+   "stars": 3,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 4,
+   "e_coin": 0,
+   "what": "Dig through soft sand"
+  },
+  {
+   "code": "M26",
+   "name": "An Aqueous Adventure",
+   "stars": 4,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 4,
+   "e_coin": 0,
+   "what": "Underwater with Fire Bars and rotary lifts"
+  },
+  {
+   "code": "M27",
+   "name": "Bowser's Last Stand",
+   "stars": 5,
+   "us_card": false,
+   "time": 600,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "A longer Bowser's castle"
+  },
+  {
+   "code": "M28",
+   "name": "Koopaling Confusion",
+   "stars": 3,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 5,
+   "e_coin": 5,
+   "what": "Scrolling battleship with Ludwig"
+  },
+  {
+   "code": "M29",
+   "name": "Bowser's Airship 1",
+   "stars": 4,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 3,
+   "e_coin": 0,
+   "what": "First half of an airship, Boom Boom boss"
+  },
+  {
+   "code": "M30",
+   "name": "Bowser's Airship 2",
+   "stars": 5,
+   "us_card": false,
+   "time": 400,
+   "advance_coins": 3,
+   "e_coin": 0,
+   "what": "Second half, Bowser boss"
+  },
+  {
+   "code": "PR1",
+   "name": "Airship's Revenge",
+   "stars": 3,
+   "us_card": true,
+   "time": 300,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Airship with Morton (a Walmart pack-in in the US)"
+  },
+  {
+   "code": "PR2",
+   "name": "No Time to Dawdle",
+   "stars": 5,
+   "us_card": false,
+   "time": 20,
+   "advance_coins": null,
+   "e_coin": null,
+   "what": "A rush against a very short clock"
+  },
+  {
+   "code": "PR3",
+   "name": "Treacherous Halls",
+   "stars": 5,
+   "us_card": false,
+   "time": 300,
+   "advance_coins": 5,
+   "e_coin": 0,
+   "what": "Spiked floors crossed by stomping enemies"
+  }
+ ]
+}

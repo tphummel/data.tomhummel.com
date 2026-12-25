@@ -1,0 +1,203 @@
+{
+ "rom_sha256": "db81dd4acbd0c7a3b9004f169ee278450c764c842ae777abd28073fbedf4078b",
+ "frames_per_second": 59.72750056960583,
+ "targets": [
+  32000,
+  38000,
+  24000,
+  13000,
+  40000,
+  25000,
+  23000,
+  14000,
+  45000,
+  85000,
+  23000,
+  13000,
+  32000,
+  33000,
+  24000,
+  17000,
+  80000,
+  36000,
+  23000,
+  13000,
+  32000,
+  30000,
+  21000,
+  12000,
+  32000,
+  24000,
+  28000,
+  16000,
+  40000,
+  28000,
+  28000,
+  18000
+ ],
+ "ranking_defaults": [
+  {
+   "name": "LUIGI",
+   "score": 300000,
+   "level": "5-4"
+  },
+  {
+   "name": "PEACH",
+   "score": 250000,
+   "level": "4-4"
+  },
+  {
+   "name": "MARIO",
+   "score": 200000,
+   "level": "3-4"
+  },
+  {
+   "name": "BOWSER",
+   "score": 150000,
+   "level": "3-1"
+  },
+  {
+   "name": "BOO",
+   "score": 100000,
+   "level": "2-2"
+  },
+  {
+   "name": "YOSHI",
+   "score": 80000,
+   "level": "2-1"
+  },
+  {
+   "name": "LAKITU",
+   "score": 70000,
+   "level": "1-4"
+  },
+  {
+   "name": "TROOPA",
+   "score": 50000,
+   "level": "1-3"
+  },
+  {
+   "name": "TOAD",
+   "score": 40000,
+   "level": "1-3"
+  },
+  {
+   "name": "GOOMBA",
+   "score": 30000,
+   "level": "1-2"
+  }
+ ],
+ "race_times": [
+  3226,
+  3022,
+  2984,
+  3475,
+  3370,
+  3456,
+  3329,
+  3601
+ ],
+ "race_goals": [
+  4665,
+  3897,
+  3865,
+  3524,
+  3929,
+  3977,
+  3929,
+  3788
+ ],
+ "boo_limits": [
+  [
+   2847,
+   2467,
+   2088
+  ],
+  [
+   2640,
+   2258,
+   1876
+  ],
+  [
+   2594,
+   2204,
+   1814
+  ],
+  [
+   2918,
+   2361,
+   1802
+  ],
+  [
+   3010,
+   2650,
+   2288
+  ],
+  [
+   3279,
+   3102,
+   2896
+  ],
+  [
+   2786,
+   2243,
+   1699
+  ],
+  [
+   3007,
+   2413,
+   1818
+  ]
+ ],
+ "calendar_defaults": [
+  "1983-07-15",
+  "1989-04-21",
+  "1985-09-13"
+ ],
+ "captions": [
+  "You exceeded the Challenge Score",
+  "Hooray! You cleared World 8-4!",
+  "You received all Challenge Medals!",
+  "You finished the Star Courses!",
+  "You completed the Extra Courses!",
+  "A Fireworks Show just for you!",
+  "All right! You got a 1-up Mushroom!",
+  "You found the Bonus Stage!",
+  "You played your first VS GAME!",
+  "You're a hero! You rescued Peach!",
+  "You traded High Scores! Way to go!",
+  "Good job! You got all the Red Coins!",
+  "You got all the High Score Medals!",
+  "Wow! You found all the Yoshi Eggs!",
+  "You stomped a Goomba!",
+  "Way to go! You beat a Bloober!",
+  "You knocked Lakitu off his cloud!",
+  "You beat a Cheep- cheep! Nice work!",
+  "You defeated the Hammer Bros!",
+  "You stomped Bullet Bill! All right!",
+  "Great! You toppled a Koopa Troopa!",
+  "You defeated a Spiny! Yippee!",
+  "Good job! You beat a Buzzy Beetle!",
+  "You blazed the first 4 Bowsers!",
+  "You blazed the last 4 Bowsers!",
+  "Complete     Alb um",
+  "MARIO BROS.",
+  "MARIO!",
+  "?CDCDC?.CAA?GF?FF. FF.?FF",
+  "?GFG?E.FFG.CEDEFBD .C Thank you!",
+  "A Lovely Day",
+  "A Peaceful Day",
+  "SUPER MARIO BROS. released in japan",
+  "NEW DATE",
+  "NEW DATE",
+  "NEW DATE",
+  "NEW DATE",
+  "NEW DATE",
+  "NEW DATE",
+  "NEW DATE",
+  "NEW DATE",
+  "NEW DATE",
+  "NEW DATE",
+  "NEW DATE"
+ ]
+}

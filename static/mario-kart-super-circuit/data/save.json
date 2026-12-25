@@ -1,0 +1,1517 @@
+{
+ "source": "mario-kart-super-circuit.sav",
+ "sha256": "efad189f2889382d3e019551142be31107aae39f9da7544a142723fdb13504c6",
+ "size": 65536,
+ "sectors_ok": 16,
+ "record_writes": 92,
+ "courses": [
+  {
+   "track": "Peach Circuit",
+   "extra": false,
+   "cup": "Mushroom",
+   "top": [
+    {
+     "character": "Toad",
+     "time": 5253
+    },
+    {
+     "character": "Toad",
+     "time": 5260
+    },
+    {
+     "character": "Toad",
+     "time": 5265
+    },
+    {
+     "character": "Toad",
+     "time": 5268
+    },
+    {
+     "character": "Toad",
+     "time": 5301
+    }
+   ],
+   "lap": {
+    "character": "Toad",
+    "time": 1713
+   }
+  },
+  {
+   "track": "Shy Guy Beach",
+   "extra": false,
+   "cup": "Mushroom",
+   "top": [
+    {
+     "character": "Peach",
+     "time": 6338
+    },
+    {
+     "character": "Peach",
+     "time": 6388
+    },
+    {
+     "character": "Toad",
+     "time": 6405
+    },
+    {
+     "character": "Toad",
+     "time": 6411
+    },
+    {
+     "character": "Toad",
+     "time": 6495
+    }
+   ],
+   "lap": {
+    "character": "Toad",
+    "time": 2050
+   }
+  },
+  {
+   "track": "Riverside Park",
+   "extra": false,
+   "cup": "Mushroom",
+   "top": [
+    {
+     "character": "Peach",
+     "time": 8638
+    },
+    {
+     "character": "Peach",
+     "time": 8671
+    },
+    {
+     "character": "Peach",
+     "time": 8688
+    },
+    {
+     "character": "Peach",
+     "time": 8768
+    },
+    {
+     "character": "Peach",
+     "time": 8816
+    }
+   ],
+   "lap": {
+    "character": "Peach",
+    "time": 2788
+   }
+  },
+  {
+   "track": "Bowser Castle 1",
+   "extra": false,
+   "cup": "Mushroom",
+   "top": [
+    {
+     "character": "Peach",
+     "time": 5161
+    },
+    {
+     "character": "Peach",
+     "time": 5208
+    },
+    {
+     "character": "Peach",
+     "time": 5208
+    },
+    {
+     "character": "Peach",
+     "time": 5263
+    },
+    {
+     "character": "Peach",
+     "time": 5281
+    }
+   ],
+   "lap": {
+    "character": "Peach",
+    "time": 1670
+   }
+  },
+  {
+   "track": "Mario Circuit",
+   "extra": false,
+   "cup": "Flower",
+   "top": [
+    {
+     "character": "Toad",
+     "time": 6683
+    },
+    {
+     "character": "Peach",
+     "time": 6781
+    },
+    {
+     "character": "Toad",
+     "time": 6836
+    },
+    {
+     "character": "Peach",
+     "time": 6893
+    },
+    {
+     "character": "Peach",
+     "time": 6901
+    }
+   ],
+   "lap": {
+    "character": "Toad",
+    "time": 2155
+   }
+  },
+  {
+   "track": "Boo Lake",
+   "extra": false,
+   "cup": "Flower",
+   "top": [
+    {
+     "character": "Peach",
+     "time": 9403
+    },
+    {
+     "character": "Peach",
+     "time": 9440
+    },
+    {
+     "character": "Peach",
+     "time": 9483
+    },
+    {
+     "character": "Peach",
+     "time": 9603
+    },
+    {
+     "character": "Peach",
+     "time": 9673
+    }
+   ],
+   "lap": {
+    "character": "Peach",
+    "time": 2932
+   }
+  },
+  {
+   "track": "Cheese Land",
+   "extra": false,
+   "cup": "Flower",
+   "top": [
+    {
+     "character": "Peach",
+     "time": 7796
+    },
+    {
+     "character": "Peach",
+     "time": 7968
+    },
+    {
+     "character": "Peach",
+     "time": 8060
+    },
+    {
+     "character": "Peach",
+     "time": 8115
+    },
+    {
+     "character": "Peach",
+     "time": 8213
+    }
+   ],
+   "lap": {
+    "character": "Peach",
+    "time": 2521
+   }
+  },
+  {
+   "track": "Bowser Castle 2",
+   "extra": false,
+   "cup": "Flower",
+   "top": [
+    {
+     "character": "Toad",
+     "time": 7718
+    },
+    {
+     "character": "Toad",
+     "time": 8098
+    },
+    {
+     "character": "Toad",
+     "time": 8201
+    },
+    {
+     "character": "Toad",
+     "time": 8283
+    },
+    {
+     "character": null,
+     "time": 8300
+    }
+   ],
+   "lap": {
+    "character": "Toad",
+    "time": 2513
+   }
+  },
+  {
+   "track": "Luigi Circuit",
+   "extra": false,
+   "cup": "Lightning",
+   "top": [
+    {
+     "character": "Toad",
+     "time": 8391
+    },
+    {
+     "character": "Toad",
+     "time": 8391
+    },
+    {
+     "character": "Toad",
+     "time": 8445
+    },
+    {
+     "character": "Toad",
+     "time": 8511
+    },
+    {
+     "character": "Toad",
+     "time": 8568
+    }
+   ],
+   "lap": {
+    "character": "Toad",
+    "time": 2768
+   }
+  },
+  {
+   "track": "Sky Garden",
+   "extra": false,
+   "cup": "Lightning",
+   "top": [
+    {
+     "character": "Toad",
+     "time": 8290
+    },
+    {
+     "character": null,
+     "time": 8600
+    },
+    {
+     "character": "Toad",
+     "time": 8866
+    },
+    {
+     "character": "Toad",
+     "time": 8916
+    },
+    {
+     "character": "Toad",
+     "time": 9270
+    }
+   ],
+   "lap": {
+    "character": "Toad",
+    "time": 2694
+   }
+  },
+  {
+   "track": "Cheep-Cheep Island",
+   "extra": false,
+   "cup": "Lightning",
+   "top": [
+    {
+     "character": null,
+     "time": 9400
+    },
+    {
+     "character": null,
+     "time": 12400
+    },
+    {
+     "character": null,
+     "time": 15400
+    },
+    {
+     "character": null,
+     "time": 18400
+    },
+    {
+     "character": null,
+     "time": 21400
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 3100
+   }
+  },
+  {
+   "track": "Sunset Wilds",
+   "extra": false,
+   "cup": "Lightning",
+   "top": [
+    {
+     "character": null,
+     "time": 10400
+    },
+    {
+     "character": null,
+     "time": 13400
+    },
+    {
+     "character": null,
+     "time": 16400
+    },
+    {
+     "character": null,
+     "time": 19400
+    },
+    {
+     "character": null,
+     "time": 22400
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 3400
+   }
+  },
+  {
+   "track": "Snow Land",
+   "extra": false,
+   "cup": "Star",
+   "top": [
+    {
+     "character": null,
+     "time": 9200
+    },
+    {
+     "character": "Peach",
+     "time": 10760
+    },
+    {
+     "character": null,
+     "time": 12200
+    },
+    {
+     "character": null,
+     "time": 15200
+    },
+    {
+     "character": null,
+     "time": 18200
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 3000
+   }
+  },
+  {
+   "track": "Ribbon Road",
+   "extra": false,
+   "cup": "Star",
+   "top": [
+    {
+     "character": "Toad",
+     "time": 8986
+    },
+    {
+     "character": "Toad",
+     "time": 9331
+    },
+    {
+     "character": "Toad",
+     "time": 9363
+    },
+    {
+     "character": "Toad",
+     "time": 9395
+    },
+    {
+     "character": "Toad",
+     "time": 9396
+    }
+   ],
+   "lap": {
+    "character": "Toad",
+    "time": 2918
+   }
+  },
+  {
+   "track": "Yoshi Desert",
+   "extra": false,
+   "cup": "Star",
+   "top": [
+    {
+     "character": null,
+     "time": 9400
+    },
+    {
+     "character": null,
+     "time": 12400
+    },
+    {
+     "character": null,
+     "time": 15400
+    },
+    {
+     "character": null,
+     "time": 18400
+    },
+    {
+     "character": null,
+     "time": 21400
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 3100
+   }
+  },
+  {
+   "track": "Bowser Castle 3",
+   "extra": false,
+   "cup": "Star",
+   "top": [
+    {
+     "character": null,
+     "time": 10200
+    },
+    {
+     "character": null,
+     "time": 13200
+    },
+    {
+     "character": null,
+     "time": 16200
+    },
+    {
+     "character": null,
+     "time": 19200
+    },
+    {
+     "character": null,
+     "time": 22200
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 3400
+   }
+  },
+  {
+   "track": "Lakeside Park",
+   "extra": false,
+   "cup": "Special",
+   "top": [
+    {
+     "character": null,
+     "time": 9400
+    },
+    {
+     "character": null,
+     "time": 12400
+    },
+    {
+     "character": null,
+     "time": 15400
+    },
+    {
+     "character": null,
+     "time": 18400
+    },
+    {
+     "character": null,
+     "time": 21400
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 3100
+   }
+  },
+  {
+   "track": "Broken Pier",
+   "extra": false,
+   "cup": "Special",
+   "top": [
+    {
+     "character": null,
+     "time": 8400
+    },
+    {
+     "character": null,
+     "time": 11400
+    },
+    {
+     "character": null,
+     "time": 14400
+    },
+    {
+     "character": null,
+     "time": 17400
+    },
+    {
+     "character": null,
+     "time": 20400
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 2800
+   }
+  },
+  {
+   "track": "Bowser Castle 4",
+   "extra": false,
+   "cup": "Special",
+   "top": [
+    {
+     "character": null,
+     "time": 12100
+    },
+    {
+     "character": null,
+     "time": 15100
+    },
+    {
+     "character": null,
+     "time": 18100
+    },
+    {
+     "character": null,
+     "time": 21100
+    },
+    {
+     "character": null,
+     "time": 24100
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 4000
+   }
+  },
+  {
+   "track": "Rainbow Road",
+   "extra": false,
+   "cup": "Special",
+   "top": [
+    {
+     "character": null,
+     "time": 9500
+    },
+    {
+     "character": null,
+     "time": 12500
+    },
+    {
+     "character": null,
+     "time": 15500
+    },
+    {
+     "character": null,
+     "time": 18500
+    },
+    {
+     "character": null,
+     "time": 21500
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 3100
+   }
+  },
+  {
+   "track": "Mario Circuit 1",
+   "extra": true,
+   "cup": "Mushroom",
+   "top": [
+    {
+     "character": null,
+     "time": 6400
+    },
+    {
+     "character": null,
+     "time": 9400
+    },
+    {
+     "character": null,
+     "time": 12400
+    },
+    {
+     "character": null,
+     "time": 15400
+    },
+    {
+     "character": null,
+     "time": 18400
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1300
+   }
+  },
+  {
+   "track": "Donut Plains 1",
+   "extra": true,
+   "cup": "Mushroom",
+   "top": [
+    {
+     "character": null,
+     "time": 8500
+    },
+    {
+     "character": null,
+     "time": 11500
+    },
+    {
+     "character": null,
+     "time": 14500
+    },
+    {
+     "character": null,
+     "time": 17500
+    },
+    {
+     "character": null,
+     "time": 20500
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1700
+   }
+  },
+  {
+   "track": "Ghost Valley 1",
+   "extra": true,
+   "cup": "Mushroom",
+   "top": [
+    {
+     "character": null,
+     "time": 7300
+    },
+    {
+     "character": null,
+     "time": 10300
+    },
+    {
+     "character": null,
+     "time": 13300
+    },
+    {
+     "character": null,
+     "time": 16300
+    },
+    {
+     "character": null,
+     "time": 19300
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1500
+   }
+  },
+  {
+   "track": "Bowser Castle 1",
+   "extra": true,
+   "cup": "Mushroom",
+   "top": [
+    {
+     "character": null,
+     "time": 10400
+    },
+    {
+     "character": null,
+     "time": 13400
+    },
+    {
+     "character": null,
+     "time": 16400
+    },
+    {
+     "character": null,
+     "time": 19400
+    },
+    {
+     "character": null,
+     "time": 22400
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 2100
+   }
+  },
+  {
+   "track": "Mario Circuit 2",
+   "extra": true,
+   "cup": "Flower",
+   "top": [
+    {
+     "character": null,
+     "time": 8100
+    },
+    {
+     "character": null,
+     "time": 11100
+    },
+    {
+     "character": null,
+     "time": 14100
+    },
+    {
+     "character": null,
+     "time": 17100
+    },
+    {
+     "character": null,
+     "time": 20100
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1600
+   }
+  },
+  {
+   "track": "Choco Island 1",
+   "extra": true,
+   "cup": "Flower",
+   "top": [
+    {
+     "character": null,
+     "time": 7100
+    },
+    {
+     "character": null,
+     "time": 10100
+    },
+    {
+     "character": null,
+     "time": 13100
+    },
+    {
+     "character": null,
+     "time": 16100
+    },
+    {
+     "character": null,
+     "time": 19100
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1400
+   }
+  },
+  {
+   "track": "Ghost Valley 2",
+   "extra": true,
+   "cup": "Flower",
+   "top": [
+    {
+     "character": null,
+     "time": 6900
+    },
+    {
+     "character": null,
+     "time": 9900
+    },
+    {
+     "character": null,
+     "time": 12900
+    },
+    {
+     "character": null,
+     "time": 15900
+    },
+    {
+     "character": null,
+     "time": 18900
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1400
+   }
+  },
+  {
+   "track": "Donut Plains 2",
+   "extra": true,
+   "cup": "Flower",
+   "top": [
+    {
+     "character": null,
+     "time": 10000
+    },
+    {
+     "character": null,
+     "time": 13000
+    },
+    {
+     "character": null,
+     "time": 16000
+    },
+    {
+     "character": null,
+     "time": 19000
+    },
+    {
+     "character": null,
+     "time": 22000
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 2000
+   }
+  },
+  {
+   "track": "Bowser Castle 2",
+   "extra": true,
+   "cup": "Lightning",
+   "top": [
+    {
+     "character": null,
+     "time": 11700
+    },
+    {
+     "character": null,
+     "time": 14700
+    },
+    {
+     "character": null,
+     "time": 17700
+    },
+    {
+     "character": null,
+     "time": 20700
+    },
+    {
+     "character": null,
+     "time": 23700
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 2400
+   }
+  },
+  {
+   "track": "Mario Circuit 3",
+   "extra": true,
+   "cup": "Lightning",
+   "top": [
+    {
+     "character": null,
+     "time": 9600
+    },
+    {
+     "character": null,
+     "time": 12600
+    },
+    {
+     "character": null,
+     "time": 15600
+    },
+    {
+     "character": null,
+     "time": 18600
+    },
+    {
+     "character": null,
+     "time": 21600
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1900
+   }
+  },
+  {
+   "track": "Koopa Beach 1",
+   "extra": true,
+   "cup": "Lightning",
+   "top": [
+    {
+     "character": null,
+     "time": 6500
+    },
+    {
+     "character": null,
+     "time": 9500
+    },
+    {
+     "character": null,
+     "time": 12500
+    },
+    {
+     "character": null,
+     "time": 15500
+    },
+    {
+     "character": null,
+     "time": 18500
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1300
+   }
+  },
+  {
+   "track": "Choco Island 2",
+   "extra": true,
+   "cup": "Lightning",
+   "top": [
+    {
+     "character": null,
+     "time": 7800
+    },
+    {
+     "character": null,
+     "time": 10800
+    },
+    {
+     "character": null,
+     "time": 13800
+    },
+    {
+     "character": null,
+     "time": 16800
+    },
+    {
+     "character": null,
+     "time": 19800
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1600
+   }
+  },
+  {
+   "track": "Vanilla Lake 1",
+   "extra": true,
+   "cup": "Star",
+   "top": [
+    {
+     "character": null,
+     "time": 6300
+    },
+    {
+     "character": null,
+     "time": 9300
+    },
+    {
+     "character": null,
+     "time": 12300
+    },
+    {
+     "character": null,
+     "time": 15300
+    },
+    {
+     "character": null,
+     "time": 18300
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1300
+   }
+  },
+  {
+   "track": "Bowser Castle 3",
+   "extra": true,
+   "cup": "Star",
+   "top": [
+    {
+     "character": null,
+     "time": 10900
+    },
+    {
+     "character": null,
+     "time": 13900
+    },
+    {
+     "character": null,
+     "time": 16900
+    },
+    {
+     "character": null,
+     "time": 19900
+    },
+    {
+     "character": null,
+     "time": 22900
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 2200
+   }
+  },
+  {
+   "track": "Mario Circuit 4",
+   "extra": true,
+   "cup": "Star",
+   "top": [
+    {
+     "character": null,
+     "time": 10700
+    },
+    {
+     "character": null,
+     "time": 13700
+    },
+    {
+     "character": null,
+     "time": 16700
+    },
+    {
+     "character": null,
+     "time": 19700
+    },
+    {
+     "character": null,
+     "time": 22700
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 2100
+   }
+  },
+  {
+   "track": "Donut Plains 3",
+   "extra": true,
+   "cup": "Star",
+   "top": [
+    {
+     "character": null,
+     "time": 8900
+    },
+    {
+     "character": null,
+     "time": 11900
+    },
+    {
+     "character": null,
+     "time": 14900
+    },
+    {
+     "character": null,
+     "time": 17900
+    },
+    {
+     "character": null,
+     "time": 20900
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1800
+   }
+  },
+  {
+   "track": "Koopa Beach 2",
+   "extra": true,
+   "cup": "Special",
+   "top": [
+    {
+     "character": null,
+     "time": 6200
+    },
+    {
+     "character": null,
+     "time": 9200
+    },
+    {
+     "character": null,
+     "time": 12200
+    },
+    {
+     "character": null,
+     "time": 15200
+    },
+    {
+     "character": null,
+     "time": 18200
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1200
+   }
+  },
+  {
+   "track": "Ghost Valley 3",
+   "extra": true,
+   "cup": "Special",
+   "top": [
+    {
+     "character": null,
+     "time": 9000
+    },
+    {
+     "character": null,
+     "time": 12000
+    },
+    {
+     "character": null,
+     "time": 15000
+    },
+    {
+     "character": null,
+     "time": 18000
+    },
+    {
+     "character": null,
+     "time": 21000
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1800
+   }
+  },
+  {
+   "track": "Vanilla Lake 2",
+   "extra": true,
+   "cup": "Special",
+   "top": [
+    {
+     "character": null,
+     "time": 6900
+    },
+    {
+     "character": null,
+     "time": 9900
+    },
+    {
+     "character": null,
+     "time": 12900
+    },
+    {
+     "character": null,
+     "time": 15900
+    },
+    {
+     "character": null,
+     "time": 18900
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 1400
+   }
+  },
+  {
+   "track": "Rainbow Road",
+   "extra": true,
+   "cup": "Special",
+   "top": [
+    {
+     "character": null,
+     "time": 10300
+    },
+    {
+     "character": null,
+     "time": 13300
+    },
+    {
+     "character": null,
+     "time": 16300
+    },
+    {
+     "character": null,
+     "time": 19300
+    },
+    {
+     "character": null,
+     "time": 22300
+    }
+   ],
+   "lap": {
+    "character": null,
+    "time": 2100
+   }
+  }
+ ],
+ "grand_prix": [
+  {
+   "cup": "Mushroom",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "1 star"
+   },
+   "100cc": {
+    "trophy": "gold",
+    "rank": "1 star"
+   },
+   "150cc": {
+    "trophy": "gold",
+    "rank": "B"
+   }
+  },
+  {
+   "cup": "Flower",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "2 stars"
+   },
+   "100cc": {
+    "trophy": "gold",
+    "rank": "2 stars"
+   },
+   "150cc": {
+    "trophy": null,
+    "rank": null
+   }
+  },
+  {
+   "cup": "Lightning",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "1 star"
+   },
+   "100cc": {
+    "trophy": "gold",
+    "rank": "1 star"
+   },
+   "150cc": {
+    "trophy": null,
+    "rank": null
+   }
+  },
+  {
+   "cup": "Star",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "2 stars"
+   },
+   "100cc": {
+    "trophy": "gold",
+    "rank": "A"
+   },
+   "150cc": {
+    "trophy": null,
+    "rank": null
+   }
+  },
+  {
+   "cup": "Special",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "1 star"
+   },
+   "100cc": {
+    "trophy": "gold",
+    "rank": "B"
+   },
+   "150cc": {
+    "trophy": null,
+    "rank": null
+   }
+  }
+ ],
+ "extra_grand_prix": [
+  {
+   "cup": "Mushroom",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "1 star",
+    "unlocked": true
+   },
+   "100cc": {
+    "trophy": "gold",
+    "rank": "2 stars",
+    "unlocked": true
+   },
+   "150cc": {
+    "trophy": null,
+    "rank": null,
+    "unlocked": false
+   }
+  },
+  {
+   "cup": "Flower",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "1 star",
+    "unlocked": true
+   },
+   "100cc": {
+    "trophy": "gold",
+    "rank": "1 star",
+    "unlocked": true
+   },
+   "150cc": {
+    "trophy": null,
+    "rank": null,
+    "unlocked": false
+   }
+  },
+  {
+   "cup": "Lightning",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "A",
+    "unlocked": true
+   },
+   "100cc": {
+    "trophy": "gold",
+    "rank": "A",
+    "unlocked": true
+   },
+   "150cc": {
+    "trophy": null,
+    "rank": null,
+    "unlocked": false
+   }
+  },
+  {
+   "cup": "Star",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "C",
+    "unlocked": true
+   },
+   "100cc": {
+    "trophy": "silver",
+    "rank": "E",
+    "unlocked": true
+   },
+   "150cc": {
+    "trophy": null,
+    "rank": null,
+    "unlocked": false
+   }
+  },
+  {
+   "cup": "Special",
+   "50cc": {
+    "trophy": "gold",
+    "rank": "C",
+    "unlocked": true
+   },
+   "100cc": {
+    "trophy": null,
+    "rank": null,
+    "unlocked": true
+   },
+   "150cc": {
+    "trophy": null,
+    "rank": null,
+    "unlocked": false
+   }
+  }
+ ],
+ "saved_grand_prix": false,
+ "ghosts": [
+  {
+   "slot": 0,
+   "character": "Toad",
+   "time": 5253,
+   "track": "Peach Circuit",
+   "extra": false,
+   "writes": 6
+  },
+  {
+   "slot": 1,
+   "character": "Peach",
+   "time": 6338,
+   "track": "Shy Guy Beach",
+   "extra": false,
+   "writes": 2
+  },
+  {
+   "slot": 2,
+   "character": "Peach",
+   "time": 8638,
+   "track": "Riverside Park",
+   "extra": false,
+   "writes": 1
+  },
+  {
+   "slot": 3,
+   "character": "Peach",
+   "time": 5161,
+   "track": "Bowser Castle 1",
+   "extra": false,
+   "writes": 1
+  },
+  {
+   "slot": 4,
+   "character": "Toad",
+   "time": 6683,
+   "track": "Mario Circuit",
+   "extra": false,
+   "writes": 2
+  },
+  {
+   "slot": 5,
+   "character": "Toad",
+   "time": 8391,
+   "track": "Luigi Circuit",
+   "extra": false,
+   "writes": 3
+  },
+  {
+   "slot": 6,
+   "character": "Peach",
+   "time": 7796,
+   "track": "Cheese Land",
+   "extra": false,
+   "writes": 2
+  },
+  {
+   "slot": 7,
+   "character": "Toad",
+   "time": 7718,
+   "track": "Bowser Castle 2",
+   "extra": false,
+   "writes": 3
+  },
+  {
+   "slot": 8,
+   "character": "Peach",
+   "time": 10760,
+   "track": "Snow Land",
+   "extra": false,
+   "writes": 1
+  },
+  {
+   "slot": 9,
+   "character": "Toad",
+   "time": 8986,
+   "track": "Ribbon Road",
+   "extra": false,
+   "writes": 1
+  }
+ ],
+ "history": [
+  {
+   "from": 89,
+   "to": 90,
+   "courses": [
+    "Sky Garden"
+   ],
+   "grand_prix": false
+  },
+  {
+   "from": 90,
+   "to": 92,
+   "courses": [],
+   "grand_prix": true
+  }
+ ]
+}

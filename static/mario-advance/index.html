@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Super Mario Advance</title><style>
+:root{--bg:#f2efe8;--card:#fffdf8;--ink:#23201c;--mute:#726a5e;--line:#dbd3c2;--accent:#c4321f;--gold:#2f6f62;--coin:#c98a06}
+@media (prefers-color-scheme:dark){:root{--bg:#12151a;--card:#1b1f26;--ink:#e6e2d8;--mute:#958f82;--line:#333945;--accent:#ff7a63;--gold:#63c3ad;--coin:#f0b429}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1080px;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.2}
+h1{font-size:2.8rem;margin:.1em 0}
+h2{font-size:1.8rem;margin:2.2em 0 .6em;border-bottom:3px double var(--accent);padding-bottom:.2em}
+h3{font-size:1.2rem;margin:1.8em 0 .4em;color:var(--gold)}
+a{color:var(--accent)}
+header{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--accent);border-radius:8px;padding:28px}
+.kicker{margin:0;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--mute)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 0}
+dl div{border-left:3px solid var(--gold);padding-left:10px}
+dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+dd{margin:0;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);margin:.6em 0;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top}
+thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.screens{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.screens figure{margin:0;width:min(480px,100%)}
+.screens img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
+figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
+.levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.level{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.level b{font-size:1.1rem}
+.level.done{border-left:6px solid var(--gold)}
+.level.here{border-left:6px solid var(--accent)}
+.level span{display:block;font-size:.8rem;color:var(--mute)}
+.level .coins{font-size:1.05rem;color:var(--coin);letter-spacing:.15em}
+details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
+pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
+code{font-size:.9em}
+</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Super Mario Advance</h1><dl><div><dt>Current level</dt><dd>2-2</dd></div><div><dt>Levels cleared</dt><dd>4 of 20</dd></div><div><dt>Ace Coins</dt><dd>15 of 100</dd></div><div><dt>Lives</dt><dd>5</dd></div><div><dt>Files used</dt><dd>1 of 3</dd></div><div><dt>Super Mario 2 top score</dt><dd>180,590</dd></div><div><dt>Mario Bros. top score</dt><dd>78,020</dd></div></dl><p class="kicker">Level, coins and lives are file A.</p></header>
+<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
+<h2>From the game</h2>
+<div class="screens"><figure><img src="screens/files.png" width="480" height="320" alt="File select: file A at World 2-2, and the Super Mario 2 top score"><figcaption>File select: file A at World 2-2, and the Super Mario 2 top score</figcaption></figure><figure><img src="screens/player.png" width="480" height="320" alt="Player select, with file A&#x27;s 5 lives"><figcaption>Player select, with file A&#x27;s 5 lives</figcaption></figure><figure><img src="screens/map.png" width="480" height="320" alt="File A&#x27;s level map. The current level, 2-2, blinks; the star marks all five Ace Coins"><figcaption>File A&#x27;s level map. The current level, 2-2, blinks; the star marks all five Ace Coins</figcaption></figure><figure><img src="screens/level.png" width="480" height="320" alt="Where file A picks up: World 2-2 with a score of 0"><figcaption>Where file A picks up: World 2-2 with a score of 0</figcaption></figure><figure><img src="screens/mariobros.png" width="480" height="320" alt="Mario Bros. Classic, the second game on the cartridge"><figcaption>Mario Bros. Classic, the second game on the cartridge</figcaption></figure></div>
+<p class="kicker">Screens © Nintendo</p>
+<h2 id="files">The files</h2>
+<div class="scroll"><table><thead><tr><th></th><th>File A</th><th>File B</th><th>File C</th></tr></thead><tbody><tr><td>Current level</td><td>2-2</td><td>new</td><td>new</td></tr><tr><td>Levels cleared</td><td>4 of 20</td><td>new</td><td>new</td></tr><tr><td>Game cleared</td><td>not yet</td><td>new</td><td>new</td></tr><tr><td>Score</td><td>0</td><td>new</td><td>new</td></tr><tr><td>Lives</td><td>5</td><td>new</td><td>new</td></tr><tr><td>Ace Coins</td><td>15 of 100</td><td>new</td><td>new</td></tr><tr><td>Yoshi Eggs</td><td>0 of 40</td><td>new</td><td>new</td></tr></tbody></table></div>
+<h2 id="file-a">File A</h2>
+<h3>Level by level</h3>
+<p>One card per level. Filled dots are Ace Coins collected, in the game&#x27;s own numbering of each level&#x27;s five.</p>
+<div class="levels"><div class="level done"><b>1-1</b><span>cleared</span><span class="coins" title="3 of 5 Ace Coins">●●●○○</span></div><div class="level done"><b>1-2</b><span>cleared</span><span class="coins" title="4 of 5 Ace Coins">●●●●○</span></div><div class="level done"><b>1-3</b><span>cleared</span><span class="coins" title="1 of 5 Ace Coins">○●○○○</span></div><div class="level done"><b>2-1</b><span>cleared</span><span class="coins" title="5 of 5 Ace Coins">●●●●●</span></div><div class="level here"><b>2-2</b><span>current</span><span class="coins" title="2 of 5 Ace Coins">○○●●○</span></div><div class="level"><b>2-3</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>3-1</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>3-2</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>3-3</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>4-1</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>4-2</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>4-3</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>5-1</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>5-2</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>5-3</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>6-1</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>6-2</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>6-3</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>7-1</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div><div class="level"><b>7-2</b><span>not cleared</span><span class="coins" title="0 of 5 Ace Coins">○○○○○</span></div></div>
+<p>2-2 is not cleared, but 2 of its Ace Coins are already saved, so it has been played.</p>
+<h3>By world</h3>
+<div class="scroll"><table><thead><tr><th>World</th><th>Cleared</th><th>Ace Coins</th><th>Yoshi Eggs</th></tr></thead><tbody><tr><td>World 1</td><td>3 of 3</td><td>8 of 15</td><td>0 of 6</td></tr><tr><td>World 2</td><td>1 of 3</td><td>7 of 15</td><td>0 of 6</td></tr><tr><td>World 3</td><td>0 of 3</td><td>0 of 15</td><td>0 of 6</td></tr><tr><td>World 4</td><td>0 of 3</td><td>0 of 15</td><td>0 of 6</td></tr><tr><td>World 5</td><td>0 of 3</td><td>0 of 15</td><td>0 of 6</td></tr><tr><td>World 6</td><td>0 of 3</td><td>0 of 15</td><td>0 of 6</td></tr><tr><td>World 7</td><td>0 of 2</td><td>0 of 10</td><td>0 of 4</td></tr></tbody></table></div>
+<p>All five Ace Coins: 2-1.</p>
+<h3>Who did the clearing</h3>
+<div class="scroll"><table><thead><tr><th>Character</th><th>Levels cleared</th><th>Share</th></tr></thead><tbody><tr><td>Luigi</td><td>2</td><td>50%</td></tr><tr><td>Peach</td><td>1</td><td>25%</td></tr><tr><td>Toad</td><td>1</td><td>25%</td></tr><tr><td>Mario</td><td>0</td><td>0%</td></tr></tbody></table></div>
+<p>Luigi leads with 2 levels. Mario has cleared none. The game shows these counts in its ending.</p>
+<h3>What is left</h3>
+<div class="scroll"><table><thead><tr><th>What</th><th>Count</th><th>Where</th></tr></thead><tbody><tr><td>Levels to clear</td><td>16</td><td>2-2 to 7-2</td></tr><tr><td>Ace Coins to collect</td><td>85</td><td>In cleared levels: 1-1 (2), 1-2 (1) and 1-3 (4). The rest are in levels not yet cleared.</td></tr><tr><td>Yoshi Eggs to find</td><td>40</td><td>The Yoshi Challenge opens once 7-2 is cleared.</td></tr></tbody></table></div>
+<h2 id="shared">Shared by every file</h2>
+<div class="scroll"><table><thead><tr><th>Record</th><th>Value</th><th>On a new cartridge</th></tr></thead><tbody><tr><td>Super Mario 2 top score</td><td>180,590</td><td>100,000</td></tr><tr><td>Mario Bros. Classic top score</td><td>78,020</td><td>20,000</td></tr><tr><td>Mario Bros. Classic highest phase reached</td><td>12</td><td>3</td></tr></tbody></table></div>
+<h2 id="bytes">Every byte</h2>
+<p>All 512 bytes of the save, by what they are.</p>
+<div class="scroll"><table><thead><tr><th>Kind</th><th>Bytes</th><th>Share</th></tr></thead><tbody><tr><td>Progress, decoded in this report</td><td>105</td><td>20.5%</td></tr><tr><td>Text marker and checksums</td><td>12</td><td>2.3%</td></tr><tr><td>Second copy of the above</td><td>136</td><td>26.6%</td></tr><tr><td>Inside a record, never read by the game</td><td>35</td><td>6.8%</td></tr><tr><td>Never written by the game</td><td>224</td><td>43.8%</td></tr><tr><td>Not identified</td><td>0</td><td>0.0%</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Offset</th><th>Bytes</th><th>Content</th><th>Kind</th></tr></thead><tbody><tr><td>0x000</td><td>4</td><td>Header: the text AMAE</td><td>Text marker and checksums</td></tr><tr><td>0x004</td><td>2</td><td>Header: shared checksum</td><td>Text marker and checksums</td></tr><tr><td>0x006</td><td>6</td><td>Header: checksums of files A, B, C</td><td>Text marker and checksums</td></tr><tr><td>0x00C</td><td>4</td><td>Header: spare</td><td>Inside a record, never read by the game</td></tr><tr><td>0x010</td><td>4</td><td>Shared: Super Mario 2 top score</td><td>Progress, decoded in this report</td></tr><tr><td>0x014</td><td>4</td><td>Shared: Mario Bros. top score</td><td>Progress, decoded in this report</td></tr><tr><td>0x018</td><td>1</td><td>Shared: Mario Bros. highest phase</td><td>Progress, decoded in this report</td></tr><tr><td>0x019</td><td>7</td><td>Shared: spare</td><td>Inside a record, never read by the game</td></tr><tr><td>0x020</td><td>5</td><td>File A: Yoshi Egg flags</td><td>Progress, decoded in this report</td></tr><tr><td>0x025</td><td>3</td><td>File A: spare</td><td>Inside a record, never read by the game</td></tr><tr><td>0x028</td><td>4</td><td>File A: levels cleared per character</td><td>Progress, decoded in this report</td></tr><tr><td>0x02C</td><td>4</td><td>File A: score</td><td>Progress, decoded in this report</td></tr><tr><td>0x030</td><td>13</td><td>File A: Ace Coin flags</td><td>Progress, decoded in this report</td></tr><tr><td>0x03D</td><td>3</td><td>File A: cleared level flags</td><td>Progress, decoded in this report</td></tr><tr><td>0x040</td><td>2</td><td>File A: current level and lives</td><td>Progress, decoded in this report</td></tr><tr><td>0x042</td><td>1</td><td>File A: game cleared</td><td>Progress, decoded in this report</td></tr><tr><td>0x043</td><td>5</td><td>File A: spare</td><td>Inside a record, never read by the game</td></tr><tr><td>0x048</td><td>5</td><td>File B: Yoshi Egg flags</td><td>Progress, decoded in this report</td></tr><tr><td>0x04D</td><td>3</td><td>File B: spare</td><td>Inside a record, never read by the game</td></tr><tr><td>0x050</td><td>4</td><td>File B: levels cleared per character</td><td>Progress, decoded in this report</td></tr><tr><td>0x054</td><td>4</td><td>File B: score</td><td>Progress, decoded in this report</td></tr><tr><td>0x058</td><td>13</td><td>File B: Ace Coin flags</td><td>Progress, decoded in this report</td></tr><tr><td>0x065</td><td>3</td><td>File B: cleared level flags</td><td>Progress, decoded in this report</td></tr><tr><td>0x068</td><td>2</td><td>File B: current level and lives</td><td>Progress, decoded in this report</td></tr><tr><td>0x06A</td><td>1</td><td>File B: game cleared</td><td>Progress, decoded in this report</td></tr><tr><td>0x06B</td><td>5</td><td>File B: spare</td><td>Inside a record, never read by the game</td></tr><tr><td>0x070</td><td>5</td><td>File C: Yoshi Egg flags</td><td>Progress, decoded in this report</td></tr><tr><td>0x075</td><td>3</td><td>File C: spare</td><td>Inside a record, never read by the game</td></tr><tr><td>0x078</td><td>4</td><td>File C: levels cleared per character</td><td>Progress, decoded in this report</td></tr><tr><td>0x07C</td><td>4</td><td>File C: score</td><td>Progress, decoded in this report</td></tr><tr><td>0x080</td><td>13</td><td>File C: Ace Coin flags</td><td>Progress, decoded in this report</td></tr><tr><td>0x08D</td><td>3</td><td>File C: cleared level flags</td><td>Progress, decoded in this report</td></tr><tr><td>0x090</td><td>2</td><td>File C: current level and lives</td><td>Progress, decoded in this report</td></tr><tr><td>0x092</td><td>1</td><td>File C: game cleared</td><td>Progress, decoded in this report</td></tr><tr><td>0x093</td><td>5</td><td>File C: spare</td><td>Inside a record, never read by the game</td></tr><tr><td>0x098</td><td>16</td><td>Shared record, second copy</td><td>Second copy of the above</td></tr><tr><td>0x0A8</td><td>40</td><td>File A, second copy</td><td>Second copy of the above</td></tr><tr><td>0x0D0</td><td>40</td><td>File B, second copy</td><td>Second copy of the above</td></tr><tr><td>0x0F8</td><td>40</td><td>File C, second copy</td><td>Second copy of the above</td></tr><tr><td>0x120</td><td>224</td><td>Blocks 36 to 63</td><td>Never written by the game</td></tr></tbody></table></div>
+<h2 id="save">Save file</h2>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>File</td><td>sma.sav</td></tr><tr><td>Size</td><td>512 bytes</td></tr><tr><td>SHA-256</td><td>f258df5b14144bc97334d8aa3d66039504475848733f95364708b8280cbbd811</td></tr><tr><td>Shared record</td><td>both copies pass their checksum, identical</td></tr><tr><td>File A</td><td>both copies pass their checksum, identical</td></tr><tr><td>File B</td><td>both copies pass their checksum, identical</td></tr><tr><td>File C</td><td>both copies pass their checksum, identical</td></tr></tbody></table></div>
+<h2 id="appendix">Appendix: files and methodology</h2>
+<h3>Files</h3>
+<p>Everything for this report is in one folder. The game ROM is not included.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code>, <code>report.md</code></td>
+<td>The report.</td>
+</tr>
+<tr>
+<td><code>input/sma.sav</code></td>
+<td>The 512-byte cartridge save, as dumped from the cartridge with an Epilogue GB Operator.</td>
+</tr>
+<tr>
+<td><code>input/screen.json</code></td>
+<td>Values read from the game's own screens, compared with the decoding by <code>verify.py</code>.</td>
+</tr>
+<tr>
+<td><code>data/save.json</code></td>
+<td>Everything decoded from the save.</td>
+</tr>
+<tr>
+<td><code>decode.py</code></td>
+<td>Save to <code>data/save.json</code>.</td>
+</tr>
+<tr>
+<td><code>render.py</code></td>
+<td><code>data/save.json</code> and this file to the report.</td>
+</tr>
+<tr>
+<td><code>verify.py</code></td>
+<td>Checks on the decoding.</td>
+</tr>
+<tr>
+<td><code>account.py</code>, <code>data/coverage.json</code></td>
+<td>What every byte of the save is.</td>
+</tr>
+<tr>
+<td><code>screens/</code>, <code>screens.py</code>, <code>emu.c</code></td>
+<td>The screenshots, the script that captures them, and the small mGBA driver it uses.</td>
+</tr>
+<tr>
+<td><code>tool/</code></td>
+<td>A browser page that builds this report from any save, running <code>decode.py</code> and <code>render.py</code> with <a href="https://pyodide.org">Pyodide</a>. The save stays in the browser.</td>
+</tr>
+<tr>
+<td><code>README.md</code></td>
+<td>How to run the scripts.</td>
+</tr>
+</tbody>
+</table>
+<p>To rebuild the screenshots, build the driver with <code>cc -O2 emu.c -o emu -lmgba</code>, then run
+<code>uv run screens.py --rom /path/to/game.gba --emu ./emu</code>.</p>
+<p>ROM used: Super Mario Advance (USA, Europe), game code <code>AMAE</code>, SHA-1
+<code>f071d45d8f5cb05b48d7d2b804c6cb6a79ad96fb</code>, SHA-256
+<code>d29dec02caacbf449e2a93c6042258b0669542e102eb0e6fd0eb92a5411e0244</code>.</p>
+<h3>Sources and how the layout was found</h3>
+<p><a href="https://github.com/Normmatt/sma">Normmatt/sma</a> (commit <code>6b08ba8</code>, January 2019) is a disassembly
+that rebuilds this exact ROM. It is not a decompilation: functions and variables are unnamed. It
+supplied function boundaries and RAM symbols. The layout came from reading the machine code:</p>
+<ul>
+<li>the EEPROM library (<code>EEPROM_V120</code>) at <code>0x080B68F8</code> to <code>0x080B6C5C</code>,</li>
+<li>the routines that load, check, repair and write the save, <code>0x0802687C</code> to <code>0x08028764</code>,</li>
+<li>the code that uses the values: the file select screen (<code>0x08002E70</code>), the Mario Bros. record
+  (<code>0x0800D158</code>), Yoshi Egg and level-clear updates (<code>0x0803B5A0</code>, <code>0x0804D458</code>), the ending
+  (<code>0x0805369C</code>) and its character tally (<code>0x08055F3C</code>).</li>
+</ul>
+<p>The <a href="https://datacrystal.tcrf.net/wiki/Super_Mario_Advance/RAM_map">Data Crystal RAM map</a> agrees on
+the score and current level addresses. No save editor or published save layout was found.</p>
+<h3>Save layout</h3>
+<p>The cartridge has a 4 Kbit EEPROM: 64 blocks of 8 bytes. A dump holds each block in reverse order
+of the game's memory, so the first eight bytes read <code>....EAMA</code> in the file and <code>AMAE....</code> in the game.
+Offsets below are in the game's order. Numbers are little-endian.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x000</code></td>
+<td>The text <code>AMAE</code>.</td>
+</tr>
+<tr>
+<td><code>0x004</code></td>
+<td>Checksum of the shared record, then of files A, B and C: 16 bits each, the plain sum of the record's bytes.</td>
+</tr>
+<tr>
+<td><code>0x010</code>, <code>0x098</code></td>
+<td>Shared record, 16 bytes, two copies.</td>
+</tr>
+<tr>
+<td><code>0x020</code>, <code>0x0A8</code></td>
+<td>File A, 40 bytes, two copies.</td>
+</tr>
+<tr>
+<td><code>0x048</code>, <code>0x0D0</code></td>
+<td>File B.</td>
+</tr>
+<tr>
+<td><code>0x070</code>, <code>0x0F8</code></td>
+<td>File C.</td>
+</tr>
+<tr>
+<td><code>0x120</code></td>
+<td>Never written.</td>
+</tr>
+</tbody>
+</table>
+<p>The game uses the first copy that matches its checksum, then the second.</p>
+<table>
+<thead>
+<tr>
+<th>Offset in the shared record</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x0</code>, <code>0x4</code></td>
+<td>Super Mario 2 top score (stored as a tenth of what is shown), Mario Bros. top score.</td>
+</tr>
+<tr>
+<td><code>0x8</code></td>
+<td>Highest Mario Bros. phase reached.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Offset in a file</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x00</code></td>
+<td>Yoshi Eggs: 2 bits per level, lowest bit first.</td>
+</tr>
+<tr>
+<td><code>0x08</code></td>
+<td>Levels cleared by Mario, Peach, Toad and Luigi, one byte each, capped at 99.</td>
+</tr>
+<tr>
+<td><code>0x0C</code></td>
+<td>Score, stored as a tenth of what is shown.</td>
+</tr>
+<tr>
+<td><code>0x10</code></td>
+<td>Ace Coins: 5 bits per level.</td>
+</tr>
+<tr>
+<td><code>0x1D</code></td>
+<td>Cleared levels: 1 bit per level.</td>
+</tr>
+<tr>
+<td><code>0x20</code>, <code>0x21</code></td>
+<td>Current level (0 is 1-1, 19 is 7-2) and lives.</td>
+</tr>
+<tr>
+<td><code>0x22</code></td>
+<td>Game cleared.</td>
+</tr>
+</tbody>
+</table>
+<p>The ending code is a good cross-check of the three bit fields: it sets egg bit 38, coin bits 95 to
+99 and cleared bit 19, which are exactly where the twentieth level falls.</p>
+<h3>Checks</h3>
+<ul>
+<li>All checksums pass and each second copy is identical.</li>
+<li>Loaded in mGBA, the game's working copy of the save is byte for byte the dump with each block reversed.</li>
+<li>The file select, player select, level map and level card screens show the decoded values
+  (<code>input/screen.json</code>).</li>
+<li>Edited copies of the save, checksums fixed: the game showed the new lives, score, current level, top
+  score, cleared levels, starred levels, a second file, and, with the cleared flag set, the Yoshi
+  Challenge with eggs in the expected places.</li>
+<li>With the first copy of a record damaged, the game loaded the second.</li>
+<li>In memory, Mario Bros. Classic had the decoded top score, and its phase counter read 1 in phase 1.</li>
+<li>File A's per-character counts add up to its levels cleared.</li>
+</ul>
+<h3>Confidence and gaps</h3>
+<ul>
+<li><strong>Which character is which count</strong> is inferred. The game numbers its characters Mario, Peach, Toad,
+  Luigi (read from memory on the player select screen) and the four counts are in one block of four.
+  The ending that displays them was not reached, and the code that adds to them was not found.</li>
+<li><strong>Mario Bros. records</strong> were not seen on a screen. They rest on the writing routine and on memory.</li>
+<li><strong>Ace Coin numbers</strong> are bit positions. Which coin in a level each bit stands for was not traced.</li>
+<li>The save holds no play time, date or name, and nothing about a level in progress beyond its Ace Coins.
+  It does not record how the last session ended.</li>
+</ul></body></html>
