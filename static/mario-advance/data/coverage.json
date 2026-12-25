@@ -1,0 +1,300 @@
+{
+ "kinds": {
+  "progress": "Progress, decoded in this report",
+  "check": "Text marker and checksums",
+  "copy": "Second copy of the above",
+  "padding": "Inside a record, never read by the game",
+  "unwritten": "Never written by the game",
+  "unknown": "Not identified"
+ },
+ "totals": {
+  "progress": 105,
+  "check": 12,
+  "copy": 136,
+  "padding": 35,
+  "unwritten": 224,
+  "unknown": 0
+ },
+ "regions": [
+  {
+   "at": 0,
+   "bytes": 4,
+   "kind": "check",
+   "name": "Header: the text AMAE",
+   "non_blank": 4
+  },
+  {
+   "at": 4,
+   "bytes": 2,
+   "kind": "check",
+   "name": "Header: shared checksum",
+   "non_blank": 2
+  },
+  {
+   "at": 6,
+   "bytes": 6,
+   "kind": "check",
+   "name": "Header: checksums of files A, B, C",
+   "non_blank": 2
+  },
+  {
+   "at": 12,
+   "bytes": 4,
+   "kind": "padding",
+   "name": "Header: spare",
+   "non_blank": 0
+  },
+  {
+   "at": 16,
+   "bytes": 4,
+   "kind": "progress",
+   "name": "Shared: Super Mario 2 top score",
+   "non_blank": 2
+  },
+  {
+   "at": 20,
+   "bytes": 4,
+   "kind": "progress",
+   "name": "Shared: Mario Bros. top score",
+   "non_blank": 3
+  },
+  {
+   "at": 24,
+   "bytes": 1,
+   "kind": "progress",
+   "name": "Shared: Mario Bros. highest phase",
+   "non_blank": 1
+  },
+  {
+   "at": 25,
+   "bytes": 7,
+   "kind": "padding",
+   "name": "Shared: spare",
+   "non_blank": 0
+  },
+  {
+   "at": 32,
+   "bytes": 5,
+   "kind": "progress",
+   "name": "File A: Yoshi Egg flags",
+   "non_blank": 0
+  },
+  {
+   "at": 37,
+   "bytes": 3,
+   "kind": "padding",
+   "name": "File A: spare",
+   "non_blank": 0
+  },
+  {
+   "at": 40,
+   "bytes": 4,
+   "kind": "progress",
+   "name": "File A: levels cleared per character",
+   "non_blank": 3
+  },
+  {
+   "at": 44,
+   "bytes": 4,
+   "kind": "progress",
+   "name": "File A: score",
+   "non_blank": 0
+  },
+  {
+   "at": 48,
+   "bytes": 13,
+   "kind": "progress",
+   "name": "File A: Ace Coin flags",
+   "non_blank": 3
+  },
+  {
+   "at": 61,
+   "bytes": 3,
+   "kind": "progress",
+   "name": "File A: cleared level flags",
+   "non_blank": 1
+  },
+  {
+   "at": 64,
+   "bytes": 2,
+   "kind": "progress",
+   "name": "File A: current level and lives",
+   "non_blank": 2
+  },
+  {
+   "at": 66,
+   "bytes": 1,
+   "kind": "progress",
+   "name": "File A: game cleared",
+   "non_blank": 0
+  },
+  {
+   "at": 67,
+   "bytes": 5,
+   "kind": "padding",
+   "name": "File A: spare",
+   "non_blank": 0
+  },
+  {
+   "at": 72,
+   "bytes": 5,
+   "kind": "progress",
+   "name": "File B: Yoshi Egg flags",
+   "non_blank": 0
+  },
+  {
+   "at": 77,
+   "bytes": 3,
+   "kind": "padding",
+   "name": "File B: spare",
+   "non_blank": 0
+  },
+  {
+   "at": 80,
+   "bytes": 4,
+   "kind": "progress",
+   "name": "File B: levels cleared per character",
+   "non_blank": 0
+  },
+  {
+   "at": 84,
+   "bytes": 4,
+   "kind": "progress",
+   "name": "File B: score",
+   "non_blank": 0
+  },
+  {
+   "at": 88,
+   "bytes": 13,
+   "kind": "progress",
+   "name": "File B: Ace Coin flags",
+   "non_blank": 0
+  },
+  {
+   "at": 101,
+   "bytes": 3,
+   "kind": "progress",
+   "name": "File B: cleared level flags",
+   "non_blank": 0
+  },
+  {
+   "at": 104,
+   "bytes": 2,
+   "kind": "progress",
+   "name": "File B: current level and lives",
+   "non_blank": 0
+  },
+  {
+   "at": 106,
+   "bytes": 1,
+   "kind": "progress",
+   "name": "File B: game cleared",
+   "non_blank": 0
+  },
+  {
+   "at": 107,
+   "bytes": 5,
+   "kind": "padding",
+   "name": "File B: spare",
+   "non_blank": 0
+  },
+  {
+   "at": 112,
+   "bytes": 5,
+   "kind": "progress",
+   "name": "File C: Yoshi Egg flags",
+   "non_blank": 0
+  },
+  {
+   "at": 117,
+   "bytes": 3,
+   "kind": "padding",
+   "name": "File C: spare",
+   "non_blank": 0
+  },
+  {
+   "at": 120,
+   "bytes": 4,
+   "kind": "progress",
+   "name": "File C: levels cleared per character",
+   "non_blank": 0
+  },
+  {
+   "at": 124,
+   "bytes": 4,
+   "kind": "progress",
+   "name": "File C: score",
+   "non_blank": 0
+  },
+  {
+   "at": 128,
+   "bytes": 13,
+   "kind": "progress",
+   "name": "File C: Ace Coin flags",
+   "non_blank": 0
+  },
+  {
+   "at": 141,
+   "bytes": 3,
+   "kind": "progress",
+   "name": "File C: cleared level flags",
+   "non_blank": 0
+  },
+  {
+   "at": 144,
+   "bytes": 2,
+   "kind": "progress",
+   "name": "File C: current level and lives",
+   "non_blank": 0
+  },
+  {
+   "at": 146,
+   "bytes": 1,
+   "kind": "progress",
+   "name": "File C: game cleared",
+   "non_blank": 0
+  },
+  {
+   "at": 147,
+   "bytes": 5,
+   "kind": "padding",
+   "name": "File C: spare",
+   "non_blank": 0
+  },
+  {
+   "at": 152,
+   "bytes": 16,
+   "kind": "copy",
+   "name": "Shared record, second copy",
+   "non_blank": 6
+  },
+  {
+   "at": 168,
+   "bytes": 40,
+   "kind": "copy",
+   "name": "File A, second copy",
+   "non_blank": 9
+  },
+  {
+   "at": 208,
+   "bytes": 40,
+   "kind": "copy",
+   "name": "File B, second copy",
+   "non_blank": 0
+  },
+  {
+   "at": 248,
+   "bytes": 40,
+   "kind": "copy",
+   "name": "File C, second copy",
+   "non_blank": 0
+  },
+  {
+   "at": 288,
+   "bytes": 224,
+   "kind": "unwritten",
+   "name": "Blocks 36 to 63",
+   "non_blank": 0
+  }
+ ]
+}

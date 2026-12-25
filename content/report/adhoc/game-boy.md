@@ -100,6 +100,12 @@ Two save files. The finished one is cleared with 51% of the items and about 5 ho
 
 The [full Fusion report](/metroid-fusion/) covers each file's equipment, tanks, visited map and story progress.
 
+## Super Mario Advance
+
+One file of three in use, stopped at World 2-2: 4 of 20 levels cleared and 15 of 100 Ace Coins. The top scores are 180,590 in Super Mario 2 and 78,020 in Mario Bros. Classic.
+
+The [full Super Mario Advance report](/mario-advance/) covers each level, which character cleared how many, and what is left.
+
 ## Fire Emblem: The Sacred Stones
 
 Three save files. Ephraim's route is finished on Normal in 25 hours 29 minutes, and two more files are at chapter 10.
