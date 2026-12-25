@@ -1,0 +1,724 @@
+{
+ "kinds": {
+  "progress": "Progress and records, decoded in this report",
+  "check": "Checksums, written flags and the game's name",
+  "default": "Text or values the game copies from its ROM, unchanged",
+  "ignored": "Written when the game saves, ignored or zeroed when it loads",
+  "unused": "Cleared or never written by the game",
+  "unknown": "Read back by the game, meaning not established"
+ },
+ "totals": {
+  "progress": {
+   "bytes": 628,
+   "non_blank": 344
+  },
+  "check": {
+   "bytes": 30,
+   "non_blank": 30
+  },
+  "default": {
+   "bytes": 4653,
+   "non_blank": 898
+  },
+  "ignored": {
+   "bytes": 48,
+   "non_blank": 16
+  },
+  "unused": {
+   "bytes": 2817,
+   "non_blank": 0
+  },
+  "unknown": {
+   "bytes": 16,
+   "non_blank": 16
+  }
+ },
+ "regions": [
+  {
+   "offset": 0,
+   "length": 256,
+   "kind": "unused",
+   "name": "Before the first file",
+   "non_blank": 0
+  },
+  {
+   "offset": 256,
+   "length": 2,
+   "kind": "progress",
+   "name": "Original file 1: level and hard mode",
+   "non_blank": 1
+  },
+  {
+   "offset": 258,
+   "length": 4,
+   "kind": "ignored",
+   "name": "Original file 1: score and coins",
+   "non_blank": 0
+  },
+  {
+   "offset": 262,
+   "length": 3,
+   "kind": "progress",
+   "name": "Original file 1: lives, clear state, furthest hard level",
+   "non_blank": 1
+  },
+  {
+   "offset": 265,
+   "length": 8,
+   "kind": "ignored",
+   "name": "Original file 1: screen, vine room bytes, size, fire",
+   "non_blank": 2
+  },
+  {
+   "offset": 273,
+   "length": 4,
+   "kind": "progress",
+   "name": "Original file 1: cleared levels",
+   "non_blank": 4
+  },
+  {
+   "offset": 277,
+   "length": 3,
+   "kind": "default",
+   "name": "Original file 1: Super Players high score",
+   "non_blank": 2
+  },
+  {
+   "offset": 280,
+   "length": 3,
+   "kind": "check",
+   "name": "Original file 1: written flag and checksum",
+   "non_blank": 3
+  },
+  {
+   "offset": 283,
+   "length": 37,
+   "kind": "unused",
+   "name": "Original file 1: padding",
+   "non_blank": 0
+  },
+  {
+   "offset": 320,
+   "length": 2,
+   "kind": "progress",
+   "name": "Original file 2: level and hard mode",
+   "non_blank": 1
+  },
+  {
+   "offset": 322,
+   "length": 4,
+   "kind": "ignored",
+   "name": "Original file 2: score and coins",
+   "non_blank": 1
+  },
+  {
+   "offset": 326,
+   "length": 3,
+   "kind": "progress",
+   "name": "Original file 2: lives, clear state, furthest hard level",
+   "non_blank": 2
+  },
+  {
+   "offset": 329,
+   "length": 8,
+   "kind": "ignored",
+   "name": "Original file 2: screen, vine room bytes, size, fire",
+   "non_blank": 5
+  },
+  {
+   "offset": 337,
+   "length": 4,
+   "kind": "progress",
+   "name": "Original file 2: cleared levels",
+   "non_blank": 4
+  },
+  {
+   "offset": 341,
+   "length": 3,
+   "kind": "default",
+   "name": "Original file 2: Super Players high score",
+   "non_blank": 2
+  },
+  {
+   "offset": 344,
+   "length": 3,
+   "kind": "check",
+   "name": "Original file 2: written flag and checksum",
+   "non_blank": 3
+  },
+  {
+   "offset": 347,
+   "length": 37,
+   "kind": "unused",
+   "name": "Original file 2: padding",
+   "non_blank": 0
+  },
+  {
+   "offset": 384,
+   "length": 2,
+   "kind": "progress",
+   "name": "Original file 3: level and hard mode",
+   "non_blank": 1
+  },
+  {
+   "offset": 386,
+   "length": 4,
+   "kind": "ignored",
+   "name": "Original file 3: score and coins",
+   "non_blank": 3
+  },
+  {
+   "offset": 390,
+   "length": 3,
+   "kind": "progress",
+   "name": "Original file 3: lives, clear state, furthest hard level",
+   "non_blank": 1
+  },
+  {
+   "offset": 393,
+   "length": 8,
+   "kind": "ignored",
+   "name": "Original file 3: screen, vine room bytes, size, fire",
+   "non_blank": 1
+  },
+  {
+   "offset": 401,
+   "length": 4,
+   "kind": "progress",
+   "name": "Original file 3: cleared levels",
+   "non_blank": 2
+  },
+  {
+   "offset": 405,
+   "length": 3,
+   "kind": "default",
+   "name": "Original file 3: Super Players high score",
+   "non_blank": 2
+  },
+  {
+   "offset": 408,
+   "length": 3,
+   "kind": "check",
+   "name": "Original file 3: written flag and checksum",
+   "non_blank": 3
+  },
+  {
+   "offset": 411,
+   "length": 37,
+   "kind": "unused",
+   "name": "Original file 3: padding",
+   "non_blank": 0
+  },
+  {
+   "offset": 448,
+   "length": 2,
+   "kind": "progress",
+   "name": "For Super Players: level and hard mode",
+   "non_blank": 1
+  },
+  {
+   "offset": 450,
+   "length": 4,
+   "kind": "ignored",
+   "name": "For Super Players: score and coins",
+   "non_blank": 3
+  },
+  {
+   "offset": 454,
+   "length": 3,
+   "kind": "progress",
+   "name": "For Super Players: lives, clear state, furthest hard level",
+   "non_blank": 1
+  },
+  {
+   "offset": 457,
+   "length": 8,
+   "kind": "ignored",
+   "name": "For Super Players: screen, vine room bytes, size, fire",
+   "non_blank": 1
+  },
+  {
+   "offset": 465,
+   "length": 4,
+   "kind": "progress",
+   "name": "For Super Players: cleared levels",
+   "non_blank": 1
+  },
+  {
+   "offset": 469,
+   "length": 3,
+   "kind": "progress",
+   "name": "For Super Players: Super Players high score",
+   "non_blank": 2
+  },
+  {
+   "offset": 472,
+   "length": 3,
+   "kind": "check",
+   "name": "For Super Players: written flag and checksum",
+   "non_blank": 3
+  },
+  {
+   "offset": 475,
+   "length": 37,
+   "kind": "unused",
+   "name": "For Super Players: padding",
+   "non_blank": 0
+  },
+  {
+   "offset": 512,
+   "length": 170,
+   "kind": "progress",
+   "name": "Ranking: names, scores, levels, hard mode",
+   "non_blank": 150
+  },
+  {
+   "offset": 682,
+   "length": 3,
+   "kind": "check",
+   "name": "Ranking: written flag and checksum",
+   "non_blank": 3
+  },
+  {
+   "offset": 685,
+   "length": 192,
+   "kind": "progress",
+   "name": "Challenge: scores, red coins, medals",
+   "non_blank": 110
+  },
+  {
+   "offset": 877,
+   "length": 3,
+   "kind": "check",
+   "name": "Challenge: written flag and checksum",
+   "non_blank": 3
+  },
+  {
+   "offset": 880,
+   "length": 7,
+   "kind": "progress",
+   "name": "Challenge levels open and total score",
+   "non_blank": 3
+  },
+  {
+   "offset": 887,
+   "length": 4,
+   "kind": "unused",
+   "name": "Unlocks: unused",
+   "non_blank": 0
+  },
+  {
+   "offset": 891,
+   "length": 9,
+   "kind": "progress",
+   "name": "Modes open and album pictures",
+   "non_blank": 9
+  },
+  {
+   "offset": 900,
+   "length": 56,
+   "kind": "progress",
+   "name": "Calendar dates",
+   "non_blank": 20
+  },
+  {
+   "offset": 956,
+   "length": 2,
+   "kind": "unused",
+   "name": "Unlocks: unused",
+   "non_blank": 0
+  },
+  {
+   "offset": 958,
+   "length": 1,
+   "kind": "check",
+   "name": "Unlocks: written flag",
+   "non_blank": 1
+  },
+  {
+   "offset": 959,
+   "length": 1,
+   "kind": "progress",
+   "name": "Title screen picture",
+   "non_blank": 0
+  },
+  {
+   "offset": 960,
+   "length": 2,
+   "kind": "check",
+   "name": "Unlocks: checksum",
+   "non_blank": 2
+  },
+  {
+   "offset": 962,
+   "length": 48,
+   "kind": "unused",
+   "name": "Link error log, empty",
+   "non_blank": 0
+  },
+  {
+   "offset": 1010,
+   "length": 16,
+   "kind": "unknown",
+   "name": "You vs. Boo: player position at each record",
+   "non_blank": 16
+  },
+  {
+   "offset": 1026,
+   "length": 32,
+   "kind": "progress",
+   "name": "You vs. Boo: best times and Boo colours",
+   "non_blank": 17
+  },
+  {
+   "offset": 1058,
+   "length": 3,
+   "kind": "check",
+   "name": "You vs. Boo: written flag and checksum",
+   "non_blank": 3
+  },
+  {
+   "offset": 1061,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 0",
+   "non_blank": 28
+  },
+  {
+   "offset": 1169,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 1",
+   "non_blank": 26
+  },
+  {
+   "offset": 1277,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 2",
+   "non_blank": 30
+  },
+  {
+   "offset": 1385,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 3",
+   "non_blank": 26
+  },
+  {
+   "offset": 1493,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 4",
+   "non_blank": 28
+  },
+  {
+   "offset": 1601,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 5",
+   "non_blank": 25
+  },
+  {
+   "offset": 1709,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 6",
+   "non_blank": 29
+  },
+  {
+   "offset": 1817,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 7",
+   "non_blank": 22
+  },
+  {
+   "offset": 1925,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 8",
+   "non_blank": 25
+  },
+  {
+   "offset": 2033,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 9",
+   "non_blank": 28
+  },
+  {
+   "offset": 2141,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 10",
+   "non_blank": 28
+  },
+  {
+   "offset": 2249,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 11",
+   "non_blank": 29
+  },
+  {
+   "offset": 2357,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 12",
+   "non_blank": 28
+  },
+  {
+   "offset": 2465,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 13",
+   "non_blank": 28
+  },
+  {
+   "offset": 2573,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 14",
+   "non_blank": 18
+  },
+  {
+   "offset": 2681,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 15",
+   "non_blank": 24
+  },
+  {
+   "offset": 2789,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 16",
+   "non_blank": 28
+  },
+  {
+   "offset": 2897,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 17",
+   "non_blank": 29
+  },
+  {
+   "offset": 3005,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 18",
+   "non_blank": 25
+  },
+  {
+   "offset": 3113,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 19",
+   "non_blank": 30
+  },
+  {
+   "offset": 3221,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 20",
+   "non_blank": 29
+  },
+  {
+   "offset": 3329,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 21",
+   "non_blank": 25
+  },
+  {
+   "offset": 3437,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 22",
+   "non_blank": 28
+  },
+  {
+   "offset": 3545,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 23",
+   "non_blank": 26
+  },
+  {
+   "offset": 3653,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 24",
+   "non_blank": 25
+  },
+  {
+   "offset": 3761,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 25",
+   "non_blank": 13
+  },
+  {
+   "offset": 3869,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 26",
+   "non_blank": 10
+  },
+  {
+   "offset": 3977,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 27",
+   "non_blank": 6
+  },
+  {
+   "offset": 4085,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 28",
+   "non_blank": 36
+  },
+  {
+   "offset": 4193,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 29",
+   "non_blank": 38
+  },
+  {
+   "offset": 4301,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 30",
+   "non_blank": 10
+  },
+  {
+   "offset": 4409,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 31",
+   "non_blank": 12
+  },
+  {
+   "offset": 4517,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 32",
+   "non_blank": 30
+  },
+  {
+   "offset": 4625,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 33",
+   "non_blank": 7
+  },
+  {
+   "offset": 4733,
+   "length": 108,
+   "kind": "progress",
+   "name": "Caption 34",
+   "non_blank": 9
+  },
+  {
+   "offset": 4841,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 35",
+   "non_blank": 7
+  },
+  {
+   "offset": 4949,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 36",
+   "non_blank": 7
+  },
+  {
+   "offset": 5057,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 37",
+   "non_blank": 7
+  },
+  {
+   "offset": 5165,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 38",
+   "non_blank": 7
+  },
+  {
+   "offset": 5273,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 39",
+   "non_blank": 7
+  },
+  {
+   "offset": 5381,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 40",
+   "non_blank": 7
+  },
+  {
+   "offset": 5489,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 41",
+   "non_blank": 7
+  },
+  {
+   "offset": 5597,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 42",
+   "non_blank": 7
+  },
+  {
+   "offset": 5705,
+   "length": 108,
+   "kind": "default",
+   "name": "Caption 43",
+   "non_blank": 7
+  },
+  {
+   "offset": 5813,
+   "length": 1,
+   "kind": "check",
+   "name": "Captions: written flag",
+   "non_blank": 1
+  },
+  {
+   "offset": 5814,
+   "length": 1,
+   "kind": "unused",
+   "name": "After the captions",
+   "non_blank": 0
+  },
+  {
+   "offset": 5815,
+   "length": 14,
+   "kind": "progress",
+   "name": "Calendar marks",
+   "non_blank": 4
+  },
+  {
+   "offset": 5829,
+   "length": 5,
+   "kind": "check",
+   "name": "The text XAHYE",
+   "non_blank": 5
+  },
+  {
+   "offset": 5834,
+   "length": 2358,
+   "kind": "unused",
+   "name": "Never written",
+   "non_blank": 0
+  }
+ ]
+}

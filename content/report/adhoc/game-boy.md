@@ -26,6 +26,12 @@ Final Fantasy Tactics Advance: 95 hours of play, every story mission cleared, 19
 
 The [full FFTA report](/ffta/) covers the clan, each unit, missions, items and the world map, plus [how to pick the game back up](/ffta/#resume) and how the save was decoded.
 
+## Super Mario Bros. Deluxe
+
+One Game Boy Color cartridge. Six of the ten ranking places are TOM, led by 557,800. Challenge mode stands at 766,450, with every level opened by clearing it at some point.
+
+The [full Super Mario Bros. Deluxe report](/super-mario-bros-deluxe/) covers each file, the ranking, Challenge medals, Boo races, the album and the calendar.
+
 ## Castlevania: Circle of the Moon
 
 [Open the full Circle of the Moon report](/castlevania/circle-of-the-moon/), with the explored maps, stats, equipment, cards, items and uncollected pickups.

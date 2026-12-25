@@ -1,0 +1,834 @@
+{
+ "checks": {
+  "file0": true,
+  "file1": true,
+  "file2": true,
+  "file3": true,
+  "records": true,
+  "challenge": true,
+  "unlocks": true,
+  "boo": true
+ },
+ "files": [
+  {
+   "slot": 0,
+   "kind": "Original file 1",
+   "present": true,
+   "level": "8-4",
+   "hard_mode": false,
+   "lives": 5,
+   "clear_state": 0,
+   "cleared_levels": [
+    "1-1",
+    "1-2",
+    "1-3",
+    "1-4",
+    "2-1",
+    "2-2",
+    "2-3",
+    "2-4",
+    "3-1",
+    "3-2",
+    "3-3",
+    "3-4",
+    "4-1",
+    "8-1",
+    "8-2",
+    "8-3"
+   ],
+   "super_players_high_score": null,
+   "ignored": {
+    "score": 0,
+    "coins": 0,
+    "furthest_screen": 0,
+    "size": 0,
+    "fire": 0,
+    "vine_room_bytes": [
+     0,
+     0,
+     0,
+     55,
+     30
+    ]
+   }
+  },
+  {
+   "slot": 1,
+   "kind": "Original file 2",
+   "present": true,
+   "level": "1-1",
+   "hard_mode": true,
+   "lives": 5,
+   "clear_state": 1,
+   "cleared_levels": [
+    "1-1",
+    "4-1",
+    "7-1",
+    "7-2",
+    "7-3",
+    "7-4",
+    "8-1",
+    "8-2",
+    "8-3",
+    "8-4"
+   ],
+   "super_players_high_score": null,
+   "ignored": {
+    "score": 0,
+    "coins": 1,
+    "furthest_screen": 4,
+    "size": 0,
+    "fire": 0,
+    "vine_room_bytes": [
+     4,
+     29,
+     0,
+     55,
+     30
+    ]
+   }
+  },
+  {
+   "slot": 2,
+   "kind": "Original file 3",
+   "present": true,
+   "level": "1-3",
+   "hard_mode": false,
+   "lives": 3,
+   "clear_state": 0,
+   "cleared_levels": [
+    "1-1",
+    "1-2"
+   ],
+   "super_players_high_score": null,
+   "ignored": {
+    "score": 54300,
+    "coins": 76,
+    "furthest_screen": 0,
+    "size": 0,
+    "fire": 0,
+    "vine_room_bytes": [
+     0,
+     0,
+     0,
+     0,
+     53
+    ]
+   }
+  },
+  {
+   "slot": 3,
+   "kind": "For Super Players",
+   "present": true,
+   "level": "1-2",
+   "hard_mode": false,
+   "lives": 5,
+   "clear_state": 0,
+   "cleared_levels": [
+    "1-1"
+   ],
+   "super_players_high_score": 20000,
+   "ignored": {
+    "score": 24500,
+    "coins": 15,
+    "furthest_screen": 0,
+    "size": 1,
+    "fire": 0,
+    "vine_room_bytes": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "ranking": [
+  {
+   "place": 1,
+   "name": "TOM",
+   "colour": "white",
+   "score": 557800,
+   "level": "6-2",
+   "hard_mode": false,
+   "from_factory": false
+  },
+  {
+   "place": 2,
+   "name": "TOM",
+   "colour": "white",
+   "score": 363100,
+   "level": "8-2",
+   "hard_mode": false,
+   "from_factory": false
+  },
+  {
+   "place": 3,
+   "name": "TOM",
+   "colour": "white",
+   "score": 313200,
+   "level": "5-2",
+   "hard_mode": false,
+   "from_factory": false
+  },
+  {
+   "place": 4,
+   "name": "LUIGI",
+   "colour": "green",
+   "score": 300000,
+   "level": "5-4",
+   "hard_mode": false,
+   "from_factory": true
+  },
+  {
+   "place": 5,
+   "name": "TOM",
+   "colour": "white",
+   "score": 259250,
+   "level": "3-2",
+   "hard_mode": false,
+   "from_factory": false
+  },
+  {
+   "place": 6,
+   "name": "PEACH",
+   "colour": "white",
+   "score": 250000,
+   "level": "4-4",
+   "hard_mode": false,
+   "from_factory": true
+  },
+  {
+   "place": 7,
+   "name": "MARIO",
+   "colour": "red",
+   "score": 200000,
+   "level": "3-4",
+   "hard_mode": false,
+   "from_factory": true
+  },
+  {
+   "place": 8,
+   "name": "BOWSER",
+   "colour": "blue",
+   "score": 150000,
+   "level": "3-1",
+   "hard_mode": false,
+   "from_factory": true
+  },
+  {
+   "place": 9,
+   "name": "TOM",
+   "colour": "white",
+   "score": 129250,
+   "level": "7-2",
+   "hard_mode": false,
+   "from_factory": false
+  },
+  {
+   "place": 10,
+   "name": "TOM",
+   "colour": "white",
+   "score": 112900,
+   "level": "5-1",
+   "hard_mode": false,
+   "from_factory": false
+  }
+ ],
+ "challenge": [
+  {
+   "level": "1-1",
+   "score": 32100,
+   "target": 32000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "1-2",
+   "score": 38500,
+   "target": 38000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "1-3",
+   "score": 24100,
+   "target": 24000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "1-4",
+   "score": 14000,
+   "target": 13000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "2-1",
+   "score": 40050,
+   "target": 40000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "2-2",
+   "score": 25000,
+   "target": 25000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "2-3",
+   "score": 23100,
+   "target": 23000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "2-4",
+   "score": 15200,
+   "target": 14000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "3-1",
+   "score": 50400,
+   "target": 45000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "3-2",
+   "score": 87000,
+   "target": 85000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "3-3",
+   "score": 26600,
+   "target": 23000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "3-4",
+   "score": 13350,
+   "target": 13000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "4-1",
+   "score": 29450,
+   "target": 32000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": false
+  },
+  {
+   "level": "4-2",
+   "score": 35500,
+   "target": 33000,
+   "red_coins": 2,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "4-3",
+   "score": 26550,
+   "target": 24000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "4-4",
+   "score": 17150,
+   "target": 17000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "5-1",
+   "score": 79450,
+   "target": 80000,
+   "red_coins": 2,
+   "egg_medal": true,
+   "score_medal": false
+  },
+  {
+   "level": "5-2",
+   "score": 52400,
+   "target": 36000,
+   "red_coins": 1,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "5-3",
+   "score": 23850,
+   "target": 23000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "5-4",
+   "score": 13800,
+   "target": 13000,
+   "red_coins": 5,
+   "egg_medal": true,
+   "score_medal": true
+  },
+  {
+   "level": "6-1",
+   "score": 28900,
+   "target": 32000,
+   "red_coins": 4,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "6-2",
+   "score": 36750,
+   "target": 30000,
+   "red_coins": 1,
+   "egg_medal": false,
+   "score_medal": true
+  },
+  {
+   "level": "6-3",
+   "score": 13600,
+   "target": 21000,
+   "red_coins": 5,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "6-4",
+   "score": 0,
+   "target": 12000,
+   "red_coins": 0,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "7-1",
+   "score": 19650,
+   "target": 32000,
+   "red_coins": 0,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "7-2",
+   "score": 0,
+   "target": 24000,
+   "red_coins": 0,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "7-3",
+   "score": 0,
+   "target": 28000,
+   "red_coins": 0,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "7-4",
+   "score": 0,
+   "target": 16000,
+   "red_coins": 0,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "8-1",
+   "score": 0,
+   "target": 40000,
+   "red_coins": 0,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "8-2",
+   "score": 0,
+   "target": 28000,
+   "red_coins": 0,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "8-3",
+   "score": 0,
+   "target": 28000,
+   "red_coins": 0,
+   "egg_medal": false,
+   "score_medal": false
+  },
+  {
+   "level": "8-4",
+   "score": 0,
+   "target": 18000,
+   "red_coins": 0,
+   "egg_medal": false,
+   "score_medal": false
+  }
+ ],
+ "unlocks": {
+  "challenge_levels": [
+   "1-1",
+   "1-2",
+   "1-3",
+   "1-4",
+   "2-1",
+   "2-2",
+   "2-3",
+   "2-4",
+   "3-1",
+   "3-2",
+   "3-3",
+   "3-4",
+   "4-1",
+   "4-2",
+   "4-3",
+   "4-4",
+   "5-1",
+   "5-2",
+   "5-3",
+   "5-4",
+   "6-1",
+   "6-2",
+   "6-3",
+   "6-4",
+   "7-1",
+   "7-2",
+   "7-3",
+   "7-4",
+   "8-1",
+   "8-2",
+   "8-3",
+   "8-4"
+  ],
+  "challenge_total": 766450,
+  "super_players": true,
+  "you_vs_boo": true,
+  "title_picture": 0
+ },
+ "album": [
+  {
+   "number": 0,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You exceeded the Challenge Score"
+  },
+  {
+   "number": 1,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "Hooray! You cleared World 8-4!"
+  },
+  {
+   "number": 2,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You received all Challenge Medals!"
+  },
+  {
+   "number": 3,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You finished the Star Courses!"
+  },
+  {
+   "number": 4,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You completed the Extra Courses!"
+  },
+  {
+   "number": 5,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "A Fireworks Show just for you!"
+  },
+  {
+   "number": 6,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "All right! You got a 1-up Mushroom!"
+  },
+  {
+   "number": 7,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "You found the Bonus Stage!"
+  },
+  {
+   "number": 8,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You played your first VS GAME!"
+  },
+  {
+   "number": 9,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "You're a hero! You rescued Peach!"
+  },
+  {
+   "number": 10,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You traded High Scores! Way to go!"
+  },
+  {
+   "number": 11,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "Good job! You got all the Red Coins!"
+  },
+  {
+   "number": 12,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You got all the High Score Medals!"
+  },
+  {
+   "number": 13,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "Wow! You found all the Yoshi Eggs!"
+  },
+  {
+   "number": 14,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "You stomped a Goomba!"
+  },
+  {
+   "number": 15,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "Way to go! You beat a Bloober!"
+  },
+  {
+   "number": 16,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "You knocked Lakitu off his cloud!"
+  },
+  {
+   "number": 17,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "You beat a Cheep- cheep! Nice work!"
+  },
+  {
+   "number": 18,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "You defeated the Hammer Bros!"
+  },
+  {
+   "number": 19,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "You stomped Bullet Bill! All right!"
+  },
+  {
+   "number": 20,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "Great! You toppled a Koopa Troopa!"
+  },
+  {
+   "number": 21,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "You defeated a Spiny! Yippee!"
+  },
+  {
+   "number": 22,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "Good job! You beat a Buzzy Beetle!"
+  },
+  {
+   "number": 23,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You blazed the first 4 Bowsers!"
+  },
+  {
+   "number": 24,
+   "unlocked": true,
+   "viewed": true,
+   "caption": "You blazed the first 4 Bowsers!"
+  },
+  {
+   "number": 25,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You blazed the first 4 Bowsers!"
+  },
+  {
+   "number": 26,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You blazed the first 4 Bowsers!"
+  },
+  {
+   "number": 27,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You blazed the last 4 Bowsers!"
+  },
+  {
+   "number": 28,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You blazed the last 4 Bowsers!"
+  },
+  {
+   "number": 29,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You blazed the last 4 Bowsers!"
+  },
+  {
+   "number": 30,
+   "unlocked": false,
+   "viewed": false,
+   "caption": "You blazed the last 4 Bowsers!"
+  }
+ ],
+ "races": [
+  {
+   "level": "1-1",
+   "frames": 2732,
+   "default_frames": 3226,
+   "seconds": 45.74,
+   "beaten": true,
+   "boo": "green",
+   "finish_x": 4665
+  },
+  {
+   "level": "1-2",
+   "frames": 3022,
+   "default_frames": 3022,
+   "seconds": 50.6,
+   "beaten": false,
+   "boo": "white",
+   "finish_x": 3897
+  },
+  {
+   "level": "1-3",
+   "frames": 2984,
+   "default_frames": 2984,
+   "seconds": 49.96,
+   "beaten": false,
+   "boo": "white",
+   "finish_x": 3865
+  },
+  {
+   "level": "1-4",
+   "frames": 3475,
+   "default_frames": 3475,
+   "seconds": 58.18,
+   "beaten": false,
+   "boo": "white",
+   "finish_x": 3524
+  },
+  {
+   "level": "2-1",
+   "frames": 3370,
+   "default_frames": 3370,
+   "seconds": 56.42,
+   "beaten": false,
+   "boo": "white",
+   "finish_x": 3929
+  },
+  {
+   "level": "2-2",
+   "frames": 3456,
+   "default_frames": 3456,
+   "seconds": 57.86,
+   "beaten": false,
+   "boo": "white",
+   "finish_x": 3977
+  },
+  {
+   "level": "2-3",
+   "frames": 3329,
+   "default_frames": 3329,
+   "seconds": 55.74,
+   "beaten": false,
+   "boo": "white",
+   "finish_x": 3929
+  },
+  {
+   "level": "2-4",
+   "frames": 3601,
+   "default_frames": 3601,
+   "seconds": 60.29,
+   "beaten": false,
+   "boo": "white",
+   "finish_x": 3788
+  }
+ ],
+ "captions_edited": [
+  34
+ ],
+ "calendar": [
+  {
+   "date": "1983-07-15",
+   "title": "A Lovely Day",
+   "mark": 0,
+   "from_factory": true
+  },
+  {
+   "date": "1989-04-21",
+   "title": "A Peaceful Day",
+   "mark": 1,
+   "from_factory": true
+  },
+  {
+   "date": "1985-09-13",
+   "title": "SUPER MARIO BROS. released in japan",
+   "mark": 5,
+   "from_factory": true
+  },
+  {
+   "date": "2002-06-04",
+   "title": "NEW DATE",
+   "mark": 5,
+   "from_factory": false
+  },
+  {
+   "date": "2003-08-16",
+   "title": "Time Trial",
+   "mark": 2,
+   "from_factory": false
+  }
+ ]
+}
