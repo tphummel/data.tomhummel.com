@@ -1,0 +1,34 @@
+{
+ "cart-1.sav": {
+  "totals": {
+   "check": 214,
+   "progress": 150,
+   "default": 5,
+   "old": 1970,
+   "state": 667,
+   "copy": 816,
+   "unknown": 2
+  },
+  "unknown": [
+   "0x03277=0f",
+   "0x03a77=0f"
+  ]
+ },
+ "cart-2.sav": {
+  "totals": {
+   "check": 214,
+   "progress": 239,
+   "default": 5,
+   "state": 733,
+   "unknown": 4,
+   "copy": 955,
+   "old": 1596
+  },
+  "unknown": [
+   "0x01277=01",
+   "0x01a77=01",
+   "0x03277=01",
+   "0x03a77=01"
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "kinds": {
+  "progress": "Current records, trophies and ghost headers, decoded",
+  "check": "Sector headers and checksums",
+  "copy": "Second record file and older generations",
+  "replay": "Ghost driving data, not decoded",
+  "other": "Record-file bytes with no field named here",
+  "blank": "Zero or 0xFF"
+ },
+ "totals": {
+  "progress": 801,
+  "check": 80,
+  "copy": 3958,
+  "replay": 9243,
+  "other": 44,
+  "blank": 51410
+ },
+ "sectors": [
+  {
+   "sector": 0,
+   "id": "0x29",
+   "writes": 1,
+   "content": "Ghost slot 9"
+  },
+  {
+   "sector": 1,
+   "id": "0x27",
+   "writes": 3,
+   "content": "Ghost slot 7"
+  },
+  {
+   "sector": 2,
+   "id": "0x10",
+   "writes": 92,
+   "content": "Records"
+  },
+  {
+   "sector": 3,
+   "id": "0x10",
+   "writes": 89,
+   "content": "Records"
+  },
+  {
+   "sector": 4,
+   "id": "0x25",
+   "writes": 3,
+   "content": "Ghost slot 5"
+  },
+  {
+   "sector": 5,
+   "id": "0x24",
+   "writes": 2,
+   "content": "Ghost slot 4"
+  },
+  {
+   "sector": 6,
+   "id": "0x21",
+   "writes": 2,
+   "content": "Ghost slot 1"
+  },
+  {
+   "sector": 7,
+   "id": "0x10",
+   "writes": 90,
+   "content": "Records"
+  },
+  {
+   "sector": 8,
+   "id": "0x26",
+   "writes": 2,
+   "content": "Ghost slot 6"
+  },
+  {
+   "sector": 9,
+   "id": "0x22",
+   "writes": 1,
+   "content": "Ghost slot 2"
+  },
+  {
+   "sector": 10,
+   "id": "0x28",
+   "writes": 1,
+   "content": "Ghost slot 8"
+  },
+  {
+   "sector": 11,
+   "id": "0x11",
+   "writes": 90,
+   "content": "Records"
+  },
+  {
+   "sector": 12,
+   "id": "0x23",
+   "writes": 1,
+   "content": "Ghost slot 3"
+  },
+  {
+   "sector": 13,
+   "id": "0x20",
+   "writes": 6,
+   "content": "Ghost slot 0"
+  },
+  {
+   "sector": 14,
+   "id": "0x11",
+   "writes": 91,
+   "content": "Records"
+  },
+  {
+   "sector": 15,
+   "id": "0x11",
+   "writes": 92,
+   "content": "Records"
+  }
+ ]
+}
