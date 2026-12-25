@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Check the decoding against the save's own checksums and the values read off the game's screens.
+
+Usage: uv run verify.py
+"""
+import hashlib, json, sys
+from pathlib import Path
+
+import decode
+
+HERE = Path(__file__).parent
+failures = 0
+
+
+def check(label, ok):
+    global failures
+    failures += not ok
+    print(("ok    " if ok else "FAIL  ") + label)
+
+
+def main():
+    data = (HERE / "input/advance-wars.sav").read_bytes()
+    tables = json.loads((HERE / "data/tables.json").read_text())
+    save = json.loads((HERE / "data/save.json").read_text())
+    screen = json.loads((HERE / "input/screen.json").read_text())
+    p = save["profile"]
+    check("data/save.json is what decode.py produces",
+          save == json.loads(json.dumps(decode.decode(data, tables, "advance-wars.sav"))))
+    check("save matches the recorded SHA-256", save["sha256"] == hashlib.sha256(data).hexdigest())
+    check("all 16 sectors pass their checksums", sum(s["checksum_ok"] for s in save["sectors"]) == 16)
+    check("coins match the shop screen", p["coins"] == screen["coins"])
+    check("campaign score matches the Rank screen", p["campaign_score"] == screen["rank"]["campaign_score"])
+    war = {m["map"]: [r["points"] for r in m["records"]] for m in p["war_room"]}
+    for name, points in screen["war_room_points"].items():
+        check(f"War Room points on {name} match the Records screen", war[name] == points)
+    lessons = {l["name"]: l["rank"] for l in p["training"]}
+    check("Field Training ranks match the lesson list",
+          all(lessons[n] == r for n, r in screen["training_ranks_seen"].items()))
+    for label, seen in screen["battles"].items():
+        g = save["battles"][label]
+        check(f"{label}: map, day and neutral properties match the status screen",
+              (g["map"], g["day"], g["neutral"]) == (seen["map"], seen["day"], seen["neutral"]))
+        check(f"{label}: officers, properties, income and funds match",
+              [[a["officer"], a["properties"], a["income"], a["funds"]] for a in g["armies"]] == seen["armies"])
+        if "units" in seen:
+            check(f"{label}: unit list matches",
+                  sorted([u["type"], u["hp"], u["fuel"], u["ammo"]] for u in g["armies"][0]["units"]) == sorted(seen["units"]))
+        if "unit_count" in seen:
+            check(f"{label}: unit count matches", len(g["armies"][0]["units"]) == seen["unit_count"])
+        if "funds_per_property" in seen:
+            check(f"{label}: funds per property matches the rules screen", g["funds_per_property"] == seen["funds_per_property"])
+    for label, g in save["battles"].items():
+        check(f"{label}: property counts agree with the map cells",
+              all(a["properties"] == a["owned_on_map"] for a in g["armies"]))
+        units = [u for a in g["armies"] for u in a["units"]]
+        check(f"{label}: {len(units)} units are on the map with HP, fuel and ammo in range",
+              all(u["x"] < g["width"] and u["y"] < g["height"] and 1 <= u["hp"] <= 10 and u["fuel"] <= u["max_fuel"]
+                  and u["ammo"] <= u["max_ammo"] for u in units))
+    log = p["campaign"]["log"]
+    check("the campaign log runs from the first mission up to the current one",
+          [e["mission"] for e in log] == list(range(p["campaign"]["mission"])))
+    sys.exit(1 if failures else 0)
+
+
+if __name__ == "__main__":
+    main()

@@ -8,6 +8,12 @@ Data decoded from my Game Boy save files.
 
 <!--more-->
 
+## Advance Wars
+
+Twelve of 20 War Room maps have a record, all 14 Field Training lessons are ranked, and three battles are suspended mid-fight.
+
+The [full Advance Wars report](/advance-wars/) covers the saved battles with their maps, campaign ranks, War Room records and what is left to buy.
+
 ## Fire Emblem
 
 Three save files. The first run at Eliwood's story stuck at the final boss after 31 hours, with an underpowered Eliwood. A restart corrected that and finished it in 18 hours 26 minutes. The save shows the first Eliwood was under-levelled rather than unlucky.

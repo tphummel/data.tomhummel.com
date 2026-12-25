@@ -1,0 +1,18 @@
+{
+ "rank": {"number": 64, "title": "Jade Ape", "insignia": ["Rat", "Hen", "Hare", "Cat", "Dog"], "campaign_score": 739, "campaign_rank": "B"},
+ "coins": 169,
+ "war_room_points": {"Spann Island": [950, 855, 846, 841, 832], "Sole Harbor": [850, 309], "Kita Straight": [851],
+                     "Mial's Hope": [883, 696], "Twin Isle": [761], "Terra Maw": []},
+ "battles": {
+  "Campaign battle": {"map": "Max Strikes!", "day": 13, "neutral": 0, "armies": [["Andy", 9, 9000, 11300], ["Olaf", 10, 10000, 2800]],
+                      "units": [["Tank", 6, 70, 9], ["Md Tank", 10, 45, 8], ["Md Tank", 5, 45, 5], ["Sub", 10, 48, 5]]},
+  "War Room battle": {"map": "Bounty River", "day": 37, "neutral": 0, "armies": [["Andy", 24, 24000, 30800], ["Sonja", 29, 29000, 50700]],
+                      "unit_count": 15},
+  "Vs. battle": {"map": "Coral Lagoon", "day": 13, "neutral": 2, "armies": [["Sami", 10, 25000, 35100], ["Max", 10, 25000, 1600]],
+                 "funds_per_property": 2500}
+ },
+ "training_ranks_seen": {"Tank Ops": "B", "Copter Tactics": "A", "Air Assault": "A", "Air Defense": "A"},
+ "shop": [["Shark Strait", 100], ["Royal Channel", 100], ["Rivers Four", 8], ["Last Mission", 10], ["Ruby Keys", 6],
+          ["Rainy Haven", 6], ["Devil's Inlet", 6], ["Shear Port", 6], ["Web River", 6], ["Cap Narrows", 6],
+          ["Pointing River", 6], ["Liaison Wood", 8]]
+}

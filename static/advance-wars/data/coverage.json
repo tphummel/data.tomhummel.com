@@ -1,0 +1,266 @@
+{
+ "kinds": {
+  "progress": "Progress, decoded in this report",
+  "check": "Sector headers, directory, checksums and build stamp",
+  "leftover": "Left over: older copies and unused slots",
+  "unknown": "Not identified"
+ },
+ "totals": {
+  "progress": 1108,
+  "check": 775,
+  "leftover": 5992,
+  "unknown": 608
+ },
+ "regions": [
+  {
+   "name": "War Room battle: units",
+   "kind": "progress",
+   "bytes": 363
+  },
+  {
+   "name": "Vs. battle: units",
+   "kind": "progress",
+   "bytes": 188
+  },
+  {
+   "name": "War Room battle: captured properties and changed cells",
+   "kind": "progress",
+   "bytes": 115
+  },
+  {
+   "name": "Campaign battle: units",
+   "kind": "progress",
+   "bytes": 109
+  },
+  {
+   "name": "Profile: War Room records",
+   "kind": "progress",
+   "bytes": 88
+  },
+  {
+   "name": "Profile: Campaign mission log",
+   "kind": "progress",
+   "bytes": 69
+  },
+  {
+   "name": "Vs. battle: captured properties and changed cells",
+   "kind": "progress",
+   "bytes": 40
+  },
+  {
+   "name": "Profile: Campaign mission ranks",
+   "kind": "progress",
+   "bytes": 29
+  },
+  {
+   "name": "Profile: Field Training ranks",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "Vs. battle: funds and income",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "War Room battle: funds and income",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "Campaign battle: funds and income",
+   "kind": "progress",
+   "bytes": 14
+  },
+  {
+   "name": "Campaign battle: captured properties and changed cells",
+   "kind": "progress",
+   "bytes": 12
+  },
+  {
+   "name": "Profile: Name, coins, rank points",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "Vs. battle: officers",
+   "kind": "progress",
+   "bytes": 4
+  },
+  {
+   "name": "Profile: Campaign score",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Vs. battle: property count",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Vs. battle: mode and map",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Vs. battle: funds per property",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: property count",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: mode and map",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: funds per property",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: officers",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: property count",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: mode and map",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: funds per property",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: officers",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Profile: Campaign position",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Vs. battle: day",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Vs. battle: neutral properties",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "War Room battle: day",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Campaign battle: day",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Sector headers",
+   "kind": "check",
+   "bytes": 714
+  },
+  {
+   "name": "Sector directory and end marker",
+   "kind": "check",
+   "bytes": 28
+  },
+  {
+   "name": "Vs. battle: build stamp",
+   "kind": "check",
+   "bytes": 11
+  },
+  {
+   "name": "War Room battle: build stamp",
+   "kind": "check",
+   "bytes": 11
+  },
+  {
+   "name": "Campaign battle: build stamp",
+   "kind": "check",
+   "bytes": 11
+  },
+  {
+   "name": "Older copy: Vs. battle",
+   "kind": "leftover",
+   "bytes": 4152
+  },
+  {
+   "name": "Older copy: Profile",
+   "kind": "leftover",
+   "bytes": 699
+  },
+  {
+   "name": "Older copy: Field Training battle",
+   "kind": "leftover",
+   "bytes": 540
+  },
+  {
+   "name": "Campaign battle: old entries after the changed-cell list",
+   "kind": "leftover",
+   "bytes": 164
+  },
+  {
+   "name": "Vs. battle: old entries after the changed-cell list",
+   "kind": "leftover",
+   "bytes": 134
+  },
+  {
+   "name": "Campaign battle: empty unit slots",
+   "kind": "leftover",
+   "bytes": 112
+  },
+  {
+   "name": "War Room battle: empty unit slots",
+   "kind": "leftover",
+   "bytes": 99
+  },
+  {
+   "name": "War Room battle: old entries after the changed-cell list",
+   "kind": "leftover",
+   "bytes": 64
+  },
+  {
+   "name": "Vs. battle: empty unit slots",
+   "kind": "leftover",
+   "bytes": 28
+  },
+  {
+   "name": "War Room battle: not identified",
+   "kind": "unknown",
+   "bytes": 253
+  },
+  {
+   "name": "Campaign battle: not identified",
+   "kind": "unknown",
+   "bytes": 179
+  },
+  {
+   "name": "Vs. battle: not identified",
+   "kind": "unknown",
+   "bytes": 152
+  },
+  {
+   "name": "Profile: not identified",
+   "kind": "unknown",
+   "bytes": 24
+  }
+ ]
+}
