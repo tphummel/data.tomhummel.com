@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Final Fight One</title><style>
+:root{--bg:#f2efe8;--card:#fffdf8;--ink:#23201c;--mute:#726a5e;--line:#dbd3c2;--accent:#b4521f;--gold:#2f6f62}
+@media (prefers-color-scheme:dark){:root{--bg:#12151a;--card:#1b1f26;--ink:#e6e2d8;--mute:#958f82;--line:#333945;--accent:#f08a4b;--gold:#63c3ad}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1080px;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.2}
+h1{font-size:2.8rem;margin:.1em 0}
+h2{font-size:1.8rem;margin:2.2em 0 .6em;border-bottom:3px double var(--accent);padding-bottom:.2em}
+h3{font-size:1.2rem;margin:1.8em 0 .4em;color:var(--gold)}
+a{color:var(--accent)}
+header{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--accent);border-radius:8px;padding:28px}
+.kicker{margin:0;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--mute)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 0}
+dl div{border-left:3px solid var(--gold);padding-left:10px}
+dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+dd{margin:0;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);margin:.6em 0;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top}
+thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.screens,.maps{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:18px}
+.screens figure{margin:0;width:min(480px,100%)}
+.screens img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
+figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
+.maps figure{margin:0}
+.maps img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
+.chip{display:inline-block;margin:2px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);font-size:.82rem}
+.chip.off{color:var(--mute);border-style:dashed;text-decoration:line-through}
+details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
+pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
+code{font-size:.9em}
+</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Final Fight One</h1><dl><div><dt>Opponents defeated</dt><dd>4,517</dd></div><div><dt>Top score</dt><dd>1,977,432</dd></div><div><dt>Secrets unlocked</dt><dd>6 of 6</dd></div><div><dt>Ranking places taken</dt><dd>5 of 5</dd></div><div><dt>Difficulty set</dt><dd>Very Easy</dd></div><div><dt>Suspended game</dt><dd>none</dd></div></dl></header>
+<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
+<h2>From the game</h2>
+<div class="screens"><figure><img src="screens/ranking.png" width="480" height="320" alt="The ranking table, from the attract loop"><figcaption>The ranking table, from the attract loop</figcaption></figure><figure><img src="screens/alpha.png" width="480" height="320" alt="Both Alpha characters on the player select screen"><figcaption>Both Alpha characters on the player select screen</figcaption></figure><figure><img src="screens/battle-point.png" width="480" height="320" alt="Opponents defeated, shown on leaving the options"><figcaption>Opponents defeated, shown on leaving the options</figcaption></figure><figure><img src="screens/extra.png" width="480" height="320" alt="The unlocked extra options"><figcaption>The unlocked extra options</figcaption></figure><figure><img src="screens/options.png" width="480" height="320" alt="Options as saved"><figcaption>Options as saved</figcaption></figure></div><p class="kicker">Game artwork © Capcom</p>
+<h2 id="ranking">Ranking</h2>
+<div class="scroll"><table><thead><tr><th>Place</th><th>Score</th><th>Initials</th><th>Character</th><th>Behind 1st</th></tr></thead><tbody><tr><td>1st</td><td>1,977,432</td><td>TOM</td><td>Guy</td><td>-</td></tr><tr><td>2nd</td><td>1,646,691</td><td>TOM</td><td>Haggar</td><td>330,741</td></tr><tr><td>3rd</td><td>1,577,143</td><td>TOM</td><td>Haggar</td><td>400,289</td></tr><tr><td>4th</td><td>1,471,040</td><td>TOM</td><td>Haggar</td><td>506,392</td></tr><tr><td>5th</td><td>1,389,220</td><td>TOM</td><td>Haggar</td><td>588,212</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Character</th><th>Places</th><th>Best</th><th>Total of those scores</th></tr></thead><tbody><tr><td>Haggar</td><td>4</td><td>1,646,691</td><td>6,084,094</td></tr><tr><td>Guy</td><td>1</td><td>1,977,432</td><td>1,977,432</td></tr></tbody></table></div>
+<p>No factory entry is left. The lowest of the five, 1,389,220, is 27.8 times the best score the cartridge shipped with (50,000).</p>
+<details><summary>The factory table that was replaced</summary>
+<div class="scroll"><table><thead><tr><th>Score</th><th>Name</th><th>Character</th></tr></thead><tbody><tr><td>50,000</td><td>CODY</td><td>Cody</td></tr><tr><td>30,000</td><td>HAGGAR</td><td>Haggar</td></tr><tr><td>10,000</td><td>GUY</td><td>Guy</td></tr><tr><td>8,000</td><td>A-CODY</td><td>Alpha Cody</td></tr><tr><td>6,000</td><td>A-GUY</td><td>Alpha Guy</td></tr></tbody></table></div>
+</details>
+<h2 id="secrets">Secrets</h2>
+<p>The game keeps one running count of opponents defeated, across every game played, and unlocks secrets as it grows. This save is at 4,517.</p>
+<div class="scroll"><table><thead><tr><th>Opponents</th><th>Unlocks</th><th>State</th></tr></thead><tbody><tr><td>50</td><td>Alpha Guy</td><td>unlocked</td></tr><tr><td>200</td><td>Up to 9 players</td><td>unlocked</td></tr><tr><td>500</td><td>Alpha Cody</td><td>unlocked</td></tr><tr><td>800</td><td>Stage select</td><td>unlocked</td></tr><tr><td>1,300</td><td>Colour change</td><td>unlocked</td></tr><tr><td>2,000</td><td>Rapid punch</td><td>unlocked</td></tr></tbody></table></div>
+<p>Everything was open after 2,000. Another 2,517 opponents were defeated after that, 2.3 times the requirement in all.</p>
+<h2 id="settings">Settings</h2>
+<div class="scroll"><table><thead><tr><th>Option</th><th>Saved value</th></tr></thead><tbody><tr><td>Difficulty</td><td>Very Easy</td></tr><tr><td>Bonus life (Extend)</td><td>200000 EVR</td></tr><tr><td>Players (lives)</td><td>6</td></tr><tr><td>Stage select</td><td>1</td></tr><tr><td>Rapid punch</td><td>off</td></tr><tr><td>Button A</td><td>Jump</td></tr><tr><td>Button B</td><td>Attack</td></tr><tr><td>Button L</td><td>(blank)</td></tr><tr><td>Button R</td><td>Ex Joy</td></tr><tr><td>Colour: Guy</td><td>1</td></tr><tr><td>Colour: Cody</td><td>1</td></tr><tr><td>Colour: Haggar</td><td>1</td></tr><tr><td>Colour: Alpha Guy</td><td>1</td></tr><tr><td>Colour: Alpha Cody</td><td>1</td></tr></tbody></table></div>
+<p>These are the settings as last saved. The ranking does not record which difficulty or how many lives any score was made with.</p>
+<h2 id="last-game">The last game</h2>
+<div class="scroll"><table><thead><tr><th>Copy</th><th>Write</th><th>Suspended game</th><th>Character</th><th>Score</th><th>Lives</th><th>Continues</th></tr></thead><tbody><tr><td>Current</td><td>206</td><td>none</td><td>Haggar</td><td>0</td><td>6</td><td>3</td></tr><tr><td>Previous</td><td>205</td><td>a game in progress in Slum</td><td>Haggar</td><td>0</td><td>6</td><td>3</td></tr></tbody></table></div>
+<p>Nothing is waiting to be resumed. The last character recorded is Haggar.</p>
+<p>The cartridge keeps the write before this one too. It holds a game as Haggar in Slum with a score of 0, which the current copy has since closed.</p>
+<h2 id="left">What is left</h2>
+<p>There is nothing left to unlock. What the game still offers is a higher score: the table has no other goal, and first place stands at 1,977,432.</p>
+<p>No ranking score was made with Cody, Alpha Guy, Alpha Cody. That does not show they were never played: only the five best scores are kept.</p>
+<p>The save does not record play time, game clears, the stage a ranked game reached, or any count for each character or enemy.</p>
+<h2 id="bytes">Every byte</h2>
+<p>All 512 bytes of the save, in two copies of 256.</p>
+<div class="scroll"><table><thead><tr><th>Kind</th><th>Bytes</th><th>Share</th></tr></thead><tbody><tr><td>Progress and settings, decoded in this report</td><td>218</td><td>42.6%</td></tr><tr><td>Marker, checksum and counter</td><td>12</td><td>2.3%</td></tr><tr><td>Backup of a value above</td><td>8</td><td>1.6%</td></tr><tr><td>Zero, no use found</td><td>2</td><td>0.4%</td></tr><tr><td>Filler (0xE5), never used by the game</td><td>272</td><td>53.1%</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Offset</th><th>Content</th><th>Kind</th><th>Bytes per copy</th></tr></thead><tbody><tr><td>0x00</td><td>Write counter</td><td>Marker, checksum and counter</td><td>2</td></tr><tr><td>0x02</td><td>Opponents defeated</td><td>Progress and settings, decoded in this report</td><td>2</td></tr><tr><td>0x04</td><td>Ranking table</td><td>Progress and settings, decoded in this report</td><td>80</td></tr><tr><td>0x54</td><td>Options</td><td>Progress and settings, decoded in this report</td><td>15</td></tr><tr><td>0x63</td><td>Last game: score</td><td>Progress and settings, decoded in this report</td><td>8</td></tr><tr><td>0x6B</td><td>Last game: stage, continues, character, lives</td><td>Progress and settings, decoded in this report</td><td>4</td></tr><tr><td>0x6F</td><td>Unused</td><td>Zero, no use found</td><td>1</td></tr><tr><td>0x70</td><td>Opponents defeated, backup</td><td>Backup of a value above</td><td>4</td></tr><tr><td>0x74</td><td>Filler</td><td>Filler (0xE5), never used by the game</td><td>136</td></tr><tr><td>0xFC</td><td>Marker</td><td>Marker, checksum and counter</td><td>2</td></tr><tr><td>0xFE</td><td>Checksum</td><td>Marker, checksum and counter</td><td>2</td></tr></tbody></table></div>
+<p>The two copies differ at 0x00, 0x6B, 0xFE, 0xFF: the write counter, the suspended stage and the checksum.</p>
+<h2 id="save">Save file</h2>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>File</td><td>final-fight-one.sav</td></tr><tr><td>SHA-256</td><td>86bd3499380264ebbdea711111353ee307a25632ab6766371b03c0944295e2d4</td></tr><tr><td>Size</td><td>512 bytes</td></tr><tr><td>Copies passing their checksum</td><td>2 of 2</td></tr><tr><td>Write counter</td><td>206</td></tr></tbody></table></div>
+<h2 id="appendix">Appendix: files and methodology</h2>
+<h3>Files</h3>
+<p>All paths are relative to <code>static/final-fight-one/</code>.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code>, <code>report.md</code></td>
+<td>This report.</td>
+</tr>
+<tr>
+<td><code>input/final-fight-one.sav</code></td>
+<td>The cartridge save (512 bytes), unmodified.</td>
+</tr>
+<tr>
+<td><code>input/screen.json</code></td>
+<td>Values read from the game's screens.</td>
+</tr>
+<tr>
+<td><code>data/save.json</code></td>
+<td>Every decoded value.</td>
+</tr>
+<tr>
+<td><code>data/tables.json</code></td>
+<td>Factory ranking and unlock thresholds from the ROM, and names as the screens show them.</td>
+</tr>
+<tr>
+<td><code>data/coverage.json</code></td>
+<td>What each byte of the save is.</td>
+</tr>
+<tr>
+<td><code>tables.py</code></td>
+<td>ROM to <code>data/tables.json</code>. The only script besides <code>screens.py</code> that needs the ROM.</td>
+</tr>
+<tr>
+<td><code>decode.py</code>, <code>render.py</code>, <code>account.py</code>, <code>verify.py</code></td>
+<td>Save to JSON, report, byte accounting, checks.</td>
+</tr>
+<tr>
+<td><code>screens.py</code>, <code>screens/</code>, <code>emu.c</code></td>
+<td>Screenshots reproduced from power-on in mGBA.</td>
+</tr>
+<tr>
+<td><code>tool/</code></td>
+<td>The browser upload tool, which runs <code>decode.py</code> and <code>render.py</code>.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>ROM: Final Fight One (USA), SHA-256 <code>c952ccc0bd0f65990db2c6ad0f309484d790691fcbdbae23d2cb29af4aa27989</code>. Not in the repository.</li>
+<li>Save: SHA-256 <code>86bd3499380264ebbdea711111353ee307a25632ab6766371b03c0944295e2d4</code></li>
+<li>Emulator: mGBA 0.10.2</li>
+</ul>
+<h3>How the work went</h3>
+<p>No decompilation or save editor was found (web search, 25 December 2026). Cheat-code lists gave a few working-memory
+addresses, used only as leads. The layout came from the game itself.</p>
+<ol>
+<li><strong>The screens.</strong> The attract loop's ranking showed the five scores, and the battle point screen the count of 4,517.</li>
+<li><strong>Byte order.</strong> The initials read <code>MOT</code> in the file. Reversing each 8-byte unit, the size of one EEPROM transfer, put every value in order.</li>
+<li><strong>Checksum.</strong> Negated sum of the first 127 little-endian 16-bit words. It passes for both copies.</li>
+<li><strong>Change and look.</strong> Each option was changed in the menus on a scratch copy and the save compared. The game writes settings when a game starts, not when the options are closed.</li>
+<li><strong>The code.</strong> Disassembly of the routines that read and write the save gave the suspended-game record, and an option pointer table at <code>0x80A1BE4</code> agreed with the experiments.</li>
+<li><strong>Patched copies.</strong> With the stage byte set, the game offered to resume, and started in each of the six stages with the character, score, lives and continues that were written. Patched defeat counts gave what each threshold unlocks.</li>
+</ol>
+<p>The work was done with Claude Code, from a cartridge dump.</p>
+<h3>Layout</h3>
+<p>The 512-byte EEPROM holds two 256-byte copies, written in turn. The one with the higher write counter is current.
+Offsets are within a copy, after reordering.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Size</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x00</code></td>
+<td>2</td>
+<td>Write counter</td>
+</tr>
+<tr>
+<td><code>0x02</code></td>
+<td>2</td>
+<td>Opponents defeated</td>
+</tr>
+<tr>
+<td><code>0x04</code></td>
+<td>5 x 16</td>
+<td>Ranking: 8 score digits (one per byte), 6-character name, character code, 1 spare</td>
+</tr>
+<tr>
+<td><code>0x54</code></td>
+<td>1, 1, 1</td>
+<td>Difficulty, extend, players</td>
+</tr>
+<tr>
+<td><code>0x57</code></td>
+<td>1, 1</td>
+<td>Stage (from 0) and area for stage select</td>
+</tr>
+<tr>
+<td><code>0x59</code></td>
+<td>4</td>
+<td>Action on A, B, L, R</td>
+</tr>
+<tr>
+<td><code>0x5D</code></td>
+<td>1</td>
+<td>Rapid punch</td>
+</tr>
+<tr>
+<td><code>0x5E</code></td>
+<td>5</td>
+<td>Colour for Guy, Cody, Haggar, Alpha Guy, Alpha Cody</td>
+</tr>
+<tr>
+<td><code>0x63</code></td>
+<td>8</td>
+<td>Score of the suspended game</td>
+</tr>
+<tr>
+<td><code>0x6B</code></td>
+<td>1</td>
+<td>Stage of the suspended game, <code>0xFF</code> for none</td>
+</tr>
+<tr>
+<td><code>0x6C</code></td>
+<td>1, 1, 1</td>
+<td>Continues, character, lives</td>
+</tr>
+<tr>
+<td><code>0x70</code></td>
+<td>4</td>
+<td>Backup of opponents defeated</td>
+</tr>
+<tr>
+<td><code>0x74</code></td>
+<td>136</td>
+<td>Filler <code>0xE5</code></td>
+</tr>
+<tr>
+<td><code>0xFC</code></td>
+<td>2, 2</td>
+<td>Marker <code>0x55A6</code>, checksum</td>
+</tr>
+</tbody>
+</table>
+<p>Character codes are 0 Guy, 2 Cody, 4 Haggar, 6 Alpha Guy, 8 Alpha Cody.</p>
+<h3>Confidence and limits</h3>
+<ul>
+<li>Ranking, defeat count and the menu settings match the game's screens with this save.</li>
+<li>The suspended-game fields were confirmed on patched copies, since this save has none.</li>
+<li>The area byte at <code>0x58</code> is read from the code only and is 0 here. The name is an inference.</li>
+<li>The write counter is the number the game stores. Whether "Reset game data" restarts it was not tested.</li>
+<li>Sound test and SE test values are not saved, as far as the diffs show.</li>
+</ul></body></html>

@@ -14,17 +14,35 @@ Three save files. The first run at Eliwood's story stuck at the final boss after
 
 The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, battle records and chapter log, plus the rankings and supports, and [compares the two runs](/fire-emblem/#runs).
 
+## Super Mario Advance 4: Super Mario Bros. 3
+
+One save file has beaten the game, with all 76 stages cleared, 49 lives and a top score of 4,258,510. World-e, the home of the e-Reader card levels, is still empty.
+
+The [full Super Mario Advance 4 report](/super-mario-advance-4/) covers that file in detail, all 38 e-Reader levels, and the five other files across two cartridges.
+
 ## Metroid: Zero Mission
 
 Three save files. The furthest is cleared on Normal in 4 hours 14 minutes, with 53% of the items.
 
 The [full Zero Mission report](/metroid-zero-mission/) covers each file's equipment, items, visited map and story progress.
 
+## Final Fight One
+
+4,517 opponents defeated, all six secrets unlocked, and all five places in the ranking taken by TOM, led by 1,977,432 with Guy.
+
+The [full Final Fight One report](/final-fight-one/) covers the ranking table, unlocks, settings and the last game.
+
 ## FFTA
 
 Final Fantasy Tactics Advance: 95 hours of play, every story mission cleared, 191 missions in all, 19 units and 1,582,070 gil.
 
 The [full FFTA report](/ffta/) covers the clan, each unit, missions, items and the world map, plus [how to pick the game back up](/ffta/#resume) and how the save was decoded.
+
+## Super Mario World: Super Mario Advance 2
+
+Three save files, none finished. The furthest has 27 of the 96 exits and four of the seven castles after 1 hour 36 minutes, and stands in the Forest of Illusion.
+
+The [full Super Mario Advance 2 report](/super-mario-advance-2/) covers each file's exits, dragon coins, overworld map and what is left.
 
 ## Super Mario Bros. Deluxe
 
@@ -70,6 +88,12 @@ The bestiary is one short: the Rare Ghost. Both castles are fully mapped. The re
 
 The one soul TOM's file lacks is the Hippogryph ability, still waiting on the Top Floor. The bestiary has 112 of 113: only Chaos, the final boss, is unrecorded. The best Boss Rush time is 5:42.76, and the report lists [what is left to collect](/castlevania/aria-of-sorrow/#what-is-left-for-100).
 
+## Super Mario Advance 3: Yoshi's Island
+
+Three save files. The furthest has cleared World 1, with 742 of its 800 points, and stands at the start of World 2 holding 50 lives and 22 items. It is 58 points short of opening World 1's Extra level.
+
+The [full Yoshi's Island report](/super-mario-advance-3/) covers each file's level scores, items, eggs and death count, plus the Mario Bros. records.
+
 ## F-Zero: Maximum Velocity
 
 [Open the full F-Zero report](/fzero/), with the racing line of the record run, course records, Grand Prix clears and every ranking table.
@@ -87,6 +111,12 @@ The cartridge still holds a button-by-button recording of BIGTOM's best Champion
 Two save files. The finished one is cleared with 51% of the items and about 5 hours on the clock.
 
 The [full Fusion report](/metroid-fusion/) covers each file's equipment, tanks, visited map and story progress.
+
+## Super Mario Advance
+
+One file of three in use, stopped at World 2-2: 4 of 20 levels cleared and 15 of 100 Ace Coins. The top scores are 180,590 in Super Mario 2 and 78,020 in Mario Bros. Classic.
+
+The [full Super Mario Advance report](/mario-advance/) covers each level, which character cleared how many, and what is left.
 
 ## Fire Emblem: The Sacred Stones
 

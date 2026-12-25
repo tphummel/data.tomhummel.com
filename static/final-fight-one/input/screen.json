@@ -1,0 +1,6 @@
+{
+ "ranking": [[1977432, "TOM", "Guy"], [1646691, "TOM", "Haggar"], [1577143, "TOM", "Haggar"], [1471040, "TOM", "Haggar"], [1389220, "TOM", "Haggar"]],
+ "battle_point": {"defeated": 4517},
+ "options": {"difficulty": "Very Easy", "extend": "200000 EVR", "buttons": {"A": "Jump", "B": "Attack", "L": "(blank)", "R": "Ex Joy"}},
+ "extra_option": {"players": 6, "stage_select": 1, "rapid_punch": false, "colours": {"Cody": 1, "Guy": 1, "Haggar": 1, "Alpha Cody": 1, "Alpha Guy": 1}}
+}
