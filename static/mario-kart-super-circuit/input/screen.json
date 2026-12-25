@@ -1,0 +1,140 @@
+{
+ "records": {
+  "Peach Circuit": {
+   "times": [
+    5253,
+    5260,
+    5265,
+    5268,
+    5301
+   ],
+   "lap": 1713
+  },
+  "Bowser Castle 2": {
+   "times": [
+    7718,
+    8098,
+    8201,
+    8283,
+    8300
+   ],
+   "lap": 2513
+  }
+ },
+ "cups": {
+  "grand_prix": [
+   [
+    [
+     "gold",
+     "1 star"
+    ],
+    [
+     "gold",
+     "2 stars"
+    ],
+    [
+     "gold",
+     "1 star"
+    ],
+    [
+     "gold",
+     "2 stars"
+    ],
+    [
+     "gold",
+     "1 star"
+    ]
+   ],
+   [
+    [
+     "gold",
+     "1 star"
+    ],
+    [
+     "gold",
+     "2 stars"
+    ],
+    [
+     "gold",
+     "1 star"
+    ],
+    [
+     "gold",
+     "A"
+    ],
+    [
+     "gold",
+     "B"
+    ]
+   ],
+   [
+    [
+     "gold",
+     "B"
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ]
+  ],
+  "extra_grand_prix": [
+   [
+    [
+     "gold",
+     "1 star"
+    ],
+    [
+     "gold",
+     "1 star"
+    ],
+    [
+     "gold",
+     "A"
+    ],
+    [
+     "gold",
+     "C"
+    ],
+    [
+     "gold",
+     "C"
+    ]
+   ],
+   [
+    [
+     "gold",
+     "2 stars"
+    ],
+    [
+     "gold",
+     "1 star"
+    ],
+    [
+     "gold",
+     "A"
+    ],
+    [
+     "silver",
+     "E"
+    ],
+    [
+     null,
+     null
+    ]
+   ]
+  ]
+ }
+}

@@ -82,6 +82,12 @@ The one soul TOM's file lacks is the Hippogryph ability, still waiting on the To
 
 The cartridge still holds a button-by-button recording of BIGTOM's best Championship run: [1'47"35 in The Stingray](/fzero/#record-run), with a 20"01 best lap. The game can replay it, and in 6,933 frames the brake is never touched.
 
+## Mario Kart: Super Circuit
+
+19 of 30 Grand Prix gold trophies, Time Trial times on 12 of the 40 courses, and ten saved ghosts.
+
+The [full Mario Kart report](/mario-kart-super-circuit/) covers the cup results, Time Trial records, ghosts and what is left.
+
 ## Metroid Fusion
 
 Two save files. The finished one is cleared with 51% of the items and about 5 hours on the clock.
