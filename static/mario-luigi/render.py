@@ -7,6 +7,8 @@
 Usage: uv run render.py
 """
 import html, json, re
+from collections import Counter
+from itertools import zip_longest
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -34,8 +36,12 @@ thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:va
 .screens figure{margin:0;width:min(480px,100%)}
 .screens img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
 figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
-.maps figure{margin:0}
-.maps img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
+.maps figure{margin:0;max-width:100%}
+.maps .map{position:relative;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.maps img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.maps svg{position:absolute;inset:0;width:100%;height:100%}
+.maps .left{fill:#fff200;stroke:#000;stroke-width:2}
+.maps .got{fill:none;stroke:#fff;stroke-width:2;opacity:.75}
 .chip{display:inline-block;margin:2px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);font-size:.82rem}
 .chip.off{color:var(--mute);border-style:dashed;text-decoration:line-through}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
@@ -43,7 +49,8 @@ pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:
 code{font-size:.9em}
 """
 CAPTIONS = [("files", "File 1 on the file select screen"), ("ingame", "Where file 1 picks up"),
-            ("status", "Mario's status in file 1"), ("items", "The item pocket in file 1")]
+            ("status", "Mario's status in file 1"), ("items", "The item pocket in file 1"),
+            ("map", "The world map in file 1")]
 STATS = [("hp", "HP"), ("bp", "BP"), ("pow", "POW"), ("def", "DEF"), ("speed", "SPEED"), ("stache", "STACHE")]
 
 
@@ -94,7 +101,7 @@ def areas(s):
         if b["taken"]:
             a[0] += 1
         else:
-            a[2].append(b["name"] or f"Unnamed spot holding {b['holds']}")
+            a[2].append(f"{b['name'] or 'Unlisted ' + b['kind']}: {b['holds']}")
     return out
 
 
@@ -104,8 +111,52 @@ def surplus(s):
     return sum(r["hp"] + r["bp"] for r in rows), sum(sum(r.values()) for r in rows)
 
 
+def holding(s):
+    """What is inside the uncollected blocks and bean spots: rows of (what, how many spots)."""
+    left = Counter("Coins" if "coin" in b["holds"] else "Quest pickup (Beanstone or Bean Fruit)"
+                   if b["holds"] == "quest pickup" else b["holds"] for b in s["blocks"] if not b["taken"])
+    return sorted(left.items(), key=lambda x: (-x[1], x[0]))
+
+
+def gives(entry):
+    names = {100: "HP", 101: "BP", 102: "POW", 103: "DEF"}
+    return ", ".join([f"+{v} {names[c]}" for c, v in entry["stats"]] + entry["effects"]) or "nothing"
+
+
+def maps(doc, s):
+    """One picture per room that still holds something, with every spot in it marked."""
+    sizes = json.loads((HERE / "data/maps.json").read_text())
+    rooms, areas_ = {}, {}
+    for b in s["blocks"]:
+        rooms.setdefault(b["room"], []).append(b)
+    for r, spots in rooms.items():
+        if str(r) in sizes:
+            areas_.setdefault(spots[0]["area"], []).append(r)
+    doc.heading(3, f"Maps of the {len(sizes)} rooms with something left", "maps")
+    doc.para("Yellow dots are still to collect; white rings have been collected. A dot sits where the block "
+             "hangs or the beans are buried. Moving background layers and water are not drawn.")
+    for area, ids in areas_.items():
+        left = sum(not b["taken"] for r in ids for b in rooms[r])
+        figures, lines = "", []
+        for n, r in enumerate(ids, 1):
+            w, h = sizes[str(r)]
+            marks = "".join(
+                f'<circle class="{"got" if b["taken"] else "left"}" cx="{b["x"]}" cy="{b["y"] - b["height"]}" r="6">'
+                f'<title>{html.escape(b["kind"] + ": " + b["holds"])}</title></circle>'
+                for b in sorted(rooms[r], key=lambda b: not b["taken"]) if not b["outside"])
+            caption = f"Room {r}: {sum(not b['taken'] for b in rooms[r])} of {len(rooms[r])} left"
+            figures += (f'<figure style="width:{w}px"><div class="map"><img src="maps/room-{r}.png" loading="lazy" '
+                        f'width="{w}" height="{h}" alt="{html.escape(area)}, room {r}">'
+                        f'<svg viewBox="0 0 {w} {h}">{marks}</svg></div><figcaption>{caption}</figcaption></figure>')
+            lines.append(f"[{caption}](maps/room-{r}.png)")
+        doc.raw(f"<details><summary>{html.escape(area)} ({left} left, {len(ids)} rooms)</summary>"
+                f'<div class="maps">{figures}</div></details>', f"**{area}:** " + ", ".join(lines))
+    doc.raw('<p class="kicker">Game artwork © Nintendo</p>', "Game artwork © Nintendo.")
+
+
 def build(save, appendix, screens=True, only=None):
     """only: the number of the one file to report on, or None for every file."""
+    tables = json.loads((HERE / "data/tables.json").read_text())
     shown = [s for s in save["slots"] if only in (None, s["slot"])]
     used = [s for s in shown if s["used"]]
     main = max(used, key=lambda s: s["time"]["frames"])
@@ -171,6 +222,16 @@ def build(save, appendix, screens=True, only=None):
                   [[label] + [v for b in bros for v in (b["level_table"][k], f'+{b["above_table"][k]}')]
                    for k, label in STATS])
 
+        fixed_points = [sum(b["above_table"].values()) for b in bros]
+        doc.para(f"Mario has {fixed_points[0]} points above the fixed gains and Luigi {fixed_points[1]}: "
+                 + " and ".join(f"{p / max(b['level'] - 1, 1):.1f}" for p, b in zip(fixed_points, bros))
+                 + " per level-up, with coffee counted in. The save keeps only the totals, so it cannot say "
+                   "what was picked at any one level.")
+
+        doc.heading(3, "Bros. Attacks: " + " and ".join(f"{len(b['attacks'])} of {b['attacks_total']}" for b in bros),
+                    f"attacks-{n}")
+        doc.table(["Mario", "Luigi"], [list(row) for row in zip_longest(*[b["attacks"] for b in bros], fillvalue="")])
+
         doc.heading(3, "Suitcase")
         for label, kind in (("Items", "items"), ("Beans", "beans")):
             doc.table([label[:-1], "Held"], [[x["name"], x["count"]] for x in s[kind]])
@@ -179,17 +240,37 @@ def build(save, appendix, screens=True, only=None):
         for label, kind in (("Badges", "badges"), ("Pants", "pants"), ("Accessories", "accessories")):
             if s[kind]:
                 doc.heading(3, f"{label}, in the order first got")
-                doc.table(["#", "Name", "Held", "Worn by"],
-                          [[i + 1, g["name"], g["held"], ", ".join(g["worn_by"])] for i, g in enumerate(s[kind])])
+                about = ((lambda g: tables["accessory_text"][g["id"]]) if kind == "accessories"
+                         else (lambda g: gives(tables[kind][g["id"]])))
+                doc.table(["#", "Name", "Gives", "Held", "Worn by"],
+                          [[i + 1, g["name"], about(g), g["held"], ", ".join(g["worn_by"])]
+                           for i, g in enumerate(s[kind])])
 
         doc.heading(3, f"Blocks and beans: {taken(s)} of {len(s['blocks'])}", f"blocks-{n}")
         by_area = areas(s)
         doc.table(["Area", "Collected", "Left"], [[a, f"{g} / {t}", t - g] for a, (g, t, _) in by_area.items()])
-        left = [(a, names) for a, (g, t, names) in by_area.items() if names and g]
+        stray = sum(b["outside"] and not b["name"] and not b["taken"] for b in s["blocks"])
+        if stray:
+            doc.para(f"{stray} of those left are placed outside their room's edges and are not on the "
+                     "randomizer's list of places. They may be unused, and they have no mark on a map.")
+        doc.para("What the uncollected ones hold:")
+        doc.table(["Inside", "Spots"], [list(r) for r in holding(s)])
+        left = [(a, names) for a, (g, t, names) in by_area.items() if names]
         if left:
-            doc.para("Still waiting, in areas where something was collected:")
+            doc.para("Where each one is:")
             for a, names in left:
                 details(doc, a, names)
+
+        if screens and (HERE / "data/maps.json").exists():
+            maps(doc, s)
+
+        changed = Counter(o["area"] for o in s["objects"] if o["set"])
+        if changed:
+            doc.heading(3, f"Room objects changed: {sum(changed.values())} of {len(s['objects'])}", f"objects-{n}")
+            doc.para("Some large objects in rooms keep a flag of their own. The game's code gives their places "
+                     "but no names, so they are counted by area.")
+            every = Counter(o["area"] for o in s["objects"])
+            doc.table(["Area", "Changed"], [[a, f"{c} of {every[a]}"] for a, c in changed.items()])
 
         done = [e["name"] for e in s["events"] if e["set"]]
         todo = [e["name"] for e in s["events"] if not e["set"]]
@@ -198,16 +279,20 @@ def build(save, appendix, screens=True, only=None):
         details(doc, "Not done", todo)
 
     doc.heading(2, "What is left", "left")
-    tables = json.loads((HERE / "data/tables.json").read_text())
     rows = [["Blocks and bean spots", len(main["blocks"]) - taken(main)],
             ["Named events", sum(not e["set"] for e in main["events"])]]
     doc.para(f"For file {main['slot']}. The save is at the last save point before the finale, and holds "
              "nothing that says whether the final battle was ever won.")
     doc.table(["What", "Left"], rows)
     for label, kind in (("Badges", "badges"), ("Pants", "pants"), ("Accessories", "accessories")):
-        names = tables[kind] if kind == "accessories" else [x["name"] for x in tables[kind]]
         have = {g["name"] for g in main[kind]}
-        details(doc, f"{label} never held", sorted(set(names) - have))
+        if kind == "accessories":
+            missing = [[n, tables["accessory_text"][i]] for i, n in enumerate(tables[kind]) if n not in have]
+        else:
+            missing = [[x["name"], gives(x)] for x in tables[kind] if x["name"] not in have]
+        doc.raw(f"<details><summary>{label} never held ({len(missing)})</summary>", f"**{label} never held:**\n")
+        doc.table(["Name", "Gives"], missing)
+        doc.raw("</details>")
 
     o, m = save["options"], save["mario_bros"]
     onoff = lambda v: "on" if v else "off"

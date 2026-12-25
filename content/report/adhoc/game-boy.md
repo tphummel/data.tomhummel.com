@@ -18,7 +18,7 @@ The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, bat
 
 File 1 stands at Bowser's Castle Great Door, the last save before the finale, after 30 hours 40 minutes with both brothers at level 45, 9,999 coins and 278 of 472 blocks and bean spots collected. Most of the level-up bonuses and coffee went into HP and BP.
 
-The [full Superstar Saga report](/mario-luigi/) covers each file's stats, gear, items, blocks left to collect and named events.
+The [full Superstar Saga report](/mario-luigi/) covers its stats, gear, Bros. Attacks and items, and maps what is left to collect.
 
 ## Metroid: Zero Mission
 

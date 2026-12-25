@@ -89,6 +89,8 @@
  "badges": [
   {
    "name": "Bean Badge",
+   "text": "Increases POW & BROS. points.",
+   "price": 40,
    "stats": [
     [
      102,
@@ -98,19 +100,25 @@
      101,
      6
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Castle Badge",
+   "text": "A badge for tourists.",
+   "price": 75,
    "stats": [
     [
      102,
      10
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Pea Badge",
+   "text": "Recommended for beginners.",
+   "price": 90,
    "stats": [
     [
      102,
@@ -120,10 +128,13 @@
      101,
      2
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Bean B. Badge",
+   "text": "The most popular badge in the kingdom.",
+   "price": 78,
    "stats": [
     [
      102,
@@ -133,28 +144,39 @@
      101,
      6
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Counter Badge",
+   "text": "Increases counterattack damage.",
+   "price": 140,
    "stats": [
     [
      102,
      8
     ]
+   ],
+   "effects": [
+    "Power-D"
    ]
   },
   {
    "name": "Charity Badge",
+   "text": "Manager's special! What a bargain!",
+   "price": 140,
    "stats": [
     [
      102,
      15
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Bros. Badge",
+   "text": "Owner's choice! Raises BROS. points!",
+   "price": 150,
    "stats": [
     [
      102,
@@ -164,154 +186,233 @@
      101,
      8
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Miracle Badge",
+   "text": "Recovers HP with solo jump attacks!",
+   "price": 120,
    "stats": [
     [
      102,
      22
     ]
+   ],
+   "effects": [
+    "HP-Up Jump"
    ]
   },
   {
    "name": "Ohoracle Badge",
+   "text": "Recovers HP with solo hand attacks!",
+   "price": 130,
    "stats": [
     [
      102,
      22
     ]
+   ],
+   "effects": [
+    "HP-Up Hand"
    ]
   },
   {
    "name": "Mush Badge",
+   "text": "More Mushrooms mean more damage!",
+   "price": 160,
    "stats": [
     [
      102,
      20
     ]
+   ],
+   "effects": [
+    "Shroom Force"
    ]
   },
   {
    "name": "Mari-Lui Badge",
+   "text": "A must-have for all Bros. fans!",
+   "price": 190,
    "stats": [
     [
      102,
      20
     ]
+   ],
+   "effects": [
+    "BP-Auto Gain"
    ]
   },
   {
    "name": "Muscle Badge",
+   "text": "Increases counterattack power.",
+   "price": 220,
    "stats": [
     [
      102,
      25
     ]
+   ],
+   "effects": [
+    "Power-D"
    ]
   },
   {
    "name": "Spiny Badge AA",
+   "text": "Immensely damages spiny creatures.",
+   "price": 280,
    "stats": [
     [
      102,
      50
     ]
+   ],
+   "effects": [
+    "Spiny-Killer Jump"
    ]
   },
   {
    "name": "Mush Badge A",
+   "text": "A must-have for Mushroom fanatics!",
+   "price": 300,
    "stats": [
     [
      102,
      40
     ]
+   ],
+   "effects": [
+    "Shroom Force"
    ]
   },
   {
    "name": "Grab Badge",
+   "text": "Makes monsters drop more items.",
+   "price": 400,
    "stats": [
     [
      102,
      45
     ]
+   ],
+   "effects": [
+    "Item Grab"
    ]
   },
   {
    "name": "Mush Badge AA",
+   "text": "A badge loved by all Mushroom maniacs!",
+   "price": 480,
    "stats": [
     [
      102,
      45
     ]
+   ],
+   "effects": [
+    "Shroom Force"
    ]
   },
   {
    "name": "Power Badge",
+   "text": "Unleashes counterattacks on monsters.",
+   "price": 160,
    "stats": [
     [
      102,
      20
     ]
+   ],
+   "effects": [
+    "Power-D"
    ]
   },
   {
    "name": "Wonder Badge",
+   "text": "Increases frequency of lucky hits.",
+   "price": 140,
    "stats": [
     [
      102,
      22
     ]
+   ],
+   "effects": [
+    "Lucky Attack"
    ]
   },
   {
    "name": "Beauty Badge",
+   "text": "A sparkling, beautiful badge.",
+   "price": 200,
    "stats": [
     [
      102,
      28
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Salvage Badge",
+   "text": "Attracts monsters that have items.",
+   "price": 320,
    "stats": [
     [
      102,
      40
     ]
+   ],
+   "effects": [
+    "Item Grab"
    ]
   },
   {
    "name": "Oh-Pah Badge",
+   "text": "A mystic badge from Guffawha Ruins.",
+   "price": 280,
    "stats": [
     [
      102,
      35
     ]
+   ],
+   "effects": [
+    "Power-D"
    ]
   },
   {
    "name": "Brilliant Badge",
+   "text": "A shiny badge dug up behind the shop.",
+   "price": 350,
    "stats": [
     [
      102,
      45
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Sarge Badge",
+   "text": "Briefly boosts POW points.",
+   "price": 300,
    "stats": [
     [
      101,
      15
     ]
+   ],
+   "effects": [
+    "POW-Up"
    ]
   },
   {
    "name": "General Badge",
+   "text": "Significantly increases BROS. points.",
+   "price": 350,
    "stats": [
     [
      102,
@@ -321,28 +422,39 @@
      101,
      15
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Tank Badge",
+   "text": "Sturdy gear worn by Beanbean soldiers.",
+   "price": 400,
    "stats": [
     [
      102,
      45
     ]
+   ],
+   "effects": [
+    "HP-Up Jump"
    ]
   },
   {
    "name": "School Emblem",
+   "text": "A symbol of the Hooniversity.",
+   "price": 100,
    "stats": [
     [
      102,
      18
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Steady Badge",
+   "text": "A badge given to Hooniversity graduates.",
+   "price": 100,
    "stats": [
     [
      102,
@@ -352,46 +464,69 @@
      101,
      12
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Oho Jee Symbol",
+   "text": "Recovers HP with solo hand attacks.",
+   "price": 100,
    "stats": [
     [
      102,
      28
     ]
+   ],
+   "effects": [
+    "HP-Up Hand"
    ]
   },
   {
    "name": "Spiny Badge A",
+   "text": "Does double damage to spiny creatures!",
+   "price": 100,
    "stats": [
     [
      102,
      22
     ]
+   ],
+   "effects": [
+    "Spiny-Killer Jump"
    ]
   },
   {
    "name": "Bros. Life",
+   "text": "A badge for true Bros.!",
+   "price": 100,
    "stats": [
     [
      102,
      22
     ]
+   ],
+   "effects": [
+    "BP-Auto Gain"
    ]
   },
   {
    "name": "Piranha Swing",
+   "text": "Recovers HP with solo Hammer attacks.",
+   "price": 100,
    "stats": [
     [
      102,
      25
     ]
+   ],
+   "effects": [
+    "HP-Up Hammer"
    ]
   },
   {
    "name": "Bros. Rock",
+   "text": "Hugely boosts POW & BROS. points!",
+   "price": 800,
    "stats": [
     [
      102,
@@ -401,147 +536,217 @@
      101,
      20
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Lucky Ribbon",
+   "text": "Increases frequency of lucky hits.",
+   "price": 100,
    "stats": [
     [
      101,
      22
     ]
+   ],
+   "effects": [
+    "Lucky Attack"
    ]
   },
   {
    "name": "Mush Badge A",
+   "text": "More Mushrooms mean more damage.",
+   "price": 100,
    "stats": [
     [
      102,
      42
     ]
+   ],
+   "effects": [
+    "Shroom Force"
    ]
   },
   {
    "name": "Soulful Bros.",
+   "text": "Augments Bros. Attacks.",
+   "price": 100,
    "stats": [
     [
      101,
      40
     ]
+   ],
+   "effects": [
+    "BP-Auto Gain"
    ]
   },
   {
    "name": "High-End Badge",
+   "text": "Auto-boosts POW once during battle.",
+   "price": 100,
    "stats": [
     [
      101,
      12
     ]
+   ],
+   "effects": [
+    "POW-Up"
    ]
   },
   {
    "name": "Hand Aura",
+   "text": "Thunderhand's and Firebrand's might!",
+   "price": 100,
    "stats": [
     [
      102,
      20
     ]
+   ],
+   "effects": [
+    "HP-Up Hand"
    ]
   },
   {
    "name": "Sledge Heart",
+   "text": "Recovers HP with solo Hammer attacks.",
+   "price": 100,
    "stats": [
     [
      102,
      25
     ]
+   ],
+   "effects": [
+    "HP-Up Hammer"
    ]
   },
   {
    "name": "Lucky Bros.",
+   "text": "Increases frequency of lucky hits.",
+   "price": 100,
    "stats": [
     [
      102,
      26
     ]
+   ],
+   "effects": [
+    "Lucky Attack"
    ]
   },
   {
    "name": "Bros. Respect",
+   "text": "A badge made for Bros. Attacks.",
+   "price": 100,
    "stats": [
     [
      102,
      72
     ]
+   ],
+   "effects": [
+    "BP-Auto Gain"
    ]
   },
   {
    "name": "Bowser Fist",
+   "text": "Releases powerful, Bowser-like attacks.",
+   "price": 100,
    "stats": [
     [
      102,
      10
     ]
+   ],
+   "effects": [
+    "POW-Up"
    ]
   },
   {
    "name": "Bowser Fang",
+   "text": "Releases Bowser-like counterattacks.",
+   "price": 100,
    "stats": [
     [
      101,
      50
     ]
+   ],
+   "effects": [
+    "Power-D"
    ]
   },
   {
    "name": "Spike Badge",
+   "text": "Jump for 2X damage on spiked creatures.",
+   "price": 100,
    "stats": [
     [
      102,
      8
     ]
+   ],
+   "effects": [
+    "Spiny-Killer Jump"
    ]
   },
   {
    "name": "Chuckola Badge",
+   "text": "Designed to look like a Chuckola Fruit.",
+   "price": 100,
    "stats": [
     [
      102,
      28
     ]
-   ]
+   ],
+   "effects": []
   }
  ],
  "pants": [
   {
    "name": "Work Pants",
+   "text": "Light, comfy, and easy to walk in.",
+   "price": 40,
    "stats": [
     [
      103,
      4
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Work Jeans",
+   "text": "Thick, durable, practical jeans.",
+   "price": 40,
    "stats": [
     [
      103,
      5
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Bean Pants",
+   "text": "Cheap and durable...but not cool!",
+   "price": 100,
    "stats": [
     [
      103,
      12
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Bean Trousers",
+   "text": "Trendy pants popular in Hoohoo Village.",
+   "price": 130,
    "stats": [
     [
      103,
@@ -551,10 +756,13 @@
      100,
      4
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Blue Jeans",
+   "text": "Thick jeans perfect for dangerous work.",
+   "price": 220,
    "stats": [
     [
      103,
@@ -564,28 +772,39 @@
      100,
      5
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Parasol Pants",
+   "text": "These boost DEF during battles.",
+   "price": 180,
    "stats": [
     [
      100,
      7
     ]
+   ],
+   "effects": [
+    "DEF-Up"
    ]
   },
   {
    "name": "Hard Pants",
+   "text": "Starchy pants stiffened with bean juice.",
+   "price": 130,
    "stats": [
     [
      103,
      18
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Heart Jeans",
+   "text": "Jeans with a lovely heart-shaped patch.",
+   "price": 120,
    "stats": [
     [
      103,
@@ -595,109 +814,161 @@
      100,
      9
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Plaid Trousers",
+   "text": "Super-cool trousers for the super-cool.",
+   "price": 300,
    "stats": [
     [
      103,
      40
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "#1 Trousers",
+   "text": "Wear these to always move first!",
+   "price": 250,
    "stats": [
     [
      103,
      35
     ]
+   ],
+   "effects": [
+    "First Strike"
    ]
   },
   {
    "name": "Safety Slacks",
+   "text": "Sturdy pants that block status effects.",
+   "price": 220,
    "stats": [
     [
      103,
      35
     ]
+   ],
+   "effects": [
+    "60% Poison Dodge"
    ]
   },
   {
    "name": "Shroom Pants",
+   "text": "These help you win Mushrooms in battle.",
+   "price": 200,
    "stats": [
     [
      103,
      30
     ]
+   ],
+   "effects": [
+    "Win Mushroom"
    ]
   },
   {
    "name": "Shroom Bells",
+   "text": "Made back home from Koopa shells.",
+   "price": 380,
    "stats": [
     [
      103,
      50
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Shroom Slacks",
+   "text": "More Mushrooms make these luckier!",
+   "price": 250,
    "stats": [
     [
      103,
      35
     ]
+   ],
+   "effects": [
+    "Lucky Mushroom"
    ]
   },
   {
    "name": "Peachy Jeans",
+   "text": "Wear these to move right after Mario.",
+   "price": 280,
    "stats": [
     [
      103,
      65
     ]
+   ],
+   "effects": [
+    "Mario Follow"
    ]
   },
   {
    "name": "Mushwin Pants",
+   "text": "Get Mushrooms after every battle!",
+   "price": 264,
    "stats": [
     [
      103,
      60
     ]
+   ],
+   "effects": [
+    "Win Mushroom"
    ]
   },
   {
    "name": "Mushluck Pants",
+   "text": "Your luck equals your Mushroom count.",
+   "price": 258,
    "stats": [
     [
      103,
      65
     ]
+   ],
+   "effects": [
+    "Lucky Mushroom"
    ]
   },
   {
    "name": "Scandal Jeans",
+   "text": "These let you move before Mario!",
+   "price": 280,
    "stats": [
     [
      103,
      70
     ]
+   ],
+   "effects": [
+    "Mario Ahead"
    ]
   },
   {
    "name": "Street Jeans",
+   "text": "All the rage among fashion's elite!",
+   "price": 400,
    "stats": [
     [
      103,
      60
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Tropic Slacks",
+   "text": "Sunny slacks made from tropical beans.",
+   "price": 280,
    "stats": [
     [
      103,
@@ -707,37 +978,55 @@
      100,
      12
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Hermetic Pants",
+   "text": "Sealed pants that are tough to change.",
+   "price": 300,
    "stats": [
     [
      103,
      45
     ]
+   ],
+   "effects": [
+    "60% Poison Dodge"
    ]
   },
   {
    "name": "Beanstar Pants",
+   "text": "Beanstar patterns help you walk fast.",
+   "price": 500,
    "stats": [
     [
      103,
      60
     ]
+   ],
+   "effects": [
+    "First Strike"
    ]
   },
   {
    "name": "Peasley Slacks",
+   "text": "Slo-mo gear signed by the prince!",
+   "price": 450,
    "stats": [
     [
      103,
      70
     ]
+   ],
+   "effects": [
+    "Light G"
    ]
   },
   {
    "name": "Queen B. Jeans",
+   "text": "Elastic pants that even fit Queen Bean.",
+   "price": 550,
    "stats": [
     [
      103,
@@ -747,28 +1036,41 @@
      100,
      14
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "B. Brand Jeans",
+   "text": "Brand names make everyone happy!",
+   "price": 600,
    "stats": [
     [
      103,
      55
     ]
+   ],
+   "effects": [
+    "HP-Auto Gain"
    ]
   },
   {
    "name": "Heart Slacks",
+   "text": "Durable gear worn by Beanbean troops.",
+   "price": 520,
    "stats": [
     [
      103,
      60
     ]
+   ],
+   "effects": [
+    "DEF-Up"
    ]
   },
   {
    "name": "Casual Slacks",
+   "text": "Great-looking, business casual pants!",
+   "price": 550,
    "stats": [
     [
      103,
@@ -778,10 +1080,13 @@
      100,
      20
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Bubbles's Gear",
+   "text": "Pants from the chateau owner.",
+   "price": 120,
    "stats": [
     [
      103,
@@ -791,37 +1096,53 @@
      100,
      6
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Chuckola Pants",
+   "text": "Pants filled with a poison antidote.",
+   "price": 100,
    "stats": [
     [
      103,
      45
     ]
+   ],
+   "effects": [
+    "60% Poison Dodge"
    ]
   },
   {
    "name": "Smart Pants",
+   "text": "Pants made for Hooniversity staff.",
+   "price": 100,
    "stats": [
     [
      103,
      50
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "School Slacks",
+   "text": "Wear these to always attack after Mario.",
+   "price": 100,
    "stats": [
     [
      103,
      18
     ]
+   ],
+   "effects": [
+    "Mario Follow"
    ]
   },
   {
    "name": "Oho Jee Wear",
+   "text": "Made from molted Oho Jee skins.",
+   "price": 8,
    "stats": [
     [
      103,
@@ -831,132 +1152,199 @@
      100,
      6
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Oho Gear",
+   "text": "Cool pants with a raging wave print.",
+   "price": 100,
    "stats": [
     [
      103,
      28
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Casual Coral",
+   "text": "An outfit designed with a coral motif.",
+   "price": 100,
    "stats": [
     [
      103,
      80
     ]
+   ],
+   "effects": [
+    "60% Poison Dodge"
    ]
   },
   {
    "name": "Piranha Suit",
+   "text": "A suit made of Piranha Plant petals.",
+   "price": 100,
    "stats": [
     [
      103,
      30
     ]
+   ],
+   "effects": [
+    "HP-Auto Gain"
    ]
   },
   {
    "name": "Anuboo Jeans",
+   "text": "Swift, fashionable desert jeans.",
+   "price": 100,
    "stats": [
     [
      103,
      40
     ]
+   ],
+   "effects": [
+    "First Strike"
    ]
   },
   {
    "name": "Ancient Pants",
+   "text": "Slightly moldy pants.",
+   "price": 100,
    "stats": [
     [
      103,
      40
     ]
+   ],
+   "effects": [
+    "Win Mushroom"
    ]
   },
   {
    "name": "Heavy Slacks",
+   "text": "Very hard pants made of Hoohoo Blocks.",
+   "price": 100,
    "stats": [
     [
      103,
      48
     ]
+   ],
+   "effects": [
+    "Heavy G"
    ]
   },
   {
    "name": "Light Slacks",
+   "text": "Very light and made of Parabeanie wings.",
+   "price": 100,
    "stats": [
     [
      103,
      48
     ]
+   ],
+   "effects": [
+    "Light G"
    ]
   },
   {
    "name": "Harhall's Pants",
+   "text": "Eccentric pants of the famous designer.",
+   "price": 100,
    "stats": [
     [
      100,
      60
     ]
+   ],
+   "effects": [
+    "Random G"
    ]
   },
   {
    "name": "Jeanie Jeans",
+   "text": "Magic jeans that boost DEF in battle.",
+   "price": 100,
    "stats": [
     [
      103,
      60
     ]
+   ],
+   "effects": [
+    "DEF-Up"
    ]
   },
   {
    "name": "Wool Trousers",
+   "text": "A pair of comfy and sensible trousers.",
+   "price": 100,
    "stats": [
     [
      103,
      32
     ]
+   ],
+   "effects": [
+    "HP-Auto Gain"
    ]
   },
   {
    "name": "Random Slacks",
+   "text": "Good on defense, but hard to walk in.",
+   "price": 100,
    "stats": [
     [
      103,
      60
     ]
+   ],
+   "effects": [
+    "Random G"
    ]
   },
   {
    "name": "Jeaniest Jeans",
+   "text": "The best-looking, best-fitting jeans!",
+   "price": 100,
    "stats": [
     [
      103,
      74
     ]
-   ]
+   ],
+   "effects": []
   },
   {
    "name": "Safe Guard",
+   "text": "An outfit that blocks status ailments.",
+   "price": 100,
    "stats": [
     [
      103,
      78
     ]
+   ],
+   "effects": [
+    "60% Poison Dodge"
    ]
   },
   {
    "name": "Iron Pants",
+   "text": "Heavy jeans plated with a titanium alloy.",
+   "price": 100,
    "stats": [
     [
      103,
      70
     ]
+   ],
+   "effects": [
+    "Heavy G"
    ]
   }
  ],
@@ -969,6 +1357,1058 @@
   "Cobalt Necktie",
   "Game Boy Horror SP"
  ],
+ "accessory_effects": [
+  "Double-Up Coin",
+  "Double-Up EXP",
+  "Floating Jump",
+  "Rough Battle",
+  "Hammer Grip",
+  "Shining Stache",
+  "Rare Itemizer"
+ ],
+ "accessory_text": [
+  "Double the coins you get from monsters!",
+  "Don't lose HP in battle for an EXP bonus!",
+  "Hold the button to float on defense!",
+  "Double the damage you give AND take!",
+  "Never drop the Hammerhead on defense!",
+  "Double your Stache points!",
+  "Defeat foes and always get rare items!"
+ ],
+ "attacks": [
+  [
+   "Splash Bros.",
+   "Swing Bros.",
+   null,
+   "Chopper Bros.",
+   null,
+   null,
+   "Fire Bros.",
+   null,
+   null
+  ],
+  [
+   "Bounce Bros.",
+   null,
+   null,
+   "Knockback Bros.",
+   "Cyclone Bros.",
+   null,
+   "Thunder Bros.",
+   null,
+   null
+  ]
+ ],
+ "objects": {
+  "2711": [
+   0
+  ],
+  "2712": [
+   4
+  ],
+  "2713": [
+   4
+  ],
+  "2714": [
+   4
+  ],
+  "2715": [
+   5
+  ],
+  "2716": [
+   5
+  ],
+  "2717": [
+   5
+  ],
+  "2400": [
+   24
+  ],
+  "2401": [
+   24
+  ],
+  "2402": [
+   24
+  ],
+  "2403": [
+   25
+  ],
+  "2404": [
+   25
+  ],
+  "2405": [
+   27
+  ],
+  "2406": [
+   27
+  ],
+  "2407": [
+   27
+  ],
+  "2408": [
+   27
+  ],
+  "2409": [
+   35
+  ],
+  "2410": [
+   35
+  ],
+  "2411": [
+   35
+  ],
+  "2412": [
+   69
+  ],
+  "2413": [
+   69
+  ],
+  "2414": [
+   70
+  ],
+  "2415": [
+   70
+  ],
+  "2416": [
+   72
+  ],
+  "2417": [
+   72
+  ],
+  "2418": [
+   73
+  ],
+  "2419": [
+   73
+  ],
+  "2420": [
+   75
+  ],
+  "2421": [
+   75
+  ],
+  "2422": [
+   75
+  ],
+  "2423": [
+   76
+  ],
+  "2424": [
+   76
+  ],
+  "2425": [
+   76
+  ],
+  "2426": [
+   76
+  ],
+  "2427": [
+   76
+  ],
+  "2428": [
+   117
+  ],
+  "2429": [
+   117
+  ],
+  "2430": [
+   118
+  ],
+  "2431": [
+   118
+  ],
+  "2432": [
+   118
+  ],
+  "2568": [
+   119
+  ],
+  "2569": [
+   119
+  ],
+  "2570": [
+   119
+  ],
+  "2571": [
+   119
+  ],
+  "2572": [
+   119
+  ],
+  "2573": [
+   120
+  ],
+  "2574": [
+   120
+  ],
+  "2575": [
+   120
+  ],
+  "2576": [
+   120
+  ],
+  "2577": [
+   120
+  ],
+  "2578": [
+   121
+  ],
+  "2579": [
+   121
+  ],
+  "2580": [
+   121
+  ],
+  "2581": [
+   121
+  ],
+  "2582": [
+   121
+  ],
+  "2583": [
+   122
+  ],
+  "2584": [
+   122
+  ],
+  "2585": [
+   122
+  ],
+  "2586": [
+   122
+  ],
+  "2587": [
+   123
+  ],
+  "2588": [
+   123
+  ],
+  "2589": [
+   123
+  ],
+  "2590": [
+   123
+  ],
+  "2591": [
+   124
+  ],
+  "2592": [
+   124
+  ],
+  "2593": [
+   124
+  ],
+  "2594": [
+   125
+  ],
+  "2595": [
+   125
+  ],
+  "2596": [
+   125
+  ],
+  "2597": [
+   125
+  ],
+  "2598": [
+   126
+  ],
+  "2599": [
+   126
+  ],
+  "2600": [
+   126
+  ],
+  "2601": [
+   127
+  ],
+  "2602": [
+   127
+  ],
+  "2603": [
+   127
+  ],
+  "2604": [
+   127
+  ],
+  "2605": [
+   128
+  ],
+  "2606": [
+   128
+  ],
+  "2607": [
+   128
+  ],
+  "2608": [
+   128
+  ],
+  "2609": [
+   128
+  ],
+  "2610": [
+   129
+  ],
+  "2611": [
+   129
+  ],
+  "2612": [
+   129
+  ],
+  "2613": [
+   129
+  ],
+  "2614": [
+   130
+  ],
+  "2615": [
+   130
+  ],
+  "2616": [
+   130
+  ],
+  "2617": [
+   131
+  ],
+  "2618": [
+   131
+  ],
+  "2619": [
+   131
+  ],
+  "2620": [
+   131
+  ],
+  "2433": [
+   141
+  ],
+  "2434": [
+   141
+  ],
+  "2435": [
+   141
+  ],
+  "2436": [
+   141
+  ],
+  "2437": [
+   141
+  ],
+  "2438": [
+   146
+  ],
+  "2439": [
+   146
+  ],
+  "2440": [
+   146
+  ],
+  "2441": [
+   148
+  ],
+  "2442": [
+   148
+  ],
+  "2443": [
+   150
+  ],
+  "2444": [
+   150
+  ],
+  "2445": [
+   150
+  ],
+  "2446": [
+   150
+  ],
+  "2447": [
+   153
+  ],
+  "2448": [
+   153
+  ],
+  "2449": [
+   153
+  ],
+  "2450": [
+   153
+  ],
+  "2451": [
+   153
+  ],
+  "2452": [
+   154
+  ],
+  "2453": [
+   154
+  ],
+  "2454": [
+   184
+  ],
+  "2455": [
+   184
+  ],
+  "2456": [
+   184
+  ],
+  "2457": [
+   184
+  ],
+  "2458": [
+   185
+  ],
+  "2459": [
+   185
+  ],
+  "2460": [
+   185
+  ],
+  "2461": [
+   185
+  ],
+  "2462": [
+   185
+  ],
+  "2463": [
+   185
+  ],
+  "2464": [
+   186
+  ],
+  "2465": [
+   186
+  ],
+  "2466": [
+   186
+  ],
+  "2467": [
+   186
+  ],
+  "2621": [
+   193
+  ],
+  "2622": [
+   196
+  ],
+  "2623": [
+   196
+  ],
+  "2624": [
+   196
+  ],
+  "2625": [
+   196
+  ],
+  "2626": [
+   196
+  ],
+  "2627": [
+   198
+  ],
+  "2628": [
+   198
+  ],
+  "2629": [
+   198
+  ],
+  "2630": [
+   198
+  ],
+  "2631": [
+   202
+  ],
+  "2632": [
+   202
+  ],
+  "2633": [
+   202
+  ],
+  "2634": [
+   202
+  ],
+  "2635": [
+   202
+  ],
+  "2636": [
+   202
+  ],
+  "2637": [
+   203
+  ],
+  "2638": [
+   203
+  ],
+  "2639": [
+   203
+  ],
+  "2640": [
+   203
+  ],
+  "2641": [
+   203
+  ],
+  "2642": [
+   203
+  ],
+  "2643": [
+   205
+  ],
+  "2644": [
+   205
+  ],
+  "2645": [
+   205
+  ],
+  "2646": [
+   205
+  ],
+  "2647": [
+   206
+  ],
+  "2648": [
+   206
+  ],
+  "2649": [
+   206
+  ],
+  "2650": [
+   206
+  ],
+  "2651": [
+   206
+  ],
+  "2652": [
+   207
+  ],
+  "2653": [
+   207
+  ],
+  "2654": [
+   207
+  ],
+  "2468": [
+   223
+  ],
+  "2469": [
+   223
+  ],
+  "2470": [
+   223
+  ],
+  "2471": [
+   223
+  ],
+  "2472": [
+   226
+  ],
+  "2473": [
+   226
+  ],
+  "2474": [
+   226
+  ],
+  "2475": [
+   227
+  ],
+  "2476": [
+   227
+  ],
+  "2477": [
+   227
+  ],
+  "2478": [
+   227
+  ],
+  "2479": [
+   229
+  ],
+  "2480": [
+   229
+  ],
+  "2481": [
+   230
+  ],
+  "2482": [
+   230
+  ],
+  "2483": [
+   230
+  ],
+  "2484": [
+   234
+  ],
+  "2485": [
+   234
+  ],
+  "2655": [
+   250
+  ],
+  "2656": [
+   250
+  ],
+  "2657": [
+   257
+  ],
+  "2658": [
+   257
+  ],
+  "2659": [
+   257
+  ],
+  "2660": [
+   257
+  ],
+  "2661": [
+   258
+  ],
+  "2662": [
+   258
+  ],
+  "2663": [
+   258
+  ],
+  "2664": [
+   260
+  ],
+  "2665": [
+   260
+  ],
+  "2666": [
+   260
+  ],
+  "2667": [
+   263
+  ],
+  "2668": [
+   263
+  ],
+  "2669": [
+   263
+  ],
+  "2670": [
+   265
+  ],
+  "2671": [
+   265
+  ],
+  "2672": [
+   268
+  ],
+  "2673": [
+   268
+  ],
+  "2674": [
+   268
+  ],
+  "2675": [
+   268
+  ],
+  "2676": [
+   270
+  ],
+  "2677": [
+   270
+  ],
+  "2678": [
+   270
+  ],
+  "2679": [
+   270
+  ],
+  "2680": [
+   271
+  ],
+  "2681": [
+   271
+  ],
+  "2682": [
+   271
+  ],
+  "2683": [
+   271
+  ],
+  "2684": [
+   271
+  ],
+  "2486": [
+   276
+  ],
+  "2487": [
+   276
+  ],
+  "2488": [
+   277
+  ],
+  "2489": [
+   277
+  ],
+  "2490": [
+   277
+  ],
+  "2491": [
+   278
+  ],
+  "2492": [
+   278
+  ],
+  "2493": [
+   278
+  ],
+  "2494": [
+   278
+  ],
+  "2495": [
+   279
+  ],
+  "2496": [
+   279
+  ],
+  "2685": [
+   289
+  ],
+  "2686": [
+   289
+  ],
+  "2687": [
+   289
+  ],
+  "2688": [
+   289
+  ],
+  "2689": [
+   289
+  ],
+  "2690": [
+   289
+  ],
+  "2718": [
+   292
+  ],
+  "2719": [
+   292
+  ],
+  "2720": [
+   292
+  ],
+  "2721": [
+   292
+  ],
+  "2722": [
+   293
+  ],
+  "2723": [
+   293
+  ],
+  "2724": [
+   293
+  ],
+  "2725": [
+   293
+  ],
+  "2726": [
+   295
+  ],
+  "2727": [
+   295
+  ],
+  "2728": [
+   295
+  ],
+  "2729": [
+   295
+  ],
+  "2730": [
+   297
+  ],
+  "2731": [
+   297
+  ],
+  "2732": [
+   297
+  ],
+  "2733": [
+   297
+  ],
+  "2734": [
+   301
+  ],
+  "2735": [
+   301
+  ],
+  "2691": [
+   324
+  ],
+  "2692": [
+   324
+  ],
+  "2693": [
+   326
+  ],
+  "2694": [
+   326
+  ],
+  "2695": [
+   327
+  ],
+  "2696": [
+   330
+  ],
+  "2697": [
+   330
+  ],
+  "2497": [
+   338
+  ],
+  "2498": [
+   338
+  ],
+  "2499": [
+   338
+  ],
+  "2500": [
+   340
+  ],
+  "2501": [
+   340
+  ],
+  "2502": [
+   340
+  ],
+  "2503": [
+   340
+  ],
+  "2504": [
+   340
+  ],
+  "2505": [
+   343
+  ],
+  "2506": [
+   348
+  ],
+  "2507": [
+   348
+  ],
+  "2508": [
+   348
+  ],
+  "2509": [
+   350
+  ],
+  "2510": [
+   350
+  ],
+  "2511": [
+   355
+  ],
+  "2512": [
+   355
+  ],
+  "2513": [
+   355
+  ],
+  "2514": [
+   355
+  ],
+  "2515": [
+   356
+  ],
+  "2516": [
+   356
+  ],
+  "2517": [
+   356
+  ],
+  "2518": [
+   357
+  ],
+  "2519": [
+   357
+  ],
+  "2520": [
+   357
+  ],
+  "2521": [
+   363
+  ],
+  "2522": [
+   363
+  ],
+  "2523": [
+   365
+  ],
+  "2524": [
+   365
+  ],
+  "2525": [
+   368
+  ],
+  "2526": [
+   368
+  ],
+  "2527": [
+   368
+  ],
+  "2528": [
+   369
+  ],
+  "2529": [
+   369
+  ],
+  "2530": [
+   397
+  ],
+  "2531": [
+   397
+  ],
+  "2532": [
+   397
+  ],
+  "2533": [
+   398
+  ],
+  "2534": [
+   398
+  ],
+  "2698": [
+   402
+  ],
+  "2699": [
+   402
+  ],
+  "2700": [
+   402
+  ],
+  "2701": [
+   402
+  ],
+  "2702": [
+   404
+  ],
+  "2703": [
+   404
+  ],
+  "2704": [
+   404
+  ],
+  "2705": [
+   404
+  ],
+  "2706": [
+   404
+  ],
+  "2535": [
+   407
+  ],
+  "2536": [
+   407
+  ],
+  "2537": [
+   407
+  ],
+  "2538": [
+   412
+  ],
+  "2539": [
+   412
+  ],
+  "2540": [
+   417
+  ],
+  "2541": [
+   417
+  ],
+  "2542": [
+   417
+  ],
+  "2543": [
+   419
+  ],
+  "2544": [
+   419
+  ],
+  "2545": [
+   419
+  ],
+  "2546": [
+   419
+  ],
+  "2547": [
+   419
+  ],
+  "2548": [
+   419
+  ],
+  "2549": [
+   422
+  ],
+  "2550": [
+   422
+  ],
+  "2551": [
+   426
+  ],
+  "2552": [
+   426
+  ],
+  "2553": [
+   430
+  ],
+  "2554": [
+   430
+  ],
+  "2555": [
+   433
+  ],
+  "2556": [
+   433
+  ],
+  "2557": [
+   433
+  ],
+  "2558": [
+   433
+  ],
+  "2559": [
+   433
+  ],
+  "2560": [
+   437
+  ],
+  "2561": [
+   437
+  ],
+  "2562": [
+   437
+  ],
+  "2707": [
+   458
+  ],
+  "2708": [
+   458
+  ],
+  "2709": [
+   458
+  ],
+  "2710": [
+   458
+  ],
+  "2563": [
+   489
+  ],
+  "2564": [
+   489
+  ],
+  "2565": [
+   490
+  ],
+  "2566": [
+   491
+  ],
+  "2567": [
+   491
+  ]
+ },
  "levels": [
   [
    {
@@ -3669,2364 +5109,4724 @@
  ],
  "blocks": [
   {
+   "outside": false,
    "room": 21,
-   "name": "Stardust Fields Room 1 Block 1",
-   "holds": "Mushroom"
+   "x": 28,
+   "y": 408,
+   "height": 72,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Stardust Fields Room 1 Block 1"
   },
   {
+   "outside": false,
    "room": 21,
-   "name": "Stardust Fields Room 1 Block 2",
-   "holds": "Mushroom"
+   "x": 408,
+   "y": 296,
+   "height": 168,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Stardust Fields Room 1 Block 2"
   },
   {
+   "outside": false,
    "room": 24,
-   "name": "Stardust Fields Room 2 Block",
-   "holds": "Mushroom"
+   "x": 176,
+   "y": 352,
+   "height": 120,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Stardust Fields Room 2 Block"
   },
   {
+   "outside": false,
    "room": 24,
-   "name": "Stardust Fields Room 2 Coin Block 1",
-   "holds": "Coins"
+   "x": 280,
+   "y": 264,
+   "height": 56,
+   "kind": "block",
+   "holds": "1 coin",
+   "name": "Stardust Fields Room 2 Coin Block 1"
   },
   {
+   "outside": false,
    "room": 24,
-   "name": "Stardust Fields Room 2 Coin Block 2",
-   "holds": "Coins"
+   "x": 216,
+   "y": 216,
+   "height": 120,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Stardust Fields Room 2 Coin Block 2"
   },
   {
+   "outside": false,
    "room": 24,
-   "name": "Stardust Fields Room 2 Coin Block 3",
-   "holds": "Coins"
+   "x": 344,
+   "y": 360,
+   "height": 120,
+   "kind": "block",
+   "holds": "1 coin",
+   "name": "Stardust Fields Room 2 Coin Block 3"
   },
   {
+   "outside": false,
    "room": 25,
-   "name": "Stardust Fields Room 3 Coin Block 1",
-   "holds": "Coins"
+   "x": 40,
+   "y": 440,
+   "height": 104,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Stardust Fields Room 3 Coin Block 1"
   },
   {
+   "outside": false,
    "room": 25,
-   "name": "Stardust Fields Room 3 Coin Block 2",
-   "holds": "Coins"
+   "x": 456,
+   "y": 332,
+   "height": 216,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Stardust Fields Room 3 Coin Block 2"
   },
   {
+   "outside": false,
    "room": 25,
-   "name": "Stardust Fields Room 3 Block",
-   "holds": "Mushroom"
+   "x": 232,
+   "y": 400,
+   "height": 72,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Stardust Fields Room 3 Block"
   },
   {
+   "outside": false,
    "room": 26,
-   "name": "Stardust Fields Room 4 Block 3",
-   "holds": "Syrup"
+   "x": 72,
+   "y": 392,
+   "height": 56,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Stardust Fields Room 4 Block 3"
   },
   {
+   "outside": false,
    "room": 26,
-   "name": "Stardust Fields Room 4 Block 2",
-   "holds": "Mushroom"
+   "x": 360,
+   "y": 304,
+   "height": 216,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Stardust Fields Room 4 Block 2"
   },
   {
+   "outside": false,
    "room": 26,
-   "name": "Stardust Fields Room 4 Block 1",
-   "holds": "Syrup"
+   "x": 40,
+   "y": 296,
+   "height": 152,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Stardust Fields Room 4 Block 1"
   },
   {
+   "outside": false,
    "room": 27,
-   "name": "Stardust Fields Room 5 Coin Block 1",
-   "holds": "Coins"
+   "x": 304,
+   "y": 384,
+   "height": 104,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Stardust Fields Room 5 Coin Block 1"
   },
   {
+   "outside": false,
    "room": 27,
-   "name": "Stardust Fields Room 5 Coin Block 2",
-   "holds": "Coins"
+   "x": 532,
+   "y": 348,
+   "height": 232,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Stardust Fields Room 5 Coin Block 2"
   },
   {
+   "outside": true,
    "room": 30,
-   "name": "Cackletta's Soul",
-   "holds": "Syrup"
+   "x": 768,
+   "y": 768,
+   "height": 104,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": null
   },
   {
+   "outside": false,
    "room": 35,
-   "name": "Stardust Fields Room 7 Coin Block 1",
-   "holds": "Coins"
+   "x": 360,
+   "y": 420,
+   "height": 184,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Stardust Fields Room 7 Coin Block 1"
   },
   {
+   "outside": false,
    "room": 35,
-   "name": "Stardust Fields Room 5 Block",
-   "holds": "Syrup"
+   "x": 376,
+   "y": 268,
+   "height": 184,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Stardust Fields Room 5 Block"
   },
   {
+   "outside": false,
    "room": 35,
-   "name": "Stardust Fields Room 7 Coin Block 2",
-   "holds": "Coins"
+   "x": 312,
+   "y": 268,
+   "height": 184,
+   "kind": "block",
+   "holds": "1 coin",
+   "name": "Stardust Fields Room 7 Coin Block 2"
   },
   {
+   "outside": false,
    "room": 39,
-   "name": "Hoohoo Village Hammer House Block",
-   "holds": "Nuts"
+   "x": 360,
+   "y": 240,
+   "height": 56,
+   "kind": "block",
+   "holds": "Nuts",
+   "name": "Hoohoo Village Hammer House Block"
   },
   {
+   "outside": false,
    "room": 40,
-   "name": "Beanbean Castle Town Beanstone 4",
-   "holds": "Coins"
+   "x": 432,
+   "y": 272,
+   "height": 48,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 4"
   },
   {
+   "outside": false,
    "room": 40,
-   "name": "Beanbean Castle Town Beanstone 5",
-   "holds": "Coins"
+   "x": 528,
+   "y": 368,
+   "height": 48,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 5"
   },
   {
+   "outside": false,
    "room": 40,
-   "name": "Beanbean Castle Town Beanstone 3",
-   "holds": "Coins"
+   "x": 384,
+   "y": 336,
+   "height": 32,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 3"
   },
   {
+   "outside": false,
    "room": 40,
-   "name": "Beanbean Castle Town Beanstone 1",
-   "holds": "Coins"
+   "x": 320,
+   "y": 560,
+   "height": 16,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 1"
   },
   {
+   "outside": false,
    "room": 40,
-   "name": "Beanbean Castle Town Beanstone 2",
-   "holds": "Coins"
+   "x": 48,
+   "y": 544,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 2"
   },
   {
+   "outside": false,
    "room": 41,
-   "name": "Beanbean Castle Town Beanstone 10",
-   "holds": "Coins"
+   "x": 240,
+   "y": 272,
+   "height": 80,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 10"
   },
   {
+   "outside": false,
    "room": 41,
-   "name": "Beanbean Castle Town Beanstone 6",
-   "holds": "Coins"
+   "x": 80,
+   "y": 192,
+   "height": 16,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 6"
   },
   {
+   "outside": false,
    "room": 41,
-   "name": "Beanbean Castle Town Beanstone 7",
-   "holds": "Coins"
+   "x": 48,
+   "y": 592,
+   "height": 16,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 7"
   },
   {
+   "outside": false,
    "room": 41,
-   "name": "Beanbean Castle Town Beanstone 8",
-   "holds": "Coins"
+   "x": 400,
+   "y": 560,
+   "height": 32,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 8"
   },
   {
+   "outside": false,
    "room": 41,
-   "name": "Beanbean Castle Town Beanstone 9",
-   "holds": "Coins"
+   "x": 560,
+   "y": 336,
+   "height": 48,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Castle Town Beanstone 9"
   },
   {
+   "outside": false,
    "room": 46,
-   "name": "Beanbean Castle Town West Side House Block 1",
-   "holds": "Hoo Bean"
+   "x": 88,
+   "y": 192,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town West Side House Block 1"
   },
   {
+   "outside": false,
    "room": 46,
-   "name": "Beanbean Castle Town West Side House Block 2",
-   "holds": "Hoo Bean"
+   "x": 72,
+   "y": 240,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town West Side House Block 2"
   },
   {
+   "outside": false,
    "room": 46,
-   "name": "Beanbean Castle Town West Side House Block 3",
-   "holds": "Hoo Bean"
+   "x": 152,
+   "y": 192,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town West Side House Block 3"
   },
   {
+   "outside": false,
    "room": 46,
-   "name": "Beanbean Castle Town West Side House Block 4",
-   "holds": "Mushroom"
+   "x": 168,
+   "y": 240,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Beanbean Castle Town West Side House Block 4"
   },
   {
+   "outside": false,
    "room": 52,
-   "name": "Beanbean Castle Town East Side House Block 1",
-   "holds": "Hoo Bean"
+   "x": 72,
+   "y": 192,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town East Side House Block 1"
   },
   {
+   "outside": false,
    "room": 52,
-   "name": "Beanbean Castle Town East Side House Block 2",
-   "holds": "Syrup"
+   "x": 216,
+   "y": 192,
+   "height": 56,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Beanbean Castle Town East Side House Block 2"
   },
   {
+   "outside": false,
    "room": 52,
-   "name": "Beanbean Castle Town East Side House Block 3",
-   "holds": "Hoo Bean"
+   "x": 264,
+   "y": 224,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town East Side House Block 3"
   },
   {
+   "outside": false,
    "room": 52,
-   "name": "Beanbean Castle Town East Side House Block 4",
-   "holds": "Super Mushroom"
+   "x": 360,
+   "y": 208,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Beanbean Castle Town East Side House Block 4"
   },
   {
+   "outside": false,
    "room": 55,
-   "name": "Beanbean Castle Town Passport Photo Room Coin Block",
-   "holds": "Coins"
+   "x": 64,
+   "y": 160,
+   "height": 104,
+   "kind": "block",
+   "holds": "5 coins",
+   "name": "Beanbean Castle Town Passport Photo Room Coin Block"
   },
   {
+   "outside": false,
    "room": 57,
-   "name": "Beanbean Castle Town Mini Mario Block 1",
-   "holds": "Hoo Bean"
+   "x": 56,
+   "y": 280,
+   "height": 40,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town Mini Mario Block 1"
   },
   {
+   "outside": false,
    "room": 57,
-   "name": "Beanbean Castle Town Mini Mario Block 2",
-   "holds": "Hoo Bean"
+   "x": 88,
+   "y": 256,
+   "height": 40,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town Mini Mario Block 2"
   },
   {
+   "outside": false,
    "room": 57,
-   "name": "Beanbean Castle Town Mini Mario Block 3",
-   "holds": "Hoo Bean"
+   "x": 120,
+   "y": 280,
+   "height": 40,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town Mini Mario Block 3"
   },
   {
+   "outside": false,
    "room": 57,
-   "name": "Beanbean Castle Town Mini Mario Block 4",
-   "holds": "Hoo Bean"
+   "x": 152,
+   "y": 256,
+   "height": 40,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town Mini Mario Block 4"
   },
   {
+   "outside": false,
    "room": 57,
-   "name": "Beanbean Castle Town Mini Mario Block 5",
-   "holds": "Hoo Bean"
+   "x": 184,
+   "y": 280,
+   "height": 40,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Castle Town Mini Mario Block 5"
   },
   {
+   "outside": false,
    "room": 68,
-   "name": "Hoohoo Mountain Summit Digspot",
-   "holds": "Chuckle Bean"
+   "x": 208,
+   "y": 208,
+   "height": 32,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Summit Digspot"
   },
   {
+   "outside": false,
    "room": 69,
-   "name": "Hoohoo Mountain Below Summit Digspot",
-   "holds": "Chuckle Bean"
+   "x": 288,
+   "y": 368,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Below Summit Digspot"
   },
   {
+   "outside": false,
    "room": 69,
-   "name": "Hoohoo Mountain Below Summit Block 1",
-   "holds": "Mushroom"
+   "x": 640,
+   "y": 448,
+   "height": 104,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Below Summit Block 1"
   },
   {
+   "outside": false,
    "room": 69,
-   "name": "Hoohoo Mountain Below Summit Block 2",
-   "holds": "Syrup"
+   "x": 40,
+   "y": 376,
+   "height": 232,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Below Summit Block 2"
   },
   {
+   "outside": false,
    "room": 69,
-   "name": "Hoohoo Mountain Below Summit Block 3",
-   "holds": "Mushroom"
+   "x": 88,
+   "y": 376,
+   "height": 232,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Below Summit Block 3"
   },
   {
+   "outside": false,
    "room": 70,
-   "name": "Hoohoo Mountain Past Hoohooros Block 1",
-   "holds": "Syrup"
+   "x": 208,
+   "y": 320,
+   "height": 168,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Past Hoohooros Block 1"
   },
   {
+   "outside": false,
    "room": 70,
-   "name": "Hoohoo Mountain Past Hoohooros Digspot",
-   "holds": "Chuckle Bean"
+   "x": 32,
+   "y": 336,
+   "height": 144,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Past Hoohooros Digspot"
   },
   {
+   "outside": false,
    "room": 70,
-   "name": "Hoohoo Mountain Past Hoohooros Block 2",
-   "holds": "Syrup"
+   "x": 416,
+   "y": 320,
+   "height": 264,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Past Hoohooros Block 2"
   },
   {
+   "outside": false,
    "room": 71,
-   "name": "Hoohoo Mountain Hoohooros Room Block 1",
-   "holds": "Mushroom"
+   "x": 72,
+   "y": 394,
+   "height": 120,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Hoohooros Room Block 1"
   },
   {
+   "outside": false,
    "room": 71,
-   "name": "Hoohoo Mountain Hoohooros Room Block 2",
-   "holds": "Syrup"
+   "x": 408,
+   "y": 394,
+   "height": 120,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Hoohooros Room Block 2"
   },
   {
+   "outside": false,
    "room": 71,
-   "name": "Hoohoo Mountain Hoohooros Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 432,
+   "y": 416,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Hoohooros Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 71,
-   "name": "Hoohoo Mountain Hoohooros Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 384,
+   "y": 192,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Hoohooros Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 72,
-   "name": "Hoohoo Mountain Before Hoohooros Block",
-   "holds": "1-UP Mushroom"
+   "x": 616,
+   "y": 280,
+   "height": 200,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Hoohoo Mountain Before Hoohooros Block"
   },
   {
+   "outside": false,
    "room": 72,
-   "name": "Hoohoo Mountain Before Hoohooros Coin Block",
-   "holds": "Coins"
+   "x": 652,
+   "y": 280,
+   "height": 200,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Hoohoo Mountain Before Hoohooros Coin Block"
   },
   {
+   "outside": false,
    "room": 72,
-   "name": "Hoohoo Mountain Before Hoohooros Digspot",
-   "holds": "Chuckle Bean"
+   "x": 496,
+   "y": 320,
+   "height": 176,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Before Hoohooros Digspot"
   },
   {
+   "outside": false,
    "room": 74,
-   "name": "Hoohoo Mountain Fountain Room Block 1",
-   "holds": "Mushroom"
+   "x": 376,
+   "y": 200,
+   "height": 120,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Fountain Room Block 1"
   },
   {
+   "outside": false,
    "room": 74,
-   "name": "Hoohoo Mountain Fountain Room Block 2",
-   "holds": "Syrup"
+   "x": 616,
+   "y": 264,
+   "height": 120,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Fountain Room Block 2"
   },
   {
+   "outside": false,
    "room": 75,
-   "name": "Hoohoo Mountain Room 2 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 240,
+   "y": 384,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Room 2 Digspot 1"
   },
   {
+   "outside": false,
    "room": 75,
-   "name": "Hoohoo Mountain Room 2 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 432,
+   "y": 336,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Room 2 Digspot 2"
   },
   {
+   "outside": false,
    "room": 76,
-   "name": "Hoohoo Mountain Room 1 Block 1",
-   "holds": "Syrup"
+   "x": 40,
+   "y": 376,
+   "height": 280,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Room 1 Block 1"
   },
   {
+   "outside": false,
    "room": 76,
-   "name": "Hoohoo Mountain Room 1 Block 2",
-   "holds": "Mushroom"
+   "x": 32,
+   "y": 416,
+   "height": 88,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Room 1 Block 2"
   },
   {
+   "outside": false,
    "room": 76,
-   "name": "Hoohoo Mountain Room 1 Block 3",
-   "holds": "Syrup"
+   "x": 380,
+   "y": 472,
+   "height": 120,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Room 1 Block 3"
   },
   {
+   "outside": false,
    "room": 77,
-   "name": "Hoohoo Mountain Base Room 1 Block",
-   "holds": "Nuts"
+   "x": 32,
+   "y": 224,
+   "height": 152,
+   "kind": "block",
+   "holds": "Nuts",
+   "name": "Hoohoo Mountain Base Room 1 Block"
   },
   {
+   "outside": false,
    "room": 77,
-   "name": "Hoohoo Mountain Base Room 1 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 112,
+   "y": 208,
+   "height": 32,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Base Room 1 Digspot"
   },
   {
+   "outside": false,
    "room": 81,
-   "name": "Hoohoo Village Eastside Block",
-   "holds": "Mushroom"
+   "x": 128,
+   "y": 400,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Village Eastside Block"
   },
   {
+   "outside": false,
    "room": 81,
-   "name": "Hoohoo Village Eastside Digspot",
-   "holds": "Chuckle Bean"
+   "x": 560,
+   "y": 288,
+   "height": 160,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Village Eastside Digspot"
   },
   {
+   "outside": false,
    "room": 83,
-   "name": "Hoohoo Village Bridge Room Block 1",
-   "holds": "Mushroom"
+   "x": 440,
+   "y": 144,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Village Bridge Room Block 1"
   },
   {
+   "outside": false,
    "room": 83,
-   "name": "Hoohoo Village Bridge Room Coin Block 1",
-   "holds": "Coins"
+   "x": 408,
+   "y": 144,
+   "height": 56,
+   "kind": "block",
+   "holds": "5 coins",
+   "name": "Hoohoo Village Bridge Room Coin Block 1"
   },
   {
+   "outside": false,
    "room": 83,
-   "name": "Hoohoo Village Bridge Room Block 2",
-   "holds": "Syrup"
+   "x": 168,
+   "y": 144,
+   "height": 56,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Village Bridge Room Block 2"
   },
   {
+   "outside": false,
    "room": 83,
-   "name": "Hoohoo Village Bridge Room Coin Block 2",
-   "holds": "Coins"
+   "x": 200,
+   "y": 144,
+   "height": 56,
+   "kind": "block",
+   "holds": "5 coins",
+   "name": "Hoohoo Village Bridge Room Coin Block 2"
   },
   {
+   "outside": false,
    "room": 83,
-   "name": "Hoohoo Village Bridge Room Block 3",
-   "holds": "Mushroom"
+   "x": 48,
+   "y": 176,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Village Bridge Room Block 3"
   },
   {
+   "outside": false,
    "room": 84,
-   "name": "Hoohoo Mountain Base Bridge Room Block 1",
-   "holds": "Mushroom"
+   "x": 120,
+   "y": 232,
+   "height": 104,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Base Bridge Room Block 1"
   },
   {
+   "outside": false,
    "room": 84,
-   "name": "Hoohoo Mountain Base Bridge Room Block 2",
-   "holds": "Syrup"
+   "x": 184,
+   "y": 192,
+   "height": 104,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Base Bridge Room Block 2"
   },
   {
+   "outside": false,
    "room": 84,
-   "name": "Hoohoo Mountain Base Bridge Room Block 3",
-   "holds": "Mushroom"
+   "x": 296,
+   "y": 232,
+   "height": 104,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Base Bridge Room Block 3"
   },
   {
+   "outside": false,
    "room": 84,
-   "name": "Hoohoo Mountain Base Bridge Room Block 4",
-   "holds": "Syrup"
+   "x": 360,
+   "y": 192,
+   "height": 104,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Base Bridge Room Block 4"
   },
   {
+   "outside": false,
    "room": 84,
-   "name": "Hoohoo Mountain Base Bridge Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 416,
+   "y": 272,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Base Bridge Room Digspot"
   },
   {
+   "outside": false,
    "room": 85,
-   "name": "Hoohoo Mountain Base Boostatue Room Block 1",
-   "holds": "Mushroom"
+   "x": 88,
+   "y": 216,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Base Boostatue Room Block 1"
   },
   {
+   "outside": false,
    "room": 85,
-   "name": "Hoohoo Mountain Base Boostatue Room Block 2",
-   "holds": "Nuts"
+   "x": 552,
+   "y": 248,
+   "height": 56,
+   "kind": "block",
+   "holds": "Nuts",
+   "name": "Hoohoo Mountain Base Boostatue Room Block 2"
   },
   {
+   "outside": false,
    "room": 85,
-   "name": "Hoohoo Mountain Base Boostatue Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 144,
+   "y": 224,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Base Boostatue Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 85,
-   "name": "Hoohoo Mountain Base Boostatue Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 576,
+   "y": 144,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Base Boostatue Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 85,
-   "name": "Hoohoo Mountain Base Boostatue Room Digspot 3 (Right Side)",
-   "holds": "Chuckle Bean"
+   "x": 912,
+   "y": 176,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Base Boostatue Room Digspot 3 (Right Side)"
   },
   {
+   "outside": false,
    "room": 86,
-   "name": "Hoohoo Mountain Base Grassy Area Block 2",
-   "holds": "Mushroom"
+   "x": 152,
+   "y": 448,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Base Grassy Area Block 2"
   },
   {
+   "outside": false,
    "room": 86,
-   "name": "Hoohoo Mountain Base Grassy Area Block 1",
-   "holds": "Syrup"
+   "x": 32,
+   "y": 368,
+   "height": 56,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Base Grassy Area Block 1"
   },
   {
+   "outside": false,
    "room": 87,
-   "name": "Hoohoo Mountain Base Guffawha Ruins Entrance Digspot",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 352,
+   "height": 32,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Base Guffawha Ruins Entrance Digspot"
   },
   {
+   "outside": false,
    "room": 88,
-   "name": "Hoohoo Mountain Base Teehee Valley Entrance Block",
-   "holds": "1-UP Mushroom"
+   "x": 40,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Hoohoo Mountain Base Teehee Valley Entrance Block"
   },
   {
+   "outside": false,
    "room": 88,
-   "name": "Hoohoo Mountain Base Teehee Valley Entrance Digspot",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 96,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Base Teehee Valley Entrance Digspot"
   },
   {
+   "outside": false,
    "room": 89,
-   "name": "Hoohoo Mountain Base Past Minecart Minigame Block 2",
-   "holds": "Mushroom"
+   "x": 56,
+   "y": 224,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Base Past Minecart Minigame Block 2"
   },
   {
+   "outside": false,
    "room": 89,
-   "name": "Hoohoo Mountain Base Past Minecart Minigame Block 1",
-   "holds": "Nuts"
+   "x": 88,
+   "y": 248,
+   "height": 56,
+   "kind": "block",
+   "holds": "Nuts",
+   "name": "Hoohoo Mountain Base Past Minecart Minigame Block 1"
   },
   {
+   "outside": false,
    "room": 90,
-   "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 1",
-   "holds": "Mushroom"
+   "x": 760,
+   "y": 220,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 1"
   },
   {
+   "outside": false,
    "room": 90,
-   "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 2",
-   "holds": "Syrup"
+   "x": 808,
+   "y": 220,
+   "height": 56,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 2"
   },
   {
+   "outside": false,
    "room": 90,
-   "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 3",
-   "holds": "Mushroom"
+   "x": 856,
+   "y": 220,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 3"
   },
   {
+   "outside": false,
    "room": 99,
-   "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 1",
-   "holds": "Mushroom"
+   "x": 232,
+   "y": 224,
+   "height": 152,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 1"
   },
   {
+   "outside": false,
    "room": 99,
-   "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 2",
-   "holds": "Mushroom"
+   "x": 40,
+   "y": 224,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 2"
   },
   {
+   "outside": false,
    "room": 104,
-   "name": "Hoohoo Village North Cave Room 1 Block",
-   "holds": "Mushroom"
+   "x": 42,
+   "y": 456,
+   "height": 88,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Village North Cave Room 1 Block"
   },
   {
+   "outside": false,
    "room": 104,
-   "name": "Hoohoo Village North Cave Room 1 Coin Block",
-   "holds": "Coins"
+   "x": 408,
+   "y": 328,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Hoohoo Village North Cave Room 1 Coin Block"
   },
   {
+   "outside": false,
    "room": 105,
-   "name": "Hoohoo Village North Cave Room 2 Block",
-   "holds": "Mushroom"
+   "x": 136,
+   "y": 160,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Village North Cave Room 2 Block"
   },
   {
+   "outside": false,
    "room": 105,
-   "name": "Hoohoo Village North Cave Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 192,
+   "y": 160,
+   "height": 32,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Village North Cave Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 107,
-   "name": "Hoohoo Village South Cave Coin Block 1",
-   "holds": "Coins"
+   "x": 104,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Hoohoo Village South Cave Coin Block 1"
   },
   {
+   "outside": false,
    "room": 107,
-   "name": "Hoohoo Village South Cave Block",
-   "holds": "Mushroom"
+   "x": 136,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Village South Cave Block"
   },
   {
+   "outside": false,
    "room": 107,
-   "name": "Hoohoo Village South Cave Coin Block 2",
-   "holds": "Coins"
+   "x": 168,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "5 coins",
+   "name": "Hoohoo Village South Cave Coin Block 2"
   },
   {
+   "outside": false,
    "room": 108,
-   "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 1",
-   "holds": "Coins"
+   "x": 192,
+   "y": 304,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 1"
   },
   {
+   "outside": false,
    "room": 108,
-   "name": "Hoohoo Village Super Hammer Cave Block",
-   "holds": "Super Mushroom"
+   "x": 26,
+   "y": 440,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Hoohoo Village Super Hammer Cave Block"
   },
   {
+   "outside": false,
    "room": 108,
-   "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 2",
-   "holds": "Coins"
+   "x": 58,
+   "y": 440,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 2"
   },
   {
+   "outside": false,
    "room": 108,
-   "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 3",
-   "holds": "Coins"
+   "x": 384,
+   "y": 376,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 3"
   },
   {
+   "outside": false,
    "room": 108,
-   "name": "Hoohoo Village Super Hammer Cave Digspot",
-   "holds": "Chuckle Bean"
+   "x": 432,
+   "y": 320,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Village Super Hammer Cave Digspot"
   },
   {
+   "outside": false,
    "room": 109,
-   "name": "Hoohoo Mountain Base Minecart Cave Digspot",
-   "holds": "Chuckle Bean"
+   "x": 32,
+   "y": 192,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Base Minecart Cave Digspot"
   },
   {
+   "outside": false,
    "room": 112,
-   "name": "Beanbean Outskirts Farm Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 656,
+   "y": 352,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Farm Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 112,
-   "name": "Beanbean Outskirts Farm Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 272,
+   "y": 192,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Farm Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 112,
-   "name": "Beanbean Outskirts Farm Room Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 592,
+   "y": 192,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Farm Room Digspot 3"
   },
   {
+   "outside": false,
    "room": 116,
-   "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 1",
-   "holds": "Coins"
+   "x": 368,
+   "y": 408,
+   "height": 72,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 1"
   },
   {
+   "outside": false,
    "room": 116,
-   "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 2",
-   "holds": "Coins"
+   "x": 400,
+   "y": 408,
+   "height": 72,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 2"
   },
   {
+   "outside": false,
    "room": 117,
-   "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 1",
-   "holds": "Mushroom"
+   "x": 32,
+   "y": 208,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 1"
   },
   {
+   "outside": false,
    "room": 117,
-   "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 2",
-   "holds": "Mushroom"
+   "x": 88,
+   "y": 268,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 2"
   },
   {
+   "outside": false,
    "room": 118,
-   "name": "Chucklehuck Woods Solo Luigi Cave Room 2 Block",
-   "holds": "Mushroom"
+   "x": 40,
+   "y": 428,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 2 Block"
   },
   {
+   "outside": false,
    "room": 119,
-   "name": "Beanbean Outskirts Bean Fruit 6",
-   "holds": "Coins"
+   "x": 160,
+   "y": 352,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Outskirts Bean Fruit 6"
   },
   {
+   "outside": false,
    "room": 119,
-   "name": "Beanbean Outskirts NW Block",
-   "holds": "1-UP Mushroom"
+   "x": 144,
+   "y": 488,
+   "height": 56,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Beanbean Outskirts NW Block"
   },
   {
+   "outside": false,
    "room": 119,
-   "name": "Beanbean Outskirts NW Coin Block",
-   "holds": "Coins"
+   "x": 176,
+   "y": 488,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Beanbean Outskirts NW Coin Block"
   },
   {
+   "outside": false,
    "room": 119,
-   "name": "Beanbean Outskirts NW Digspot",
-   "holds": "Chuckle Bean"
+   "x": 464,
+   "y": 448,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts NW Digspot"
   },
   {
+   "outside": false,
    "room": 120,
-   "name": "Beanbean Outskirts Bean Fruit 5",
-   "holds": "Coins"
+   "x": 288,
+   "y": 64,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Outskirts Bean Fruit 5"
   },
   {
+   "outside": false,
    "room": 120,
-   "name": "Beanbean Outskirts W Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 640,
+   "y": 176,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts W Digspot 1"
   },
   {
+   "outside": false,
    "room": 120,
-   "name": "Beanbean Outskirts W Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 592,
+   "y": 560,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts W Digspot 2"
   },
   {
+   "outside": false,
    "room": 120,
-   "name": "Beanbean Outskirts W Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 112,
+   "y": 528,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts W Digspot 3"
   },
   {
+   "outside": false,
    "room": 121,
-   "name": "Beanbean Outskirts SW Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 192,
+   "height": 32,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts SW Digspot 1"
   },
   {
+   "outside": false,
    "room": 121,
-   "name": "Beanbean Outskirts Bean Fruit 3",
-   "holds": "Coins"
+   "x": 432,
+   "y": 464,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Outskirts Bean Fruit 3"
   },
   {
+   "outside": false,
    "room": 121,
-   "name": "Beanbean Outskirts SW Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 672,
+   "y": 560,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts SW Digspot 2"
   },
   {
+   "outside": false,
    "room": 121,
-   "name": "Beanbean Outskirts SW Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 496,
+   "y": 208,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts SW Digspot 3"
   },
   {
+   "outside": false,
    "room": 122,
-   "name": "Beanbean Outskirts N Room 1 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 560,
+   "y": 128,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts N Room 1 Digspot"
   },
   {
+   "outside": false,
    "room": 123,
-   "name": "Beanbean Outskirts N Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 128,
+   "y": 320,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts N Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 124,
-   "name": "Beanbean Outskirts S Room 1 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts S Room 1 Digspot 1"
   },
   {
+   "outside": false,
    "room": 124,
-   "name": "Beanbean Outskirts Bean Fruit 4",
-   "holds": "Coins"
+   "x": 576,
+   "y": 464,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Outskirts Bean Fruit 4"
   },
   {
+   "outside": false,
    "room": 124,
-   "name": "Beanbean Outskirts S Room 1 Coin Block",
-   "holds": "Coins"
+   "x": 72,
+   "y": 552,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Beanbean Outskirts S Room 1 Coin Block"
   },
   {
+   "outside": false,
    "room": 124,
-   "name": "Beanbean Outskirts S Room 1 Block",
-   "holds": "1-UP Mushroom"
+   "x": 120,
+   "y": 552,
+   "height": 56,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Beanbean Outskirts S Room 1 Block"
   },
   {
+   "outside": false,
    "room": 124,
-   "name": "Beanbean Outskirts S Room 1 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 480,
+   "height": 16,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts S Room 1 Digspot 2"
   },
   {
+   "outside": false,
    "room": 125,
-   "name": "Beanbean Outskirts S Room 2 Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 400,
+   "y": 528,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts S Room 2 Digspot 3"
   },
   {
+   "outside": false,
    "room": 125,
-   "name": "Beanbean Outskirts S Room 2 Coin Block",
-   "holds": "Coins"
+   "x": 608,
+   "y": 508,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Beanbean Outskirts S Room 2 Coin Block"
   },
   {
+   "outside": false,
    "room": 125,
-   "name": "Beanbean Outskirts S Room 2 Block 2",
-   "holds": "Hoo Bean"
+   "x": 640,
+   "y": 508,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Outskirts S Room 2 Block 2"
   },
   {
+   "outside": false,
    "room": 125,
-   "name": "Beanbean Outskirts S Room 2 Block 1",
-   "holds": "Hoo Bean"
+   "x": 96,
+   "y": 156,
+   "height": 120,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Outskirts S Room 2 Block 1"
   },
   {
+   "outside": false,
    "room": 125,
-   "name": "Cackletta's Soul",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 144,
+   "height": 80,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": null
   },
   {
+   "outside": false,
    "room": 125,
-   "name": "Beanbean Outskirts S Room 2 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 464,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts S Room 2 Digspot 2"
   },
   {
+   "outside": false,
    "room": 125,
-   "name": "Beanbean Outskirts S Room 2 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 576,
+   "y": 496,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts S Room 2 Digspot 1"
   },
   {
+   "outside": false,
    "room": 126,
-   "name": "Beanbean Outskirts Bean Fruit 1",
-   "holds": "Coins"
+   "x": 512,
+   "y": 192,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Outskirts Bean Fruit 1"
   },
   {
+   "outside": false,
    "room": 126,
-   "name": "Beanbean Outskirts NE Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 656,
+   "y": 416,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts NE Digspot 1"
   },
   {
+   "outside": false,
    "room": 126,
-   "name": "Beanbean Outskirts NE Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 400,
+   "height": 48,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts NE Digspot 2"
   },
   {
+   "outside": false,
    "room": 127,
-   "name": "Beanbean Outskirts E Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 224,
+   "height": 96,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts E Digspot 1"
   },
   {
+   "outside": false,
    "room": 127,
-   "name": "Beanbean Outskirts E Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 608,
+   "y": 208,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts E Digspot 2"
   },
   {
+   "outside": false,
    "room": 127,
-   "name": "Beanbean Outskirts E Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 544,
+   "y": 576,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts E Digspot 3"
   },
   {
+   "outside": false,
    "room": 128,
-   "name": "Beanbean Outskirts SE Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 432,
+   "y": 368,
+   "height": 32,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts SE Digspot 1"
   },
   {
+   "outside": false,
    "room": 128,
-   "name": "Beanbean Outskirts Bean Fruit 2",
-   "holds": "Coins"
+   "x": 336,
+   "y": 512,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "quest pickup",
+   "name": "Beanbean Outskirts Bean Fruit 2"
   },
   {
+   "outside": false,
    "room": 128,
-   "name": "Beanbean Outskirts SE Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 672,
+   "y": 208,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts SE Digspot 2"
   },
   {
+   "outside": false,
    "room": 128,
-   "name": "Beanbean Outskirts SE Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 208,
+   "y": 160,
+   "height": 48,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts SE Digspot 3"
   },
   {
+   "outside": false,
    "room": 129,
-   "name": "Beanbean Outskirts North Beach Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 96,
+   "y": 224,
+   "height": 96,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts North Beach Digspot 1"
   },
   {
+   "outside": false,
    "room": 129,
-   "name": "Beanbean Outskirts North Beach Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 640,
+   "y": 288,
+   "height": 32,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts North Beach Digspot 3"
   },
   {
+   "outside": false,
    "room": 129,
-   "name": "Beanbean Outskirts North Beach Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 416,
+   "y": 560,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts North Beach Digspot 2"
   },
   {
+   "outside": false,
    "room": 130,
-   "name": "Beanbean Outskirts South Beach Digspot",
-   "holds": "Chuckle Bean"
+   "x": 400,
+   "y": 176,
+   "height": 48,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts South Beach Digspot"
   },
   {
+   "outside": false,
    "room": 131,
-   "name": "Beanbean Outskirts Surf Beach Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 208,
+   "y": 496,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Surf Beach Digspot 1"
   },
   {
+   "outside": false,
    "room": 131,
-   "name": "Beanbean Outskirts Surf Beach Block",
-   "holds": "Hoo Bean"
+   "x": 88,
+   "y": 192,
+   "height": 120,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Beanbean Outskirts Surf Beach Block"
   },
   {
+   "outside": false,
    "room": 131,
-   "name": "Beanbean Outskirts Surf Beach Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 240,
+   "y": 224,
+   "height": 96,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Surf Beach Digspot 2"
   },
   {
+   "outside": false,
    "room": 131,
-   "name": "Beanbean Outskirts Surf Beach Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 400,
+   "y": 176,
+   "height": 112,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Surf Beach Digspot 3"
   },
   {
+   "outside": false,
    "room": 132,
-   "name": "Chateau Room 1 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 272,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chateau Room 1 Digspot"
   },
   {
+   "outside": false,
    "room": 134,
-   "name": "Chateau Popple Room Coin Block 1",
-   "holds": "Coins"
+   "x": 120,
+   "y": 232,
+   "height": 168,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chateau Popple Room Coin Block 1"
   },
   {
+   "outside": false,
    "room": 134,
-   "name": "Chateau Popple Fight Room Block 1",
-   "holds": "Super Syrup"
+   "x": 152,
+   "y": 216,
+   "height": 168,
+   "kind": "block",
+   "holds": "Super Syrup",
+   "name": "Chateau Popple Fight Room Block 1"
   },
   {
+   "outside": false,
    "room": 134,
-   "name": "Chateau Popple Room Coin Block 2",
-   "holds": "Coins"
+   "x": 184,
+   "y": 232,
+   "height": 168,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chateau Popple Room Coin Block 2"
   },
   {
+   "outside": false,
    "room": 134,
-   "name": "Chateau Popple Fight Room Block 2",
-   "holds": "Super Nuts"
+   "x": 216,
+   "y": 216,
+   "height": 168,
+   "kind": "block",
+   "holds": "Super Nuts",
+   "name": "Chateau Popple Fight Room Block 2"
   },
   {
+   "outside": false,
    "room": 134,
-   "name": "Chateau Popple Fight Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 224,
+   "y": 608,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chateau Popple Fight Room Digspot"
   },
   {
+   "outside": false,
    "room": 135,
-   "name": "Chateau Barrel Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 432,
+   "y": 448,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chateau Barrel Room Digspot"
   },
   {
+   "outside": false,
    "room": 137,
-   "name": "Chateau Goblet Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 160,
+   "height": 32,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chateau Goblet Room Digspot"
   },
   {
+   "outside": false,
    "room": 138,
-   "name": "Chucklehuck Woods Cave Room 1 Coin Block",
-   "holds": "Coins"
+   "x": 56,
+   "y": 200,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chucklehuck Woods Cave Room 1 Coin Block"
   },
   {
+   "outside": false,
    "room": 138,
-   "name": "Chucklehuck Woods Cave Room 1 Block 1",
-   "holds": "Mushroom"
+   "x": 104,
+   "y": 184,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Cave Room 1 Block 1"
   },
   {
+   "outside": false,
    "room": 138,
-   "name": "Chucklehuck Woods Cave Room 1 Block 2",
-   "holds": "Syrup"
+   "x": 152,
+   "y": 200,
+   "height": 56,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Chucklehuck Woods Cave Room 1 Block 2"
   },
   {
+   "outside": false,
    "room": 139,
-   "name": "Chucklehuck Woods Cave Room 2 Coin Block",
-   "holds": "Coins"
+   "x": 480,
+   "y": 336,
+   "height": 152,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chucklehuck Woods Cave Room 2 Coin Block"
   },
   {
+   "outside": false,
    "room": 139,
-   "name": "Chucklehuck Woods Cave Room 2 Block",
-   "holds": "Mushroom"
+   "x": 632,
+   "y": 444,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Cave Room 2 Block"
   },
   {
+   "outside": false,
    "room": 140,
-   "name": "Chucklehuck Woods Cave Room 3 Block",
-   "holds": "Mushroom"
+   "x": 72,
+   "y": 264,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Cave Room 3 Block"
   },
   {
+   "outside": false,
    "room": 140,
-   "name": "Chucklehuck Woods Cave Room 3 Coin Block",
-   "holds": "Coins"
+   "x": 104,
+   "y": 264,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chucklehuck Woods Cave Room 3 Coin Block"
   },
   {
+   "outside": false,
    "room": 141,
-   "name": "Chucklehuck Woods Room 2 Block",
-   "holds": "Mushroom"
+   "x": 424,
+   "y": 360,
+   "height": 104,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Room 2 Block"
   },
   {
+   "outside": false,
    "room": 141,
-   "name": "Chucklehuck Woods Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 496,
+   "y": 192,
+   "height": 48,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 142,
-   "name": "Chucklehuck Woods Pipe Room Block 1",
-   "holds": "Syrup"
+   "x": 72,
+   "y": 184,
+   "height": 56,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Chucklehuck Woods Pipe Room Block 1"
   },
   {
+   "outside": false,
    "room": 142,
-   "name": "Chucklehuck Woods Pipe Room Block 2",
-   "holds": "Mushroom"
+   "x": 176,
+   "y": 200,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Pipe Room Block 2"
   },
   {
+   "outside": false,
    "room": 142,
-   "name": "Chucklehuck Woods Pipe 5 Room Coin Block",
-   "holds": "Coins"
+   "x": 144,
+   "y": 232,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chucklehuck Woods Pipe 5 Room Coin Block"
   },
   {
+   "outside": false,
    "room": 142,
-   "name": "Chucklehuck Woods Pipe Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Pipe Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 142,
-   "name": "Chucklehuck Woods Pipe Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 144,
+   "y": 160,
+   "height": 48,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Pipe Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 144,
-   "name": "Chucklehuck Woods Room 4 Block 1",
-   "holds": "Syrup"
+   "x": 312,
+   "y": 152,
+   "height": 40,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Chucklehuck Woods Room 4 Block 1"
   },
   {
+   "outside": false,
    "room": 144,
-   "name": "Chucklehuck Woods Room 4 Block 2",
-   "holds": "Mushroom"
+   "x": 344,
+   "y": 184,
+   "height": 40,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Room 4 Block 2"
   },
   {
+   "outside": false,
    "room": 144,
-   "name": "Chucklehuck Woods Room 4 Block 3",
-   "holds": "Syrup"
+   "x": 376,
+   "y": 152,
+   "height": 40,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Chucklehuck Woods Room 4 Block 3"
   },
   {
+   "outside": false,
    "room": 147,
-   "name": "Chucklehuck Woods Room 7 Block 1",
-   "holds": "Mushroom"
+   "x": 144,
+   "y": 200,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Room 7 Block 1"
   },
   {
+   "outside": false,
    "room": 147,
-   "name": "Chucklehuck Woods Room 7 Coin Block",
-   "holds": "Coins"
+   "x": 80,
+   "y": 272,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chucklehuck Woods Room 7 Coin Block"
   },
   {
+   "outside": false,
    "room": 147,
-   "name": "Chucklehuck Woods Room 7 Block 2",
-   "holds": "Refreshing Herb"
+   "x": 128,
+   "y": 272,
+   "height": 56,
+   "kind": "block",
+   "holds": "Refreshing Herbs",
+   "name": "Chucklehuck Woods Room 7 Block 2"
   },
   {
+   "outside": false,
    "room": 147,
-   "name": "Chucklehuck Woods Room 7 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 160,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Room 7 Digspot 1"
   },
   {
+   "outside": false,
    "room": 147,
-   "name": "Chucklehuck Woods Room 7 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 144,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Room 7 Digspot 2"
   },
   {
+   "outside": false,
    "room": 148,
-   "name": "Chucklehuck Woods Room 8 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 352,
+   "y": 400,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Room 8 Digspot"
   },
   {
+   "outside": false,
    "room": 150,
-   "name": "Chucklehuck Woods East of Chuckleroot Digspot",
-   "holds": "Chuckle Bean"
+   "x": 272,
+   "y": 304,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods East of Chuckleroot Digspot"
   },
   {
+   "outside": false,
    "room": 151,
-   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 1"
   },
   {
+   "outside": false,
    "room": 151,
-   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 144,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 2"
   },
   {
+   "outside": false,
    "room": 151,
-   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 128,
+   "y": 208,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 3"
   },
   {
+   "outside": false,
    "room": 151,
-   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 4",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 176,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 4"
   },
   {
+   "outside": false,
    "room": 152,
-   "name": "Chucklehuck Woods White Fruit Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 96,
+   "y": 592,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods White Fruit Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 152,
-   "name": "Chucklehuck Woods White Fruit Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 256,
+   "y": 304,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods White Fruit Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 152,
-   "name": "Chucklehuck Woods White Fruit Room Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 304,
+   "y": 160,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods White Fruit Room Digspot 3"
   },
   {
+   "outside": false,
    "room": 153,
-   "name": "Chucklehuck Woods West of Chuckleroot Block",
-   "holds": "Refreshing Herb"
+   "x": 368,
+   "y": 240,
+   "height": 120,
+   "kind": "block",
+   "holds": "Refreshing Herbs",
+   "name": "Chucklehuck Woods West of Chuckleroot Block"
   },
   {
+   "outside": false,
    "room": 154,
-   "name": "Chucklehuck Woods Southwest of Chuckleroot Block",
-   "holds": "Syrup"
+   "x": 280,
+   "y": 168,
+   "height": 120,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Chucklehuck Woods Southwest of Chuckleroot Block"
   },
   {
+   "outside": false,
    "room": 155,
-   "name": "Chucklehuck Woods Wiggler room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 400,
+   "y": 448,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Wiggler room Digspot 1"
   },
   {
+   "outside": false,
    "room": 155,
-   "name": "Chucklehuck Woods Wiggler room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 240,
+   "height": 32,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Wiggler room Digspot 2"
   },
   {
+   "outside": false,
    "room": 156,
-   "name": "Chucklehuck Woods Past Chuckleroot Block 1",
-   "holds": "1-UP Mushroom"
+   "x": 56,
+   "y": 560,
+   "height": 56,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Chucklehuck Woods Past Chuckleroot Block 1"
   },
   {
+   "outside": false,
    "room": 156,
-   "name": "Chucklehuck Woods Past Chuckleroot Block 2",
-   "holds": "Hoo Bean"
+   "x": 200,
+   "y": 600,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Chucklehuck Woods Past Chuckleroot Block 2"
   },
   {
+   "outside": false,
    "room": 156,
-   "name": "Chucklehuck Woods Past Chuckleroot Block 3",
-   "holds": "Refreshing Herb"
+   "x": 56,
+   "y": 732,
+   "height": 56,
+   "kind": "block",
+   "holds": "Refreshing Herbs",
+   "name": "Chucklehuck Woods Past Chuckleroot Block 3"
   },
   {
+   "outside": false,
    "room": 156,
-   "name": "Chucklehuck Woods Past Chuckleroot Block 4",
-   "holds": "Hoo Bean"
+   "x": 184,
+   "y": 796,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Chucklehuck Woods Past Chuckleroot Block 4"
   },
   {
+   "outside": false,
    "room": 156,
-   "name": "Chucklehuck Woods Past Chuckleroot Block 5",
-   "holds": "Hoo Bean"
+   "x": 184,
+   "y": 892,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Chucklehuck Woods Past Chuckleroot Block 5"
   },
   {
+   "outside": false,
    "room": 156,
-   "name": "Chucklehuck Woods Past Chuckleroot Block 6",
-   "holds": "Mushroom"
+   "x": 88,
+   "y": 968,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Past Chuckleroot Block 6"
   },
   {
+   "outside": false,
    "room": 156,
-   "name": "Chucklehuck Woods Past Chuckleroot Coin Block",
-   "holds": "Coins"
+   "x": 120,
+   "y": 1004,
+   "height": 56,
+   "kind": "block",
+   "holds": "5 coins",
+   "name": "Chucklehuck Woods Past Chuckleroot Coin Block"
   },
   {
+   "outside": false,
    "room": 157,
-   "name": "Winkle Area Beanstar Room Block",
-   "holds": "Nuts"
+   "x": 152,
+   "y": 392,
+   "height": 56,
+   "kind": "block",
+   "holds": "Nuts",
+   "name": "Winkle Area Beanstar Room Block"
   },
   {
+   "outside": false,
    "room": 158,
-   "name": "Winkle Area Digspot",
-   "holds": "Chuckle Bean"
+   "x": 304,
+   "y": 128,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Winkle Area Digspot"
   },
   {
+   "outside": false,
    "room": 159,
-   "name": "Winkle Area Outside Colloseum Block",
-   "holds": "Hoo Bean"
+   "x": 616,
+   "y": 152,
+   "height": 88,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Winkle Area Outside Colloseum Block"
   },
   {
+   "outside": false,
    "room": 161,
-   "name": "Chucklehuck Woods Koopa Room Block 1",
-   "holds": "1-UP Mushroom"
+   "x": 40,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Chucklehuck Woods Koopa Room Block 1"
   },
   {
+   "outside": false,
    "room": 161,
-   "name": "Chucklehuck Woods Koopa Room Coin Block",
-   "holds": "Coins"
+   "x": 56,
+   "y": 184,
+   "height": 56,
+   "kind": "block",
+   "holds": "5 coins",
+   "name": "Chucklehuck Woods Koopa Room Coin Block"
   },
   {
+   "outside": false,
    "room": 161,
-   "name": "Chucklehuck Woods Koopa Room Block 2",
-   "holds": "Refreshing Herb"
+   "x": 88,
+   "y": 216,
+   "height": 56,
+   "kind": "block",
+   "holds": "Refreshing Herbs",
+   "name": "Chucklehuck Woods Koopa Room Block 2"
   },
   {
+   "outside": false,
    "room": 161,
-   "name": "Chucklehuck Woods Koopa Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 144,
+   "y": 128,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Koopa Room Digspot"
   },
   {
+   "outside": false,
    "room": 162,
-   "name": "Chucklehuck Woods Winkle Cave Block 1",
-   "holds": "Hoo Bean"
+   "x": 120,
+   "y": 176,
+   "height": 88,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Chucklehuck Woods Winkle Cave Block 1"
   },
   {
+   "outside": false,
    "room": 162,
-   "name": "Chucklehuck Woods Winkle Cave Block 2",
-   "holds": "Mushroom"
+   "x": 296,
+   "y": 176,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Chucklehuck Woods Winkle Cave Block 2"
   },
   {
+   "outside": false,
    "room": 162,
-   "name": "Chucklehuck Woods Winkle Area Cave Coin Block",
-   "holds": "Coins"
+   "x": 408,
+   "y": 192,
+   "height": 88,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Chucklehuck Woods Winkle Area Cave Coin Block"
   },
   {
+   "outside": false,
    "room": 169,
-   "name": "Oho Oasis West Digspot",
-   "holds": "Chuckle Bean"
+   "x": 624,
+   "y": 112,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Oasis West Digspot"
   },
   {
+   "outside": false,
    "room": 176,
-   "name": "Oho Oasis Fire Palace Block",
-   "holds": "Hoo Bean"
+   "x": 56,
+   "y": 136,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Oho Oasis Fire Palace Block"
   },
   {
+   "outside": false,
    "room": 186,
-   "name": "Sewers Room 3 Block 1",
-   "holds": "Mushroom"
+   "x": 344,
+   "y": 272,
+   "height": 88,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Sewers Room 3 Block 1"
   },
   {
+   "outside": false,
    "room": 186,
-   "name": "Sewers Room 3 Block 2",
-   "holds": "Syrup"
+   "x": 408,
+   "y": 240,
+   "height": 88,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Sewers Room 3 Block 2"
   },
   {
+   "outside": false,
    "room": 186,
-   "name": "Sewers Room 3 Block 3",
-   "holds": "Mushroom"
+   "x": 472,
+   "y": 256,
+   "height": 88,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Sewers Room 3 Block 3"
   },
   {
+   "outside": false,
    "room": 188,
-   "name": "Sewers Room 5 Block 1",
-   "holds": "Mushroom"
+   "x": 168,
+   "y": 160,
+   "height": 72,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Sewers Room 5 Block 1"
   },
   {
+   "outside": false,
    "room": 188,
-   "name": "Sewers Room 5 Block 2",
-   "holds": "Mushroom"
+   "x": 40,
+   "y": 160,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Sewers Room 5 Block 2"
   },
   {
+   "outside": false,
    "room": 190,
-   "name": "Sewers Prison Room Coin Block",
-   "holds": "Coins"
+   "x": 104,
+   "y": 144,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Sewers Prison Room Coin Block"
   },
   {
+   "outside": false,
    "room": 190,
-   "name": "Sewers Prison Room Block 1",
-   "holds": "Mushroom"
+   "x": 88,
+   "y": 272,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Sewers Prison Room Block 1"
   },
   {
+   "outside": false,
    "room": 190,
-   "name": "Sewers Prison Room Block 2",
-   "holds": "Syrup"
+   "x": 152,
+   "y": 144,
+   "height": 56,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Sewers Prison Room Block 2"
   },
   {
+   "outside": false,
    "room": 190,
-   "name": "Sewers Prison Room Block 3",
-   "holds": "Mushroom"
+   "x": 168,
+   "y": 272,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Sewers Prison Room Block 3"
   },
   {
+   "outside": false,
    "room": 190,
-   "name": "Sewers Prison Room Block 4",
-   "holds": "Mushroom"
+   "x": 40,
+   "y": 216,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Sewers Prison Room Block 4"
   },
   {
+   "outside": false,
    "room": 195,
-   "name": "Oho Ocean Fire Puzzle Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 400,
+   "y": 144,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean Fire Puzzle Room Digspot"
   },
   {
+   "outside": false,
    "room": 198,
-   "name": "Oho Ocean South Room 1 Block",
-   "holds": "Hoo Bean"
+   "x": 40,
+   "y": 440,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Oho Ocean South Room 1 Block"
   },
   {
+   "outside": false,
    "room": 199,
-   "name": "Oho Ocean South Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 128,
+   "y": 432,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean South Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 202,
-   "name": "Oho Ocean Spike Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 656,
+   "y": 416,
+   "height": 16,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean Spike Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 202,
-   "name": "Oho Ocean Spike Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 528,
+   "y": 160,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean Spike Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 205,
-   "name": "Oho Ocean North Whirlpool Block 1",
-   "holds": "Hoo Bean"
+   "x": 56,
+   "y": 168,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Oho Ocean North Whirlpool Block 1"
   },
   {
+   "outside": false,
    "room": 205,
-   "name": "Oho Ocean North Whirlpool Block 2",
-   "holds": "Hoo Bean"
+   "x": 88,
+   "y": 120,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Oho Ocean North Whirlpool Block 2"
   },
   {
+   "outside": false,
    "room": 205,
-   "name": "Oho Ocean North Whirlpool Block 3",
-   "holds": "Hoo Bean"
+   "x": 152,
+   "y": 120,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Oho Ocean North Whirlpool Block 3"
   },
   {
+   "outside": false,
    "room": 205,
-   "name": "Oho Ocean North Whirlpool Block 4",
-   "holds": "Hoo Bean"
+   "x": 184,
+   "y": 168,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Oho Ocean North Whirlpool Block 4"
   },
   {
+   "outside": false,
    "room": 205,
-   "name": "Oho Ocean North Whirlpool Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 400,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean North Whirlpool Digspot 1"
   },
   {
+   "outside": false,
    "room": 205,
-   "name": "Oho Ocean North Whirlpool Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 112,
+   "y": 144,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean North Whirlpool Digspot 2"
   },
   {
+   "outside": false,
    "room": 206,
-   "name": "Oho Ocean South Whirlpool Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 624,
+   "y": 160,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean South Whirlpool Digspot 1"
   },
   {
+   "outside": false,
    "room": 206,
-   "name": "Oho Ocean South Whirlpool Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 608,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean South Whirlpool Digspot 2"
   },
   {
+   "outside": false,
    "room": 206,
-   "name": "Oho Ocean South Whirlpool Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 640,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean South Whirlpool Digspot 3"
   },
   {
+   "outside": false,
    "room": 206,
-   "name": "Oho Ocean South Whirlpool Digspot 4",
-   "holds": "Chuckle Bean"
+   "x": 624,
+   "y": 224,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean South Whirlpool Digspot 4"
   },
   {
+   "outside": false,
    "room": 206,
-   "name": "Oho Ocean South Whirlpool Digspot 5",
-   "holds": "Chuckle Bean"
+   "x": 448,
+   "y": 144,
+   "height": 32,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean South Whirlpool Digspot 5"
   },
   {
+   "outside": false,
    "room": 206,
-   "name": "Oho Ocean South Whirlpool Digspot 6",
-   "holds": "Chuckle Bean"
+   "x": 160,
+   "y": 144,
+   "height": 32,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean South Whirlpool Digspot 6"
   },
   {
+   "outside": false,
    "room": 207,
-   "name": "Oho Ocean South Whirlpool Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 224,
+   "height": 80,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Oho Ocean South Whirlpool Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 219,
-   "name": "Woohoo Hooniversity Star Room Block 1",
-   "holds": "Super Mushroom"
+   "x": 72,
+   "y": 216,
+   "height": 88,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Woohoo Hooniversity Star Room Block 1"
   },
   {
+   "outside": false,
    "room": 219,
-   "name": "Woohoo Hooniversity Star Room Block 2",
-   "holds": "Syrup"
+   "x": 120,
+   "y": 216,
+   "height": 88,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Woohoo Hooniversity Star Room Block 2"
   },
   {
+   "outside": false,
    "room": 219,
-   "name": "Woohoo Hooniversity Star Room Block 3",
-   "holds": "Hoo Bean"
+   "x": 412,
+   "y": 184,
+   "height": 72,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity Star Room Block 3"
   },
   {
+   "outside": false,
    "room": 220,
-   "name": "Woohoo Hooniversity Sun Door Block 1",
-   "holds": "Hoo Bean"
+   "x": 96,
+   "y": 368,
+   "height": 88,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity Sun Door Block 1"
   },
   {
+   "outside": false,
    "room": 220,
-   "name": "Woohoo Hooniversity Sun Door Block 2",
-   "holds": "Mushroom"
+   "x": 384,
+   "y": 368,
+   "height": 88,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Woohoo Hooniversity Sun Door Block 2"
   },
   {
+   "outside": false,
    "room": 221,
-   "name": "Woohoo Hooniversity South Of Star Room Block",
-   "holds": "Hoo Bean"
+   "x": 32,
+   "y": 256,
+   "height": 72,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity South Of Star Room Block"
   },
   {
+   "outside": false,
    "room": 223,
-   "name": "Woohoo Hooniversity West of Star Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity West of Star Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 223,
-   "name": "Woohoo Hooniversity West of Star Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 432,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity West of Star Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 224,
-   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 448,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 1"
   },
   {
+   "outside": false,
    "room": 224,
-   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 1",
-   "holds": "Hoo Bean"
+   "x": 88,
+   "y": 264,
+   "height": 72,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 1"
   },
   {
+   "outside": false,
    "room": 224,
-   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 2",
-   "holds": "Mushroom"
+   "x": 152,
+   "y": 264,
+   "height": 72,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 2"
   },
   {
+   "outside": false,
    "room": 224,
-   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 3",
-   "holds": "Syrup"
+   "x": 88,
+   "y": 392,
+   "height": 72,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 3"
   },
   {
+   "outside": false,
    "room": 224,
-   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 4",
-   "holds": "Super Mushroom"
+   "x": 152,
+   "y": 392,
+   "height": 72,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 4"
   },
   {
+   "outside": false,
    "room": 224,
-   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 288,
+   "height": 16,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 2"
   },
   {
+   "outside": false,
    "room": 225,
-   "name": "Chucklehuck Woods Room 1 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 128,
+   "y": 208,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Chucklehuck Woods Room 1 Digspot"
   },
   {
+   "outside": false,
    "room": 226,
-   "name": "Woohoo Hooniversity West of Star Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 208,
+   "y": 272,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity West of Star Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 227,
-   "name": "Woohoo Hooniversity West of Star Room 3 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 432,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity West of Star Room 3 Digspot"
   },
   {
+   "outside": false,
    "room": 228,
-   "name": "Woohoo Hooniversity West of Star Room 4 Block 1",
-   "holds": "Nuts"
+   "x": 72,
+   "y": 168,
+   "height": 88,
+   "kind": "block",
+   "holds": "Nuts",
+   "name": "Woohoo Hooniversity West of Star Room 4 Block 1"
   },
   {
+   "outside": false,
    "room": 228,
-   "name": "Woohoo Hooniversity West of Star Room 4 Block 2",
-   "holds": "Mushroom"
+   "x": 136,
+   "y": 168,
+   "height": 88,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Woohoo Hooniversity West of Star Room 4 Block 2"
   },
   {
+   "outside": false,
    "room": 228,
-   "name": "Woohoo Hooniversity West of Star Room 4 Block 3",
-   "holds": "Hoo Bean"
+   "x": 168,
+   "y": 200,
+   "height": 88,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity West of Star Room 4 Block 3"
   },
   {
+   "outside": false,
    "room": 228,
-   "name": "Woohoo Hooniversity West of Star Room 4 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 144,
+   "y": 144,
+   "height": 32,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity West of Star Room 4 Digspot 1"
   },
   {
+   "outside": false,
    "room": 228,
-   "name": "Woohoo Hooniversity West of Star Room 4 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity West of Star Room 4 Digspot 2"
   },
   {
+   "outside": false,
    "room": 229,
-   "name": "Woohoo Hooniversity West of Star Room 5 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 272,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity West of Star Room 5 Digspot"
   },
   {
+   "outside": false,
    "room": 230,
-   "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 272,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 230,
-   "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 272,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 231,
-   "name": "Woohoo Hooniversity Entrance to Mini Mario Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 256,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Entrance to Mini Mario Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 232,
-   "name": "Woohoo Hooniversity Mini Mario Puzzle Block",
-   "holds": "Mushroom"
+   "x": 56,
+   "y": 440,
+   "height": 40,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Block"
   },
   {
+   "outside": false,
    "room": 232,
-   "name": "Woohoo Hooniversity Mini Mario Puzzle Digspot",
-   "holds": "Chuckle Bean"
+   "x": 400,
+   "y": 432,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Digspot"
   },
   {
+   "outside": false,
    "room": 233,
-   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 1",
-   "holds": "Hoo Bean"
+   "x": 72,
+   "y": 248,
+   "height": 40,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 1"
   },
   {
+   "outside": false,
    "room": 233,
-   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 2",
-   "holds": "Hoo Bean"
+   "x": 120,
+   "y": 280,
+   "height": 40,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 2"
   },
   {
+   "outside": false,
    "room": 233,
-   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 3",
-   "holds": "Hoo Bean"
+   "x": 168,
+   "y": 248,
+   "height": 40,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 3"
   },
   {
+   "outside": false,
    "room": 233,
-   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 4",
-   "holds": "Hoo Bean"
+   "x": 120,
+   "y": 216,
+   "height": 40,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 4"
   },
   {
+   "outside": false,
    "room": 236,
-   "name": "Woohoo Hooniversity Past Sun Door Block 1",
-   "holds": "Super Mushroom"
+   "x": 88,
+   "y": 392,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Woohoo Hooniversity Past Sun Door Block 1"
   },
   {
+   "outside": false,
    "room": 236,
-   "name": "Woohoo Hooniversity Past Sun Door Block 2",
-   "holds": "Hoo Bean"
+   "x": 152,
+   "y": 392,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity Past Sun Door Block 2"
   },
   {
+   "outside": false,
    "room": 236,
-   "name": "Woohoo Hooniversity Past Sun Door Block 3",
-   "holds": "Hoo Bean"
+   "x": 184,
+   "y": 248,
+   "height": 152,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Woohoo Hooniversity Past Sun Door Block 3"
   },
   {
+   "outside": false,
    "room": 238,
-   "name": "Woohoo Hooniversity Past Cackletta Room 1 Block",
-   "holds": "Nuts"
+   "x": 176,
+   "y": 168,
+   "height": 104,
+   "kind": "block",
+   "holds": "Nuts",
+   "name": "Woohoo Hooniversity Past Cackletta Room 1 Block"
   },
   {
+   "outside": false,
    "room": 241,
-   "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 1",
-   "holds": "Super Mushroom"
+   "x": 104,
+   "y": 152,
+   "height": 104,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 1"
   },
   {
+   "outside": false,
    "room": 241,
-   "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 2",
-   "holds": "Super Nuts"
+   "x": 152,
+   "y": 252,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Nuts",
+   "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 2"
   },
   {
+   "outside": false,
    "room": 241,
-   "name": "Woohoo Hooniversity Past Cackletta Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 160,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Past Cackletta Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 242,
-   "name": "Airport Entrance Digspot",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 80,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Entrance Digspot"
   },
   {
+   "outside": false,
    "room": 243,
-   "name": "Airport Lobby Digspot",
-   "holds": "Chuckle Bean"
+   "x": 128,
+   "y": 144,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Lobby Digspot"
   },
   {
+   "outside": false,
    "room": 244,
-   "name": "Airport Westside Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Westside Digspot 1"
   },
   {
+   "outside": false,
    "room": 244,
-   "name": "Airport Westside Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 304,
+   "y": 128,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Westside Digspot 2"
   },
   {
+   "outside": false,
    "room": 244,
-   "name": "Airport Westside Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 432,
+   "y": 352,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Westside Digspot 3"
   },
   {
+   "outside": false,
    "room": 244,
-   "name": "Airport Westside Digspot 4",
-   "holds": "Chuckle Bean"
+   "x": 592,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Westside Digspot 4"
   },
   {
+   "outside": false,
    "room": 244,
-   "name": "Airport Westside Digspot 5",
-   "holds": "Chuckle Bean"
+   "x": 416,
+   "y": 128,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Westside Digspot 5"
   },
   {
+   "outside": false,
    "room": 245,
-   "name": "Airport Center Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 96,
+   "y": 128,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Center Digspot 1"
   },
   {
+   "outside": false,
    "room": 245,
-   "name": "Airport Center Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 336,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Center Digspot 2"
   },
   {
+   "outside": false,
    "room": 245,
-   "name": "Airport Center Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 480,
+   "y": 336,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Center Digspot 3"
   },
   {
+   "outside": false,
    "room": 245,
-   "name": "Airport Center Digspot 4",
-   "holds": "Chuckle Bean"
+   "x": 560,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Center Digspot 4"
   },
   {
+   "outside": false,
    "room": 245,
-   "name": "Airport Center Digspot 5",
-   "holds": "Chuckle Bean"
+   "x": 208,
+   "y": 128,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Center Digspot 5"
   },
   {
+   "outside": false,
    "room": 246,
-   "name": "Airport Eastside Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 112,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Eastside Digspot 1"
   },
   {
+   "outside": false,
    "room": 246,
-   "name": "Airport Eastside Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 240,
+   "y": 336,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Eastside Digspot 2"
   },
   {
+   "outside": false,
    "room": 246,
-   "name": "Airport Eastside Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 496,
+   "y": 352,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Eastside Digspot 3"
   },
   {
+   "outside": false,
    "room": 246,
-   "name": "Airport Eastside Digspot 4",
-   "holds": "Chuckle Bean"
+   "x": 560,
+   "y": 144,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Eastside Digspot 4"
   },
   {
+   "outside": false,
    "room": 246,
-   "name": "Airport Eastside Digspot 5",
-   "holds": "Chuckle Bean"
+   "x": 448,
+   "y": 144,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Airport Eastside Digspot 5"
   },
   {
+   "outside": false,
    "room": 247,
-   "name": "Gwarhar Lagoon Pipe Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 208,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Pipe Room Digspot"
   },
   {
+   "outside": false,
    "room": 252,
-   "name": "Gwarhar Lagoon Massage Parlor Entrance Digspot",
-   "holds": "Chuckle Bean"
+   "x": 128,
+   "y": 208,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Massage Parlor Entrance Digspot"
   },
   {
+   "outside": false,
    "room": 254,
-   "name": "Gwarhar Lagoon Past Hermie Digspot",
-   "holds": "Chuckle Bean"
+   "x": 32,
+   "y": 384,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Past Hermie Digspot"
   },
   {
+   "outside": false,
    "room": 258,
-   "name": "Gwarhar Lagoon Entrance to West Underwater Area Digspot",
-   "holds": "Chuckle Bean"
+   "x": 144,
+   "y": 112,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Entrance to West Underwater Area Digspot"
   },
   {
+   "outside": false,
    "room": 259,
-   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 560,
+   "y": 224,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 1"
   },
   {
+   "outside": false,
    "room": 259,
-   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 624,
+   "y": 208,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 2"
   },
   {
+   "outside": false,
    "room": 260,
-   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 160,
+   "y": 416,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 261,
-   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 432,
+   "y": 272,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 1"
   },
   {
+   "outside": false,
    "room": 261,
-   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 768,
+   "y": 288,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 2"
   },
   {
+   "outside": false,
    "room": 263,
-   "name": "Gwarhar Lagoon East of Stone Bridge Block",
-   "holds": "Hoo Bean"
+   "x": 464,
+   "y": 432,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Gwarhar Lagoon East of Stone Bridge Block"
   },
   {
+   "outside": false,
    "room": 263,
-   "name": "Gwarhar Lagoon North of Spangle Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 528,
+   "y": 224,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon North of Spangle Room Digspot"
   },
   {
+   "outside": false,
    "room": 265,
-   "name": "Gwarhar Lagoon West of Spangle Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 416,
+   "y": 160,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon West of Spangle Room Digspot"
   },
   {
+   "outside": false,
    "room": 266,
-   "name": "Gwarhar Lagoon Spangle Room Block",
-   "holds": "Syrup"
+   "x": 120,
+   "y": 440,
+   "height": 56,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Gwarhar Lagoon Spangle Room Block"
   },
   {
+   "outside": false,
    "room": 268,
-   "name": "Gwarhar Lagoon First Underwater Area Room 1 Block",
-   "holds": "Mushroom"
+   "x": 96,
+   "y": 328,
+   "height": 120,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Gwarhar Lagoon First Underwater Area Room 1 Block"
   },
   {
+   "outside": false,
    "room": 269,
-   "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 1",
-   "holds": "Hoo Bean"
+   "x": 72,
+   "y": 216,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 1"
   },
   {
+   "outside": false,
    "room": 269,
-   "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 2",
-   "holds": "Super Mushroom"
+   "x": 120,
+   "y": 184,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 2"
   },
   {
+   "outside": false,
    "room": 269,
-   "name": "Gwarhar Lagoon First Underwater Area Room 2 Coin Block",
-   "holds": "item 0x7"
+   "x": 168,
+   "y": 248,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Gwarhar Lagoon First Underwater Area Room 2 Coin Block"
   },
   {
+   "outside": false,
    "room": 270,
-   "name": "Gwarhar Lagoon Second Underwater Area Room 4 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 384,
+   "y": 144,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Second Underwater Area Room 4 Digspot"
   },
   {
+   "outside": false,
    "room": 271,
-   "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 368,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 1"
   },
   {
+   "outside": false,
    "room": 271,
-   "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 160,
+   "y": 416,
+   "height": 64,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 2"
   },
   {
+   "outside": false,
    "room": 272,
-   "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 1",
-   "holds": "Hoo Bean"
+   "x": 72,
+   "y": 156,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 1"
   },
   {
+   "outside": false,
    "room": 272,
-   "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 2",
-   "holds": "Hoo Bean"
+   "x": 152,
+   "y": 188,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 2"
   },
   {
+   "outside": false,
    "room": 272,
-   "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 3",
-   "holds": "Hoo Bean"
+   "x": 56,
+   "y": 236,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 3"
   },
   {
+   "outside": false,
    "room": 273,
-   "name": "Gwarhar Lagoon Second Underwater Area Room 1 Block",
-   "holds": "Hoo Bean"
+   "x": 56,
+   "y": 136,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Gwarhar Lagoon Second Underwater Area Room 1 Block"
   },
   {
+   "outside": false,
    "room": 274,
-   "name": "Cackletta's Soul",
-   "holds": "Mushroom"
+   "x": 176,
+   "y": 224,
+   "height": 104,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": null
   },
   {
+   "outside": false,
    "room": 274,
-   "name": "Cackletta's Soul",
-   "holds": "Mushroom"
+   "x": 672,
+   "y": 392,
+   "height": 104,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": null
   },
   {
+   "outside": false,
    "room": 276,
-   "name": "Woohoo Hooniversity Basement Room 1 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 32,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Basement Room 1 Digspot"
   },
   {
+   "outside": false,
    "room": 277,
-   "name": "Woohoo Hooniversity Basement Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 400,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Basement Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 278,
-   "name": "Woohoo Hooniversity Basement Room 3 Block",
-   "holds": "Super Syrup"
+   "x": 32,
+   "y": 408,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Syrup",
+   "name": "Woohoo Hooniversity Basement Room 3 Block"
   },
   {
+   "outside": false,
    "room": 279,
-   "name": "Woohoo Hooniversity Basement Room 4 Block",
-   "holds": "Super Mushroom"
+   "x": 120,
+   "y": 176,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Woohoo Hooniversity Basement Room 4 Block"
   },
   {
+   "outside": false,
    "room": 280,
-   "name": "Woohoo Hooniversity Popple Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 80,
+   "y": 416,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Popple Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 280,
-   "name": "Woohoo Hooniversity Popple Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 384,
+   "y": 416,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Woohoo Hooniversity Popple Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 286,
-   "name": "Teehee Valley Room 1 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 336,
+   "y": 240,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Room 1 Digspot 1"
   },
   {
+   "outside": false,
    "room": 286,
-   "name": "Teehee Valley Room 1 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 272,
+   "y": 352,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Room 1 Digspot 2"
   },
   {
+   "outside": false,
    "room": 286,
-   "name": "Teehee Valley Room 1 Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 784,
+   "y": 384,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Room 1 Digspot 3"
   },
   {
+   "outside": false,
    "room": 287,
-   "name": "Teehee Valley Room 2 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 432,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Room 2 Digspot 1"
   },
   {
+   "outside": false,
    "room": 287,
-   "name": "Teehee Valley Room 2 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 544,
+   "y": 192,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Room 2 Digspot 2"
   },
   {
+   "outside": false,
    "room": 287,
-   "name": "Teehee Valley Room 2 Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 112,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Room 2 Digspot 3"
   },
   {
+   "outside": false,
    "room": 289,
-   "name": "Teehee Valley Before Birdo Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 96,
+   "y": 416,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Before Birdo Digspot 1"
   },
   {
+   "outside": false,
    "room": 289,
-   "name": "Teehee Valley Before Birdo Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 304,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Before Birdo Digspot 2"
   },
   {
+   "outside": false,
    "room": 289,
-   "name": "Teehee Valley Before Birdo Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 544,
+   "y": 352,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Before Birdo Digspot 3"
   },
   {
+   "outside": false,
    "room": 289,
-   "name": "Teehee Valley Before Birdo Digspot 4",
-   "holds": "Chuckle Bean"
+   "x": 96,
+   "y": 288,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Before Birdo Digspot 4"
   },
   {
+   "outside": false,
    "room": 290,
-   "name": "Teehee Valley Past Ultra Hammer Rock Block 1",
-   "holds": "Super Mushroom"
+   "x": 104,
+   "y": 348,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Teehee Valley Past Ultra Hammer Rock Block 1"
   },
   {
+   "outside": false,
    "room": 290,
-   "name": "Teehee Valley Past Ultra Hammer Rocks Coin Block",
-   "holds": "Coins"
+   "x": 136,
+   "y": 396,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Teehee Valley Past Ultra Hammer Rocks Coin Block"
   },
   {
+   "outside": false,
    "room": 290,
-   "name": "Teehee Valley Past Ultra Hammer Rock Block 2",
-   "holds": "1-UP Mushroom"
+   "x": 168,
+   "y": 348,
+   "height": 56,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Teehee Valley Past Ultra Hammer Rock Block 2"
   },
   {
+   "outside": false,
    "room": 290,
-   "name": "Teehee Valley Past Ultra Hammer Rock Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 128,
+   "y": 352,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Past Ultra Hammer Rock Digspot 1"
   },
   {
+   "outside": false,
    "room": 290,
-   "name": "Teehee Valley Past Ultra Hammer Rock Digspot 2 (Post-Birdo)",
-   "holds": "Chuckle Bean"
+   "x": 432,
+   "y": 224,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Past Ultra Hammer Rock Digspot 2 (Post-Birdo)"
   },
   {
+   "outside": false,
    "room": 290,
-   "name": "Teehee Valley Past Ultra Hammer Rock Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 464,
+   "y": 384,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Past Ultra Hammer Rock Digspot 3"
   },
   {
+   "outside": false,
    "room": 291,
-   "name": "Teehee Valley Entrance To Hoohoo Mountain Digspot",
-   "holds": "Chuckle Bean"
+   "x": 224,
+   "y": 240,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Entrance To Hoohoo Mountain Digspot"
   },
   {
+   "outside": false,
    "room": 294,
-   "name": "Teehee Valley Upper Maze Room 2 Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 112,
+   "y": 480,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Upper Maze Room 2 Digspot 1"
   },
   {
+   "outside": false,
    "room": 294,
-   "name": "Teehee Valley Upper Maze Room 2 Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 208,
+   "y": 336,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Upper Maze Room 2 Digspot 2"
   },
   {
+   "outside": false,
    "room": 296,
-   "name": "Teehee Valley Upper Maze Room 1 Block",
-   "holds": "Hoo Bean"
+   "x": 168,
+   "y": 412,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Teehee Valley Upper Maze Room 1 Block"
   },
   {
+   "outside": false,
    "room": 298,
-   "name": "Teehee Valley Before Trunkle Digspot",
-   "holds": "Chuckle Bean"
+   "x": 208,
+   "y": 320,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Before Trunkle Digspot"
   },
   {
+   "outside": false,
    "room": 299,
-   "name": "Teehee Valley Trunkle Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 144,
+   "y": 240,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Teehee Valley Trunkle Room Digspot"
   },
   {
+   "outside": false,
    "room": 302,
-   "name": "S.S. Chuckola Storage Room Block 1",
-   "holds": "Refreshing Herb"
+   "x": 64,
+   "y": 216,
+   "height": 56,
+   "kind": "block",
+   "holds": "Refreshing Herbs",
+   "name": "S.S. Chuckola Storage Room Block 1"
   },
   {
+   "outside": false,
    "room": 302,
-   "name": "S.S. Chuckola Storage Room Coin Block 1",
-   "holds": "Coins"
+   "x": 160,
+   "y": 216,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "S.S. Chuckola Storage Room Coin Block 1"
   },
   {
+   "outside": false,
    "room": 302,
-   "name": "S.S. Chuckola Storage Room Coin Block 2",
-   "holds": "Coins"
+   "x": 112,
+   "y": 248,
+   "height": 56,
+   "kind": "block",
+   "holds": "5 coins",
+   "name": "S.S. Chuckola Storage Room Coin Block 2"
   },
   {
+   "outside": false,
    "room": 302,
-   "name": "S.S. Chuckola Storage Room Block 2",
-   "holds": "1-UP Mushroom"
+   "x": 128,
+   "y": 144,
+   "height": 88,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "S.S. Chuckola Storage Room Block 2"
   },
   {
+   "outside": false,
    "room": 313,
-   "name": "Cackletta's Soul",
-   "holds": "Mushroom"
+   "x": 216,
+   "y": 92,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": null
   },
   {
+   "outside": false,
    "room": 313,
-   "name": "Cackletta's Soul",
-   "holds": "Mushroom"
+   "x": 304,
+   "y": 284,
+   "height": 56,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": null
   },
   {
+   "outside": false,
    "room": 315,
-   "name": "Fungitown Embassy Room Block",
-   "holds": "Hoo Bean"
+   "x": 96,
+   "y": 284,
+   "height": 120,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Fungitown Embassy Room Block"
   },
   {
+   "outside": false,
    "room": 318,
-   "name": "Fungitown Entrance Room Block",
-   "holds": "Hoo Bean"
+   "x": 80,
+   "y": 120,
+   "height": 56,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Fungitown Entrance Room Block"
   },
   {
+   "outside": false,
    "room": 327,
-   "name": "Guffawha Ruins Block",
-   "holds": "Super Mushroom"
+   "x": 144,
+   "y": 280,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Guffawha Ruins Block"
   },
   {
+   "outside": false,
    "room": 334,
-   "name": "Joke's End Pipe Digspot",
-   "holds": "Chuckle Bean"
+   "x": 208,
+   "y": 400,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Pipe Digspot"
   },
   {
+   "outside": false,
    "room": 335,
-   "name": "Joke's End Staircase Digspot",
-   "holds": "Chuckle Bean"
+   "x": 160,
+   "y": 352,
+   "height": 192,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Staircase Digspot"
   },
   {
+   "outside": false,
    "room": 339,
-   "name": "Joke's End West of First Boiler Room Block 1",
-   "holds": "Super Syrup"
+   "x": 64,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Syrup",
+   "name": "Joke's End West of First Boiler Room Block 1"
   },
   {
+   "outside": false,
    "room": 339,
-   "name": "Joke's End West of First Boiler Room Block 2",
-   "holds": "Super Mushroom"
+   "x": 112,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Joke's End West of First Boiler Room Block 2"
   },
   {
+   "outside": false,
    "room": 340,
-   "name": "Joke's End First Boiler Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 368,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End First Boiler Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 340,
-   "name": "Joke's End First Boiler Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 352,
+   "y": 384,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End First Boiler Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 341,
-   "name": "Joke's End Furnace Room 1 Block 1",
-   "holds": "Hoo Bean"
+   "x": 328,
+   "y": 216,
+   "height": 72,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Furnace Room 1 Block 1"
   },
   {
+   "outside": false,
    "room": 341,
-   "name": "Joke's End Furnace Room 1 Block 2",
-   "holds": "Hoo Bean"
+   "x": 376,
+   "y": 216,
+   "height": 72,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Furnace Room 1 Block 2"
   },
   {
+   "outside": false,
    "room": 341,
-   "name": "Joke's End Furnace Room 1 Block 3",
-   "holds": "Hoo Bean"
+   "x": 48,
+   "y": 280,
+   "height": 104,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Furnace Room 1 Block 3"
   },
   {
+   "outside": false,
    "room": 344,
-   "name": "Joke's End Northeast of Boiler Room 1 Block",
-   "holds": "Hoo Bean"
+   "x": 80,
+   "y": 232,
+   "height": 120,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Northeast of Boiler Room 1 Block"
   },
   {
+   "outside": false,
    "room": 345,
-   "name": "Joke's End Northeast of Boiler Room 3 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 224,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Northeast of Boiler Room 3 Digspot"
   },
   {
+   "outside": false,
    "room": 346,
-   "name": "Joke's End Northeast of Boiler Room 2 Block",
-   "holds": "Hoo Bean"
+   "x": 120,
+   "y": 152,
+   "height": 120,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Northeast of Boiler Room 2 Block"
   },
   {
+   "outside": false,
    "room": 346,
-   "name": "Joke's End Northeast of Boiler Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 176,
+   "y": 144,
+   "height": 16,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Northeast of Boiler Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 347,
-   "name": "Joke's End Second Floor West Room Block 1",
-   "holds": "Hoo Bean"
+   "x": 64,
+   "y": 168,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Second Floor West Room Block 1"
   },
   {
+   "outside": false,
    "room": 347,
-   "name": "Joke's End Second Floor West Room Block 2",
-   "holds": "Refreshing Herb"
+   "x": 80,
+   "y": 248,
+   "height": 56,
+   "kind": "block",
+   "holds": "Refreshing Herbs",
+   "name": "Joke's End Second Floor West Room Block 2"
   },
   {
+   "outside": false,
    "room": 347,
-   "name": "Joke's End Second Floor West Room Coin Block",
-   "holds": "Coins"
+   "x": 120,
+   "y": 216,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Joke's End Second Floor West Room Coin Block"
   },
   {
+   "outside": false,
    "room": 347,
-   "name": "Joke's End Second Floor West Room Block 3",
-   "holds": "Super Mushroom"
+   "x": 176,
+   "y": 168,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Joke's End Second Floor West Room Block 3"
   },
   {
+   "outside": false,
    "room": 347,
-   "name": "Joke's End Second Floor West Room Block 4",
-   "holds": "Hoo Bean"
+   "x": 160,
+   "y": 248,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Second Floor West Room Block 4"
   },
   {
+   "outside": false,
    "room": 350,
-   "name": "Joke's End Second Floor East Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 128,
+   "y": 224,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Second Floor East Room Digspot"
   },
   {
+   "outside": false,
    "room": 353,
-   "name": "Joke's End Final Split up Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 32,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Final Split up Room Digspot"
   },
   {
+   "outside": false,
    "room": 354,
-   "name": "Joke's End South of Bridge Room Block",
-   "holds": "Hoo Bean"
+   "x": 40,
+   "y": 276,
+   "height": 104,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End South of Bridge Room Block"
   },
   {
+   "outside": false,
    "room": 356,
-   "name": "Joke's End Solo Luigi Room 1 Block",
-   "holds": "Ultra Nuts"
+   "x": 176,
+   "y": 200,
+   "height": 88,
+   "kind": "block",
+   "holds": "Ultra Nuts",
+   "name": "Joke's End Solo Luigi Room 1 Block"
   },
   {
+   "outside": false,
    "room": 356,
-   "name": "Joke's End Solo Luigi Room 1 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 192,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Solo Luigi Room 1 Digspot"
   },
   {
+   "outside": false,
    "room": 357,
-   "name": "Joke's End Solo Mario Final Room Block 1",
-   "holds": "Ultra Mushroom"
+   "x": 64,
+   "y": 360,
+   "height": 72,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Joke's End Solo Mario Final Room Block 1"
   },
   {
+   "outside": false,
    "room": 357,
-   "name": "Joke's End Solo Mario Final Room Block 2",
-   "holds": "Hoo Bean"
+   "x": 120,
+   "y": 280,
+   "height": 72,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Solo Mario Final Room Block 2"
   },
   {
+   "outside": false,
    "room": 357,
-   "name": "Joke's End Solo Mario Final Room Block 3",
-   "holds": "Hoo Bean"
+   "x": 176,
+   "y": 360,
+   "height": 72,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Solo Mario Final Room Block 3"
   },
   {
+   "outside": false,
    "room": 360,
-   "name": "Joke's End Solo Luigi Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 192,
+   "y": 176,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Solo Luigi Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 361,
-   "name": "Joke's End Solo Mario Room 1 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 32,
+   "y": 128,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Solo Mario Room 1 Digspot"
   },
   {
+   "outside": false,
    "room": 363,
-   "name": "Joke's End Solo Mario Room 2 Block 1",
-   "holds": "Hoo Bean"
+   "x": 96,
+   "y": 216,
+   "height": 72,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Solo Mario Room 2 Block 1"
   },
   {
+   "outside": false,
    "room": 363,
-   "name": "Joke's End Solo Mario Room 2 Block 2",
-   "holds": "Ultra Mushroom"
+   "x": 176,
+   "y": 200,
+   "height": 88,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Joke's End Solo Mario Room 2 Block 2"
   },
   {
+   "outside": false,
    "room": 363,
-   "name": "Joke's End Solo Mario Room 2 Block 3",
-   "holds": "Hoo Bean"
+   "x": 32,
+   "y": 184,
+   "height": 104,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Solo Mario Room 2 Block 3"
   },
   {
+   "outside": false,
    "room": 364,
-   "name": "Joke's End North of Bridge Room Coin Block",
-   "holds": "item 0x7"
+   "x": 136,
+   "y": 264,
+   "height": 168,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Joke's End North of Bridge Room Coin Block"
   },
   {
+   "outside": false,
    "room": 369,
-   "name": "Joke's End Second Boiler Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Second Boiler Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 369,
-   "name": "Joke's End Second Boiler Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 240,
+   "y": 208,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Second Boiler Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 370,
-   "name": "Joke's End North of Second Boiler Room Block 1",
-   "holds": "Ultra Mushroom"
+   "x": 80,
+   "y": 256,
+   "height": 56,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Joke's End North of Second Boiler Room Block 1"
   },
   {
+   "outside": false,
    "room": 370,
-   "name": "Joke's End North of Second Boiler Room Block 2",
-   "holds": "Hoo Bean"
+   "x": 160,
+   "y": 256,
+   "height": 56,
+   "kind": "block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End North of Second Boiler Room Block 2"
   },
   {
+   "outside": false,
    "room": 385,
-   "name": "Winkle Area Colloseum Digspot",
-   "holds": "Chuckle Bean"
+   "x": 144,
+   "y": 144,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Winkle Area Colloseum Digspot"
   },
   {
+   "outside": false,
    "room": 390,
-   "name": "Cackletta's Soul",
-   "holds": "Super Mushroom"
+   "x": 192,
+   "y": 200,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": null
   },
   {
+   "outside": false,
    "room": 390,
-   "name": "Cackletta's Soul",
-   "holds": "Super Nuts"
+   "x": 288,
+   "y": 120,
+   "height": 72,
+   "kind": "block",
+   "holds": "Super Nuts",
+   "name": null
   },
   {
+   "outside": false,
    "room": 390,
-   "name": "Cackletta's Soul",
-   "holds": "Ultra Mushroom"
+   "x": 392,
+   "y": 264,
+   "height": 56,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": null
   },
   {
+   "outside": false,
    "room": 391,
-   "name": "Cackletta's Soul",
-   "holds": "Super Mushroom"
+   "x": 304,
+   "y": 392,
+   "height": 120,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": null
   },
   {
+   "outside": false,
    "room": 397,
-   "name": "Hoohoo Mountain Fountain Room 2 Block",
-   "holds": "Mushroom"
+   "x": 320,
+   "y": 280,
+   "height": 120,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Hoohoo Mountain Fountain Room 2 Block"
   },
   {
+   "outside": false,
    "room": 397,
-   "name": "Hoohoo Mountain Fountain Room 2 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 240,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Fountain Room 2 Digspot"
   },
   {
+   "outside": false,
    "room": 398,
-   "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 368,
+   "y": 224,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 398,
-   "name": "Hoohoo Mountain Past Hoohooros Connector Room Block",
-   "holds": "1-UP Mushroom"
+   "x": 32,
+   "y": 288,
+   "height": 56,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Hoohoo Mountain Past Hoohooros Connector Room Block"
   },
   {
+   "outside": false,
    "room": 398,
-   "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 448,
+   "y": 208,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 399,
-   "name": "Joke's End Before Jojora Room Block 1",
-   "holds": "Ultra Mushroom"
+   "x": 496,
+   "y": 200,
+   "height": 136,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Joke's End Before Jojora Room Block 1"
   },
   {
+   "outside": false,
    "room": 399,
-   "name": "Joke's End Before Jojora Room Block 2",
-   "holds": "Hoo Bean"
+   "x": 720,
+   "y": 216,
+   "height": 136,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Joke's End Before Jojora Room Block 2"
   },
   {
+   "outside": false,
    "room": 399,
-   "name": "Joke's End Before Jojora Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 608,
+   "y": 256,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Before Jojora Room Digspot"
   },
   {
+   "outside": false,
    "room": 400,
-   "name": "Joke's End Jojora Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 240,
+   "y": 208,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Joke's End Jojora Room Digspot"
   },
   {
+   "outside": false,
    "room": 401,
-   "name": "Beanbean Outskirts Before Harhall Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 96,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Before Harhall Digspot 1"
   },
   {
+   "outside": false,
    "room": 401,
-   "name": "Beanbean Outskirts Before Harhall Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 288,
+   "y": 384,
+   "height": 96,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Before Harhall Digspot 2"
   },
   {
+   "outside": false,
    "room": 402,
-   "name": "Beanbean Outskirts Brooch Guards Room Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 192,
+   "y": 576,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Brooch Guards Room Digspot 1"
   },
   {
+   "outside": false,
    "room": 402,
-   "name": "Beanbean Outskirts Brooch Guards Room Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 208,
+   "y": 240,
+   "height": 80,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Brooch Guards Room Digspot 2"
   },
   {
+   "outside": false,
    "room": 403,
-   "name": "Beanbean Outskirts Chateau Entrance Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 32,
+   "y": 176,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Chateau Entrance Digspot 1"
   },
   {
+   "outside": false,
    "room": 403,
-   "name": "Beanbean Outskirts Chateau Entrance Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 160,
+   "y": 176,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Chateau Entrance Digspot 2"
   },
   {
+   "outside": false,
    "room": 404,
-   "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 576,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 1"
   },
   {
+   "outside": false,
    "room": 404,
-   "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 656,
+   "y": 160,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 2"
   },
   {
+   "outside": false,
    "room": 404,
-   "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 3",
-   "holds": "Chuckle Bean"
+   "x": 48,
+   "y": 336,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 3"
   },
   {
+   "outside": false,
    "room": 405,
-   "name": "Outside Woohoo Hooniversity Coin Block 1",
-   "holds": "Coins"
+   "x": 104,
+   "y": 216,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Outside Woohoo Hooniversity Coin Block 1"
   },
   {
+   "outside": false,
    "room": 405,
-   "name": "Outside Woohoo Hooniversity Block",
-   "holds": "Super Syrup"
+   "x": 136,
+   "y": 248,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Syrup",
+   "name": "Outside Woohoo Hooniversity Block"
   },
   {
+   "outside": false,
    "room": 405,
-   "name": "Outside Woohoo Hooniversity Coin Block 2",
-   "holds": "Coins"
+   "x": 280,
+   "y": 520,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Outside Woohoo Hooniversity Coin Block 2"
   },
   {
+   "outside": false,
    "room": 405,
-   "name": "Outside Woohoo Hooniversity Coin Block 3",
-   "holds": "Coins"
+   "x": 344,
+   "y": 520,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": "Outside Woohoo Hooniversity Coin Block 3"
   },
   {
+   "outside": false,
    "room": 406,
-   "name": "Bowser's Castle Entrance Block 1",
-   "holds": "Ultra Mushroom"
+   "x": 112,
+   "y": 360,
+   "height": 72,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Bowser's Castle Entrance Block 1"
   },
   {
+   "outside": false,
    "room": 406,
-   "name": "Bowser's Castle Entrance Block 2",
-   "holds": "Ultra Syrup"
+   "x": 368,
+   "y": 360,
+   "height": 72,
+   "kind": "block",
+   "holds": "Ultra Syrup",
+   "name": "Bowser's Castle Entrance Block 2"
   },
   {
+   "outside": false,
    "room": 406,
-   "name": "Bowser's Castle Entrance Digspot",
-   "holds": "Chuckle Bean"
+   "x": 96,
+   "y": 368,
+   "height": 16,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Bowser's Castle Entrance Digspot"
   },
   {
+   "outside": false,
    "room": 407,
-   "name": "Bowser's Castle Iggy & Morton Hallway Block 1",
-   "holds": "1-UP Mushroom"
+   "x": 136,
+   "y": 200,
+   "height": 152,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Bowser's Castle Iggy & Morton Hallway Block 1"
   },
   {
+   "outside": false,
    "room": 407,
-   "name": "Bowser's Castle Iggy & Morton Hallway Block 2",
-   "holds": "Hoo Bean"
+   "x": 416,
+   "y": 176,
+   "height": 88,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Bowser's Castle Iggy & Morton Hallway Block 2"
   },
   {
+   "outside": false,
    "room": 407,
-   "name": "Bowser's Castle Iggy & Morton Hallway Digspot",
-   "holds": "Chuckle Bean"
+   "x": 112,
+   "y": 192,
+   "height": 96,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Bowser's Castle Iggy & Morton Hallway Digspot"
   },
   {
+   "outside": false,
    "room": 408,
-   "name": "Bowser's Castle Past Morton Block",
-   "holds": "Hoo Bean"
+   "x": 170,
+   "y": 224,
+   "height": 168,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Bowser's Castle Past Morton Block"
   },
   {
+   "outside": false,
    "room": 410,
-   "name": "Bowser's Castle Ludwig & Roy Hallway Block 1",
-   "holds": "Ultra Syrup"
+   "x": 202,
+   "y": 96,
+   "height": 40,
+   "kind": "block",
+   "holds": "Ultra Syrup",
+   "name": "Bowser's Castle Ludwig & Roy Hallway Block 1"
   },
   {
+   "outside": false,
    "room": 410,
-   "name": "Bowser's Castle Ludwig & Roy Hallway Block 2",
-   "holds": "Super Mushroom"
+   "x": 262,
+   "y": 96,
+   "height": 40,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": "Bowser's Castle Ludwig & Roy Hallway Block 2"
   },
   {
+   "outside": false,
    "room": 411,
-   "name": "Bowser's Castle Roy Corridor Block 1",
-   "holds": "Super Syrup"
+   "x": 176,
+   "y": 408,
+   "height": 152,
+   "kind": "block",
+   "holds": "Super Syrup",
+   "name": "Bowser's Castle Roy Corridor Block 1"
   },
   {
+   "outside": false,
    "room": 411,
-   "name": "Bowser's Castle Roy Corridor Block 2",
-   "holds": "Ultra Mushroom"
+   "x": 72,
+   "y": 408,
+   "height": 232,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Bowser's Castle Roy Corridor Block 2"
   },
   {
+   "outside": false,
    "room": 412,
-   "name": "Bowser's Castle Wendy & Larry Hallway Digspot",
-   "holds": "Chuckle Bean"
+   "x": 384,
+   "y": 240,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Bowser's Castle Wendy & Larry Hallway Digspot"
   },
   {
+   "outside": false,
    "room": 414,
-   "name": "Bowser's Castle Before Fawful Fight Block 1",
-   "holds": "Ultra Mushroom"
+   "x": 88,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Bowser's Castle Before Fawful Fight Block 1"
   },
   {
+   "outside": false,
    "room": 414,
-   "name": "Bowser's Castle Before Fawful Fight Block 2",
-   "holds": "Ultra Nuts"
+   "x": 136,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "Ultra Nuts",
+   "name": "Bowser's Castle Before Fawful Fight Block 2"
   },
   {
+   "outside": false,
    "room": 415,
-   "name": "Bowser's Castle Great Door Block 1",
-   "holds": "Ultra Syrup"
+   "x": 88,
+   "y": 280,
+   "height": 88,
+   "kind": "block",
+   "holds": "Ultra Syrup",
+   "name": "Bowser's Castle Great Door Block 1"
   },
   {
+   "outside": false,
    "room": 415,
-   "name": "Bowser's Castle Great Door Block 2",
-   "holds": "Ultra Mushroom"
+   "x": 136,
+   "y": 280,
+   "height": 88,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Bowser's Castle Great Door Block 2"
   },
   {
+   "outside": false,
    "room": 419,
-   "name": "Bowser's Castle Morton Room 1 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 96,
+   "y": 368,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Bowser's Castle Morton Room 1 Digspot"
   },
   {
+   "outside": false,
    "room": 422,
-   "name": "Bowser's Castle Lemmy Room 1 Block",
-   "holds": "Hoo Bean"
+   "x": 288,
+   "y": 304,
+   "height": 232,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Bowser's Castle Lemmy Room 1 Block"
   },
   {
+   "outside": false,
    "room": 422,
-   "name": "Bowser's Castle Lemmy Room 1 Digspot",
-   "holds": "Chuckle Bean"
+   "x": 512,
+   "y": 368,
+   "height": 0,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Bowser's Castle Lemmy Room 1 Digspot"
   },
   {
+   "outside": false,
    "room": 426,
-   "name": "Bowser's Castle Ludwig Room 1 Block",
-   "holds": "Ultra Syrup"
+   "x": 88,
+   "y": 240,
+   "height": 88,
+   "kind": "block",
+   "holds": "Ultra Syrup",
+   "name": "Bowser's Castle Ludwig Room 1 Block"
   },
   {
+   "outside": true,
    "room": 432,
-   "name": "Bowser's Castle Mini Mario Sidescroller Block 1",
-   "holds": "Ultra Mushroom"
+   "x": 1440,
+   "y": 156,
+   "height": 168,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Bowser's Castle Mini Mario Sidescroller Block 1"
   },
   {
+   "outside": true,
    "room": 432,
-   "name": "Bowser's Castle Mini Mario Sidescroller Block 2",
-   "holds": "Ultra Nuts"
+   "x": 1472,
+   "y": 156,
+   "height": 168,
+   "kind": "block",
+   "holds": "Ultra Nuts",
+   "name": "Bowser's Castle Mini Mario Sidescroller Block 2"
   },
   {
+   "outside": false,
    "room": 433,
-   "name": "Bowser's Castle Mini Mario Maze Block 1",
-   "holds": "1-UP Mushroom"
+   "x": 80,
+   "y": 380,
+   "height": 104,
+   "kind": "block",
+   "holds": "1-Up Mushrooms",
+   "name": "Bowser's Castle Mini Mario Maze Block 1"
   },
   {
+   "outside": false,
    "room": 433,
-   "name": "Bowser's Castle Mini Mario Maze Block 2",
-   "holds": "Ultra Mushroom"
+   "x": 176,
+   "y": 364,
+   "height": 104,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Bowser's Castle Mini Mario Maze Block 2"
   },
   {
+   "outside": false,
    "room": 440,
-   "name": "Bowser's Castle Before Wendy Fight Block 1",
-   "holds": "Ultra Syrup"
+   "x": 152,
+   "y": 200,
+   "height": 88,
+   "kind": "block",
+   "holds": "Ultra Syrup",
+   "name": "Bowser's Castle Before Wendy Fight Block 1"
   },
   {
+   "outside": false,
    "room": 440,
-   "name": "Bowser's Castle Before Wendy Fight Block 2",
-   "holds": "Ultra Mushroom"
+   "x": 120,
+   "y": 248,
+   "height": 56,
+   "kind": "block",
+   "holds": "Ultra Mushrooms",
+   "name": "Bowser's Castle Before Wendy Fight Block 2"
   },
   {
+   "outside": false,
    "room": 458,
-   "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 1",
-   "holds": "Chuckle Bean"
+   "x": 32,
+   "y": 240,
+   "height": 64,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 1"
   },
   {
+   "outside": false,
    "room": 458,
-   "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 2",
-   "holds": "Chuckle Bean"
+   "x": 240,
+   "y": 544,
+   "height": 16,
+   "kind": "bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 2"
   },
   {
+   "outside": true,
    "room": 465,
-   "name": "Cackletta's Soul",
-   "holds": "Super Nuts"
+   "x": 568,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Nuts",
+   "name": null
   },
   {
+   "outside": true,
    "room": 465,
-   "name": "Cackletta's Soul",
-   "holds": "item 0x7"
+   "x": 616,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": null
   },
   {
+   "outside": true,
    "room": 466,
-   "name": "Cackletta's Soul",
-   "holds": "Super Mushroom"
+   "x": 616,
+   "y": 168,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Mushrooms",
+   "name": null
   },
   {
+   "outside": true,
    "room": 466,
-   "name": "Cackletta's Soul",
-   "holds": "Super Syrup"
+   "x": 680,
+   "y": 152,
+   "height": 56,
+   "kind": "block",
+   "holds": "Super Syrup",
+   "name": null
   },
   {
+   "outside": true,
    "room": 466,
-   "name": "Cackletta's Soul",
-   "holds": "item 0x7"
+   "x": 680,
+   "y": 232,
+   "height": 56,
+   "kind": "block",
+   "holds": "10 coins",
+   "name": null
   },
   {
+   "outside": false,
    "room": 468,
-   "name": "Bowser's Castle Larry Room Block",
-   "holds": "Hoo Bean"
+   "x": 614,
+   "y": 424,
+   "height": 104,
+   "kind": "hidden block",
+   "holds": "Hoo Beans",
+   "name": "Bowser's Castle Larry Room Block"
   },
   {
+   "outside": false,
    "room": 491,
-   "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 1",
-   "holds": "Mushroom"
+   "x": 96,
+   "y": 256,
+   "height": 136,
+   "kind": "block",
+   "holds": "Mushrooms",
+   "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 1"
   },
   {
+   "outside": false,
    "room": 491,
-   "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 2",
-   "holds": "Syrup"
+   "x": 208,
+   "y": 256,
+   "height": 136,
+   "kind": "block",
+   "holds": "Syrup",
+   "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 2"
   },
   {
+   "outside": false,
    "room": 491,
-   "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 3",
-   "holds": "Refreshing Herb"
+   "x": 320,
+   "y": 256,
+   "height": 136,
+   "kind": "block",
+   "holds": "Refreshing Herbs",
+   "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 3"
   },
   {
+   "outside": false,
    "room": 502,
-   "name": "Beanbean Outskirts Pipe 2 Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 160,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Pipe 2 Room Digspot"
   },
   {
+   "outside": false,
    "room": 503,
-   "name": "Beanbean Outskirts Pipe 4 Room Digspot",
-   "holds": "Chuckle Bean"
+   "x": 64,
+   "y": 192,
+   "height": 0,
+   "kind": "hidden bean spot",
+   "holds": "Chuckle Beans",
+   "name": "Beanbean Outskirts Pipe 4 Room Digspot"
   }
  ],
  "events": [

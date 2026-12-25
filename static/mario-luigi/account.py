@@ -40,7 +40,8 @@ def slot_regions(base, number):
         (0xF2, 56, P, "pants counts"), (0x12A, 16, P, "accessory counts"), (0x13A, 56, P, "badges in order got"),
         (0x172, 56, P, "pants in order got"), (0x1AA, 16, P, "accessories in order got")]]
     flags = data + 0x1D8
-    out += [(flags, 0x26C, "unnamed", "story flags"), (flags + 0x26C, 59, P, "block and bean flags"),
+    out += [(flags, 0x12C, "unnamed", "story flags"), (flags + 0x12C, 0x100, P, "room object flags"),
+            (flags + 0x22C, 0x26C - 0x22C, "unnamed", "story flags"), (flags + 0x26C, 59, P, "block and bean flags"),
             (flags + 0x26C + 59, 0x36C - 0x26C - 59, "unnamed", "story flags"),
             (data + 0x544, 0x1A8, "unnamed", "script variables"), (data + 0x6EC, 4, P, "play time"),
             (base + 0x6F4, 4, C, "slot end padding")]

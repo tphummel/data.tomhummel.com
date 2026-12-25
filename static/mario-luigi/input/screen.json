@@ -12,5 +12,7 @@
   "file_1_items": {"Mushrooms": 20, "Super Mushrooms": 14, "Ultra Mushrooms": 23, "Max Mushrooms": 2, "Nuts": 25, "Super Nuts": 22},
   "file_1_beans": {"Woo Beans": 6, "Hoo Beans": 3, "Chuckle Beans": 4, "Hee Beans": 6},
   "file_1_first_key_items": ["Beanbean Map", "Peasley's Rose", "Beanbean Brooch", "Membership Card", "Winkle Card", "Secret Scroll 1"],
-  "options": {"easy_sleep": true, "rumble": false, "auto_sleep": true}
+  "options": {"easy_sleep": true, "rumble": false, "auto_sleep": true},
+  "file_1_attacks": {"Mario": ["Splash Bros.", "Swing Bros.", "Chopper Bros.", "Fire Bros."], "Luigi": ["Bounce Bros.", "Knockback Bros.", "Cyclone Bros.", "Thunder Bros."]},
+  "blocks_hit": {"442": "Super Syrup", "443": "Ultra Mushrooms", "163": "Super Syrup", "436": "1-Up Mushrooms", "116": "Mushrooms", "455": "1-Up Mushrooms", "232": "Mushrooms", "176": "Mushrooms", "230": "Syrup", "229": "Mushrooms", "55": "1-Up Mushrooms", "138": "Hoo Beans", "411": "Mushrooms", "165": "Super Nuts", "201": "Syrup", "104": "Super Mushrooms", "139": "Hoo Beans", "58": "Mushrooms", "231": "Mushrooms"}
 }

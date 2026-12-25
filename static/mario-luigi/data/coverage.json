@@ -8,10 +8,10 @@
   "other": "Another file, not covered by this report"
  },
  "totals": {
-  "progress": 195,
+  "progress": 201,
   "check": 11,
   "state": 30,
-  "unnamed": 197,
+  "unnamed": 191,
   "unknown": 16,
   "other": 126
  },
@@ -58,6 +58,11 @@
   },
   {
    "name": "File 1: accessory counts",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "File 1: room object flags",
    "kind": "progress",
    "bytes": 6
   },
@@ -179,7 +184,7 @@
   {
    "name": "File 1: story flags",
    "kind": "unnamed",
-   "bytes": 137
+   "bytes": 131
   },
   {
    "name": "File 1: script variables",

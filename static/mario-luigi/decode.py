@@ -55,6 +55,8 @@ def brother(p, n, tables):
         "pants": gear(p[0x32], "pants"), "badge": gear(p[0x31], "badges"),
         "accessory": tables["accessories"][p[0x33]] if p[0x33] < 7 else None,
         "ability_bits": [i for i in range(9) if abilities >> i & 1],
+        "attacks": [a for i, a in enumerate(tables["attacks"][n]) if a and abilities >> i & 1],
+        "attacks_total": sum(bool(a) for a in tables["attacks"][n]),
     }
 
 
@@ -105,6 +107,8 @@ def slot(raw, number, used, tables):
         "blocks": blocks,
         "events": [{"name": e["name"], "set": bool(flag(e["flag"]))} for e in tables["events"]],
         "flags_set": sum(bin(b).count("1") for b in flags),
+        "objects": [{"flag": int(i), "area": tables["rooms"][rooms[0]] or "Unnamed area", "set": bool(flag(int(i)))}
+                    for i, rooms in sorted(tables["objects"].items(), key=lambda x: int(x[0]))],
         "variables": {"halfwords": {i: v for i, v in enumerate(halfwords) if v},
                       "bytes": {i: v for i, v in enumerate(data[BYTES:BYTES + BYTE_COUNT]) if v}},
     })

@@ -6,6 +6,7 @@ The report is `index.html` (also `report.md`). How it was made, and what each fi
 ```sh
 uv run decode.py     # input/mario-luigi.sav -> data/save.json
 uv run account.py    # -> data/coverage.json
+uv run maps.py --rom GAME.gba   # -> maps/, data/maps.json
 uv run render.py     # data/save.json -> report.md, index.html
 uv run verify.py     # checks
 ```

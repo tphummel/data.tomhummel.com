@@ -23,7 +23,8 @@ SELECT_FILE = BOOT + ["tap START 6 200", "tap A 6 200"]
 RUNS = [
     SELECT_FILE + ["shot files", "tap A 10 60", "tap A 10 300", "shot ingame",
                    "tap SELECT 8 150", "tap DOWN 8 30", "tap DOWN 8 30", "tap A 8 90", "shot status",
-                   "tap B 8 90", "tap UP 8 30", "tap UP 8 30", "tap A 8 90", "shot items"],
+                   "tap B 8 90", "tap UP 8 30", "tap UP 8 30", "tap A 8 90", "shot items",
+                   "tap B 8 90", "tap DOWN 8 30", "tap DOWN 8 30", "tap DOWN 8 30", "tap A 8 120", "shot map"],
 ]
 
 

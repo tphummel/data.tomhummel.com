@@ -61,6 +61,21 @@ def main():
         check(f"{kind} screen", all(held.get(k) == v for k, v in screen[key].items()))
     check("key items screen", one["key_items"][:6] == screen["file_1_first_key_items"])
     check("options screen", {k: save["options"][k] for k in screen["options"]} == screen["options"])
+    check("battle menu attacks", {b["name"]: b["attacks"] for b in one["brothers"]} == screen["file_1_attacks"])
+    hit = screen["blocks_hit"]
+    check(f"contents of {len(hit)} blocks hit in the game",
+          all(tables["blocks"][int(i)]["holds"] == v and not one["blocks"][int(i)]["taken"] for i, v in hit.items()))
+    if (HERE / "data/maps.json").exists():
+        sizes = json.loads((HERE / "data/maps.json").read_text())
+        left = {b["room"] for b in one["blocks"] if not b["taken"] and not b["outside"]}
+        check("a map for every room with something left", {int(r) for r in sizes} == left
+              and all((HERE / f"maps/room-{r}.png").exists() for r in left))
+        check("uncollected spots outside their rooms are all unlisted",
+              all(not b["name"] for b in one["blocks"] if not b["taken"] and b["outside"]))
+        check("markers fall inside their rooms, apart from those flagged as outside",
+              all(b["outside"] != (0 <= b["x"] <= sizes[str(b["room"])][0]
+                                   and 0 <= b["y"] - b["height"] <= sizes[str(b["room"])][1])
+                  for b in one["blocks"] if str(b["room"]) in sizes))
     print(f"{len(failed)} failed")
     raise SystemExit(bool(failed))
 
