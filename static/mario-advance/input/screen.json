@@ -1,0 +1,6 @@
+{
+ "file_select": {"A": "2-2", "B": "new", "C": "new", "top_score": 180590},
+ "player_select": {"lives": 5},
+ "level_map": {"cleared": ["1-1", "1-2", "1-3", "2-1"], "blinking": "2-2", "starred": ["2-1"], "ace_coin_percent": 15},
+ "level_card": {"world": "2-2", "score": 0}
+}
