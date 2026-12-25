@@ -1,0 +1,78 @@
+{
+ "kinds": {
+  "progress": "Records and history, decoded",
+  "game": "Working memory of the game in progress (not reported)",
+  "copy": "Text and figures drawn for the menus (a copy of records above)",
+  "check": "Header and checksums",
+  "state": "Named bookkeeping",
+  "unknown": "Not identified",
+  "blank": "Never written (all zero)"
+ },
+ "totals": {
+  "progress": 96,
+  "game": 624,
+  "copy": 0,
+  "check": 16,
+  "state": 1,
+  "unknown": 0,
+  "blank": 7455
+ },
+ "regions": [
+  {
+   "name": "Header text TETRISDXCOLOR200",
+   "kind": "check",
+   "start": "0x0000",
+   "bytes": 16,
+   "written": 16
+  },
+  {
+   "name": "Six name slots: three profiles, three received",
+   "kind": "progress",
+   "start": "0x0010",
+   "bytes": 48,
+   "written": 48
+  },
+  {
+   "name": "Name lengths and two counts",
+   "kind": "state",
+   "start": "0x0040",
+   "bytes": 8,
+   "written": 1
+  },
+  {
+   "name": "Menu text buffer",
+   "kind": "game",
+   "start": "0x0b00",
+   "bytes": 255,
+   "written": 63
+  },
+  {
+   "name": "Game in progress: clock, counters, board, pieces",
+   "kind": "game",
+   "start": "0x0c00",
+   "bytes": 1024,
+   "written": 561
+  },
+  {
+   "name": "Top three: Marathon level 0",
+   "kind": "progress",
+   "start": "0x1000",
+   "bytes": 38,
+   "written": 31
+  },
+  {
+   "name": "Profile 1",
+   "kind": "progress",
+   "start": "0x1c80",
+   "bytes": 128,
+   "written": 13
+  },
+  {
+   "name": "VS. COM record 1",
+   "kind": "progress",
+   "start": "0x1e80",
+   "bytes": 32,
+   "written": 4
+  }
+ ]
+}

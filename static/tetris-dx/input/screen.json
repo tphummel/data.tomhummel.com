@@ -1,0 +1,16 @@
+{
+ "note": "Values read from the game's screens in mGBA.",
+ "cart1": {
+  "profile 1": {"name": "ZZZZZZZZ", "power_shown": 0, "total_lines": 0, "percentages": {"single": 0.0, "double": 0.0, "triple": 0.0, "tetris": 0.0}},
+  "Marathon level 0": [["ZZZZZZZZ", 134], ["ZZZZZZZZ", 112], ["ZZZZZZZZ", 100]]
+ },
+ "crafted": {
+  "note": "Known values written into a copy (see verify.py), then read off the screens.",
+  "power_shown": 2345,
+  "total_lines": 11,
+  "percentages": {"single": 14.3, "double": 42.8, "triple": 28.6, "tetris": 14.3},
+  "names": ["ZZZZZZZZ", ". !?/019", "ABPQYZ"],
+  "Ultra level 3": [12345, 2222, 333],
+  "40 Lines level 5 height 2 first place": "0:01"
+ }
+}

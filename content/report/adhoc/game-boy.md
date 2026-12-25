@@ -8,6 +8,12 @@ Data decoded from my Game Boy save files.
 
 <!--more-->
 
+## Tetris DX
+
+A used cartridge, so most likely an earlier owner's data: one profile, with no lines cleared in any finished game. A second used cartridge had lost its save.
+
+The [full Tetris DX report](/tetris-dx/) explains [what the game records in a profile](/tetris-dx/#tracked), and shows the recent games and record tables.
+
 ## Fire Emblem
 
 Three save files. The first run at Eliwood's story stuck at the final boss after 31 hours, with an underpowered Eliwood. A restart corrected that and finished it in 18 hours 26 minutes. The save shows the first Eliwood was under-levelled rather than unlucky.

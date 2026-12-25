@@ -1,0 +1,824 @@
+{
+ "source": "cart1.sav",
+ "sha256": "e5f64943624f546e4b324cb9d3dad5dc6293e2b6b01185ed8304a15d0a43e5e7",
+ "size": 8192,
+ "names": [
+  "ZZZZZZZZ",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "name_lengths": [
+  8,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "leading_empty_profiles": 0,
+ "received_profiles": 0,
+ "profiles": [
+  {
+   "slot": "1",
+   "name": "ZZZZZZZZ",
+   "checksum_ok": true,
+   "games_counted": 5,
+   "total_lines": 0,
+   "power": 0,
+   "power_shown": 0,
+   "history": [
+    {
+     "clears": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "last_clear_ticks": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "pieces": 10,
+     "ticks": 6,
+     "seconds": 6.4
+    },
+    {
+     "clears": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "last_clear_ticks": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "pieces": 11,
+     "ticks": 14,
+     "seconds": 15.0
+    },
+    {
+     "clears": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "last_clear_ticks": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "pieces": 20,
+     "ticks": 57,
+     "seconds": 61.1
+    },
+    {
+     "clears": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "last_clear_ticks": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "pieces": 12,
+     "ticks": 27,
+     "seconds": 28.9
+    },
+    {
+     "clears": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "last_clear_ticks": {
+      "single": 0,
+      "double": 0,
+      "triple": 0,
+      "tetris": 0
+     },
+     "pieces": 15,
+     "ticks": 25,
+     "seconds": 26.8
+    }
+   ],
+   "percentages": {
+    "single": 0.0,
+    "double": 0.0,
+    "triple": 0.0,
+    "tetris": 0.0
+   }
+  },
+  {
+   "slot": "2",
+   "name": "",
+   "checksum_ok": false,
+   "games_counted": 0,
+   "total_lines": 0,
+   "power": 0,
+   "power_shown": 0,
+   "history": [],
+   "percentages": {
+    "single": 0.0,
+    "double": 0.0,
+    "triple": 0.0,
+    "tetris": 0.0
+   }
+  },
+  {
+   "slot": "3",
+   "name": "",
+   "checksum_ok": false,
+   "games_counted": 0,
+   "total_lines": 0,
+   "power": 0,
+   "power_shown": 0,
+   "history": [],
+   "percentages": {
+    "single": 0.0,
+    "double": 0.0,
+    "triple": 0.0,
+    "tetris": 0.0
+   }
+  },
+  {
+   "slot": "Guest",
+   "name": "GUEST",
+   "checksum_ok": false,
+   "games_counted": 0,
+   "total_lines": 0,
+   "power": 0,
+   "power_shown": 0,
+   "history": [],
+   "percentages": {
+    "single": 0.0,
+    "double": 0.0,
+    "triple": 0.0,
+    "tetris": 0.0
+   }
+  }
+ ],
+ "vs_records": [
+  {
+   "slot": 1,
+   "kind": "profile",
+   "checksum_ok": true,
+   "used": true,
+   "name": "ZZZZZZZZ",
+   "power": 0,
+   "totals": {
+    "clears": {
+     "single": 0,
+     "double": 0,
+     "triple": 0,
+     "tetris": 0
+    },
+    "last_clear_ticks": {
+     "single": 0,
+     "double": 0,
+     "triple": 0,
+     "tetris": 0
+    },
+    "pieces": 68,
+    "ticks": 129,
+    "seconds": 138.2
+   }
+  },
+  {
+   "slot": 2,
+   "kind": "profile",
+   "checksum_ok": false,
+   "used": false,
+   "name": ""
+  },
+  {
+   "slot": 3,
+   "kind": "profile",
+   "checksum_ok": false,
+   "used": false,
+   "name": ""
+  },
+  {
+   "slot": 4,
+   "kind": "received",
+   "checksum_ok": false,
+   "used": false,
+   "name": ""
+  },
+  {
+   "slot": 5,
+   "kind": "received",
+   "checksum_ok": false,
+   "used": false,
+   "name": ""
+  },
+  {
+   "slot": 6,
+   "kind": "received",
+   "checksum_ok": false,
+   "used": false,
+   "name": ""
+  }
+ ],
+ "tables": [
+  {
+   "mode": "Marathon",
+   "level": 0,
+   "height": null,
+   "offset": 4096,
+   "rows": [
+    {
+     "name": "ZZZZZZZZ",
+     "score": 134
+    },
+    {
+     "name": "ZZZZZZZZ",
+     "score": 112
+    },
+    {
+     "name": "ZZZZZZZZ",
+     "score": 100
+    }
+   ]
+  },
+  {
+   "mode": "Marathon",
+   "level": 1,
+   "height": null,
+   "offset": 4134,
+   "rows": []
+  },
+  {
+   "mode": "Marathon",
+   "level": 2,
+   "height": null,
+   "offset": 4172,
+   "rows": []
+  },
+  {
+   "mode": "Marathon",
+   "level": 3,
+   "height": null,
+   "offset": 4210,
+   "rows": []
+  },
+  {
+   "mode": "Marathon",
+   "level": 4,
+   "height": null,
+   "offset": 4248,
+   "rows": []
+  },
+  {
+   "mode": "Marathon",
+   "level": 5,
+   "height": null,
+   "offset": 4286,
+   "rows": []
+  },
+  {
+   "mode": "Marathon",
+   "level": 6,
+   "height": null,
+   "offset": 4324,
+   "rows": []
+  },
+  {
+   "mode": "Marathon",
+   "level": 7,
+   "height": null,
+   "offset": 4362,
+   "rows": []
+  },
+  {
+   "mode": "Marathon",
+   "level": 8,
+   "height": null,
+   "offset": 4400,
+   "rows": []
+  },
+  {
+   "mode": "Marathon",
+   "level": 9,
+   "height": null,
+   "offset": 4438,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 0,
+   "height": null,
+   "offset": 4480,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 1,
+   "height": null,
+   "offset": 4518,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 2,
+   "height": null,
+   "offset": 4556,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 3,
+   "height": null,
+   "offset": 4594,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 4,
+   "height": null,
+   "offset": 4632,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 5,
+   "height": null,
+   "offset": 4670,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 6,
+   "height": null,
+   "offset": 4708,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 7,
+   "height": null,
+   "offset": 4746,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 8,
+   "height": null,
+   "offset": 4784,
+   "rows": []
+  },
+  {
+   "mode": "Ultra",
+   "level": 9,
+   "height": null,
+   "offset": 4822,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 0,
+   "height": 0,
+   "offset": 4864,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 1,
+   "height": 0,
+   "offset": 4902,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 2,
+   "height": 0,
+   "offset": 4940,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 3,
+   "height": 0,
+   "offset": 4978,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 4,
+   "height": 0,
+   "offset": 5016,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 5,
+   "height": 0,
+   "offset": 5054,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 6,
+   "height": 0,
+   "offset": 5092,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 7,
+   "height": 0,
+   "offset": 5130,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 8,
+   "height": 0,
+   "offset": 5168,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 9,
+   "height": 0,
+   "offset": 5206,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 0,
+   "height": 1,
+   "offset": 5248,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 1,
+   "height": 1,
+   "offset": 5286,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 2,
+   "height": 1,
+   "offset": 5324,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 3,
+   "height": 1,
+   "offset": 5362,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 4,
+   "height": 1,
+   "offset": 5400,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 5,
+   "height": 1,
+   "offset": 5438,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 6,
+   "height": 1,
+   "offset": 5476,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 7,
+   "height": 1,
+   "offset": 5514,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 8,
+   "height": 1,
+   "offset": 5552,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 9,
+   "height": 1,
+   "offset": 5590,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 0,
+   "height": 2,
+   "offset": 5632,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 1,
+   "height": 2,
+   "offset": 5670,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 2,
+   "height": 2,
+   "offset": 5708,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 3,
+   "height": 2,
+   "offset": 5746,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 4,
+   "height": 2,
+   "offset": 5784,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 5,
+   "height": 2,
+   "offset": 5822,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 6,
+   "height": 2,
+   "offset": 5860,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 7,
+   "height": 2,
+   "offset": 5898,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 8,
+   "height": 2,
+   "offset": 5936,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 9,
+   "height": 2,
+   "offset": 5974,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 0,
+   "height": 3,
+   "offset": 6016,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 1,
+   "height": 3,
+   "offset": 6054,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 2,
+   "height": 3,
+   "offset": 6092,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 3,
+   "height": 3,
+   "offset": 6130,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 4,
+   "height": 3,
+   "offset": 6168,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 5,
+   "height": 3,
+   "offset": 6206,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 6,
+   "height": 3,
+   "offset": 6244,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 7,
+   "height": 3,
+   "offset": 6282,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 8,
+   "height": 3,
+   "offset": 6320,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 9,
+   "height": 3,
+   "offset": 6358,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 0,
+   "height": 4,
+   "offset": 6400,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 1,
+   "height": 4,
+   "offset": 6438,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 2,
+   "height": 4,
+   "offset": 6476,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 3,
+   "height": 4,
+   "offset": 6514,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 4,
+   "height": 4,
+   "offset": 6552,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 5,
+   "height": 4,
+   "offset": 6590,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 6,
+   "height": 4,
+   "offset": 6628,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 7,
+   "height": 4,
+   "offset": 6666,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 8,
+   "height": 4,
+   "offset": 6704,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 9,
+   "height": 4,
+   "offset": 6742,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 0,
+   "height": 5,
+   "offset": 6784,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 1,
+   "height": 5,
+   "offset": 6822,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 2,
+   "height": 5,
+   "offset": 6860,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 3,
+   "height": 5,
+   "offset": 6898,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 4,
+   "height": 5,
+   "offset": 6936,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 5,
+   "height": 5,
+   "offset": 6974,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 6,
+   "height": 5,
+   "offset": 7012,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 7,
+   "height": 5,
+   "offset": 7050,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 8,
+   "height": 5,
+   "offset": 7088,
+   "rows": []
+  },
+  {
+   "mode": "40 Lines",
+   "level": 9,
+   "height": 5,
+   "offset": 7126,
+   "rows": []
+  }
+ ],
+ "second_cartridge": {
+  "sha256": "e6b95d6f29075c2271e155f111c672566b013cc1cc85e2706d381c1cd73f3f0a",
+  "size": 8192,
+  "header_present": false,
+  "header_bits_matching": 61,
+  "zero_bytes": 1,
+  "distinct_values": 210,
+  "even_bits_set": 0.837,
+  "odd_bits_set": 0.226,
+  "blocks_checked": 90,
+  "blocks_passing": 0
+ }
+}
