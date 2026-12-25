@@ -1,26 +1,225 @@
 # Super Mario Advance 4: Super Mario Bros. 3
 
-**Game beaten:** yes · **Levels and forts:** 76 of 76 · **Best score:** 4,258,510 · **Lives:** 49 · **Items held:** 14 · **Files used:** 6
+**Game beaten:** yes · **Levels and forts:** 76 of 76 · **Score:** 4,258,510 · **Lives:** 49 · **Items held:** 14 · **World-e levels:** 0
 
-Stages, lives and items are from cartridge 2, file 1.
+About cartridge 2, file 1.
 
 Have a save of your own? [Build a report from it](tool/index.html).
 
 ## From the game
 
-![Cartridge 1's title screen, with the two high scores](screens/title.png)
+![The finished file's cartridge: four stars for a 4,258,510 top score](screens/title.png)
 
-![Cartridge 1: the file select screen](screens/files-1.png)
+![File 1, marked with stars as beaten](screens/files-2.png)
 
-![Cartridge 2: the file select screen](screens/files-2.png)
+![A beaten file picks any world](screens/world.png)
 
-![Cartridge 1, file 3: 24 items held in World 5](screens/items.png)
+![World-e on this cartridge: no coins, all three Toad Houses locked](screens/world-e.png)
 
-![Cartridge 2, file 1: the game beaten, any world open](screens/world.png)
+![World-e waiting for a level card](screens/level-card.png)
 
 Game artwork © Nintendo.
 
-## At a glance
+## The finished file: cartridge 2, file 1
+
+Game beaten. World 6, 76 of the 76 stages in the eight worlds cleared.
+
+|  | Mario |
+| --- | --- |
+| Lives | 49 |
+| Score | 4,258,510 |
+| Coins | 57 |
+| Power | small |
+| Goal cards held | none |
+| Items held | 14 |
+| Inventory | 2 × Tanooki Suit, 2 × Starman, 2 × Fire Flower, 1 × Frog Suit, 1 × Super Mushroom, 6 × Hammer Suit |
+
+| Also on file |  |
+| --- | --- |
+| N-Spade card board | 8 of 18 cards face up |
+| N-Spade score threshold | 4,320,000 |
+| e-Reader switches | none |
+| Anchors in use | none |
+| Toad Houses waiting | none |
+
+### Inventory
+
+| Item | Held |
+| --- | --- |
+| Hammer Suit | 6 |
+| Tanooki Suit | 2 |
+| Starman | 2 |
+| Fire Flower | 2 |
+| Frog Suit | 1 |
+| Super Mushroom | 1 |
+
+### N-Spade card board
+
+The 18 cards, row by row. A card in brackets has been turned face up.
+
+| Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | Column 6 |
+| --- | --- | --- | --- | --- | --- |
+| [flower] | 10 coins | 1up | flower | 1up | mushroom |
+| [star] | [mushroom] | [20 coins] | star | [mushroom] | 10 coins |
+| [star] | [flower] | [20 coins] | mushroom | flower | star |
+
+### Every stage
+
+| World | Levels cleared | Fortresses and other stages cleared | Not cleared | Locks and bridges opened |
+| --- | --- | --- | --- | --- |
+| 1 Grass Land | 1, 2, 3, 4, 5, 6 | 1 Fortress | nothing | 1 |
+| 2 Desert Land | 1, 2, 3, 4, 5 | 1 Fortress, 1 Quicksand, 1 Pyramid | nothing | 2 |
+| 3 Water Land | 1, 2, 3, 4, 5, 6, 7, 8, 9 | 2 Fortresses | nothing | 3 |
+| 4 Giant Land | 1, 2, 3, 4, 5, 6 | 2 Fortresses | nothing | 3 |
+| 5 Sky Land | 1, 2, 3, 4, 5, 6, 7, 8, 9 | 2 Fortresses, 1 Tower | nothing | 2 |
+| 6 Ice Land | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | 3 Fortresses | nothing | 4 |
+| 7 Pipe Land | 1, 2, 3, 4, 5, 6, 7, 8, 9 | 2 Fortresses | nothing | 2 |
+| 8 Dark Land | 1, 2 | 3 Hand traps, 1 Fortress | nothing | 4 |
+
+### Worlds
+
+| World | Cleared | Still uncleared | Used on the way | On the map |
+| --- | --- | --- | --- | --- |
+| 1 Grass Land | 7 / 7 | nothing | 1 lock or bridge opened | 1 airship, 1 Hammer Bro |
+| 2 Desert Land | 8 / 8 | nothing | 2 locks or bridges opened | 2 Boomerang Bros, 1 Fire Bro, 1 N-Spade game |
+| 3 Water Land | 11 / 11 | nothing | 3 locks or bridges opened | 2 Hammer Bros, 1 canoe, 1 N-Spade game |
+| 4 Giant Land | 8 / 8 | nothing | 3 locks or bridges opened | 1 airship, 3 Sledge Bros, 1 N-Spade game |
+| 5 Sky Land | 12 / 12 | nothing | 2 locks or bridges opened | 3 Hammer Bros |
+| 6 Ice Land | 13 / 13 | nothing | 4 locks or bridges opened | 1 airship, 3 Hammer Bros |
+| 7 Pipe Land | 11 / 11 | nothing | 2 locks or bridges opened | 2 Piranha Plants, 1 N-Spade game |
+| 8 Dark Land | 6 / 6 | nothing | 4 locks or bridges opened | 2 tanks, 1 battleship, 1 airship |
+
+### Maps
+
+The maps are in the web version.
+
+## World-e and the e-Reader levels
+
+World-e is a ninth, separate world: an island reached from Level Card on the file select screen. It holds levels that came on printed e-Reader cards. The levels are not inside this cartridge: the game has the engine, the island and the menus, and each card carries its level as a strip of dots. World-e's progress belongs to the cartridge, not to a file, and it does not count towards finishing the game.
+
+### On these cartridges
+
+|  | Levels stored | Advance Coins | e-Coins | World-e coins | World-e lives |
+| --- | --- | --- | --- | --- | --- |
+| Cartridge 1 | 0 | 0 | 0 | 0 | 5 |
+| Cartridge 2 (the finished file's) | 0 | 0 | 0 | 0 | 5 |
+
+No level card has ever been saved: the level list is empty and every World-e block is blank. All three Toad Houses are still locked. Beating the main game changed nothing here.
+
+### The island
+
+| Place | What it does |
+| --- | --- |
+| Level pad | A opens the list of stored levels. R moves to Level Card; A then waits for an e-Reader |
+| Castle | A gallery with a frame for each e-Coin |
+| Blue Toad House | Opens at 30 Advance Coins: a digging game. 30 coins a turn |
+| Red Toad House | Opens at 50 Advance Coins: a ball-throwing game. 30 coins a turn |
+| Orange Toad House | Opens at 80 Advance Coins: a climb with a P-Wing, dodging spikes. 30 coins a turn |
+
+### Using the cards
+
+Scanning needs two Game Boy Advances (or SPs), a link cable and an e-Reader. The game goes in one system and the e-Reader in the other. There are three kinds of card.
+
+| Card | Where | Effect |
+| --- | --- | --- |
+| Level | World-e's level pad | Stores a level. 32 are kept for good, plus one temporary slot; 73 can be listed |
+| Power-Up | R on a map | Puts items in the inventory, or flips a switch. Can be scanned again and again |
+| Demo | R on a map | Plays a recording showing a trick. Nothing is saved |
+
+### All 38 levels
+
+12 came out on English cards, worth 49 Advance Coins. That opens the Blue house (30) and falls one short of the Red one (50). The other 26 were on Japanese cards only. The 37 levels with a known count hold 142 coins, plenty for all three houses.
+
+#### Released on English cards
+
+| Code | Level | Difficulty | Clock | Advance Coins | e-Coin | What it is |
+| --- | --- | --- | --- | --- | --- | --- |
+| S01 | Classic World 1-1 | ★ | 300 | 1 | – | Remake of World 1-1 from the first Super Mario Bros. |
+| M01 | Wild Ride in the Sky | ★★★ | 300 | 4 | – | Scrolling sky level on moving platforms |
+| M02 | Slidin' the Slopes | ★★ | 300 | 4 | – | Desert slopes and triangle blocks |
+| M03 | Vegetable Volley | ★★ | 400 | 5 | #7 | Pull up vegetables, as in Super Mario Bros. 2, against Chargin' Chucks |
+| M04 | Doors o' Plenty | ★★★★ | 400 | 5 | #1 | Ghost house maze of doors, Big Boo boss |
+| M05 | Bombarded by Bob-ombs | ★★★★ | 300 | 5 | – | Scrolling tank with Bob-omb cannons, Boom Boom boss |
+| M06 | Magical Note Blocks | ★★★ | 300 | 3 | – | Climb a cave on note blocks |
+| M07 | The ol' Switcheroo | ★★★ | 400 | 5 | #2 | Underground; P-Switches turn coins into paths |
+| M08 | Piped Full of Plants | ★★★★ | 200 | 3 | – | Pipes full of Piranha Plants |
+| M09 | Swinging Bars of Doom | ★★★★ | 400 | 4 | – | Castle of Fire Bars, two Boom Booms |
+| M10 | Para Beetle Challenge | ★★★★★ | 200 | 5 | – | Scrolling sky level riding Para-Beetles |
+| PR1 | Airship's Revenge | ★★★ | 300 | 5 | – | Airship with Morton (a Walmart pack-in in the US) |
+
+#### Japanese cards only
+
+| Code | Level | Difficulty | Clock | Advance Coins | e-Coin | What it is |
+| --- | --- | --- | --- | --- | --- | --- |
+| S02 | Classic World 1-2 | ★★ | 300 | 1 | – | Remake of World 1-2 from the first Super Mario Bros. |
+| S03 | Classic World 1-3 | ★ | 300 | 1 | – | Remake of World 1-3 from the first Super Mario Bros. |
+| S04 | Classic World 1-4 | ★★ | 300 | 1 | – | Remake of World 1-4 from the first Super Mario Bros. |
+| S05 | Classic World 2-2 | ★★ | 300 | 1 | – | Remake of World 2-2 from the first Super Mario Bros. |
+| M11 | A Musical Trek | ★★★ | 300 | 5 | – | Sky level crossed on note blocks |
+| M12 | Armored Airship | ★★ | 400 | 4 | – | Airship with Lemmy Koopa |
+| M13 | Ice Dungeon | ★★★★ | 400 | 4 | #3 | Cave, then ice above ground |
+| M14 | A Sky-High Adventure | ★★★ | 500 | 5 | – | Optional maze that needs the Tanooki Suit |
+| M15 | Sea to Sky | ★★ | 400 | 5 | – | Shore, underwater, then flight with the Cape |
+| M16 | It's a Shoe-In | ★★★ | 300 | 3 | – | Castle built around Goomba's Shoe |
+| M17 | Slip Slidin' Away | ★★★★ | 400 | 5 | – | Ice, stretch blocks and Bumpties |
+| M18 | Ice Cubed | ★★★★ | 400 | 4 | – | Ice-block fortress, two Boom Booms |
+| M19 | Puzzling Pipe Maze | ★★★ | 400 | 2 | #8 | Desert pipe maze |
+| M20 | A Towering Tour | ★★★ | 400 | 5 | – | Snake platforms, then down a tower |
+| M21 | Castle Dash | ★★★★★ | 60 | 5 | – | Castle run on a very short clock |
+| M22 | Rich with Ropes | ★★ | 400 | 3 | #6 | Desert ropes with Hoopsters |
+| M23 | Vexing Doors | ★★★★ | 400 | 5 | – | Ghost house doors, snake platforms and P-Switches |
+| M24 | Caped Escape | ★★★ | 400 | 5 | #4 | Sky level flown with the Cape |
+| M25 | Ground Work | ★★★ | 400 | 4 | – | Dig through soft sand |
+| M26 | An Aqueous Adventure | ★★★★ | 400 | 4 | – | Underwater with Fire Bars and rotary lifts |
+| M27 | Bowser's Last Stand | ★★★★★ | 600 | 5 | – | A longer Bowser's castle |
+| M28 | Koopaling Confusion | ★★★ | 400 | 5 | #5 | Scrolling battleship with Ludwig |
+| M29 | Bowser's Airship 1 | ★★★★ | 400 | 3 | – | First half of an airship, Boom Boom boss |
+| M30 | Bowser's Airship 2 | ★★★★★ | 400 | 3 | – | Second half, Bowser boss |
+| PR2 | No Time to Dawdle | ★★★★★ | 20 | ? | – | A rush against a very short clock |
+| PR3 | Treacherous Halls | ★★★★★ | 300 | 5 | – | Spiked floors crossed by stomping enemies |
+
+### The eight e-Coins
+
+One is hidden in each of eight levels, and each can be taken once. English cards could give three.
+
+| Frame | Design | Level | English card |
+| --- | --- | --- | --- |
+| 1 | Super Leaf | M04 Doors o' Plenty | yes |
+| 2 | Starman | M07 The ol' Switcheroo | yes |
+| 3 | one of Mario, Luigi, Toad, Peach | M13 Ice Dungeon | no |
+| 4 | one of Mario, Luigi, Toad, Peach | M24 Caped Escape | no |
+| 5 | one of Mario, Luigi, Toad, Peach | M28 Koopaling Confusion | no |
+| 6 | one of Mario, Luigi, Toad, Peach | M22 Rich with Ropes | no |
+| 7 | Super Mushroom | M03 Vegetable Volley | yes |
+| 8 | Fire Flower | M19 Puzzling Pipe Maze | no |
+
+### Switch cards
+
+A switch card changes the rules for one file; scanning it again changes them back. Every switch is off in every file.
+
+| Switch | Bit in the save | English card | Effect |
+| --- | --- | --- | --- |
+| Orange Switch | 6 | yes | Fireballs turn enemies into coins |
+| Blue-Green Switch | 0 | yes | Grass to pull vegetables from appears in the main game |
+| Red Switch | 7, 9, 11, 13 | no | Harder: tougher enemies, bosses with double health, double points |
+| Yellow Switch | 8 | no | Luigi gets his World-e jump and fireballs in the main game |
+| Blue Switch | 10 | no | 1-Up Mushrooms become 3-Up Moons |
+| Green Switch | 4 | no | World-e's clock and music run slow for the first 50 |
+| Cyan Switch | 1 | no | The P-meter fills in half the time in World-e |
+
+### Power-Up and Demo cards
+
+English Power-Up cards: Super Mushroom, Fire Flower, Super Leaf, Frog Suit, Tanooki Suit, Hammer Suit, Starman, P-Wing, Cape Feather, 3 Fire Flowers, 3 Super Leaves, 5 Starmen, 4-item set (Mushroom, Flower, Leaf, Starman), 3-suit set (Frog, Tanooki, Hammer), 8-item set, 1-Up Mushroom, 5-Up Mushroom, 10-Up Mushroom. The Cape Feather is new to this game and comes only from cards and e-Reader levels. Japan also had Boomerang Suit and larger sets.
+
+English Demo cards: 1-1 speed run; 1-2 endless 1-Ups; 3-4 endless 1-Ups; 4-6 endless 1-Ups; Hidden Toad Houses in 2-2, 3-8, 4-2, 5-5, 6-7 and 7-2; 3-2 Starman chain.
+
+### Playing the levels now
+
+With the original hardware, only cards you can still find. The Nintendo Switch Online version includes all 38 levels without cards, as the Wii U version did before that console's shop closed. On a real cartridge, community tools (smaghetti, sma4savtool) can write levels into the save file, which a cartridge reader can then write back. Keep an untouched copy of the save first. This report has not tried writing to a cartridge.
+
+## The other files
+
+Every file, the finished one included, then each of the others in full.
 
 | File | Where | Levels and forts cleared | Lives | Score | Players |
 | --- | --- | --- | --- | --- | --- |
@@ -31,7 +230,7 @@ Game artwork © Nintendo.
 | Cartridge 2, file 2 | World 2 | 10 / 76 | 2 | 28,000 | Mario |
 | Cartridge 2, file 3 | World 2 | 10 / 76 | 0 / 1 | 600 / 29,400 | Mario and Luigi |
 
-## Cartridge 1, file 1
+### Cartridge 1, file 1
 
 World 1, 4 of the 76 stages in the eight worlds cleared.
 
@@ -86,7 +285,7 @@ What the file falls back to if the suspend save is lost.
 | Mario's power | small | small |
 | Mario's items | 1 × Super Mushroom | none |
 
-## Cartridge 1, file 2
+### Cartridge 1, file 2
 
 World 2, 6 of the 76 stages in the eight worlds cleared. The file select screen shows 7, which also counts one for each world finished.
 
@@ -125,7 +324,7 @@ World 2, 6 of the 76 stages in the eight worlds cleared. The file select screen 
 
 The maps are in the web version.
 
-## Cartridge 1, file 3
+### Cartridge 1, file 3
 
 World 5, 34 of the 76 stages in the eight worlds cleared. The file select screen shows 38, which also counts one for each world finished.
 
@@ -175,46 +374,7 @@ The game writes each save to a new place and leaves the old ones until it needs 
 | 13 | 5 | 34 | 36 | 749,920 | Mario gained 1 × P-Wing, 1 × Super Mushroom, 1 × Starman, 2 × Fire Flower |
 | 14 | 5 | 34 | 36 | 749,920 | nothing that shows |
 
-## Cartridge 2, file 1
-
-Game beaten. World 6, 76 of the 76 stages in the eight worlds cleared.
-
-|  | Mario |
-| --- | --- |
-| Lives | 49 |
-| Score | 4,258,510 |
-| Coins | 57 |
-| Power | small |
-| Goal cards held | none |
-| Items held | 14 |
-| Inventory | 2 × Tanooki Suit, 2 × Starman, 2 × Fire Flower, 1 × Frog Suit, 1 × Super Mushroom, 6 × Hammer Suit |
-
-| Also on file |  |
-| --- | --- |
-| N-Spade card board | 8 of 18 cards face up |
-| N-Spade score threshold | 4,320,000 |
-| e-Reader switches | none |
-| Anchors in use | none |
-| Toad Houses waiting | none |
-
-### Worlds
-
-| World | Cleared | Still uncleared | Used on the way | On the map |
-| --- | --- | --- | --- | --- |
-| 1 Grass Land | 7 / 7 | nothing | 1 lock or bridge opened | 1 airship, 1 Hammer Bro |
-| 2 Desert Land | 8 / 8 | nothing | 2 locks or bridges opened | 2 Boomerang Bros, 1 Fire Bro, 1 N-Spade game |
-| 3 Water Land | 11 / 11 | nothing | 3 locks or bridges opened | 2 Hammer Bros, 1 canoe, 1 N-Spade game |
-| 4 Giant Land | 8 / 8 | nothing | 3 locks or bridges opened | 1 airship, 3 Sledge Bros, 1 N-Spade game |
-| 5 Sky Land | 12 / 12 | nothing | 2 locks or bridges opened | 3 Hammer Bros |
-| 6 Ice Land | 13 / 13 | nothing | 4 locks or bridges opened | 1 airship, 3 Hammer Bros |
-| 7 Pipe Land | 11 / 11 | nothing | 2 locks or bridges opened | 2 Piranha Plants, 1 N-Spade game |
-| 8 Dark Land | 6 / 6 | nothing | 4 locks or bridges opened | 2 tanks, 1 battleship, 1 airship |
-
-### Maps
-
-The maps are in the web version.
-
-## Cartridge 2, file 2
+### Cartridge 2, file 2
 
 World 2, 10 of the 76 stages in the eight worlds cleared. The file select screen shows 11, which also counts one for each world finished.
 
@@ -267,7 +427,7 @@ A Save & Quit that has already been continued. The game ignores it now.
 | Mario's power | small | small |
 | Mario's items | 2 × Super Leaf, 2 × Starman, 1 × P-Wing, 1 × Music Box | 2 × Super Leaf, 2 × Starman, 1 × P-Wing, 1 × Music Box, 1 × Hammer, 1 × Fire Flower |
 
-## Cartridge 2, file 3
+### Cartridge 2, file 3
 
 World 2, 10 of the 76 stages in the eight worlds cleared. The file select screen shows 11, which also counts one for each world finished.
 
@@ -347,8 +507,6 @@ What the file falls back to if the suspend save is lost.
 | Mario Bros. high score | 20,000 (the starting value) | 78,160 |
 | Mario Bros. best phase | 3 | 12 |
 | File last played | 3 | 3 |
-| World-e level cards | none scanned | none scanned |
-| World-e records and e-Coins | none | none |
 | Saved replays | none | none |
 
 ## What is left
@@ -365,7 +523,7 @@ Cartridge 2, file 2: 66 stages.
 
 Cartridge 2, file 3: 66 stages.
 
-World-e's e-Reader levels need cards scanned over a link cable, and none are on file.
+For the finished file, what remains is in World-e: see above.
 
 ## Map reference
 
@@ -422,6 +580,9 @@ Two cartridge saves of the same game (USA, game code `AX4E`, revision 0), dumped
 |---|---|---|
 | [KarisaAdvynia/sma4-disasm](https://github.com/KarisaAdvynia/sma4-disasm) and its documentation spreadsheet | `f49422e` (2025-05-23); sheet read 2026-12-25 | Save and load routines, the stage count, the RAM map |
 | [OQUENDOMAN/smaghetti](https://github.com/OQUENDOMAN/smaghetti) | `5c32298` (2021-06-27) | Where World-e data sits |
+| [SAIYAN48/SMA4-Editing](https://github.com/SAIYAN48/SMA4-Editing) | `bb3dd28` (2017-06-19) | Card level files: Advance Coin counts and e-Coin frames |
+| [Super Mario Wiki](https://www.mariowiki.com/World-e): World-e and e-Reader card pages | read 2026-12-25 | Level names, difficulty, card list, Toad Houses |
+| [LuigiBlood/sma4tool](https://github.com/LuigiBlood/sma4tool) | `569051e` (2021-06-08) | Save checksums |
 | mGBA 0.10.2 | | Screens and the game's memory |
 
 The disassembly is of revision 1 and these cartridges are revision 0. Tables were located in the revision 0
@@ -479,6 +640,37 @@ set in both tables. A fortress or an opened lock is set in both whoever did it, 
 **Stages cleared** is the number on the file select screen, worked out as the game does: marked spots that
 count (a table in the ROM), plus one for each completed world, plus beaten World 7 and 8 map objects.
 
+### World-e and the e-Reader
+
+The retail ROM is 4 MiB and holds no card levels. The disassembly's notes place 38 of them at `0x400000` onwards
+in the 8 MiB ROM of the later re-releases, which these cartridges are not.
+
+World-e's records are in the shared `SMA4MWE0` block. Offsets are as smaghetti uses them:
+
+| Offset | Content |
+|---|---|
+| `0x020` | World-e coins (32-bit) |
+| `0x02A` | World-e lives minus one (16-bit) |
+| `0x030` | 72 bytes: Advance Coins in the level (high 3 bits) and which are taken (low 5) |
+| `0x080` | 72 level names, 21 bytes each |
+| `0x668` | 72 e-Coin bytes: level slot (low 7 bits) and collected (high bit) |
+| `0x6B0` | Playable bits |
+| `0x6B9`, `0x6C3` | Cleared by Mario, by Luigi: one bit a level |
+| `0x6D4` | Which level record each stored level's data belongs to |
+| `0x730` | All Advance Coins taken in one go |
+| `0x740` | Level class, number and icon |
+
+Both saves are blank here, so this was checked by writing eight made-up records (no level data) into a scratch copy
+and looking: the game listed the names, showed 40 of 40 Advance Coins and 1 of 2 e-Coins, marked Mario's clear and
+numbered the gallery frames. Changing the coin total and lives changed the island's status bar. Writing totals of
+29, 30, 49, 50, 79 and 80 Advance Coins opened each Toad House at exactly 30, 50 and 80.
+
+The level table is game knowledge, not save data. Names, stars and which cards were English come from the wiki;
+clock times from the disassembly's spreadsheet; Advance Coin counts and e-Coin frames from community level files,
+of which there is none for No Time to Dawdle. The third Japanese promo file there is named Spike Fortress and is
+taken to be Treacherous Halls. e-Coin designs were matched by drawing the coin pictures; four faces were not
+told apart. Scanning a real card was not tried: there is no e-Reader here.
+
 ### Checks
 
 `verify.py` compares the decoder with:
@@ -488,6 +680,7 @@ count (a table in the ROM), plus one for each completed world, plus beaten World
   suspend-used bit, which the game changes on loading (`input/ram.json`).
 - **Screens.** High scores, best phase, file select rows, the map's status bar and all 24 items of one
   inventory (`input/screen.json`).
+- **World-e.** The decoder reads back the test records as the screens showed them.
 - **The ROM's own shape.** In every world the spots that count have level numbers running 1, 2, 3 and so on.
 
 Also observed by hand, on scratch copies:
@@ -505,8 +698,9 @@ Also observed by hand, on scratch copies:
   switches are off in both saves.
 - The N-Spade counter at `0x2E8` is read but its meaning is not known. One file's threshold is below its score,
   which is not explained.
-- World-e levels, e-Coins, Ace Coins and replays: nothing is stored in
-  these saves, so their layouts are not exercised.
+- World-e: level data, playable and all-coins bits, class and icon are not read. Where World-e keeps its score
+  and on-screen coin count was not found. Luigi's World-e lives were not checked. Saved replays are blank and not
+  decoded.
 - Unexplained: one byte at `0x277` of each file half.
 - Lives in a used suspend save and in older saves are read the same way as current ones; only current ones were
   seen on screen.
@@ -531,12 +725,14 @@ uv run decode.py && uv run account.py && uv run render.py && uv run verify.py
 | `tables.py`, `data/tables.json` | World maps and the stage table, from the ROM |
 | `decode.py`, `data/save.json` | Saves to JSON |
 | `account.py`, `data/coverage.json` | Every non-blank byte |
-| `render.py`, `mapview.py` | The report and its maps |
+| `render.py`, `mapview.py`, `ereader.py` | The report, its maps and the World-e section |
+| `data/ereader.json` | The 38 card levels |
 | `verify.py`, `screens.py`, `emu.c` | Checks and screenshots |
 | `tool/index.html`, `tool/builder.py` | Upload tool |
 
 ### Dead ends
 
+- The first guess for an empty level slot was a zero name. A fresh save fills names with `0xFF`, and zero is "A".
 - The file select number looked like a life count. Changing lives did nothing; clearing the map table did.
 - The first reading of the map bytes put World 8-2 on the wrong row, because the lowest bit covers two rows.
 

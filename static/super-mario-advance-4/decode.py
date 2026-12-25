@@ -151,6 +151,35 @@ def snapshot(half, tables):
             "next_spade_score": int.from_bytes(half[0x2E9:0x2EC], "big") * 10}
 
 
+def level_name(raw):
+    """World-e's own character set, as far as level names use it."""
+    chars = {**{i: chr(65 + i) for i in range(26)}, **{0x20 + i: chr(97 + i) for i in range(26)},
+             **{0x76 + i: str(i) for i in range(10)},
+             0x1C: "'", 0x1D: ",", 0x1E: ".", 0xE0: "?", 0xE1: "!", 0xE2: "-", 0xE3: " "}
+    end = raw.find(0xFF)
+    return "".join(chars.get(b, "?") for b in raw[: end if end >= 0 else len(raw)])
+
+
+def world_e(g):
+    """World-e's records, which all three files share. Offsets are into the shared block."""
+    bit = lambda base, i: bool(g[base + i // 8] >> i % 8 & 1)
+    coins = {(b & 0x7F) - 1: (slot + 1, bool(b & 0x80)) for slot, b in enumerate(g[0x668: 0x6B0]) if b & 0x7F}
+    levels = []
+    for i in range(72):
+        raw = bytes(g[0x80 + 21 * i: 0x80 + 21 * (i + 1)])
+        if raw[0] == 0xFF or not any(raw):  # a free record; "A" is byte 0, so all zero and not just the first
+            continue
+        name = level_name(raw)
+        ace = g[0x30 + i]
+        slot, got = coins.get(i, (None, False))
+        levels.append({"slot": i + 1, "name": name, "number": g[0x740 + 2 * i] & 0x3F,
+                       "advance_coins": bin(ace & 0x1F).count("1"), "advance_coins_in_level": ace >> 5,
+                       "e_coin": slot, "e_coin_collected": got,
+                       "cleared_mario": bit(0x6B9, i), "cleared_luigi": bit(0x6C3, i)})
+    return {"coins": struct.unpack_from("<I", g, 0x20)[0], "lives": struct.unpack_from("<H", g, 0x2A)[0] + 1,
+            "levels": levels}
+
+
 def decode(data, tables, source):
     assert len(data) == 0x20000, "not a 128 KiB save"
     good_global = [s for s in GLOBAL_SECTORS
@@ -191,7 +220,7 @@ def decode(data, tables, source):
               "level_cards": blank(0x06, 10, 1) and blank(0x16, 6, 1),
               "replays": blank(0x1C, 4, 1)}
     return {"source": source, "sha256": hashlib.sha256(data).hexdigest(), "records": records,
-            "files": files, "world_e_empty": extras}
+            "files": files, "world_e_empty": extras, "world_e": world_e(g[:SECTOR])}
 
 
 def main():

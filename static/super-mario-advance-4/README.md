@@ -1,6 +1,6 @@
 # Super Mario Advance 4 save report
 
-The report is `index.html` (also `report.md`). How it was made, and what each file is, is in
+The report is `index.html` (also `report.md`): the finished file first, then World-e, then the others. How it was made, and what each file is, is in
 `METHODOLOGY.md`, which is also the report's appendix.
 
 ```sh

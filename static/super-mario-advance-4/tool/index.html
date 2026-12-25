@@ -26,7 +26,7 @@ a{color:var(--accent)}
 <p class="mute">Your save is read in this browser and is not uploaded. Python itself loads from
 cdn.jsdelivr.net.</p>
 <p class="mute">Experimental: it has been tested on two saves from one release (USA, game code AX4E, revision 0). Saves from
-other regions or revisions may give wrong results. World-e level cards are not decoded.</p>
+other regions or revisions may give wrong results. World-e records are read but have only been tested on made-up ones.</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.js"></script>
 <script type="module">
 const $ = id => document.getElementById(id);
@@ -36,7 +36,7 @@ let build, urls = [];
 async function start() {
   const python = await loadPyodide();
   python.FS.mkdirTree("/app/data");
-  for (const file of ["decode.py", "render.py", "mapview.py", "data/tables.json"]) {
+  for (const file of ["decode.py", "render.py", "mapview.py", "ereader.py", "data/tables.json", "data/ereader.json"]) {
     const reply = await fetch("../" + file);
     if (!reply.ok) throw new Error(`could not load ${file}`);
     python.FS.writeFile("/app/" + file, await reply.text());

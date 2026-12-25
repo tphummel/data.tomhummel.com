@@ -8,6 +8,7 @@ from pathlib import Path
 
 import account
 import decode
+import ereader
 
 HERE = Path(__file__).parent
 count = 0
@@ -17,6 +18,30 @@ def check(what, got, want):
     global count
     count += 1
     assert got == want, f"{what}: decoded {got!r}, expected {want!r}"
+
+
+def with_test_levels(data):
+    """The save the World-e screens were checked with: eight made-up records and no level data."""
+    d = bytearray(data)
+
+    def put(at, value):
+        for sector in decode.GLOBAL_SECTORS:
+            d[sector * 0x1000 + at: sector * 0x1000 + at + len(value)] = value
+
+    for i in range(8):
+        name = bytes(0xE3 if c == " " else ord(c) - 65 if c.isupper() else 0x20 + ord(c) - 97 if c.islower()
+                     else 0x76 + int(c) for c in f"Test Level {i + 1}") + b"\xff"
+        put(0x80 + 21 * i, name.ljust(21, b"\0"))
+        put(0x740 + 2 * i, bytes([(i + 1) | 0x80, 2 << 3]))
+        put(0x30 + i, bytes([5 << 5 | 0x1F]))
+        put(0x6D4 + i, bytes([i + 1]))
+    put(0x6B0, b"\xff")        # playable
+    put(0x6B9, b"\x01")        # Mario cleared the first
+    put(0x668, b"\x81\x02")    # e-Coin frames 1 and 2: the first taken
+    for sector in decode.GLOBAL_SECTORS:
+        block = d[sector * 0x1000:(sector + 1) * 0x1000]
+        d[sector * 0x1000 + 8: sector * 0x1000 + 10] = decode.checksum(block, 8).to_bytes(2, "little")
+    return bytes(d)
 
 
 def main():
@@ -35,6 +60,27 @@ def main():
                     if kind == "level":
                         levels.append(int(label))
         check(f"world {n} level numbers", sorted(levels), list(range(1, len(levels) + 1)))
+
+    we = screens.pop("world_e")
+    data = bytearray((HERE / "input/cart-2.sav").read_bytes())
+    w = decode.decode(bytes(data), tables, "cart-2.sav")["world_e"]
+    got = we["cart-2.sav as dumped"]
+    check("empty World-e", (len(w["levels"]), w["coins"], w["lives"]), (got["levels"], got["coins"], got["lives"]))
+    want = we["cart-2.sav with 8 test levels written in"]
+    w = decode.decode(with_test_levels(data), tables, "test")["world_e"]
+    levels = w["levels"]
+    check("test level names", [l["name"] for l in levels], want["names"])
+    check("test Advance Coins", (sum(l["advance_coins"] for l in levels), sum(l["advance_coins_in_level"] for l in levels)),
+          (want["advance_coins"], want["advance_coins_total"]))
+    check("test e-Coins", (sum(l["e_coin_collected"] for l in levels), sum(l["e_coin"] is not None for l in levels)),
+          (want["e_coins_collected"], want["e_coins_total"]))
+    check("test clears", [l["name"] for l in levels if l["cleared_mario"]], want["cleared_by_mario"])
+    for count_, houses in we["toad_houses_open_at"].items():
+        check(f"houses at {count_}", [c for n, c, _ in ereader.THRESHOLDS if int(count_) >= n], houses)
+    cards = json.loads((HERE / "data/ereader.json").read_text())["levels"]
+    check("38 levels", len(cards), 38)
+    check("e-Coins numbered 1 to 8", sorted(l["e_coin"] for l in cards if l["e_coin"]), list(range(1, 9)))
+    check("English cards' Advance Coins", sum(l["advance_coins"] for l in cards if l["us_card"]), 49)
 
     for name, shown in screens.items():
         data = (HERE / "input" / name).read_bytes()

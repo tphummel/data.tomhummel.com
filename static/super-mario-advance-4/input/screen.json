@@ -1,22 +1,166 @@
 {
  "cart-1.sav": {
-  "title": {"smb3_top": 749920, "mario_bros_top": 20000, "mario_bros_phase": 3, "stars": 0},
-  "file_select": {"1": {"world": 1, "stages": 4, "continue": true},
-                  "2": {"world": 2, "stages": 7, "continue": false},
-                  "3": {"world": 5, "stages": 38, "continue": false}},
-  "map": {"1": {"world": 1, "lives": 2, "coins": 5, "score": 32050, "goal_cards": []},
-          "2": {"world": 2, "lives": 2, "coins": 88, "score": 125140, "goal_cards": ["mushroom", "flower"]},
-          "3": {"world": 5, "lives": 36, "coins": 20, "score": 749920, "goal_cards": []}},
-  "inventory_file_3": ["Warp Whistle", "Super Leaf", "Warp Whistle", "P-Wing", "Music Box", "Super Leaf", "Frog Suit",
-    "Warp Whistle", "Lakitu's Cloud", "Super Leaf", "Super Leaf", "Music Box", "Super Leaf", "Lakitu's Cloud",
-    "Super Mushroom", "Super Leaf", "P-Wing", "Starman", "Super Leaf", "Fire Flower", "Starman", "Super Mushroom",
-    "Fire Flower", "P-Wing"]
+  "title": {
+   "smb3_top": 749920,
+   "mario_bros_top": 20000,
+   "mario_bros_phase": 3,
+   "stars": 0
+  },
+  "file_select": {
+   "1": {
+    "world": 1,
+    "stages": 4,
+    "continue": true
+   },
+   "2": {
+    "world": 2,
+    "stages": 7,
+    "continue": false
+   },
+   "3": {
+    "world": 5,
+    "stages": 38,
+    "continue": false
+   }
+  },
+  "map": {
+   "1": {
+    "world": 1,
+    "lives": 2,
+    "coins": 5,
+    "score": 32050,
+    "goal_cards": []
+   },
+   "2": {
+    "world": 2,
+    "lives": 2,
+    "coins": 88,
+    "score": 125140,
+    "goal_cards": [
+     "mushroom",
+     "flower"
+    ]
+   },
+   "3": {
+    "world": 5,
+    "lives": 36,
+    "coins": 20,
+    "score": 749920,
+    "goal_cards": []
+   }
+  },
+  "inventory_file_3": [
+   "Warp Whistle",
+   "Super Leaf",
+   "Warp Whistle",
+   "P-Wing",
+   "Music Box",
+   "Super Leaf",
+   "Frog Suit",
+   "Warp Whistle",
+   "Lakitu's Cloud",
+   "Super Leaf",
+   "Super Leaf",
+   "Music Box",
+   "Super Leaf",
+   "Lakitu's Cloud",
+   "Super Mushroom",
+   "Super Leaf",
+   "P-Wing",
+   "Starman",
+   "Super Leaf",
+   "Fire Flower",
+   "Starman",
+   "Super Mushroom",
+   "Fire Flower",
+   "P-Wing"
+  ]
  },
  "cart-2.sav": {
-  "title": {"smb3_top": 4258510, "mario_bros_top": 78160, "mario_bros_phase": 12, "stars": 4},
-  "file_select": {"1": {"world": 6, "beaten": true, "continue": false},
-                  "2": {"world": 2, "stages": 11, "continue": false},
-                  "3": {"world": 2, "stages": 11, "continue": true}},
-  "map": {"2": {"world": 2, "lives": 2, "coins": 0, "score": 28000, "goal_cards": []}}
+  "title": {
+   "smb3_top": 4258510,
+   "mario_bros_top": 78160,
+   "mario_bros_phase": 12,
+   "stars": 4
+  },
+  "file_select": {
+   "1": {
+    "world": 6,
+    "beaten": true,
+    "continue": false
+   },
+   "2": {
+    "world": 2,
+    "stages": 11,
+    "continue": false
+   },
+   "3": {
+    "world": 2,
+    "stages": 11,
+    "continue": true
+   }
+  },
+  "map": {
+   "2": {
+    "world": 2,
+    "lives": 2,
+    "coins": 0,
+    "score": 28000,
+    "goal_cards": []
+   }
+  }
+ },
+ "world_e": {
+  "cart-2.sav as dumped": {
+   "levels": 0,
+   "advance_coins": 0,
+   "coins": 0,
+   "lives": 5
+  },
+  "cart-2.sav with 8 test levels written in": {
+   "names": [
+    "Test Level 1",
+    "Test Level 2",
+    "Test Level 3",
+    "Test Level 4",
+    "Test Level 5",
+    "Test Level 6",
+    "Test Level 7",
+    "Test Level 8"
+   ],
+   "advance_coins": 40,
+   "advance_coins_total": 40,
+   "e_coins_collected": 1,
+   "e_coins_total": 2,
+   "cleared_by_mario": [
+    "Test Level 1"
+   ]
+  },
+  "toad_houses_open_at": {
+   "29": [],
+   "30": [
+    "Blue"
+   ],
+   "49": [
+    "Blue"
+   ],
+   "50": [
+    "Blue",
+    "Red"
+   ],
+   "79": [
+    "Blue",
+    "Red"
+   ],
+   "80": [
+    "Blue",
+    "Red",
+    "Orange"
+   ]
+  },
+  "written_values": {
+   "coins 12345 at 0x20": 12345,
+   "lives 9+1 at 0x2A": 10
+  }
  }
 }

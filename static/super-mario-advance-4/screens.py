@@ -20,9 +20,11 @@ HERE = Path(__file__).parent
 TITLE = ["run 300", "tap START 6 200", "tap START 6 200"]
 SELECT = TITLE + ["tap A 6 200", "tap A 6 200", "tap A 6 250"]
 UP = {1: ["tap UP 6 40"] * 2, 2: ["tap UP 6 40"], 3: []}  # the cursor starts on file 3 in both saves
-SHOTS = [(1, TITLE + ["shot title"]), (1, SELECT + ["shot files-1"]), (2, SELECT + ["shot files-2"]),
-         (1, SELECT + ["tap A 6 300", "tap A 6 600", "tap L 6 200", "shot items"]),
-         (2, SELECT + UP[1] + ["tap A 6 300", "tap A 6 600", "shot world"])]
+WORLD_E = SELECT + ["tap DOWN 6 40", "tap A 6 600", "tap A 6 300"]  # Level Card on the file select screen
+PAD = ["tap RIGHT 6 120", "tap RIGHT 6 200", "tap A 6 300", "tap R 6 200", "tap A 6 300"]
+SHOTS = [(2, TITLE + ["shot title"]), (2, SELECT + ["shot files-2"]),
+         (2, SELECT + UP[1] + ["tap A 6 300", "tap A 6 600", "shot world"]),
+         (2, WORLD_E + ["shot world-e"]), (2, WORLD_E + PAD + ["shot level-card"])]
 
 
 def png(ppm, out):

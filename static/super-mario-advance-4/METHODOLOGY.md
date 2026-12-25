@@ -17,6 +17,9 @@ Two cartridge saves of the same game (USA, game code `AX4E`, revision 0), dumped
 |---|---|---|
 | [KarisaAdvynia/sma4-disasm](https://github.com/KarisaAdvynia/sma4-disasm) and its documentation spreadsheet | `f49422e` (2025-05-23); sheet read 2026-12-25 | Save and load routines, the stage count, the RAM map |
 | [OQUENDOMAN/smaghetti](https://github.com/OQUENDOMAN/smaghetti) | `5c32298` (2021-06-27) | Where World-e data sits |
+| [SAIYAN48/SMA4-Editing](https://github.com/SAIYAN48/SMA4-Editing) | `bb3dd28` (2017-06-19) | Card level files: Advance Coin counts and e-Coin frames |
+| [Super Mario Wiki](https://www.mariowiki.com/World-e): World-e and e-Reader card pages | read 2026-12-25 | Level names, difficulty, card list, Toad Houses |
+| [LuigiBlood/sma4tool](https://github.com/LuigiBlood/sma4tool) | `569051e` (2021-06-08) | Save checksums |
 | mGBA 0.10.2 | | Screens and the game's memory |
 
 The disassembly is of revision 1 and these cartridges are revision 0. Tables were located in the revision 0
@@ -74,6 +77,37 @@ set in both tables. A fortress or an opened lock is set in both whoever did it, 
 **Stages cleared** is the number on the file select screen, worked out as the game does: marked spots that
 count (a table in the ROM), plus one for each completed world, plus beaten World 7 and 8 map objects.
 
+## World-e and the e-Reader
+
+The retail ROM is 4 MiB and holds no card levels. The disassembly's notes place 38 of them at `0x400000` onwards
+in the 8 MiB ROM of the later re-releases, which these cartridges are not.
+
+World-e's records are in the shared `SMA4MWE0` block. Offsets are as smaghetti uses them:
+
+| Offset | Content |
+|---|---|
+| `0x020` | World-e coins (32-bit) |
+| `0x02A` | World-e lives minus one (16-bit) |
+| `0x030` | 72 bytes: Advance Coins in the level (high 3 bits) and which are taken (low 5) |
+| `0x080` | 72 level names, 21 bytes each |
+| `0x668` | 72 e-Coin bytes: level slot (low 7 bits) and collected (high bit) |
+| `0x6B0` | Playable bits |
+| `0x6B9`, `0x6C3` | Cleared by Mario, by Luigi: one bit a level |
+| `0x6D4` | Which level record each stored level's data belongs to |
+| `0x730` | All Advance Coins taken in one go |
+| `0x740` | Level class, number and icon |
+
+Both saves are blank here, so this was checked by writing eight made-up records (no level data) into a scratch copy
+and looking: the game listed the names, showed 40 of 40 Advance Coins and 1 of 2 e-Coins, marked Mario's clear and
+numbered the gallery frames. Changing the coin total and lives changed the island's status bar. Writing totals of
+29, 30, 49, 50, 79 and 80 Advance Coins opened each Toad House at exactly 30, 50 and 80.
+
+The level table is game knowledge, not save data. Names, stars and which cards were English come from the wiki;
+clock times from the disassembly's spreadsheet; Advance Coin counts and e-Coin frames from community level files,
+of which there is none for No Time to Dawdle. The third Japanese promo file there is named Spike Fortress and is
+taken to be Treacherous Halls. e-Coin designs were matched by drawing the coin pictures; four faces were not
+told apart. Scanning a real card was not tried: there is no e-Reader here.
+
 ## Checks
 
 `verify.py` compares the decoder with:
@@ -83,6 +117,7 @@ count (a table in the ROM), plus one for each completed world, plus beaten World
   suspend-used bit, which the game changes on loading (`input/ram.json`).
 - **Screens.** High scores, best phase, file select rows, the map's status bar and all 24 items of one
   inventory (`input/screen.json`).
+- **World-e.** The decoder reads back the test records as the screens showed them.
 - **The ROM's own shape.** In every world the spots that count have level numbers running 1, 2, 3 and so on.
 
 Also observed by hand, on scratch copies:
@@ -100,8 +135,9 @@ Also observed by hand, on scratch copies:
   switches are off in both saves.
 - The N-Spade counter at `0x2E8` is read but its meaning is not known. One file's threshold is below its score,
   which is not explained.
-- World-e levels, e-Coins, Ace Coins and replays: nothing is stored in
-  these saves, so their layouts are not exercised.
+- World-e: level data, playable and all-coins bits, class and icon are not read. Where World-e keeps its score
+  and on-screen coin count was not found. Luigi's World-e lives were not checked. Saved replays are blank and not
+  decoded.
 - Unexplained: one byte at `0x277` of each file half.
 - Lives in a used suspend save and in older saves are read the same way as current ones; only current ones were
   seen on screen.
@@ -126,11 +162,13 @@ uv run decode.py && uv run account.py && uv run render.py && uv run verify.py
 | `tables.py`, `data/tables.json` | World maps and the stage table, from the ROM |
 | `decode.py`, `data/save.json` | Saves to JSON |
 | `account.py`, `data/coverage.json` | Every non-blank byte |
-| `render.py`, `mapview.py` | The report and its maps |
+| `render.py`, `mapview.py`, `ereader.py` | The report, its maps and the World-e section |
+| `data/ereader.json` | The 38 card levels |
 | `verify.py`, `screens.py`, `emu.c` | Checks and screenshots |
 | `tool/index.html`, `tool/builder.py` | Upload tool |
 
 ## Dead ends
 
+- The first guess for an empty level slot was a zero name. A fresh save fills names with `0xFF`, and zero is "A".
 - The file select number looked like a life count. Changing lives did nothing; clearing the map table did.
 - The first reading of the map bytes put World 8-2 on the wrong row, because the lowest bit covers two rows.

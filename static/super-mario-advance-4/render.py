@@ -12,6 +12,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
+import ereader
 import mapview
 
 HERE = Path(__file__).parent
@@ -54,11 +55,11 @@ details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em}
 """
-CAPTIONS = [("title", "Cartridge 1's title screen, with the two high scores"),
-            ("files-1", "Cartridge 1: the file select screen"),
-            ("files-2", "Cartridge 2: the file select screen"),
-            ("items", "Cartridge 1, file 3: 24 items held in World 5"),
-            ("world", "Cartridge 2, file 1: the game beaten, any world open")]
+CAPTIONS = [("title", "The finished file's cartridge: four stars for a 4,258,510 top score"),
+            ("files-2", "File 1, marked with stars as beaten"),
+            ("world", "A beaten file picks any world"),
+            ("world-e", "World-e on this cartridge: no coins, all three Toad Houses locked"),
+            ("level-card", "World-e waiting for a level card")]
 
 
 class Doc:
@@ -93,7 +94,7 @@ def listed(items):
 PLURALS = {"Toad House": "Toad Houses", "Spade game": "Spade games", "lock or bridge opened": "locks or bridges opened",
            "Hammer Bro": "Hammer Bros", "Boomerang Bro": "Boomerang Bros", "Sledge Bro": "Sledge Bros",
            "Fire Bro": "Fire Bros", "Piranha Plant": "Piranha Plants", "tank": "tanks", "battleship": "battleships",
-           "airship": "airships", "canoe": "canoes", "N-Spade game": "N-Spade games", "treasure ship": "treasure ships"}
+           "airship": "airships", "canoe": "canoes", "Fortress": "Fortresses", "Hand trap": "Hand traps", "N-Spade game": "N-Spade games", "treasure ship": "treasure ships"}
 
 
 def counted(names):
@@ -124,12 +125,16 @@ def main_file(saves):
     return max(every, key=lambda e: (e[2]["current"]["game_cleared"], e[2]["current"]["stages_cleared"]))
 
 
-def file_section(doc, tables, save, index, f, appendix):
+def file_section(doc, tables, save, index, f, appendix, focus=False):
     number = f["file"]
     anchor = f"cart-{index}-file-{number}"
     c = f["copies"][0]
     s = c["current"]
-    doc.heading(2, f"Cartridge {index}, file {number}" if index else f"File {number}", anchor)
+    title = f"Cartridge {index}, file {number}" if index else f"File {number}"
+    if focus:
+        doc.heading(2, ("The finished file: " if s["game_cleared"] else "The furthest file: ") + title.lower(), anchor)
+    else:
+        doc.heading(3, title, anchor)
     done, total = totals(s)
     state = "Game beaten. " if s["game_cleared"] else ""
     shown = "" if s["game_cleared"] or s["stages_cleared"] == done else (f" The file select screen shows {s['stages_cleared']}, "
@@ -154,6 +159,23 @@ def file_section(doc, tables, save, index, f, appendix):
              ["Toad Houses waiting", ", ".join(f"World {w['world']}" for w in s["worlds"] if w["toad_house_waiting"]) or "none"]]
     doc.table(["Also on file", ""], extra)
 
+    if focus:
+        items = players[0]["items"]
+        if items:
+            doc.heading(3, "Inventory")
+            doc.table(["Item", "Held"], [[k, n] for k, n in Counter(items).most_common()])
+        doc.heading(3, "N-Spade card board")
+        doc.para("The 18 cards, row by row. A card in brackets has been turned face up.")
+        cards = [f"[{c['card']}]" if c["face_up"] else c["card"] for c in s["spade_board"]]
+        doc.table([f"Column {i}" for i in range(1, 7)], [cards[i: i + 6] for i in (0, 6, 12)])
+        doc.heading(3, "Every stage")
+        doc.table(["World", "Levels cleared", "Fortresses and other stages cleared", "Not cleared", "Locks and bridges opened"], [[
+            f"{w['world']} {mapview.NAMES[w['world'] - 1]}",
+            ", ".join(e["label"] for e in w["stages"] if e["by"] and e["kind"] == "level") or "none",
+            counted(e["label"] for e in w["stages"] if e["by"] and e["kind"] != "level"),
+            ", ".join(e["label"] for e in w["stages"] if not e["by"]) or "nothing",
+            sum(m["kind"] == "lock" for m in w["marks"])] for w in s["worlds"]])
+
     doc.heading(3, "Worlds")
     doc.table(["World", "Cleared", "Still uncleared", "Used on the way", "On the map"], [[
         f"{w['world']} {mapview.NAMES[w['world'] - 1]}", f"{w['cleared']} / {w['total']}",
@@ -169,7 +191,7 @@ def file_section(doc, tables, save, index, f, appendix):
         figures = [f'<figure class="world scroll">{mapview.draw(tables["worlds"][w["world"] - 1], w["world"], w["marks"])}'
                    f'<figcaption>World {w["world"]}: {w["cleared"]} of {w["total"]} cleared</figcaption></figure>'
                    for w in visited]
-        if len(figures) > 4:
+        if len(figures) > 4 and not focus:
             figures = [f"<details><summary>All {len(figures)} world maps</summary>"] + figures + ["</details>"]
         doc.raw("".join(figures), "The maps are in the web version.")
 
@@ -225,16 +247,16 @@ def build(saves, tables, appendix, screens=True):
     done, total = totals(s)
     cart = "" if single else f"cartridge {saves.index(save) + 1}, "
     stats = [("Game beaten", "yes" if s["game_cleared"] else "not yet"), ("Levels and forts", f"{done} of {total}"),
-             ("Best score", f"{max(x['records']['smb3_score'] for x in saves):,}"),
-             ("Lives", s["players"][0]["lives"]), ("Items held", len(s["players"][0]["items"])),
-             ("Files used", sum(bool(x["copies"]) for sv in saves for x in sv["files"]))]
+             ("Score", f"{s['players'][0]['score']:,}"), ("Lives", s["players"][0]["lives"]),
+             ("Items held", len(s["players"][0]["items"])),
+             ("World-e levels", len(save["world_e"]["levels"]))]
     doc = Doc()
     doc.raw('<header><p class="kicker">Cartridge save report</p><h1>Super Mario Advance 4</h1>'
             '<p class="kicker">Super Mario Bros. 3</p>'
             "<dl>" + "".join(f"<div><dt>{k}</dt><dd>{html.escape(str(v))}</dd></div>" for k, v in stats)
-            + f'</dl><p class="kicker">Stages, lives and items are from {cart}file {f["file"]}</p></header>',
+            + f'</dl><p class="kicker">About {cart}file {f["file"]}. <a href="#e-reader">World-e and the e-Reader levels</a></p></header>',
             "# Super Mario Advance 4: Super Mario Bros. 3\n\n" + " · ".join(f"**{k}:** {v}" for k, v in stats)
-            + f"\n\nStages, lives and items are from {cart}file {f['file']}.")
+            + f"\n\nAbout {cart}file {f['file']}.")
     if appendix:
         doc.raw('<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>',
                 "Have a save of your own? [Build a report from it](tool/index.html).")
@@ -248,7 +270,12 @@ def build(saves, tables, appendix, screens=True):
             + '</div><p class="kicker">Game artwork © Nintendo</p>',
             "\n\n".join(f"![{t}](screens/{n}.png)" for n, t in shots) + "\n\nGame artwork © Nintendo.")
 
-    doc.heading(2, "At a glance", "files")
+    index = 0 if single else saves.index(save) + 1
+    file_section(doc, tables, save, index, f, appendix, focus=True)
+    ereader.section(doc, saves, save)
+
+    doc.heading(2, "The other files", "files")
+    doc.para("Every file, the finished one included, then each of the others in full.")
     rows = []
     for i, sv in enumerate(saves, 1):
         for x in sv["files"]:
@@ -265,8 +292,11 @@ def build(saves, tables, appendix, screens=True):
 
     for i, sv in enumerate(saves, 1):
         for x in sv["files"]:
-            if x["copies"]:
+            if x["copies"] and x is not f:
+                name = f"File {x['file']}" if single else f"Cartridge {i}, file {x['file']}"
+                doc.raw(f"<details><summary>{name} in full</summary>")
                 file_section(doc, tables, sv, 0 if single else i, x, appendix)
+                doc.raw("</details>")
 
     doc.heading(2, "Shared by the three files", "shared")
     doc.table([""] + (["This cartridge"] if single else [f"Cartridge {i}" for i in range(1, len(saves) + 1)]), [
@@ -276,8 +306,6 @@ def build(saves, tables, appendix, screens=True):
             ("Mario Bros. high score", lambda r: f"{r['mario_bros_score']:,}" + (" (the starting value)" if r["mario_bros_score"] == 20000 else "")),
             ("Mario Bros. best phase", lambda r: r["mario_bros_phase"]),
             ("File last played", lambda r: r["last_file"])]] + [
-        ["World-e level cards"] + ["none scanned" if sv["world_e_empty"]["level_cards"] else "present" for sv in saves],
-        ["World-e records and e-Coins"] + ["none" if sv["world_e_empty"]["records"] else "present" for sv in saves],
         ["Saved replays"] + ["none" if sv["world_e_empty"]["replays"] else "present" for sv in saves]])
 
     doc.heading(2, "What is left", "left")
@@ -296,7 +324,7 @@ def build(saves, tables, appendix, screens=True):
                 if passed:
                     text += " Skipped in worlds already finished: " + ", ".join(passed) + "."
             doc.para(f"{label}: {text}")
-    doc.para("World-e's e-Reader levels need cards scanned over a link cable, and none are on file.")
+    doc.para("For the finished file, what remains is in World-e: see above.")
 
     doc.heading(2, "Map reference", "maps")
     doc.para("The eight world maps before anything is cleared. S is the start; numbers are levels; F is a fortress, T a Toad "

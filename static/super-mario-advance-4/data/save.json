@@ -12906,6 +12906,11 @@
    "records": true,
    "level_cards": true,
    "replays": true
+  },
+  "world_e": {
+   "coins": 0,
+   "lives": 5,
+   "levels": []
   }
  },
  {
@@ -30654,6 +30659,11 @@
    "records": true,
    "level_cards": true,
    "replays": true
+  },
+  "world_e": {
+   "coins": 0,
+   "lives": 5,
+   "levels": []
   }
  }
 ]

@@ -16,9 +16,9 @@ The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, bat
 
 ## Super Mario Advance 4: Super Mario Bros. 3
 
-Two cartridges, six save files. One file has beaten the game with all 76 stages cleared, 49 lives and a top score of 4,258,510. The furthest on the other cartridge has finished four worlds and holds a full inventory of 24 items.
+One save file has beaten the game, with all 76 stages cleared, 49 lives and a top score of 4,258,510. World-e, the home of the e-Reader card levels, is still empty.
 
-The [full Super Mario Advance 4 report](/super-mario-advance-4/) covers each file's world maps, inventory, scores and earlier saves, and what is left.
+The [full Super Mario Advance 4 report](/super-mario-advance-4/) covers that file in detail, all 38 e-Reader levels, and the five other files across two cartridges.
 
 ## Metroid: Zero Mission
 
