@@ -8,6 +8,12 @@ Data decoded from my Game Boy save files.
 
 <!--more-->
 
+## Tetris DX
+
+One profile, named ZZZZZZZZ, with no lines cleared in any finished game and a best recorded Marathon score of 134. The cartridge's working memory still holds a game that was never finished: 7 lines and 933 points. A second cartridge had lost its save.
+
+The [full Tetris DX report](/tetris-dx/) covers the profile's recent games and record tables, and [recovers that unfinished board](/tetris-dx/#last-game).
+
 ## Fire Emblem
 
 Three save files. The first run at Eliwood's story stuck at the final boss after 31 hours, with an underpowered Eliwood. A restart corrected that and finished it in 18 hours 26 minutes. The save shows the first Eliwood was under-levelled rather than unlucky.
