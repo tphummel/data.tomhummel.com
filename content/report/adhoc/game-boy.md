@@ -20,6 +20,12 @@ Three save files. The furthest is cleared on Normal in 4 hours 14 minutes, with 
 
 The [full Zero Mission report](/metroid-zero-mission/) covers each file's equipment, items, visited map and story progress.
 
+## Final Fight One
+
+4,517 opponents defeated, all six secrets unlocked, and all five places in the ranking taken by TOM, led by 1,977,432 with Guy.
+
+The [full Final Fight One report](/final-fight-one/) covers the ranking table, unlocks, settings and the last game.
+
 ## FFTA
 
 Final Fantasy Tactics Advance: 95 hours of play, every story mission cleared, 191 missions in all, 19 units and 1,582,070 gil.
