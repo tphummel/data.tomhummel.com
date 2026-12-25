@@ -1,0 +1,193 @@
+{
+ "kinds": {
+  "progress": "Progress, decoded in this report",
+  "check": "Text markers and checksums",
+  "copy": "Identical second copy of the above",
+  "state": "Named, but not progress",
+  "unknown": "Not identified"
+ },
+ "totals": {
+  "progress": 85,
+  "check": 32,
+  "copy": 122,
+  "state": 5,
+  "unknown": 0
+ },
+ "regions": [
+  {
+   "name": "File A: inventory",
+   "kind": "progress",
+   "bytes": 22
+  },
+  {
+   "name": "File A: level scores and flags",
+   "kind": "progress",
+   "bytes": 19
+  },
+  {
+   "name": "File B: level scores and flags",
+   "kind": "progress",
+   "bytes": 10
+  },
+  {
+   "name": "File B: carried eggs",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "File C: level scores and flags",
+   "kind": "progress",
+   "bytes": 6
+  },
+  {
+   "name": "Shared: Mario Bros. records",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "File A: lives and coins",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File B: lives and coins",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "File C: lives and coins",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
+   "name": "Shared: last file played",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File A: tutorial messages seen",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File A: last level entered",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File A: map cursor",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File A: death count",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File A: file started and perfect cutscene",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File B: tutorial messages seen",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File B: number of eggs carried",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File B: death count",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File B: file started and perfect cutscene",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File C: tutorial messages seen",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File C: death count",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "File C: file started and perfect cutscene",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Shared: text marker",
+   "kind": "check",
+   "bytes": 8
+  },
+  {
+   "name": "File A: text marker",
+   "kind": "check",
+   "bytes": 4
+  },
+  {
+   "name": "File B: text marker",
+   "kind": "check",
+   "bytes": 4
+  },
+  {
+   "name": "File C: text marker",
+   "kind": "check",
+   "bytes": 4
+  },
+  {
+   "name": "Header: marker",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Header: checksum",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Shared: checksum",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "File A: checksum",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "File B: checksum",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "File C: checksum",
+   "kind": "check",
+   "bytes": 2
+  },
+  {
+   "name": "Second copies",
+   "kind": "copy",
+   "bytes": 122
+  },
+  {
+   "name": "Header: where each record is stored",
+   "kind": "state",
+   "bytes": 4
+  },
+  {
+   "name": "Shared: front-end flags",
+   "kind": "state",
+   "bytes": 1
+  }
+ ]
+}

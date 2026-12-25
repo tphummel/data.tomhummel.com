@@ -1,0 +1,15 @@
+{
+ "choose_a_game": {"high_score": 44250, "best_phase": 8},
+ "file_menu": {"A": 2, "B": 1, "C": 1},
+ "file_menu_cursor": "B",
+ "world_1_scores": {
+  "A": {"levels": [94, 100, 97, 90, 99, 78, 84, 100], "total": 742},
+  "B": {"levels": [75, 46, 49, 76], "total": 246},
+  "C": {"levels": [29, 39], "total": 68}
+ },
+ "status_bar": {"A": {"lives": 50, "coins": 4}, "B": {"lives": 4, "coins": 89}, "C": {"lives": 2, "coins": 54}},
+ "inventory_A": ["Winged Cloud", "Full Eggs", "POW Block", "Winged Cloud", "+20 Stars", "Winged Cloud",
+  "Winged Cloud", "+10 Stars", "Winged Cloud", "+10 Stars", "Magnifying Glass", "POW Block", "+10 Stars",
+  "Winged Cloud", "Magnifying Glass", "+20 Stars", "Green Watermelon", "Magnifying Glass", "POW Block",
+  "Winged Cloud", "+10 Stars", "Full Eggs"]
+}
