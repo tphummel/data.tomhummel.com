@@ -21,6 +21,9 @@ ANIMALS = ["Rat", "Hen", "Hare", "Cat", "Dog", "Ape", "Ram", "Topi", "Steed", "W
            "Tiger", "Lion", "Dragon"]
 # five bit arrays at 0x4F4: (offset, bytes)
 FLAGS = {"case": (0, 3), "map": (3, 23), "officer": (0x1A, 3), "other": (0x1D, 4), "mode": (0x21, 3)}
+WEATHER = ["Clear", "Snow", "Rain"]
+ANIMATIONS = ["Off", "Type A", "Type B", "Type C"]
+PLAYERS = {1: "player", 2: "computer"}
 OFFICER_ORDER = [1, 4, 2, 3, 5, 6, 9, 7, 8, 0, 11]
 
 u16 = lambda b, at: struct.unpack_from("<H", b, at)[0]
@@ -120,7 +123,8 @@ def profile(b, tables):
                for i, c in enumerate(b[0x4E4:0x4E4 + LESSONS])]
     current = b[0x340]
     return {"name": b[0x320:0x330].split(b"\0")[0].decode("latin1"), "coins": u32(b, 0x330),
-            "rank_points": u32(b, 0x334), "rank": rank(u32(b, 0x334)), "unlocks": unlocks(b, tables), "campaign_score": u32(b, 0x3CC),
+            "rank_points": u32(b, 0x334), "rank": rank(u32(b, 0x334)), "unlocks": unlocks(b, tables), "campaign_score": u16(b, 0x3CC),
+            "advance_score": u16(b, 0x3CE),
             "campaign": {"mission": current, "mission_name": mission_name(current) if current < MISSIONS else None,
                          "advance": bool(b[0x341]), "log": [named(e) for e in log[:end]],
                          "leftover_log": [named(e) for e in log[end + 1:] if e["days"] and e["mission"] < MISSIONS]},
@@ -152,7 +156,7 @@ def battle(b, tables):
             health, gas = u16(b, at + 4), u16(b, at + 6)
             state = b[at + 1]
             units.append({"slot": slot, "type": kind["name"], "x": b[at + 2], "y": b[at + 3],
-                          "hp": ((health & 0x7F) + 9) // 10, "ammo": health >> 7 & 0xF, "max_ammo": kind["ammo"],
+                          "hp": ((health & 0x7F) + 9) // 10, "capture": health >> 11, "ammo": health >> 7 & 0xF, "max_ammo": kind["ammo"],
                           "moved": bool(state & 1), "aboard": bool(state & 8), "slot": slot, "cargo_ids": [n for n in b[at + 7:at + 9] if n],
                           "submerged": bool(state & 32), "fuel": gas & 0x7F, "max_fuel": kind["fuel"], "cost": kind["cost"]})
         owned = sum(1 for t in terrain if t >> 5 == a)
@@ -170,13 +174,19 @@ def battle(b, tables):
         deployed = [{"type": v["name"], "deployed": b[base + 0x36 + int(k)], "lost": b[base + 0x4F + int(k)],
                      "alive": sum(u["type"] == v["name"] for u in units)} for k, v in tables["units"].items()
                     if b[base + 0x36 + int(k)]]
-        armies.append({"power": u16(b, base + 0x20), "deployment": deployed,
+        armies.append({"power": u16(b, base + 0x20), "power_uses": b[base + 0x25], "deployment": deployed,
+                       "player": PLAYERS.get(b[0x254 + a], "?"), "team": "ABCD"[b[0x25E + a] & 3],
+                       "team_in_record": "ABCD"[b[base + 0x26] & 3],
                        "army": a, "officer": tables["officers"][str(b[0x259 + a])], "funds": u32(b, base),
                        "total_income": u32(b, base + 4), "income": u32(b, base + 8), "properties": b[base + 0x10],
                        "owned_on_map": owned, "units": units,
                        "value": sum(u["cost"] * u["hp"] // 10 for u in units)})
     return {"mode": mode, "map_id": map_id, "map": info["name"], "day": u16(b, 0), "width": width, "height": height,
             "neutral": b[0x24], "funds_per_property": u32(b, 0x244), "changed_cells": changed,
+            "turn": u16(b, 2), "cursor": [u16(b, 4), u16(b, 6)],
+            "rules": {"fog": bool(b[0x229]), "weather": WEATHER[b[0x248]], "random_weather": b[0x249] == 1,
+                      "turn_limit": b[0x24C], "capture_limit": b[0x24D], "co_power": bool(b[0x223]),
+                      "animations": ANIMATIONS[b[0x225]]},
             "terrain": bytes(terrain).hex(), "armies": armies}
 
 

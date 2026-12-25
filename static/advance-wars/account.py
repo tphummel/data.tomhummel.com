@@ -14,7 +14,7 @@ HERE = Path(__file__).parent
 KINDS = {"progress": "Progress, decoded in this report",
          "check": "Sector headers, directory, checksums and build stamp",
          "history": "Older saves, decoded in this report",
-         "state": "Named, but not progress (menu cursor)",
+         "state": "Named, but not progress (cursors, camera, engine objects)",
          "leftover": "Left over: unused slots and padding",
          "unknown": "Not identified"}
 
@@ -29,11 +29,16 @@ def profile_regions():
 def battle_regions(b):
     out = [(0x000, 2, "progress", "day"), (0x21D, 2, "progress", "mode and map"), (0x244, 4, "progress", "funds per property"),
            (0x24, 1, "progress", "neutral properties"), (0x25A, 4, "progress", "officers"),
-           (0xF28, 12, "check", "build stamp")]
+           (0xF28, 12, "check", "build stamp"), (0x002, 2, "progress", "whose turn"),
+           (0x004, 4, "state", "map cursor"), (0x223, 3, "progress", "rules"), (0x229, 1, "progress", "rules"),
+           (0x248, 6, "progress", "rules"), (0x24F, 0x15, "progress", "colours, players, officers and teams"),
+           (0xBF4, 0xF0, "state", "engine objects"), (0xD18, 0x80, "state", "engine objects"),
+           (0xDAE, 4, "progress", "map size"), (0xDB2, 4, "state", "camera")]
     for a in range(1, 5):
         base = 0x14 + 0x68 * a
         out += [(base, 12, "progress", "funds and income"), (base + 0x10, 1, "progress", "property count"),
-                (base + 0x20, 2, "progress", "power charge"), (base + 0x36, 50, "progress", "units deployed and lost")]
+                (base + 0x20, 2, "progress", "power charge"),
+                (base + 0x25, 3, "progress", "power uses and team"), (base + 0x36, 50, "progress", "units deployed and lost")]
         for slot in range(51):
             at = 0x264 + (a - 1) * 612 + slot * 12
             if b[at]:

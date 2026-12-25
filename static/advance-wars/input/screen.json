@@ -223,5 +223,26 @@
    1
   ]
  },
- "designed_maps": 0
+ "designed_maps": 0,
+ "vs_rules": {
+  "fog": false,
+  "weather": "Clear",
+  "funds": 2500,
+  "turn_limit": 0,
+  "capture_limit": 0,
+  "co_power": true,
+  "animations": "Type A"
+ },
+ "vs_teams": [
+  [
+   "Sami",
+   "player",
+   "A"
+  ],
+  [
+   "Max",
+   "computer",
+   "B"
+  ]
+ ]
 }

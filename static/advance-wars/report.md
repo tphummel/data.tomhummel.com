@@ -1,6 +1,6 @@
 # Advance Wars
 
-**Player:** Tom · **Rank:** 64 Jade Ape · **Campaign score:** 739 · **War Room:** 12 of 20 maps · **Field Training:** 14 of 14 · **Officers:** 7 of 11 · **Coins:** 169 · **Saves written:** 571
+**Player:** Tom · **Rank:** 64 Jade Ape · **Normal campaign:** 739 · **War Room:** 12 of 20 maps · **Field Training:** 14 of 14 · **Officers:** 7 of 11 · **Coins:** 169 · **Saves written:** 571
 
 Have a save of your own? [Build a report from it](tool/index.html).
 
@@ -26,12 +26,12 @@ The cartridge holds one suspended battle per mode. On the maps, circles are unit
 
 Andy had 4 units worth 48,200 and 9 properties; Olaf had 15 units worth 106,600 and 10 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Andy | 11,300 | 9,000 | 94,400 | 9 | 4 | 48,200 | 17 | 12 | 21,925 |
-| blue | Olaf | 2,800 | 10,000 | 114,200 | 10 | 15 | 106,600 | 27 | 9 | 0 |
+Saved on Andy (red)'s turn. Rules: fog off; weather Snow; 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type A. 19×12 map, 0 neutral properties.
 
-1,000 funds per property, 0 neutral properties, 19×12 map.
+| Army | Officer | Played by | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Andy | player | 11,300 | 9,000 | 94,400 | 9 | 4 | 48,200 | 17 | 12 | 21,925 | 3 |
+| blue | Olaf | computer | 2,800 | 10,000 | 114,200 | 10 | 15 | 106,600 | 27 | 9 | 0 | 3 |
 
 **Andy (red): deployed and lost**
 
@@ -76,15 +76,15 @@ Andy had 4 units worth 48,200 and 9 properties; Olaf had 15 units worth 106,600 
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 10 | 96/99 | - | - | aboard a APC, moved |
+| Infantry | 10 | 96/99 | - | - | aboard an APC, moved |
 | B Ship | 3 | 73/99 | 0/9 | 7, 7 | - |
 | B Ship | 9 | 99/99 | 9/9 | 13, 6 | - |
-| Infantry | 10 | 92/99 | - | 7, 4 | - |
+| Infantry | 10 | 92/99 | - | 7, 4 | capturing, 10 of 20 |
 | Rockets | 10 | 45/50 | 5/6 | 12, 3 | - |
 | Tank | 10 | 70/70 | 9/9 | 18, 4 | - |
 | APC | 8 | 70/70 | - | 14, 4 | carrying Infantry |
 | Recon | 3 | 66/80 | - | 8, 3 | - |
-| Mech | 10 | 62/70 | 3/3 | 8, 4 | - |
+| Mech | 10 | 62/70 | 3/3 | 8, 4 | capturing, 10 of 20 |
 | Artlry | 10 | 47/50 | 9/9 | 13, 3 | - |
 | Artlry | 5 | 50/50 | 9/9 | 14, 2 | - |
 | Mech | 10 | 64/70 | 3/3 | 10, 4 | - |
@@ -96,12 +96,12 @@ Andy had 4 units worth 48,200 and 9 properties; Olaf had 15 units worth 106,600 
 
 Andy had 15 units worth 288,600 and 24 properties; Sonja had 48 units worth 510,000 and 29 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Andy | 30,800 | 24,000 | 719,000 | 24 | 15 | 288,600 | 53 | 27 | 3,000 |
-| blue | Sonja | 50,700 | 29,000 | 869,300 | 29 | 48 | 510,000 | 68 | 20 | 17,000 |
+Saved on Andy (red)'s turn. Rules: fog off; weather Clear; 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type B. 28×22 map, 0 neutral properties.
 
-1,000 funds per property, 0 neutral properties, 28×22 map.
+| Army | Officer | Played by | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Andy | player | 30,800 | 24,000 | 719,000 | 24 | 15 | 288,600 | 53 | 27 | 3,000 | 5 |
+| blue | Sonja | computer | 50,700 | 29,000 | 869,300 | 29 | 48 | 510,000 | 68 | 20 | 17,000 | 5 |
 
 **Andy (red): deployed and lost**
 
@@ -156,9 +156,9 @@ Andy had 15 units worth 288,600 and 24 properties; Sonja had 48 units worth 510,
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
 | Infantry | 10 | 96/99 | - | - | aboard a Lander, moved |
-| Infantry | 1 | 98/99 | - | 12, 15 | - |
+| Infantry | 1 | 98/99 | - | 12, 15 | capturing, 16 of 20 |
 | Mech | 10 | 62/70 | 3/3 | 4, 2 | - |
-| Infantry | 10 | 98/99 | - | - | aboard a APC, moved |
+| Infantry | 10 | 98/99 | - | - | aboard an APC, moved |
 | Cruiser | 10 | 80/99 | 9/9 | 11, 12 | - |
 | Lander | 10 | 78/99 | - | 25, 7 | carrying Artlry and Tank |
 | APC | 10 | 17/70 | - | - | aboard a Lander, carrying Infantry, moved |
@@ -208,12 +208,12 @@ Andy had 15 units worth 288,600 and 24 properties; Sonja had 48 units worth 510,
 
 Sami had 16 units worth 133,600 and 10 properties; Max had 17 units worth 129,800 and 10 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Sami | 35,100 | 25,000 | 197,400 | 10 | 16 | 133,600 | 34 | 16 | 26,450 |
-| blue | Max | 1,600 | 25,000 | 215,900 | 10 | 17 | 129,800 | 29 | 11 | 0 |
+Saved on Sami (red)'s turn. Rules: fog off; weather Clear; 2,500 funds per property; turn limit off; capture limit off; CO Power on; animations Type A. 16×15 map, 2 neutral properties.
 
-2,500 funds per property, 2 neutral properties, 16×15 map.
+| Army | Officer | Played by | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Sami | player | 35,100 | 25,000 | 197,400 | 10 | 16 | 133,600 | 34 | 16 | 26,450 | 1 |
+| blue | Max | computer | 1,600 | 25,000 | 215,900 | 10 | 17 | 129,800 | 29 | 11 | 0 | 2 |
 
 **Sami (red): deployed and lost**
 
@@ -268,7 +268,7 @@ Sami had 16 units worth 133,600 and 10 properties; Max had 17 units worth 129,80
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
 | Mech | 10 | 68/70 | 3/3 | 12, 10 | - |
-| Infantry | 10 | 97/99 | - | 10, 3 | - |
+| Infantry | 10 | 97/99 | - | 10, 3 | capturing, 10 of 20 |
 | Mech | 10 | 69/70 | 3/3 | 12, 11 | - |
 | Infantry | 10 | 99/99 | - | 11, 3 | - |
 | Mech | 10 | 66/70 | 3/3 | 11, 6 | - |
@@ -289,7 +289,9 @@ Sami had 16 units worth 133,600 and 10 properties; Max had 17 units worth 129,80
 
 The campaign position is Max Strikes! (Normal campaign).
 
-The Rank screen score for a finished campaign is 739 points.
+The Normal campaign has been finished, with a score of 739 points.
+
+The Advance Campaign has been started: 6 missions have a rank, and it is not finished.
 
 ### The run in progress
 
@@ -302,6 +304,8 @@ The Rank screen score for a finished campaign is 739 points.
 ### Left over from earlier runs
 
 The game logs each cleared mission and overwrites the list from the top when a new campaign starts. These entries sit beyond the current run's end marker, so they are from one or more earlier runs.
+
+The list reaches the final mission, which suggests these are the last 12 missions of one 16-mission run. If that is the run that scored 739, its first 4 missions, since written over, averaged about 572.
 
 | Mission cleared | Days | Score |
 | --- | --- | --- |
@@ -549,15 +553,15 @@ The game writes each save to a different flash sector, so sectors not yet reused
 | --- | --- | --- |
 | 551 | Vs. battle | Stamp Islands, day 6: Andy 13 units, 15 properties; Drake 11 units, 15 properties; Max 12 units, 14 properties |
 | 553 | Field Training battle | Base Capture, day 5: Nell 6 units, 6 properties; Olaf 8 units, 3 properties |
-| 555 | Vs. battle | Chain Canal, day 5: Andy 7 units, 14 properties; Max 8 units, 12 properties; Sami 10 units, 13 properties; Olaf 8 units, 13 properties |
+| 555 | Vs. battle | Chain Canal, day 5 (Andy + Sami against Max + Olaf): Andy 7 units, 14 properties; Max 8 units, 12 properties; Sami 10 units, 13 properties; Olaf 8 units, 13 properties |
 | 557 | Profile | 169 coins, 640 rank points, campaign at Max Strikes!, 22 War Room records; 3 bytes differ from today's |
 | 558 | Vs. battle | Jewel Canal, day 2: Max 18 units, 1 property; Max 15 units, 1 property |
 | 560 | Vs. battle | Keyhole Cove, day 2: Max 10 units, 9 properties; Sami 8 units, 9 properties; Olaf 6 units, 9 properties |
 | 561 | Profile | 169 coins, 640 rank points, campaign at Max Strikes!, 22 War Room records; 0 bytes differ from today's |
 | 562 | Vs. battle | Keyhole Cove, day 2: Max 10 units, 9 properties; Sami 8 units, 9 properties; Olaf 6 units, 9 properties |
-| 564 | Vs. battle | Ink Canal, day 3: Max 6 units, 10 properties; Sami 7 units, 10 properties; Olaf 8 units, 12 properties |
-| 566 | Vs. battle | Ink Canal, day 3: Max 6 units, 10 properties; Sami 8 units, 10 properties; Olaf 8 units, 12 properties |
-| 568 | Vs. battle | Ink Canal, day 7: Max 12 units, 13 properties; Sami 15 units, 13 properties; Olaf 15 units, 17 properties |
+| 564 | Vs. battle | Ink Canal, day 3 (Max + Olaf against Sami): Max 6 units, 10 properties; Sami 7 units, 10 properties; Olaf 8 units, 12 properties |
+| 566 | Vs. battle | Ink Canal, day 3 (Max + Olaf against Sami): Max 6 units, 10 properties; Sami 8 units, 10 properties; Olaf 8 units, 12 properties |
+| 568 | Vs. battle | Ink Canal, day 7 (Max + Olaf against Sami): Max 12 units, 13 properties; Sami 15 units, 13 properties; Olaf 15 units, 17 properties |
 | 569 | Profile | 169 coins, 640 rank points, campaign at Max Strikes!, 22 War Room records; 0 bytes differ from today's |
 
 ### How the game on Ink Canal developed
@@ -572,13 +576,13 @@ The game writes each save to a different flash sector, so sectors not yet reused
 
 Andy had 13 units worth 72,000 and 15 properties; Max had 12 units worth 68,000 and 14 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Andy | 6,000 | 15,000 | 72,000 | 15 | 13 | 72,000 | 13 | 0 | 0 |
-| blue | Drake | 19,000 | 15,000 | 67,000 | 15 | 11 | 67,000 | 11 | 0 | 0 |
-| green | Max | 1,000 | 14,000 | 68,000 | 14 | 12 | 68,000 | 12 | 0 | 0 |
+Saved on Drake (blue)'s turn. Rules: fog on; weather random (clear when saved); 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type B. 27×22 map, 28 neutral properties.
 
-1,000 funds per property, 28 neutral properties, 27×22 map.
+| Army | Officer | Played by | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Andy | computer | 6,000 | 15,000 | 72,000 | 15 | 13 | 72,000 | 13 | 0 | 0 | 0 |
+| blue | Drake | player | 19,000 | 15,000 | 67,000 | 15 | 11 | 67,000 | 11 | 0 | 0 | 0 |
+| green | Max | player | 1,000 | 14,000 | 68,000 | 14 | 12 | 68,000 | 12 | 0 | 0 | 0 |
 
 **Andy (red): deployed and lost**
 
@@ -596,9 +600,9 @@ Andy had 13 units worth 72,000 and 15 properties; Max had 12 units worth 68,000 
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 10 | 98/99 | - | - | aboard a APC, moved |
+| Infantry | 10 | 98/99 | - | - | aboard an APC, moved |
 | Infantry | 10 | 91/99 | - | 5, 11 | - |
-| Infantry | 10 | 97/99 | - | 7, 12 | - |
+| Infantry | 10 | 97/99 | - | 7, 12 | capturing, 10 of 20 |
 | Infantry | 10 | 94/99 | - | 4, 9 | - |
 | Infantry | 10 | 94/99 | - | - | aboard a Lander, moved |
 | Lander | 10 | 81/99 | - | 6, 4 | - |
@@ -625,7 +629,7 @@ Andy had 13 units worth 72,000 and 15 properties; Max had 12 units worth 68,000 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
 | T Cptr | 10 | 76/99 | - | 12, 13 | - |
-| Infantry | 10 | 91/99 | - | 20, 12 | - |
+| Infantry | 10 | 91/99 | - | 20, 12 | capturing, 10 of 20 |
 | T Cptr | 10 | 76/99 | - | 24, 3 | - |
 | Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
 | Infantry | 10 | 97/99 | - | 25, 3 | - |
@@ -650,11 +654,11 @@ Andy had 13 units worth 72,000 and 15 properties; Max had 12 units worth 68,000 
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 10 | 95/99 | - | 18, 7 | - |
+| Infantry | 10 | 95/99 | - | 18, 7 | capturing, 10 of 20 |
 | T Cptr | 10 | 87/99 | - | 17, 7 | - |
 | T Cptr | 10 | 75/99 | - | 18, 3 | - |
 | Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
-| Infantry | 10 | 97/99 | - | 11, 3 | - |
+| Infantry | 10 | 97/99 | - | 11, 3 | capturing, 10 of 20 |
 | Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
 | Lander | 10 | 99/99 | - | 23, 5 | carrying Md Tank |
 | Md Tank | 10 | 45/50 | 8/8 | - | aboard a Lander, moved |
@@ -667,12 +671,12 @@ Andy had 13 units worth 72,000 and 15 properties; Max had 12 units worth 68,000 
 
 Nell had 6 units worth 9,300 and 6 properties; Olaf had 8 units worth 33,000 and 3 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Nell | 15,000 | 6,000 | 0 | 6 | 6 | 9,300 | 6 | 0 | 0 |
-| blue | Olaf | 16,000 | 3,000 | 0 | 3 | 8 | 33,000 | 8 | 0 | 0 |
+Saved on Nell (red)'s turn. Rules: fog off; weather Clear; 1,000 funds per property; turn limit off; capture limit off; CO Power off; animations Type A. 15×10 map, 0 neutral properties.
 
-1,000 funds per property, 0 neutral properties, 15×10 map.
+| Army | Officer | Played by | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Nell | player | 15,000 | 6,000 | 0 | 6 | 6 | 9,300 | 6 | 0 | 0 | 0 |
+| blue | Olaf | computer | 16,000 | 3,000 | 0 | 3 | 8 | 33,000 | 8 | 0 | 0 | 0 |
 
 **Nell (red): deployed and lost**
 
@@ -717,14 +721,14 @@ Nell had 6 units worth 9,300 and 6 properties; Olaf had 8 units worth 33,000 and
 
 Andy had 7 units worth 46,000 and 14 properties; Sami had 10 units worth 36,000 and 13 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Andy | 4,000 | 14,000 | 46,000 | 14 | 7 | 46,000 | 7 | 0 | 0 |
-| blue | Max | 20,000 | 12,000 | 30,000 | 12 | 8 | 30,000 | 8 | 0 | 0 |
-| green | Sami | 2,000 | 13,000 | 36,000 | 13 | 10 | 36,000 | 10 | 0 | 0 |
-| yellow | Olaf | 4,000 | 13,000 | 34,000 | 13 | 8 | 34,000 | 8 | 0 | 0 |
+Saved on Max (blue)'s turn. Alliances: Andy + Sami against Max + Olaf. Rules: fog off; weather random (clear when saved); 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type A. 19×26 map, 18 neutral properties.
 
-1,000 funds per property, 18 neutral properties, 19×26 map.
+| Army | Officer | Played by | Team | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Andy | player | A | 4,000 | 14,000 | 46,000 | 14 | 7 | 46,000 | 7 | 0 | 0 | 0 |
+| blue | Max | player | B | 20,000 | 12,000 | 30,000 | 12 | 8 | 30,000 | 8 | 0 | 0 | 0 |
+| green | Sami | computer | A | 2,000 | 13,000 | 36,000 | 13 | 10 | 36,000 | 10 | 0 | 0 | 0 |
+| yellow | Olaf | computer | B | 4,000 | 13,000 | 34,000 | 13 | 8 | 34,000 | 8 | 0 | 0 | 0 |
 
 **Andy (red): deployed and lost**
 
@@ -739,7 +743,7 @@ Andy had 7 units worth 46,000 and 14 properties; Sami had 10 units worth 36,000 
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 10 | 92/99 | - | 1, 11 | - |
+| Infantry | 10 | 92/99 | - | 1, 11 | capturing, 10 of 20 |
 | Infantry | 10 | 97/99 | - | 3, 8 | - |
 | Infantry | 10 | 97/99 | - | 10, 10 | - |
 | Infantry | 10 | 96/99 | - | 1, 7 | - |
@@ -761,7 +765,7 @@ Andy had 7 units worth 46,000 and 14 properties; Sami had 10 units worth 36,000 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
 | Infantry | 10 | 93/99 | - | 19, 10 | - |
-| Infantry | 10 | 97/99 | - | 17, 8 | - |
+| Infantry | 10 | 97/99 | - | 17, 8 | capturing, 10 of 20 |
 | Infantry | 10 | 97/99 | - | 11, 14 | moved |
 | Infantry | 10 | 99/99 | - | 19, 4 | - |
 | T Cptr | 10 | 80/99 | - | 11, 13 | moved |
@@ -817,12 +821,12 @@ Andy had 7 units worth 46,000 and 14 properties; Sami had 10 units worth 36,000 
 
 Max had 18 units worth 145,000 and 1 properties; Max had 15 units worth 122,000 and 1 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Max | 2,000 | 1,000 | 0 | 1 | 18 | 145,000 | 18 | 0 | 5,500 |
-| blue | Max | 1,000 | 1,000 | 0 | 1 | 15 | 122,000 | 18 | 3 | 22,000 |
+Saved on Max (red)'s turn. Rules: fog off; weather random (snow when saved); 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type A. 19×12 map, 8 neutral properties.
 
-1,000 funds per property, 8 neutral properties, 19×12 map.
+| Army | Officer | Played by | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | player | 2,000 | 1,000 | 0 | 1 | 18 | 145,000 | 18 | 0 | 5,500 | 0 |
+| blue | Max | player | 1,000 | 1,000 | 0 | 1 | 15 | 122,000 | 18 | 3 | 22,000 | 0 |
 
 **Max (red): deployed and lost**
 
@@ -849,7 +853,7 @@ Max had 18 units worth 145,000 and 1 properties; Max had 15 units worth 122,000 
 | Infantry | 10 | 97/99 | - | 6, 12 | - |
 | Infantry | 10 | 97/99 | - | 7, 11 | - |
 | Mech | 10 | 68/70 | 3/3 | 4, 9 | - |
-| Mech | 10 | 67/70 | 3/3 | 8, 12 | moved |
+| Mech | 10 | 67/70 | 3/3 | 8, 12 | capturing, 10 of 20, moved |
 | Recon | 10 | 76/80 | - | 6, 7 | - |
 | Md Tank | 10 | 42/50 | 8/8 | 11, 11 | moved |
 | Tank | 10 | 64/70 | 9/9 | 8, 7 | - |
@@ -903,13 +907,13 @@ Max had 18 units worth 145,000 and 1 properties; Max had 15 units worth 122,000 
 
 Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 and 9 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Max | 0 | 9,000 | 18,000 | 9 | 10 | 18,000 | 10 | 0 | 0 |
-| blue | Sami | 2,000 | 9,000 | 16,000 | 9 | 8 | 16,000 | 8 | 0 | 0 |
-| green | Olaf | 0 | 9,000 | 18,000 | 9 | 6 | 18,000 | 6 | 0 | 0 |
+Saved on Olaf (green)'s turn. Rules: fog off; weather random (clear when saved); 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type A. 18×25 map, 33 neutral properties.
 
-1,000 funds per property, 33 neutral properties, 18×25 map.
+| Army | Officer | Played by | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | player | 0 | 9,000 | 18,000 | 9 | 10 | 18,000 | 10 | 0 | 0 | 0 |
+| blue | Sami | player | 2,000 | 9,000 | 16,000 | 9 | 8 | 16,000 | 8 | 0 | 0 | 0 |
+| green | Olaf | player | 0 | 9,000 | 18,000 | 9 | 6 | 18,000 | 6 | 0 | 0 | 0 |
 
 **Max (red): deployed and lost**
 
@@ -924,7 +928,7 @@ Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 an
 | --- | --- | --- | --- | --- | --- |
 | Infantry | 10 | 97/99 | - | 5, 9 | - |
 | Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
-| Infantry | 10 | 96/99 | - | 3, 12 | - |
+| Infantry | 10 | 96/99 | - | 3, 12 | capturing, 10 of 20 |
 | Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
 | T Cptr | 10 | 93/99 | - | 5, 13 | carrying Infantry |
 | T Cptr | 10 | 99/99 | - | 6, 8 | carrying Infantry |
@@ -944,7 +948,7 @@ Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 an
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 10 | 96/99 | - | 13, 10 | - |
+| Infantry | 10 | 96/99 | - | 13, 10 | capturing, 15 of 20 |
 | Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
 | Infantry | 10 | 96/99 | - | 16, 3 | - |
 | Infantry | 10 | 97/99 | - | 16, 11 | - |
@@ -976,13 +980,13 @@ Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 an
 
 Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 and 9 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Max | 0 | 9,000 | 18,000 | 9 | 10 | 18,000 | 10 | 0 | 0 |
-| blue | Sami | 2,000 | 9,000 | 16,000 | 9 | 8 | 16,000 | 8 | 0 | 0 |
-| green | Olaf | 0 | 9,000 | 18,000 | 9 | 6 | 18,000 | 6 | 0 | 0 |
+Saved on Olaf (green)'s turn. Rules: fog off; weather random (clear when saved); 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type A. 18×25 map, 33 neutral properties.
 
-1,000 funds per property, 33 neutral properties, 18×25 map.
+| Army | Officer | Played by | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | player | 0 | 9,000 | 18,000 | 9 | 10 | 18,000 | 10 | 0 | 0 | 0 |
+| blue | Sami | player | 2,000 | 9,000 | 16,000 | 9 | 8 | 16,000 | 8 | 0 | 0 | 0 |
+| green | Olaf | player | 0 | 9,000 | 18,000 | 9 | 6 | 18,000 | 6 | 0 | 0 | 0 |
 
 **Max (red): deployed and lost**
 
@@ -997,7 +1001,7 @@ Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 an
 | --- | --- | --- | --- | --- | --- |
 | Infantry | 10 | 97/99 | - | 5, 9 | - |
 | Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
-| Infantry | 10 | 96/99 | - | 3, 12 | - |
+| Infantry | 10 | 96/99 | - | 3, 12 | capturing, 10 of 20 |
 | Infantry | 10 | 98/99 | - | - | aboard a T Cptr, moved |
 | T Cptr | 10 | 93/99 | - | 5, 13 | carrying Infantry |
 | T Cptr | 10 | 99/99 | - | 6, 8 | carrying Infantry |
@@ -1017,7 +1021,7 @@ Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 an
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 10 | 96/99 | - | 13, 10 | - |
+| Infantry | 10 | 96/99 | - | 13, 10 | capturing, 15 of 20 |
 | Infantry | 10 | 97/99 | - | - | aboard a T Cptr, moved |
 | Infantry | 10 | 96/99 | - | 16, 3 | - |
 | Infantry | 10 | 97/99 | - | 16, 11 | - |
@@ -1049,13 +1053,13 @@ Max had 10 units worth 18,000 and 9 properties; Olaf had 6 units worth 18,000 an
 
 Max had 6 units worth 21,000 and 10 properties; Olaf had 8 units worth 19,000 and 12 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Max | 9,000 | 10,000 | 21,000 | 10 | 6 | 21,000 | 6 | 0 | 0 |
-| blue | Sami | 2,000 | 10,000 | 18,000 | 10 | 7 | 18,000 | 7 | 0 | 0 |
-| green | Olaf | 5,000 | 12,000 | 19,000 | 12 | 8 | 19,000 | 8 | 0 | 0 |
+Saved on Max (red)'s turn. Alliances: Max + Olaf against Sami. Rules: fog off; weather random (clear when saved); 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type A. 21×20 map, 22 neutral properties.
 
-1,000 funds per property, 22 neutral properties, 21×20 map.
+| Army | Officer | Played by | Team | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | player | A | 9,000 | 10,000 | 21,000 | 10 | 6 | 21,000 | 6 | 0 | 0 | 0 |
+| blue | Sami | computer | B | 2,000 | 10,000 | 18,000 | 10 | 7 | 18,000 | 7 | 0 | 0 | 0 |
+| green | Olaf | player | A | 5,000 | 12,000 | 19,000 | 12 | 8 | 19,000 | 8 | 0 | 0 | 0 |
 
 **Max (red): deployed and lost**
 
@@ -1069,7 +1073,7 @@ Max had 6 units worth 21,000 and 10 properties; Olaf had 8 units worth 19,000 an
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 10 | 97/99 | - | 8, 4 | moved |
+| Infantry | 10 | 97/99 | - | 8, 4 | capturing, 10 of 20, moved |
 | Infantry | 10 | 93/99 | - | 10, 2 | moved |
 | Infantry | 10 | 93/99 | - | 10, 3 | moved |
 | T Cptr | 10 | 89/99 | - | 9, 2 | moved |
@@ -1119,13 +1123,13 @@ Max had 6 units worth 21,000 and 10 properties; Olaf had 8 units worth 19,000 an
 
 Max had 6 units worth 21,000 and 10 properties; Sami had 8 units worth 19,000 and 10 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Max | 9,000 | 10,000 | 21,000 | 10 | 6 | 21,000 | 6 | 0 | 0 |
-| blue | Sami | 11,000 | 10,000 | 19,000 | 10 | 8 | 19,000 | 8 | 0 | 0 |
-| green | Olaf | 17,000 | 12,000 | 19,000 | 12 | 8 | 19,000 | 8 | 0 | 0 |
+Saved on Olaf (green)'s turn. Alliances: Max + Olaf against Sami. Rules: fog off; weather random (clear when saved); 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type A. 21×20 map, 22 neutral properties.
 
-1,000 funds per property, 22 neutral properties, 21×20 map.
+| Army | Officer | Played by | Team | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | player | A | 9,000 | 10,000 | 21,000 | 10 | 6 | 21,000 | 6 | 0 | 0 | 0 |
+| blue | Sami | computer | B | 11,000 | 10,000 | 19,000 | 10 | 8 | 19,000 | 8 | 0 | 0 | 0 |
+| green | Olaf | player | A | 17,000 | 12,000 | 19,000 | 12 | 8 | 19,000 | 8 | 0 | 0 | 0 |
 
 **Max (red): deployed and lost**
 
@@ -1139,7 +1143,7 @@ Max had 6 units worth 21,000 and 10 properties; Sami had 8 units worth 19,000 an
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 10 | 97/99 | - | 8, 4 | - |
+| Infantry | 10 | 97/99 | - | 8, 4 | capturing, 10 of 20 |
 | Infantry | 10 | 93/99 | - | 10, 2 | - |
 | Infantry | 10 | 93/99 | - | 10, 3 | - |
 | T Cptr | 10 | 89/99 | - | 9, 2 | - |
@@ -1157,7 +1161,7 @@ Max had 6 units worth 21,000 and 10 properties; Sami had 8 units worth 19,000 an
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 10 | 94/99 | - | 14, 4 | - |
+| Infantry | 10 | 94/99 | - | 14, 4 | capturing, 15 of 20 |
 | Infantry | 10 | 97/99 | - | 15, 4 | - |
 | Infantry | 10 | 93/99 | - | 14, 5 | - |
 | Infantry | 10 | 96/99 | - | 15, 3 | - |
@@ -1190,13 +1194,13 @@ Max had 6 units worth 21,000 and 10 properties; Sami had 8 units worth 19,000 an
 
 Max had 12 units worth 67,000 and 13 properties; Sami had 15 units worth 73,600 and 13 properties.
 
-| Army | Officer | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| red | Max | 10,000 | 13,000 | 67,000 | 13 | 12 | 67,000 | 12 | 0 | 500 |
-| blue | Sami | 0 | 13,000 | 76,000 | 13 | 15 | 73,600 | 17 | 2 | 2,450 |
-| green | Olaf | 26,000 | 17,000 | 62,000 | 17 | 15 | 61,800 | 15 | 0 | 300 |
+Saved on Olaf (green)'s turn. Alliances: Max + Olaf against Sami. Rules: fog off; weather random (clear when saved); 1,000 funds per property; turn limit off; capture limit off; CO Power on; animations Type A. 21×20 map, 11 neutral properties.
 
-1,000 funds per property, 11 neutral properties, 21×20 map.
+| Army | Officer | Played by | Team | Funds | Income per turn | Income to date | Properties | Units | Unit value | Deployed | Lost | Power charge | Powers used |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| red | Max | player | A | 10,000 | 13,000 | 67,000 | 13 | 12 | 67,000 | 12 | 0 | 500 | 0 |
+| blue | Sami | computer | B | 0 | 13,000 | 76,000 | 13 | 15 | 73,600 | 17 | 2 | 2,450 | 0 |
+| green | Olaf | player | A | 26,000 | 17,000 | 62,000 | 17 | 15 | 61,800 | 15 | 0 | 300 | 0 |
 
 **Max (red): deployed and lost**
 
@@ -1249,7 +1253,7 @@ Max had 12 units worth 67,000 and 13 properties; Sami had 15 units worth 73,600 
 | Infantry | 10 | 87/99 | - | 10, 5 | - |
 | Infantry | 10 | 99/99 | - | 18, 3 | - |
 | Lander | 10 | 94/99 | - | 16, 10 | - |
-| Infantry | 10 | 98/99 | - | - | aboard a APC, moved |
+| Infantry | 10 | 98/99 | - | - | aboard an APC, moved |
 | Lander | 10 | 93/99 | - | 16, 11 | - |
 | APC | 10 | 63/70 | - | 13, 1 | carrying Infantry |
 | Lander | 10 | 96/99 | - | 17, 10 | - |
@@ -1272,9 +1276,9 @@ Max had 12 units worth 67,000 and 13 properties; Sami had 15 units worth 73,600 
 
 | Unit | HP | Fuel | Ammo | Column, row | Status |
 | --- | --- | --- | --- | --- | --- |
-| Infantry | 8 | 94/99 | - | 19, 11 | moved |
-| Infantry | 10 | 98/99 | - | - | aboard a APC, moved |
-| Infantry | 10 | 98/99 | - | 6, 13 | moved |
+| Infantry | 8 | 94/99 | - | 19, 11 | capturing, 10 of 20, moved |
+| Infantry | 10 | 98/99 | - | - | aboard an APC, moved |
+| Infantry | 10 | 98/99 | - | 6, 13 | capturing, 10 of 20, moved |
 | Lander | 10 | 73/99 | - | 9, 13 | moved |
 | Infantry | 10 | 99/99 | - | 6, 16 | - |
 | Infantry | 10 | 99/99 | - | 15, 13 | - |
@@ -1294,12 +1298,12 @@ The save has 8,483 bytes that are neither 0x00 nor 0xFF. This is what each of th
 
 | Kind | Bytes | Share |
 | --- | --- | --- |
-| Progress, decoded in this report | 1,255 | 14.8% |
+| Progress, decoded in this report | 1,333 | 15.7% |
 | Sector headers, directory, checksums and build stamp | 775 | 9.1% |
 | Older saves, decoded in this report | 5,391 | 63.6% |
-| Named, but not progress (menu cursor) | 1 | 0.0% |
+| Named, but not progress (cursors, camera, engine objects) | 32 | 0.4% |
 | Left over: unused slots and padding | 601 | 7.1% |
-| Not identified | 460 | 5.4% |
+| Not identified | 351 | 4.1% |
 
 **Every region**
 
@@ -1321,31 +1325,43 @@ The save has 8,483 bytes that are neither 0x00 nor 0xFF. This is what each of th
 | Vs. battle: funds and income | Progress, decoded in this report | 14 |
 | War Room battle: funds and income | Progress, decoded in this report | 14 |
 | Campaign battle: funds and income | Progress, decoded in this report | 14 |
+| Vs. battle: colours, players, officers and teams | Progress, decoded in this report | 13 |
+| War Room battle: colours, players, officers and teams | Progress, decoded in this report | 12 |
+| Campaign battle: colours, players, officers and teams | Progress, decoded in this report | 12 |
 | Campaign battle: captured properties and changed cells | Progress, decoded in this report | 12 |
+| War Room battle: power uses and team | Progress, decoded in this report | 10 |
+| Campaign battle: power uses and team | Progress, decoded in this report | 10 |
+| Vs. battle: power uses and team | Progress, decoded in this report | 9 |
 | Profile: Name, coins, rank points | Progress, decoded in this report | 6 |
-| Vs. battle: officers | Progress, decoded in this report | 4 |
+| Campaign battle: rules | Progress, decoded in this report | 5 |
 | War Room battle: power charge | Progress, decoded in this report | 4 |
 | War Room battle: second passenger | Progress, decoded in this report | 4 |
+| Vs. battle: rules | Progress, decoded in this report | 3 |
+| War Room battle: rules | Progress, decoded in this report | 3 |
 | Profile: Campaign score | Progress, decoded in this report | 2 |
 | Vs. battle: property count | Progress, decoded in this report | 2 |
 | Vs. battle: power charge | Progress, decoded in this report | 2 |
 | Vs. battle: mode and map | Progress, decoded in this report | 2 |
 | Vs. battle: funds per property | Progress, decoded in this report | 2 |
+| Vs. battle: map size | Progress, decoded in this report | 2 |
 | War Room battle: property count | Progress, decoded in this report | 2 |
 | War Room battle: mode and map | Progress, decoded in this report | 2 |
 | War Room battle: funds per property | Progress, decoded in this report | 2 |
-| War Room battle: officers | Progress, decoded in this report | 2 |
+| War Room battle: map size | Progress, decoded in this report | 2 |
 | Campaign battle: property count | Progress, decoded in this report | 2 |
 | Campaign battle: power charge | Progress, decoded in this report | 2 |
 | Campaign battle: mode and map | Progress, decoded in this report | 2 |
 | Campaign battle: funds per property | Progress, decoded in this report | 2 |
-| Campaign battle: officers | Progress, decoded in this report | 2 |
+| Campaign battle: map size | Progress, decoded in this report | 2 |
 | Profile: Unlock stage | Progress, decoded in this report | 1 |
 | Profile: Campaign position | Progress, decoded in this report | 1 |
 | Vs. battle: day | Progress, decoded in this report | 1 |
+| Vs. battle: whose turn | Progress, decoded in this report | 1 |
 | Vs. battle: neutral properties | Progress, decoded in this report | 1 |
 | War Room battle: day | Progress, decoded in this report | 1 |
+| War Room battle: whose turn | Progress, decoded in this report | 1 |
 | Campaign battle: day | Progress, decoded in this report | 1 |
+| Campaign battle: whose turn | Progress, decoded in this report | 1 |
 | Sector headers | Sector headers, directory, checksums and build stamp | 714 |
 | Sector directory and end marker | Sector headers, directory, checksums and build stamp | 28 |
 | Vs. battle: build stamp | Sector headers, directory, checksums and build stamp | 11 |
@@ -1354,16 +1370,23 @@ The save has 8,483 bytes that are neither 0x00 nor 0xFF. This is what each of th
 | Older save: Vs. battle | Older saves, decoded in this report | 4,152 |
 | Older save: Profile | Older saves, decoded in this report | 699 |
 | Older save: Field Training battle | Older saves, decoded in this report | 540 |
-| Profile: menu cursor | Named, but not progress (menu cursor) | 1 |
+| Campaign battle: engine objects | Named, but not progress (cursors, camera, engine objects) | 22 |
+| Vs. battle: map cursor | Named, but not progress (cursors, camera, engine objects) | 2 |
+| War Room battle: map cursor | Named, but not progress (cursors, camera, engine objects) | 2 |
+| Campaign battle: map cursor | Named, but not progress (cursors, camera, engine objects) | 2 |
+| Profile: menu cursor | Named, but not progress (cursors, camera, engine objects) | 1 |
+| Vs. battle: camera | Named, but not progress (cursors, camera, engine objects) | 1 |
+| War Room battle: camera | Named, but not progress (cursors, camera, engine objects) | 1 |
+| Campaign battle: camera | Named, but not progress (cursors, camera, engine objects) | 1 |
 | Campaign battle: old entries after the changed-cell list | Left over: unused slots and padding | 164 |
 | Vs. battle: old entries after the changed-cell list | Left over: unused slots and padding | 134 |
 | Campaign battle: empty unit slots | Left over: unused slots and padding | 112 |
 | War Room battle: empty unit slots | Left over: unused slots and padding | 99 |
 | War Room battle: old entries after the changed-cell list | Left over: unused slots and padding | 64 |
 | Vs. battle: empty unit slots | Left over: unused slots and padding | 28 |
-| War Room battle: not identified | Not identified | 194 |
-| Campaign battle: not identified | Not identified | 137 |
-| Vs. battle: not identified | Not identified | 121 |
+| War Room battle: not identified | Not identified | 165 |
+| Vs. battle: not identified | Not identified | 94 |
+| Campaign battle: not identified | Not identified | 84 |
 | Profile: not identified | Not identified | 8 |
 
 ## Save file
@@ -1427,10 +1450,10 @@ Blocks: 0 profile, 1 Field Training battle, 2 Campaign battle, 3 War Room battle
 | `0x000` | War Room: 20 maps × 5 records of officer, days, points |
 | `0x320` | Name |
 | `0x330`, `0x334` | Coins; rank points |
-| `0x33D` | How far the unlocks have got: some shop items need more than 2 here |
+| `0x33D` | Unlock stage: finishing the Normal campaign sets 3, the Advance Campaign 4 |
 | `0x340`, `0x341` | Campaign mission; Normal or Advance |
 | `0x344` | 34 log entries: mission (8 bits), days (12), score (12). A zero day count ends the run |
-| `0x3CC` | Campaign score |
+| `0x3CC`, `0x3CE` | Score of the finished Normal and Advance campaigns (16 bits each) |
 | `0x3D0`, `0x458` | Best rank per mission (Normal, Advance) for Andy, Max and Sami |
 | `0x4E4` | Field Training ranks, one byte per lesson |
 | `0x4F4` | 36 bytes of bit flags: map cases (3), maps by number (23), officers (3), unused (4), modes (3) |
@@ -1441,15 +1464,23 @@ Rank codes: 2 C, 3 B, 4 A, 5 S. The game's score thresholds are 250, 450, 650, 8
 
 | Offset | Content |
 | --- | --- |
-| `0x000` | Day |
+| `0x000`, `0x002` | Day; whose turn |
+| `0x004` | Cursor column and row |
 | `0x014` | Five army records of 104 bytes: neutral, then four armies |
 | army `+0x00`, `+0x04`, `+0x08` | Funds; income to date; income per turn |
 | army `+0x10`, `+0x20` | Properties; CO power charge |
+| army `+0x25`, `+0x26` | CO Powers used; team |
 | army `+0x36`, `+0x4F` | 25 bytes each, by unit type: units deployed; units lost |
 | `0x21D`, `0x21E` | Mode; map number |
+| `0x223`, `0x225`, `0x229` | CO Power on; battle animations (0 off, 1 to 3 are types A to C); fog |
 | `0x244` | Funds per property |
+| `0x248`, `0x249` | Weather (0 clear, 1 snow, 2 rain); weather setting (1 random) |
+| `0x24C`, `0x24D` | Turn limit; capture limit; 0 is off |
+| `0x255` | Four bytes, one per army: 1 player, 2 computer |
 | `0x25A` | Officers |
+| `0x25F` | Four bytes: team, 0 to 3 shown as A to D |
 | `0x264` | 4 armies × 51 unit slots of 12 bytes: type, state, column, row, HP and ammo, fuel, passengers |
+| unit `+4` | HP in bits 0 to 6, ammo in 7 to 10, capture points taken (of 20) in 11 to 15 |
 | unit `+1` | State bits: 1 moved, 8 aboard, 16 a transport's flag, 32 submerged |
 | unit `+7`, `+8` | A transport's passengers, each (army − 1) × 64 + slot; 0 is none |
 | `0xDB8` | Cells that differ from the ROM's map, ending with tile `FFFF` |
@@ -1466,7 +1497,7 @@ screen by changing the points on a copy of the save.
 The shop is a table of 80 entries of 24 bytes at ROM address `0x082E7B80`: picture, name, price, the
 routine that decides whether it is offered, the routine that marks it bought, and which flag to set. The
 report evaluates the same conditions on the save. The screen lists only the first two unbought maps of
-each group; that limit is taken from the screen, not from the code.
+each group: the routine at `0x0803ECDC` counts them and stops at two.
 
 Maps are LZ77-compressed tile grids in the ROM, listed in a table of 60-byte entries. A byte table at
 `0x080E39C8` gives each tile's terrain and owner.
@@ -1478,6 +1509,13 @@ unit list and rules screens. Across every saved battle, old and current, it also
 aboard is named by exactly one transport, that no transport holds more than it can, and that no army has
 more units than it deployed minus those it lost.
 
+The rules were decoded by starting Vs. games with one setting changed at a time and reading the battle
+setup from memory. Changing the turn, cursor, team, CO Power uses and submerged bytes on a copy of the
+save changed what the game showed.
+
+The War Room record's second number is the battle's day counter, and the campaign's rank routine picks
+the Normal or Advance table by the campaign type.
+
 The map editor's Load entry is greyed out ("There's no data"), so no designed map is stored.
 All 16 checksums pass. In every saved battle, the property count the game stores equals the count of
 that army's cells on the rebuilt map.
@@ -1486,14 +1524,13 @@ that army's cells on the rebuilt map.
 
 - **Seen on screen:** name, coins, campaign score, War Room points and officers, saved battles' day,
   map, funds, income, properties and the listed units, Field Training ranks, rank number and title,
-  playable officers, maps on sale, units deployed and lost (Campaign), and a moved unit drawn greyed.
-- **Changed and looked:** rank points (`0x334`), and the CO power charge, which put Power in the map menu
-  when raised far enough.
-- **From the game's code:** the sector format, the campaign log, the rank tables and thresholds, the
-  unlock flags and the shop's conditions.
-- **From consistency across the saved battles:** transport passengers.
-- **Inferred:** that the second rank table is the Advance Campaign, and that the second number in a War
-  Room record is days; that state bit 32 means submerged (only Subs carry it). None has been seen on a screen. Ranks D and E never occur here.
+  playable officers, maps on sale, units deployed and lost (Campaign), and the Vs. battle's rules,
+  players and teams.
+- **Changed and looked:** rank points, CO power charge and uses, whose turn, cursor, team, submerged.
+- **From the game's code:** the sector format, the campaign log and scores, both rank tables and their
+  thresholds, War Room days, the unlock flags and the shop.
+- **From consistency across the saved battles:** transport passengers and capture points.
+- **Inferred:** that the older log entries belong to the finished run. Ranks D and E never occur here.
 
 ### Deployed and lost
 
@@ -1502,13 +1539,13 @@ number of units left, but can be above it. Joining two damaged units may be why;
 
 ### Not decoded
 
-460 bytes are not identified; `data/coverage.json` counts them by block.
+`data/coverage.json` counts the unidentified bytes by block.
 
-- The rest of each 104-byte army record and of the battle setup.
+- The rest of each 104-byte army record, a few bytes of the battle setup and the four words at `0x230`.
 - Unit state bit 2, and bytes 9 to 11 of a unit.
 - A few profile bytes between `0x338` and `0x33F` and at `0x4E0`.
-- The star and number at the corner of the rank card. Blanking the records, ranks, flags, log and score
-  one at a time left it unchanged.
+- The star and "05" at the corner of the rank card. Changing or blanking profile fields one at a time
+  left it unchanged.
 
 ### Dead ends
 

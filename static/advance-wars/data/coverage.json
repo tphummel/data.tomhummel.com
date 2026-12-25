@@ -3,17 +3,17 @@
   "progress": "Progress, decoded in this report",
   "check": "Sector headers, directory, checksums and build stamp",
   "history": "Older saves, decoded in this report",
-  "state": "Named, but not progress (menu cursor)",
+  "state": "Named, but not progress (cursors, camera, engine objects)",
   "leftover": "Left over: unused slots and padding",
   "unknown": "Not identified"
  },
  "totals": {
-  "progress": 1255,
+  "progress": 1333,
   "check": 775,
   "history": 5391,
-  "state": 1,
+  "state": 32,
   "leftover": 601,
-  "unknown": 460
+  "unknown": 351
  },
  "regions": [
   {
@@ -97,9 +97,39 @@
    "bytes": 14
   },
   {
+   "name": "Vs. battle: colours, players, officers and teams",
+   "kind": "progress",
+   "bytes": 13
+  },
+  {
+   "name": "War Room battle: colours, players, officers and teams",
+   "kind": "progress",
+   "bytes": 12
+  },
+  {
+   "name": "Campaign battle: colours, players, officers and teams",
+   "kind": "progress",
+   "bytes": 12
+  },
+  {
    "name": "Campaign battle: captured properties and changed cells",
    "kind": "progress",
    "bytes": 12
+  },
+  {
+   "name": "War Room battle: power uses and team",
+   "kind": "progress",
+   "bytes": 10
+  },
+  {
+   "name": "Campaign battle: power uses and team",
+   "kind": "progress",
+   "bytes": 10
+  },
+  {
+   "name": "Vs. battle: power uses and team",
+   "kind": "progress",
+   "bytes": 9
   },
   {
    "name": "Profile: Name, coins, rank points",
@@ -107,9 +137,9 @@
    "bytes": 6
   },
   {
-   "name": "Vs. battle: officers",
+   "name": "Campaign battle: rules",
    "kind": "progress",
-   "bytes": 4
+   "bytes": 5
   },
   {
    "name": "War Room battle: power charge",
@@ -120,6 +150,16 @@
    "name": "War Room battle: second passenger",
    "kind": "progress",
    "bytes": 4
+  },
+  {
+   "name": "Vs. battle: rules",
+   "kind": "progress",
+   "bytes": 3
+  },
+  {
+   "name": "War Room battle: rules",
+   "kind": "progress",
+   "bytes": 3
   },
   {
    "name": "Profile: Campaign score",
@@ -147,6 +187,11 @@
    "bytes": 2
   },
   {
+   "name": "Vs. battle: map size",
+   "kind": "progress",
+   "bytes": 2
+  },
+  {
    "name": "War Room battle: property count",
    "kind": "progress",
    "bytes": 2
@@ -162,7 +207,7 @@
    "bytes": 2
   },
   {
-   "name": "War Room battle: officers",
+   "name": "War Room battle: map size",
    "kind": "progress",
    "bytes": 2
   },
@@ -187,7 +232,7 @@
    "bytes": 2
   },
   {
-   "name": "Campaign battle: officers",
+   "name": "Campaign battle: map size",
    "kind": "progress",
    "bytes": 2
   },
@@ -207,6 +252,11 @@
    "bytes": 1
   },
   {
+   "name": "Vs. battle: whose turn",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
    "name": "Vs. battle: neutral properties",
    "kind": "progress",
    "bytes": 1
@@ -217,7 +267,17 @@
    "bytes": 1
   },
   {
+   "name": "War Room battle: whose turn",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
    "name": "Campaign battle: day",
+   "kind": "progress",
+   "bytes": 1
+  },
+  {
+   "name": "Campaign battle: whose turn",
    "kind": "progress",
    "bytes": 1
   },
@@ -262,7 +322,42 @@
    "bytes": 540
   },
   {
+   "name": "Campaign battle: engine objects",
+   "kind": "state",
+   "bytes": 22
+  },
+  {
+   "name": "Vs. battle: map cursor",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "War Room battle: map cursor",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
+   "name": "Campaign battle: map cursor",
+   "kind": "state",
+   "bytes": 2
+  },
+  {
    "name": "Profile: menu cursor",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Vs. battle: camera",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "War Room battle: camera",
+   "kind": "state",
+   "bytes": 1
+  },
+  {
+   "name": "Campaign battle: camera",
    "kind": "state",
    "bytes": 1
   },
@@ -299,17 +394,17 @@
   {
    "name": "War Room battle: not identified",
    "kind": "unknown",
-   "bytes": 194
-  },
-  {
-   "name": "Campaign battle: not identified",
-   "kind": "unknown",
-   "bytes": 137
+   "bytes": 165
   },
   {
    "name": "Vs. battle: not identified",
    "kind": "unknown",
-   "bytes": 121
+   "bytes": 94
+  },
+  {
+   "name": "Campaign battle: not identified",
+   "kind": "unknown",
+   "bytes": 84
   },
   {
    "name": "Profile: not identified",

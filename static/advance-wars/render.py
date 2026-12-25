@@ -125,11 +125,38 @@ def verdict(g):
 def status(u):
     words = []
     if u["aboard"]:
-        words.append(f'aboard a {u["carrier"]["type"]}' if "carrier" in u else "aboard")
+        ship = u["carrier"]["type"] if "carrier" in u else None
+        words.append(f'aboard {"an" if ship[0] == "A" else "a"} {ship}' if ship else "aboard")
     if u["cargo"]:
         words.append("carrying " + " and ".join(u["cargo"]))
+    if u["capture"]:
+        words.append(f'capturing, {u["capture"]} of 20')
     words += [w for key, w in (("moved", "moved"), ("submerged", "submerged")) if u[key]]
     return ", ".join(words) or "-"
+
+
+def alliances(g):
+    """"Andy + Sami against Max", or nothing when every army is on its own side."""
+    teams = {}
+    for a in g["armies"]:
+        teams.setdefault(a["team"], []).append(a["officer"])
+    if len(teams) == len(g["armies"]):
+        return ""
+    return " against ".join(" + ".join(t) for t in teams.values())
+
+
+def settings(doc, g):
+    r = g["rules"]
+    weather = f'random ({r["weather"].lower()} when saved)' if r["random_weather"] else r["weather"]
+    current = next((a for a in g["armies"] if a["army"] == g["turn"]), None)
+    text = f'Saved on {side(current)}\'s turn. ' if current else ""
+    if alliances(g):
+        text += f'Alliances: {alliances(g)}. '
+    text += (f'Rules: fog {"on" if r["fog"] else "off"}; weather {weather}; {g["funds_per_property"]:,} funds per '
+             f'property; turn limit {r["turn_limit"] or "off"}; capture limit {r["capture_limit"] or "off"}; CO Power '
+             f'{"on" if r["co_power"] else "off"}; animations {r["animations"]}. '
+             f'{g["width"]}×{g["height"]} map, {g["neutral"]} neutral properties.')
+    doc.para(text)
 
 
 def battle_section(doc, label, g, heading=True):
@@ -138,12 +165,16 @@ def battle_section(doc, label, g, heading=True):
     if verdict(g):
         doc.para(verdict(g))
     doc.raw(svg(g))
-    doc.table(["Army", "Officer", "Funds", "Income per turn", "Income to date", "Properties", "Units", "Unit value",
-               "Deployed", "Lost", "Power charge"],
-              [[SIDES[a["army"]][0], a["officer"], f'{a["funds"]:,}', f'{a["income"]:,}', f'{a["total_income"]:,}',
-                a["properties"], len(a["units"]), f'{a["value"]:,}', sum(d["deployed"] for d in a["deployment"]),
-                sum(d["lost"] for d in a["deployment"]), f'{a["power"]:,}'] for a in g["armies"]])
-    doc.para(f'{g["funds_per_property"]:,} funds per property, {g["neutral"]} neutral properties, {g["width"]}×{g["height"]} map.')
+    settings(doc, g)
+    head = ["Army", "Officer", "Played by", "Team", "Funds", "Income per turn", "Income to date", "Properties",
+            "Units", "Unit value", "Deployed", "Lost", "Power charge", "Powers used"]
+    rows = [[SIDES[a["army"]][0], a["officer"], a["player"], a["team"], f'{a["funds"]:,}', f'{a["income"]:,}',
+             f'{a["total_income"]:,}', a["properties"], len(a["units"]), f'{a["value"]:,}',
+             sum(d["deployed"] for d in a["deployment"]), sum(d["lost"] for d in a["deployment"]),
+             f'{a["power"]:,}', a["power_uses"]] for a in g["armies"]]
+    if not alliances(g):        # team letters mean nothing when every army is on its own side
+        head, rows = head[:3] + head[4:], [r[:3] + r[4:] for r in rows]
+    doc.table(head, rows)
     for army in g["armies"]:
         doc.fold(f'{side(army)}: deployed and lost', ["Unit", "Deployed", "Lost", "On the map or aboard"],
                  [[d["type"], d["deployed"], d["lost"], d["alive"]] for d in army["deployment"]])
@@ -160,8 +191,13 @@ def campaign_section(doc, p):
     kind = "Advance Campaign" if c["advance"] else "Normal campaign"
     if c["mission_name"]:
         doc.para(f'The campaign position is {c["mission_name"]} ({kind}).')
-    if p["campaign_score"]:
-        doc.para(f'The Rank screen score for a finished campaign is {p["campaign_score"]} points.')
+    if p["unlocks"]["stage"] > 2 and p["campaign_score"]:
+        doc.para(f'The Normal campaign has been finished, with a score of {p["campaign_score"]} points.')
+    if p["advance_score"]:
+        doc.para(f'The Advance Campaign has been finished, with a score of {p["advance_score"]} points.')
+    elif any(r["ranks"] for r in p["ranks"]["advance"]):
+        doc.para(f'The Advance Campaign has been started: {sum(bool(r["ranks"]) for r in p["ranks"]["advance"])} '
+                 f'missions have a rank, and it is not finished.')
     run = lambda rows: [[e["name"], e["days"], e["score"]] for e in rows]
     if c["log"]:
         doc.heading(3, "The run in progress")
@@ -170,7 +206,14 @@ def campaign_section(doc, p):
         doc.heading(3, "Left over from earlier runs")
         doc.para("The game logs each cleared mission and overwrites the list from the top when a new campaign starts. "
                  "These entries sit beyond the current run's end marker, so they are from one or more earlier runs.")
-        doc.table(["Mission cleared", "Days", "Score"], run(c["leftover_log"]))
+        old, score = c["leftover_log"], p["campaign_score"]
+        if score and old[-1]["mission"] == 32:       # reaches The Final Battle
+            first = len(c["log"]) + 1
+            length = first + len(old)
+            doc.para(f'The list reaches the final mission, which suggests these are the last {len(old)} missions of one '
+                     f'{length}-mission run. If that is the run that scored {score}, its first {first} missions, since written over, '
+                     f'averaged about {round((score * length - sum(e["score"] for e in old)) / first)}.')
+        doc.table(["Mission cleared", "Days", "Score"], run(old))
     doc.heading(3, "Best rank on each mission")
     normal, advance = p["ranks"]["normal"], p["ranks"]["advance"]
     show = lambda r: ", ".join(f"{o} {v}" for o, v in r["ranks"].items()) or "-"
@@ -236,7 +279,8 @@ def history_section(doc, save):
 
     def what(r):
         if "battle" in r:
-            return f'{r["map"]}, day {r["day"]}: ' + "; ".join(
+            teams = alliances(r["battle"])
+            return f'{r["map"]}, day {r["day"]}{f" ({teams})" if teams else ""}: ' + "; ".join(
                 f'{a["officer"]} {len(a["units"])} units, {a["properties"]} {"property" if a["properties"] == 1 else "properties"}' for a in r["battle"]["armies"])
         if "coins" in r:
             return (f'{r["coins"]} coins, {r["rank_points"]} rank points, campaign at {r["mission"]}, '
@@ -272,7 +316,7 @@ def build(save, appendix, screen=None):
     ranked = sum(l["rank"] is not None for l in p["training"])
     officers = p["unlocks"]["officers"]
     stats = [("Player", p["name"]), ("Rank", f'{p["rank"]["number"]} {p["rank"]["title"]}'),
-             ("Campaign score", p["campaign_score"]), ("War Room", f"{played} of {len(p['war_room'])} maps"),
+             ("Normal campaign", p["campaign_score"]), ("War Room", f"{played} of {len(p['war_room'])} maps"),
              ("Field Training", f"{ranked} of {len(p['training'])}"),
              ("Officers", f'{sum(o["unlocked"] for o in officers)} of {len(officers)}'), ("Coins", p["coins"]),
              ("Saves written", save["writes"])]

@@ -75,6 +75,24 @@ def main():
           all(len(u["cargo"]) <= CAPACITY.get(u["type"], 0) for g in everything for a in g["armies"] for u in a["units"]))
     check("in all battles, only Subs are submerged",
           all(u["type"] == "Sub" for g in everything for a in g["armies"] for u in a["units"] if u["submerged"]))
+    vs = save["battles"]["Vs. battle"]
+    seen = screen["vs_rules"]
+    check("Vs. battle: rules match the in-battle Rules screen",
+          all(vs["rules"][k] == seen[k] for k in ("fog", "weather", "turn_limit", "capture_limit", "co_power", "animations"))
+          and vs["funds_per_property"] == seen["funds"])
+    check("Vs. battle: players and teams match the Team screen",
+          [[a["officer"], a["player"], a["team"]] for a in vs["armies"]] == screen["vs_teams"])
+    check("in all battles, both copies of each army's team agree",
+          all(a["team"] == a["team_in_record"] for g in everything for a in g["armies"]))
+    check("in all battles, it is the turn of an army in the battle, and every army has a player or computer",
+          all(g["turn"] in [a["army"] for a in g["armies"]] for g in everything)
+          and all(a["player"] != "?" for g in everything for a in g["armies"]))
+    check("in all battles, only Infantry and Mech on a property they do not own are capturing",
+          all(u["type"] in ("Infantry", "Mech") and not u["aboard"]
+              and bytes.fromhex(g["terrain"])[u["y"] * g["width"] + u["x"]] & 31 in (6, 8, 10, 11, 14)
+              and bytes.fromhex(g["terrain"])[u["y"] * g["width"] + u["x"]] >> 5 != a["army"]
+              and u["capture"] < 20
+              for g in everything for a in g["armies"] for u in a["units"] if u["capture"]))
     for label, g in save["battles"].items():
         check(f"{label}: property counts agree with the map cells",
               all(a["properties"] == a["owned_on_map"] for a in g["armies"]))

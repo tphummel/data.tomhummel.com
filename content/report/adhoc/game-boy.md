@@ -10,7 +10,7 @@ Data decoded from my Game Boy save files.
 
 ## Advance Wars
 
-Twelve of 20 War Room maps have a record, all 14 Field Training lessons are ranked, and three battles are suspended mid-fight.
+Twelve of 20 War Room maps have a record, the Normal campaign is finished, all 14 Field Training lessons are ranked, and three battles are suspended mid-fight.
 
 The [full Advance Wars report](/advance-wars/) covers the saved battles with their maps, campaign ranks, War Room records and what is left to buy.
 
