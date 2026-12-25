@@ -14,6 +14,12 @@ Three save files. The first run at Eliwood's story stuck at the final boss after
 
 The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, battle records and chapter log, plus the rankings and supports, and [compares the two runs](/fire-emblem/#runs).
 
+## Super Mario Advance 4: Super Mario Bros. 3
+
+Two cartridges, six save files. One file has beaten the game with all 76 stages cleared, 49 lives and a top score of 4,258,510. The furthest on the other cartridge has finished four worlds and holds a full inventory of 24 items.
+
+The [full Super Mario Advance 4 report](/super-mario-advance-4/) covers each file's world maps, inventory, scores and earlier saves, and what is left.
+
 ## Metroid: Zero Mission
 
 Three save files. The furthest is cleared on Normal in 4 hours 14 minutes, with 53% of the items.
