@@ -1,0 +1,5536 @@
+{
+ "source": "super-mario-advance-2.sav",
+ "placements": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "global": {
+  "copies_ok": [
+   true,
+   true
+  ],
+  "smw_top_score": 558810,
+  "bros_top_score": 20000,
+  "bros_best_phase": 3,
+  "smw_top_is_default": false,
+  "bros_is_default": true
+ },
+ "files": [
+  {
+   "file": "A",
+   "used": true,
+   "copies_ok": [
+    true,
+    true
+   ],
+   "exits": 9,
+   "mario_exits": 9,
+   "luigi_exits": 0,
+   "exit_flags_set": 9,
+   "time": {
+    "seconds": 3044,
+    "centiseconds": 90,
+    "text": "0:50:44"
+   },
+   "score": 62200,
+   "lives": 4,
+   "coins": 85,
+   "goal_stars": 76,
+   "character": "Mario",
+   "power": "small",
+   "reserve": "empty",
+   "riding_yoshi": false,
+   "yoshi_colour": "none",
+   "dragon_coin_sets": 1,
+   "switch_palaces": {
+    "Yellow": true,
+    "Green": false,
+    "Red": false,
+    "Blue": false
+   },
+   "yoshis_rescued": {
+    "yellow": false,
+    "blue": false,
+    "red": false,
+    "green": true
+   },
+   "castle_clears": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "bowser_beaten": false,
+   "bowser_wins": 0,
+   "perfect_scene_seen": false,
+   "all_exits_scene_seen": false,
+   "special_scores": [
+    {
+     "name": "GNARLY",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "TUBULAR",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "WAY COOL",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "AWESOME",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "GROOVY",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "MONDO",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "OUTRAGEOUS",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "FUNKY",
+     "score": 0,
+     "by": "Mario"
+    }
+   ],
+   "map": {
+    "region": 0,
+    "region_name": "main map",
+    "level": 5,
+    "level_name": "DONUT PLAINS 3",
+    "mario": [
+     152,
+     168
+    ],
+    "luigi": [
+     134,
+     168
+    ],
+    "mario_square": [
+     9,
+     10
+    ],
+    "luigi_square": [
+     6,
+     7
+    ],
+    "pose": [
+     2,
+     2
+    ]
+   },
+   "levels": [
+    {
+     "id": 40,
+     "name": "YOSHI'S HOUSE",
+     "world": 0,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 3
+    },
+    {
+     "id": 41,
+     "name": "YOSHI'S ISLAND 1",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 1,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 133
+    },
+    {
+     "id": 20,
+     "name": "YELLOW SWITCH PALACE",
+     "world": 0,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 2,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 136
+    },
+    {
+     "id": 42,
+     "name": "YOSHI'S ISLAND 2",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 3,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 134
+    },
+    {
+     "id": 39,
+     "name": "YOSHI'S ISLAND 3",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 4,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 137
+    },
+    {
+     "id": 38,
+     "name": "YOSHI'S ISLAND 4",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 5,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": true,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 172
+    },
+    {
+     "id": 37,
+     "name": "#1 IGGY'S CASTLE",
+     "world": 0,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 6,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 133
+    },
+    {
+     "id": 21,
+     "name": "DONUT PLAINS 1",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 7,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 8,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 138
+    },
+    {
+     "id": 10,
+     "name": "DONUT SECRET 1",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 16,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 17,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 19,
+     "name": "DONUT SECRET HOUSE",
+     "world": 1,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 18,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 19,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 22,
+     "name": "STAR ROAD",
+     "world": 1,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 9,
+     "name": "DONUT PLAINS 2",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 9,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 10,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 140
+    },
+    {
+     "id": 8,
+     "name": "GREEN SWITCH PALACE",
+     "world": 1,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 40,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 4,
+     "name": "DONUT GHOST HOUSE",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 12,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 11,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 131
+    },
+    {
+     "id": 3,
+     "name": "TOP SECRET AREA",
+     "world": 1,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 47,
+     "name": "DONUT SECRET 2",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 20,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 5,
+     "name": "DONUT PLAINS 3",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 13,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 2
+    },
+    {
+     "id": 6,
+     "name": "DONUT PLAINS 4",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 14,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 7,
+     "name": "#2 MORTON'S CASTLE",
+     "world": 1,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 15,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 62,
+     "name": "VANILLA DOME 1",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 21,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 22,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 45,
+     "name": "VANILLA SECRET 1",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 29,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 30,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 44,
+     "name": "STAR ROAD",
+     "world": 2,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 60,
+     "name": "VANILLA DOME 2",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 23,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 24,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 63,
+     "name": "RED SWITCH PALACE",
+     "world": 2,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 41,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 43,
+     "name": "VANILLA GHOST HOUSE",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 25,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 46,
+     "name": "VANILLA DOME 3",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 26,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 61,
+     "name": "VANILLA DOME 4",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 27,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 1,
+     "name": "VANILLA SECRET 2",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 31,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 2,
+     "name": "VANILLA SECRET 3",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 32,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 11,
+     "name": "VANILLA FORTRESS",
+     "world": 2,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 33,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 64,
+     "name": "#3 LEMMY'S CASTLE",
+     "world": 2,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 28,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 15,
+     "name": "CHEESE BRIDGE AREA",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 37,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 38,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 17,
+     "name": "SODA LAKE",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 96,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 18,
+     "name": "STAR ROAD",
+     "world": 3,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 16,
+     "name": "COOKIE MOUNTAIN",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 39,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 12,
+     "name": "BUTTER BRIDGE 1",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 34,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 13,
+     "name": "BUTTER BRIDGE 2",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 35,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 14,
+     "name": "#4 LUDWIG'S CASTLE",
+     "world": 3,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 36,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 66,
+     "name": "FOREST OF ILLUSION 1",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 42,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 43,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 68,
+     "name": "FOREST OF ILLUSION 2",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 44,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 45,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 69,
+     "name": "BLUE SWITCH PALACE",
+     "world": 4,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 55,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 71,
+     "name": "FOREST OF ILLUSION 3",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 46,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 47,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 65,
+     "name": "FOREST GHOST HOUSE",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 48,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 49,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 67,
+     "name": "FOREST OF ILLUSION 4",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 50,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 51,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 70,
+     "name": "FOREST SECRET AREA",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 52,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 31,
+     "name": "FOREST FORTRESS",
+     "world": 4,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 53,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 30,
+     "name": "STAR ROAD",
+     "world": 4,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 32,
+     "name": "#5 ROY'S CASTLE",
+     "world": 4,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 97,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 34,
+     "name": "CHOCOLATE ISLAND 1",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 98,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 33,
+     "name": "CHOCO-GHOST HOUSE",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 99,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 36,
+     "name": "CHOCOLATE ISLAND 2",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 70,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 71,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 59,
+     "name": "CHOCOLATE SECRET",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 79,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 35,
+     "name": "CHOCOLATE ISLAND 3",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 72,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 73,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 27,
+     "name": "CHOCOLATE FORTRESS",
+     "world": 5,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 74,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 29,
+     "name": "CHOCOLATE ISLAND 4",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 75,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 28,
+     "name": "CHOCOLATE ISLAND 5",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 76,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 26,
+     "name": "#6 WENDY'S CASTLE",
+     "world": 5,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 77,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 24,
+     "name": "SUNKEN GHOST SHIP",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 78,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 58,
+     "name": "VALLEY OF BOWSER 1",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 56,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 57,
+     "name": "VALLEY OF BOWSER 2",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 57,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 58,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 53,
+     "name": "VALLEY FORTRESS",
+     "world": 6,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 65,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 56,
+     "name": "VALLEY GHOST HOUSE",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 59,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 60,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 55,
+     "name": "VALLEY OF BOWSER 3",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 61,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 51,
+     "name": "VALLEY OF BOWSER 4",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 62,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 63,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 48,
+     "name": "STAR ROAD",
+     "world": 6,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 52,
+     "name": "#7 LARRY'S CASTLE",
+     "world": 6,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 64,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 50,
+     "name": "BACK DOOR",
+     "world": 6,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 49,
+     "name": "FRONT DOOR",
+     "world": 6,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 91,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 4
+    },
+    {
+     "id": 88,
+     "name": "STAR WORLD 1",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 81,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 82,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 83,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 84,
+     "name": "STAR WORLD 2",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 84,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 85,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 82,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 86,
+     "name": "STAR WORLD 3",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 87,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 88,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 87,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 8
+    },
+    {
+     "id": 89,
+     "name": "STAR WORLD 4",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 90,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 91,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 92,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 2
+    },
+    {
+     "id": 90,
+     "name": "STAR WORLD 5",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 93,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 94,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 85,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 77,
+     "name": "STAR ROAD",
+     "world": 8,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 78,
+     "name": "GNARLY",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 101,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 79,
+     "name": "TUBULAR",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 102,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 80,
+     "name": "WAY COOL",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 103,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 81,
+     "name": "AWESOME",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 104,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 76,
+     "name": "GROOVY",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 105,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 75,
+     "name": "MONDO",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 106,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 74,
+     "name": "OUTRAGEOUS",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 107,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 73,
+     "name": "FUNKY",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 108,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 72,
+     "name": "STAR ROAD",
+     "world": 8,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    }
+   ]
+  },
+  {
+   "file": "B",
+   "used": true,
+   "copies_ok": [
+    true,
+    true
+   ],
+   "exits": 27,
+   "mario_exits": 27,
+   "luigi_exits": 0,
+   "exit_flags_set": 27,
+   "time": {
+    "seconds": 5798,
+    "centiseconds": 2,
+    "text": "1:36:38"
+   },
+   "score": 127750,
+   "lives": 3,
+   "coins": 99,
+   "goal_stars": 65,
+   "character": "Mario",
+   "power": "small",
+   "reserve": "empty",
+   "riding_yoshi": false,
+   "yoshi_colour": "none",
+   "dragon_coin_sets": 7,
+   "switch_palaces": {
+    "Yellow": true,
+    "Green": false,
+    "Red": false,
+    "Blue": false
+   },
+   "yoshis_rescued": {
+    "yellow": false,
+    "blue": false,
+    "red": false,
+    "green": true
+   },
+   "castle_clears": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "bowser_beaten": false,
+   "bowser_wins": 0,
+   "perfect_scene_seen": false,
+   "all_exits_scene_seen": false,
+   "special_scores": [
+    {
+     "name": "GNARLY",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "TUBULAR",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "WAY COOL",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "AWESOME",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "GROOVY",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "MONDO",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "OUTRAGEOUS",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "FUNKY",
+     "score": 0,
+     "by": "Mario"
+    }
+   ],
+   "map": {
+    "region": 3,
+    "region_name": "Forest of Illusion",
+    "level": 68,
+    "level_name": "FOREST OF ILLUSION 2",
+    "mario": [
+     168,
+     424
+    ],
+    "luigi": [
+     150,
+     424
+    ],
+    "mario_square": [
+     10,
+     26
+    ],
+    "luigi_square": [
+     6,
+     7
+    ],
+    "pose": [
+     10,
+     2
+    ]
+   },
+   "levels": [
+    {
+     "id": 40,
+     "name": "YOSHI'S HOUSE",
+     "world": 0,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 3
+    },
+    {
+     "id": 41,
+     "name": "YOSHI'S ISLAND 1",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 1,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": true,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 165
+    },
+    {
+     "id": 20,
+     "name": "YELLOW SWITCH PALACE",
+     "world": 0,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 2,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 136
+    },
+    {
+     "id": 42,
+     "name": "YOSHI'S ISLAND 2",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 3,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": true,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 166
+    },
+    {
+     "id": 39,
+     "name": "YOSHI'S ISLAND 3",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 4,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": true,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 169
+    },
+    {
+     "id": 38,
+     "name": "YOSHI'S ISLAND 4",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 5,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": true,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 172
+    },
+    {
+     "id": 37,
+     "name": "#1 IGGY'S CASTLE",
+     "world": 0,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 6,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": true,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 165
+    },
+    {
+     "id": 21,
+     "name": "DONUT PLAINS 1",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 7,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 8,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": true,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 170
+    },
+    {
+     "id": 10,
+     "name": "DONUT SECRET 1",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 16,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 17,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 19,
+     "name": "DONUT SECRET HOUSE",
+     "world": 1,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 18,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 19,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 22,
+     "name": "STAR ROAD",
+     "world": 1,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 9,
+     "name": "DONUT PLAINS 2",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 9,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 10,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 140
+    },
+    {
+     "id": 8,
+     "name": "GREEN SWITCH PALACE",
+     "world": 1,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 40,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 4,
+     "name": "DONUT GHOST HOUSE",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 12,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 11,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 131
+    },
+    {
+     "id": 3,
+     "name": "TOP SECRET AREA",
+     "world": 1,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 47,
+     "name": "DONUT SECRET 2",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 20,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 5,
+     "name": "DONUT PLAINS 3",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 13,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 131
+    },
+    {
+     "id": 6,
+     "name": "DONUT PLAINS 4",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 14,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 133
+    },
+    {
+     "id": 7,
+     "name": "#2 MORTON'S CASTLE",
+     "world": 1,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 15,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 134
+    },
+    {
+     "id": 62,
+     "name": "VANILLA DOME 1",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 21,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 22,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 137
+    },
+    {
+     "id": 45,
+     "name": "VANILLA SECRET 1",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 29,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 30,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 44,
+     "name": "STAR ROAD",
+     "world": 2,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 60,
+     "name": "VANILLA DOME 2",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 23,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 24,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 140
+    },
+    {
+     "id": 63,
+     "name": "RED SWITCH PALACE",
+     "world": 2,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 41,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 43,
+     "name": "VANILLA GHOST HOUSE",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 25,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 137
+    },
+    {
+     "id": 46,
+     "name": "VANILLA DOME 3",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 26,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": true,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 172
+    },
+    {
+     "id": 61,
+     "name": "VANILLA DOME 4",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 27,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 140
+    },
+    {
+     "id": 1,
+     "name": "VANILLA SECRET 2",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 31,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 2,
+     "name": "VANILLA SECRET 3",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 32,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 11,
+     "name": "VANILLA FORTRESS",
+     "world": 2,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 33,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 64,
+     "name": "#3 LEMMY'S CASTLE",
+     "world": 2,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 28,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 140
+    },
+    {
+     "id": 15,
+     "name": "CHEESE BRIDGE AREA",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 37,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 38,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 131
+    },
+    {
+     "id": 17,
+     "name": "SODA LAKE",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 96,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 18,
+     "name": "STAR ROAD",
+     "world": 3,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 16,
+     "name": "COOKIE MOUNTAIN",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 39,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 138
+    },
+    {
+     "id": 12,
+     "name": "BUTTER BRIDGE 1",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 34,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 13,
+     "name": "BUTTER BRIDGE 2",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 35,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 14,
+     "name": "#4 LUDWIG'S CASTLE",
+     "world": 3,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 36,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 137
+    },
+    {
+     "id": 66,
+     "name": "FOREST OF ILLUSION 1",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 42,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 43,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 135
+    },
+    {
+     "id": 68,
+     "name": "FOREST OF ILLUSION 2",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 44,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 45,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 142
+    },
+    {
+     "id": 69,
+     "name": "BLUE SWITCH PALACE",
+     "world": 4,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 55,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 71,
+     "name": "FOREST OF ILLUSION 3",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 46,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 47,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 131
+    },
+    {
+     "id": 65,
+     "name": "FOREST GHOST HOUSE",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 48,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 49,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 139
+    },
+    {
+     "id": 67,
+     "name": "FOREST OF ILLUSION 4",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 50,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 51,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 133
+    },
+    {
+     "id": 70,
+     "name": "FOREST SECRET AREA",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 52,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 31,
+     "name": "FOREST FORTRESS",
+     "world": 4,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 53,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 30,
+     "name": "STAR ROAD",
+     "world": 4,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 32,
+     "name": "#5 ROY'S CASTLE",
+     "world": 4,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 97,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 34,
+     "name": "CHOCOLATE ISLAND 1",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 98,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 33,
+     "name": "CHOCO-GHOST HOUSE",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 99,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 36,
+     "name": "CHOCOLATE ISLAND 2",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 70,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 71,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 59,
+     "name": "CHOCOLATE SECRET",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 79,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 35,
+     "name": "CHOCOLATE ISLAND 3",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 72,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 73,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 27,
+     "name": "CHOCOLATE FORTRESS",
+     "world": 5,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 74,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 29,
+     "name": "CHOCOLATE ISLAND 4",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 75,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 28,
+     "name": "CHOCOLATE ISLAND 5",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 76,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 26,
+     "name": "#6 WENDY'S CASTLE",
+     "world": 5,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 77,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 24,
+     "name": "SUNKEN GHOST SHIP",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 78,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 58,
+     "name": "VALLEY OF BOWSER 1",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 56,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 57,
+     "name": "VALLEY OF BOWSER 2",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 57,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 58,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 53,
+     "name": "VALLEY FORTRESS",
+     "world": 6,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 65,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 56,
+     "name": "VALLEY GHOST HOUSE",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 59,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 60,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 55,
+     "name": "VALLEY OF BOWSER 3",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 61,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 51,
+     "name": "VALLEY OF BOWSER 4",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 62,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 63,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 48,
+     "name": "STAR ROAD",
+     "world": 6,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 52,
+     "name": "#7 LARRY'S CASTLE",
+     "world": 6,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 64,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 50,
+     "name": "BACK DOOR",
+     "world": 6,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 49,
+     "name": "FRONT DOOR",
+     "world": 6,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 91,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 4
+    },
+    {
+     "id": 88,
+     "name": "STAR WORLD 1",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 81,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 82,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 83,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 84,
+     "name": "STAR WORLD 2",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 84,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 85,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 82,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 86,
+     "name": "STAR WORLD 3",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 87,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 88,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 87,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 8
+    },
+    {
+     "id": 89,
+     "name": "STAR WORLD 4",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 90,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 91,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 92,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 2
+    },
+    {
+     "id": 90,
+     "name": "STAR WORLD 5",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 93,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 94,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 85,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 77,
+     "name": "STAR ROAD",
+     "world": 8,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 78,
+     "name": "GNARLY",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 101,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 79,
+     "name": "TUBULAR",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 102,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 80,
+     "name": "WAY COOL",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 103,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 81,
+     "name": "AWESOME",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 104,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 76,
+     "name": "GROOVY",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 105,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 75,
+     "name": "MONDO",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 106,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 74,
+     "name": "OUTRAGEOUS",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 107,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 73,
+     "name": "FUNKY",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 108,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 72,
+     "name": "STAR ROAD",
+     "world": 8,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    }
+   ]
+  },
+  {
+   "file": "C",
+   "used": true,
+   "copies_ok": [
+    true,
+    true
+   ],
+   "exits": 7,
+   "mario_exits": 5,
+   "luigi_exits": 2,
+   "exit_flags_set": 7,
+   "time": {
+    "seconds": 1553,
+    "centiseconds": 20,
+    "text": "0:25:53"
+   },
+   "score": 0,
+   "lives": 5,
+   "coins": 0,
+   "goal_stars": 75,
+   "character": "Luigi",
+   "power": "small",
+   "reserve": "empty",
+   "riding_yoshi": false,
+   "yoshi_colour": "none",
+   "dragon_coin_sets": 1,
+   "switch_palaces": {
+    "Yellow": true,
+    "Green": false,
+    "Red": false,
+    "Blue": false
+   },
+   "yoshis_rescued": {
+    "yellow": false,
+    "blue": false,
+    "red": false,
+    "green": true
+   },
+   "castle_clears": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "bowser_beaten": false,
+   "bowser_wins": 0,
+   "perfect_scene_seen": false,
+   "all_exits_scene_seen": false,
+   "special_scores": [
+    {
+     "name": "GNARLY",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "TUBULAR",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "WAY COOL",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "AWESOME",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "GROOVY",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "MONDO",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "OUTRAGEOUS",
+     "score": 0,
+     "by": "Mario"
+    },
+    {
+     "name": "FUNKY",
+     "score": 0,
+     "by": "Mario"
+    }
+   ],
+   "map": {
+    "region": 0,
+    "region_name": "main map",
+    "level": 9,
+    "level_name": "DONUT PLAINS 2",
+    "mario": [
+     56,
+     216
+    ],
+    "luigi": [
+     74,
+     216
+    ],
+    "mario_square": [
+     3,
+     13
+    ],
+    "luigi_square": [
+     6,
+     7
+    ],
+    "pose": [
+     2,
+     2
+    ]
+   },
+   "levels": [
+    {
+     "id": 40,
+     "name": "YOSHI'S HOUSE",
+     "world": 0,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 3
+    },
+    {
+     "id": 41,
+     "name": "YOSHI'S ISLAND 1",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 1,
+       "found": true,
+       "luigi": true
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 133
+    },
+    {
+     "id": 20,
+     "name": "YELLOW SWITCH PALACE",
+     "world": 0,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 2,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 136
+    },
+    {
+     "id": 42,
+     "name": "YOSHI'S ISLAND 2",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 3,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 134
+    },
+    {
+     "id": 39,
+     "name": "YOSHI'S ISLAND 3",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 4,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 137
+    },
+    {
+     "id": 38,
+     "name": "YOSHI'S ISLAND 4",
+     "world": 0,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 5,
+       "found": true,
+       "luigi": true
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": true,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 172
+    },
+    {
+     "id": 37,
+     "name": "#1 IGGY'S CASTLE",
+     "world": 0,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 6,
+       "found": true,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 133
+    },
+    {
+     "id": 21,
+     "name": "DONUT PLAINS 1",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 7,
+       "found": true,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 8,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": true,
+     "flags": 138
+    },
+    {
+     "id": 10,
+     "name": "DONUT SECRET 1",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 16,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 17,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 19,
+     "name": "DONUT SECRET HOUSE",
+     "world": 1,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 18,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 19,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 22,
+     "name": "STAR ROAD",
+     "world": 1,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 9,
+     "name": "DONUT PLAINS 2",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 9,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 10,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 8
+    },
+    {
+     "id": 8,
+     "name": "GREEN SWITCH PALACE",
+     "world": 1,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 40,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 4,
+     "name": "DONUT GHOST HOUSE",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 12,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 11,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 3,
+     "name": "TOP SECRET AREA",
+     "world": 1,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 47,
+     "name": "DONUT SECRET 2",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 20,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 5,
+     "name": "DONUT PLAINS 3",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 13,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 6,
+     "name": "DONUT PLAINS 4",
+     "world": 1,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 14,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 7,
+     "name": "#2 MORTON'S CASTLE",
+     "world": 1,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 15,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 62,
+     "name": "VANILLA DOME 1",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 21,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 22,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 45,
+     "name": "VANILLA SECRET 1",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 29,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 30,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 44,
+     "name": "STAR ROAD",
+     "world": 2,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 60,
+     "name": "VANILLA DOME 2",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 23,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 24,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 63,
+     "name": "RED SWITCH PALACE",
+     "world": 2,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 41,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 43,
+     "name": "VANILLA GHOST HOUSE",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 25,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 46,
+     "name": "VANILLA DOME 3",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 26,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 61,
+     "name": "VANILLA DOME 4",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 27,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 1,
+     "name": "VANILLA SECRET 2",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 31,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 2,
+     "name": "VANILLA SECRET 3",
+     "world": 2,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 32,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 11,
+     "name": "VANILLA FORTRESS",
+     "world": 2,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 33,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 64,
+     "name": "#3 LEMMY'S CASTLE",
+     "world": 2,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 28,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 15,
+     "name": "CHEESE BRIDGE AREA",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 37,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 38,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 17,
+     "name": "SODA LAKE",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 96,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 18,
+     "name": "STAR ROAD",
+     "world": 3,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 16,
+     "name": "COOKIE MOUNTAIN",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 39,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 12,
+     "name": "BUTTER BRIDGE 1",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 34,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 13,
+     "name": "BUTTER BRIDGE 2",
+     "world": 3,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 35,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 14,
+     "name": "#4 LUDWIG'S CASTLE",
+     "world": 3,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 36,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 66,
+     "name": "FOREST OF ILLUSION 1",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 42,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 43,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 68,
+     "name": "FOREST OF ILLUSION 2",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 44,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 45,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 69,
+     "name": "BLUE SWITCH PALACE",
+     "world": 4,
+     "kind": "switch",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 55,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 71,
+     "name": "FOREST OF ILLUSION 3",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 46,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 47,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 65,
+     "name": "FOREST GHOST HOUSE",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 48,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 49,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 67,
+     "name": "FOREST OF ILLUSION 4",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 50,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 51,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 70,
+     "name": "FOREST SECRET AREA",
+     "world": 4,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 52,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 31,
+     "name": "FOREST FORTRESS",
+     "world": 4,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 53,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 30,
+     "name": "STAR ROAD",
+     "world": 4,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 32,
+     "name": "#5 ROY'S CASTLE",
+     "world": 4,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 97,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 34,
+     "name": "CHOCOLATE ISLAND 1",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 98,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 33,
+     "name": "CHOCO-GHOST HOUSE",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 99,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 36,
+     "name": "CHOCOLATE ISLAND 2",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 70,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 71,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 59,
+     "name": "CHOCOLATE SECRET",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 79,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 35,
+     "name": "CHOCOLATE ISLAND 3",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 72,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 73,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 27,
+     "name": "CHOCOLATE FORTRESS",
+     "world": 5,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 74,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 29,
+     "name": "CHOCOLATE ISLAND 4",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 75,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 28,
+     "name": "CHOCOLATE ISLAND 5",
+     "world": 5,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 76,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 26,
+     "name": "#6 WENDY'S CASTLE",
+     "world": 5,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 77,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 24,
+     "name": "SUNKEN GHOST SHIP",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 78,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 58,
+     "name": "VALLEY OF BOWSER 1",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 56,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 57,
+     "name": "VALLEY OF BOWSER 2",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 57,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 58,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 53,
+     "name": "VALLEY FORTRESS",
+     "world": 6,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 65,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 56,
+     "name": "VALLEY GHOST HOUSE",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 59,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 60,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 55,
+     "name": "VALLEY OF BOWSER 3",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 61,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 51,
+     "name": "VALLEY OF BOWSER 4",
+     "world": 6,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 62,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 63,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 48,
+     "name": "STAR ROAD",
+     "world": 6,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 52,
+     "name": "#7 LARRY'S CASTLE",
+     "world": 6,
+     "kind": "castle",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 64,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 50,
+     "name": "BACK DOOR",
+     "world": 6,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 49,
+     "name": "FRONT DOOR",
+     "world": 6,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 91,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 4
+    },
+    {
+     "id": 88,
+     "name": "STAR WORLD 1",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 81,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 82,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 83,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 84,
+     "name": "STAR WORLD 2",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 84,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 85,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 82,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 86,
+     "name": "STAR WORLD 3",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 87,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 88,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 87,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 8
+    },
+    {
+     "id": 89,
+     "name": "STAR WORLD 4",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 90,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 91,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 92,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 2
+    },
+    {
+     "id": 90,
+     "name": "STAR WORLD 5",
+     "world": 7,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 93,
+       "found": false,
+       "luigi": false
+      },
+      {
+       "secret": true,
+       "bit": 94,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 85,
+     "name": "STAR ROAD",
+     "world": 7,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 77,
+     "name": "STAR ROAD",
+     "world": 8,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 1
+    },
+    {
+     "id": 78,
+     "name": "GNARLY",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 101,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 79,
+     "name": "TUBULAR",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 102,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 80,
+     "name": "WAY COOL",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 103,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 81,
+     "name": "AWESOME",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 104,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 76,
+     "name": "GROOVY",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 105,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 75,
+     "name": "MONDO",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 106,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 74,
+     "name": "OUTRAGEOUS",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 107,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 73,
+     "name": "FUNKY",
+     "world": 8,
+     "kind": "exit",
+     "exits": [
+      {
+       "secret": false,
+       "bit": 108,
+       "found": false,
+       "luigi": false
+      }
+     ],
+     "dragon": true,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    },
+    {
+     "id": 72,
+     "name": "STAR ROAD",
+     "world": 8,
+     "kind": "other",
+     "exits": [],
+     "dragon": false,
+     "dragon_coins": false,
+     "midpoint": false,
+     "beaten": false,
+     "flags": 0
+    }
+   ]
+  }
+ ]
+}

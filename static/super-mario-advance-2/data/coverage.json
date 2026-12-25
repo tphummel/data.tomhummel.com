@@ -1,0 +1,428 @@
+{
+ "size": 8192,
+ "blank": 7782,
+ "totals": {
+  "progress": 130,
+  "check": 36,
+  "copy": 205,
+  "state": 39,
+  "unknown": 0
+ },
+ "regions": [
+  {
+   "name": "Placement numbers",
+   "kind": "check",
+   "bytes": 8,
+   "first": "0x0010"
+  },
+  {
+   "name": "Placement numbers, second copy",
+   "kind": "copy",
+   "bytes": 8,
+   "first": "0x0020"
+  },
+  {
+   "name": "Shared: Marker SMA2MWE0",
+   "kind": "check",
+   "bytes": 8,
+   "first": "0x0080"
+  },
+  {
+   "name": "Shared: Checksum",
+   "kind": "check",
+   "bytes": 2,
+   "first": "0x0088"
+  },
+  {
+   "name": "Shared: Super Mario World top score",
+   "kind": "progress",
+   "bytes": 2,
+   "first": "0x008C"
+  },
+  {
+   "name": "Shared: Mario Bros. top score",
+   "kind": "progress",
+   "bytes": 2,
+   "first": "0x0090"
+  },
+  {
+   "name": "Shared: Mario Bros. best phase",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x0094"
+  },
+  {
+   "name": "Shared: second copy",
+   "kind": "copy",
+   "bytes": 15,
+   "first": "0x00C0"
+  },
+  {
+   "name": "File A: Marker AWE0",
+   "kind": "check",
+   "bytes": 4,
+   "first": "0x0100"
+  },
+  {
+   "name": "File A: Checksum",
+   "kind": "check",
+   "bytes": 2,
+   "first": "0x0104"
+  },
+  {
+   "name": "File A: Level flags",
+   "kind": "progress",
+   "bytes": 18,
+   "first": "0x010A"
+  },
+  {
+   "name": "File A: Score",
+   "kind": "progress",
+   "bytes": 2,
+   "first": "0x0168"
+  },
+  {
+   "name": "File A: Player positions on the map",
+   "kind": "state",
+   "bytes": 8,
+   "first": "0x018C"
+  },
+  {
+   "name": "File A: Lives",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x019C"
+  },
+  {
+   "name": "File A: Last level",
+   "kind": "state",
+   "bytes": 1,
+   "first": "0x01A0"
+  },
+  {
+   "name": "File A: Castle destruction counts",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x01A2"
+  },
+  {
+   "name": "File A: Exit flags",
+   "kind": "progress",
+   "bytes": 2,
+   "first": "0x01B2"
+  },
+  {
+   "name": "File A: Map poses",
+   "kind": "state",
+   "bytes": 2,
+   "first": "0x01D2"
+  },
+  {
+   "name": "File A: Switch palaces",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x01D4"
+  },
+  {
+   "name": "File A: Exit count",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x01D5"
+  },
+  {
+   "name": "File A: Dragon coin sets",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x01D6"
+  },
+  {
+   "name": "File A: Yoshis rescued",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x01D7"
+  },
+  {
+   "name": "File A: Clock",
+   "kind": "progress",
+   "bytes": 3,
+   "first": "0x01D9"
+  },
+  {
+   "name": "File A: Goal stars",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x01DD"
+  },
+  {
+   "name": "File A: Coins, power, reserve item, riding Yoshi",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x01DF"
+  },
+  {
+   "name": "File A: Set on every file (sprites enabled)",
+   "kind": "state",
+   "bytes": 1,
+   "first": "0x01E4"
+  },
+  {
+   "name": "File A: Exits by Mario and by Luigi",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x01E6"
+  },
+  {
+   "name": "File A: second copy",
+   "kind": "copy",
+   "bytes": 52,
+   "first": "0x0280"
+  },
+  {
+   "name": "File B: Marker AWE0",
+   "kind": "check",
+   "bytes": 4,
+   "first": "0x0400"
+  },
+  {
+   "name": "File B: Checksum",
+   "kind": "check",
+   "bytes": 2,
+   "first": "0x0404"
+  },
+  {
+   "name": "File B: Level flags",
+   "kind": "progress",
+   "bytes": 35,
+   "first": "0x0406"
+  },
+  {
+   "name": "File B: Score",
+   "kind": "progress",
+   "bytes": 2,
+   "first": "0x0468"
+  },
+  {
+   "name": "File B: Player positions on the map",
+   "kind": "state",
+   "bytes": 10,
+   "first": "0x048C"
+  },
+  {
+   "name": "File B: Lives",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x049C"
+  },
+  {
+   "name": "File B: Last level",
+   "kind": "state",
+   "bytes": 1,
+   "first": "0x04A0"
+  },
+  {
+   "name": "File B: Castle destruction counts",
+   "kind": "progress",
+   "bytes": 4,
+   "first": "0x04A2"
+  },
+  {
+   "name": "File B: Exit flags",
+   "kind": "progress",
+   "bytes": 7,
+   "first": "0x04B2"
+  },
+  {
+   "name": "File B: Map poses",
+   "kind": "state",
+   "bytes": 2,
+   "first": "0x04D2"
+  },
+  {
+   "name": "File B: Switch palaces",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x04D4"
+  },
+  {
+   "name": "File B: Exit count",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x04D5"
+  },
+  {
+   "name": "File B: Dragon coin sets",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x04D6"
+  },
+  {
+   "name": "File B: Yoshis rescued",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x04D7"
+  },
+  {
+   "name": "File B: Clock",
+   "kind": "progress",
+   "bytes": 4,
+   "first": "0x04D8"
+  },
+  {
+   "name": "File B: Goal stars",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x04DD"
+  },
+  {
+   "name": "File B: Map region",
+   "kind": "state",
+   "bytes": 1,
+   "first": "0x04DE"
+  },
+  {
+   "name": "File B: Coins, power, reserve item, riding Yoshi",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x04DF"
+  },
+  {
+   "name": "File B: Set on every file (sprites enabled)",
+   "kind": "state",
+   "bytes": 1,
+   "first": "0x04E4"
+  },
+  {
+   "name": "File B: Exits by Mario and by Luigi",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x04E6"
+  },
+  {
+   "name": "File B: second copy",
+   "kind": "copy",
+   "bytes": 81,
+   "first": "0x0580"
+  },
+  {
+   "name": "File C: Marker AWE0",
+   "kind": "check",
+   "bytes": 4,
+   "first": "0x0700"
+  },
+  {
+   "name": "File C: Checksum",
+   "kind": "check",
+   "bytes": 2,
+   "first": "0x0704"
+  },
+  {
+   "name": "File C: Level flags",
+   "kind": "progress",
+   "bytes": 16,
+   "first": "0x070F"
+  },
+  {
+   "name": "File C: Player positions on the map",
+   "kind": "state",
+   "bytes": 8,
+   "first": "0x078C"
+  },
+  {
+   "name": "File C: Lives",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x079C"
+  },
+  {
+   "name": "File C: Last level",
+   "kind": "state",
+   "bytes": 1,
+   "first": "0x07A0"
+  },
+  {
+   "name": "File C: Castle destruction counts",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x07A2"
+  },
+  {
+   "name": "File C: Exit flags",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x07B2"
+  },
+  {
+   "name": "File C: Exit flags found by Luigi",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x07C2"
+  },
+  {
+   "name": "File C: Map poses",
+   "kind": "state",
+   "bytes": 2,
+   "first": "0x07D2"
+  },
+  {
+   "name": "File C: Switch palaces",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x07D4"
+  },
+  {
+   "name": "File C: Exit count",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x07D5"
+  },
+  {
+   "name": "File C: Dragon coin sets",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x07D6"
+  },
+  {
+   "name": "File C: Yoshis rescued",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x07D7"
+  },
+  {
+   "name": "File C: Clock",
+   "kind": "progress",
+   "bytes": 3,
+   "first": "0x07D9"
+  },
+  {
+   "name": "File C: Character",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x07DC"
+  },
+  {
+   "name": "File C: Goal stars",
+   "kind": "progress",
+   "bytes": 1,
+   "first": "0x07DD"
+  },
+  {
+   "name": "File C: Set on every file (sprites enabled)",
+   "kind": "state",
+   "bytes": 1,
+   "first": "0x07E4"
+  },
+  {
+   "name": "File C: Exits by Mario and by Luigi",
+   "kind": "progress",
+   "bytes": 2,
+   "first": "0x07E6"
+  },
+  {
+   "name": "File C: second copy",
+   "kind": "copy",
+   "bytes": 49,
+   "first": "0x0880"
+  }
+ ],
+ "unknown": []
+}

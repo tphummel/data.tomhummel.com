@@ -26,6 +26,12 @@ Final Fantasy Tactics Advance: 95 hours of play, every story mission cleared, 19
 
 The [full FFTA report](/ffta/) covers the clan, each unit, missions, items and the world map, plus [how to pick the game back up](/ffta/#resume) and how the save was decoded.
 
+## Super Mario World: Super Mario Advance 2
+
+Three save files, none finished. The furthest has 27 of the 96 exits and four of the seven castles after 1 hour 36 minutes, and stands in the Forest of Illusion.
+
+The [full Super Mario Advance 2 report](/super-mario-advance-2/) covers each file's exits, dragon coins, overworld map and what is left.
+
 ## Castlevania: Circle of the Moon
 
 [Open the full Circle of the Moon report](/castlevania/circle-of-the-moon/), with the explored maps, stats, equipment, cards, items and uncollected pickups.
