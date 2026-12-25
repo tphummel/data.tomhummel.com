@@ -9,7 +9,7 @@
 | Best ranked score | 557,800 |
 | Levels cleared at some time | 32 of 32 |
 | Album pictures | 15 of 31 |
-| Boo races won | 1 of 8 courses |
+| Boo courses won | 1 of 8 |
 
 [Build a report from your own save](tool/).
 

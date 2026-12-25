@@ -124,7 +124,7 @@ def hero(doc, d):
         facts.append(("Levels cleared at some time", f"{len(d['unlocks']['challenge_levels'])} of 32"))
         facts.append(("Album pictures", f"{sum(a['unlocked'] for a in d['album'])} of {len(d['album'])}"))
     if d["races"]:
-        facts.append(("Boo races won", f"{sum(r['beaten'] for r in d['races'])} of 8 courses"))
+        facts.append(("Boo courses won", f"{sum(r['beaten'] for r in d['races'])} of 8"))
     names = [e["name"] for e in d["ranking"] if not e["from_factory"]]
     player = max(set(names), key=names.count) if names else "Player"
     doc.both("# Super Mario Bros. Deluxe\n\n*One cartridge save*\n",
