@@ -12,7 +12,8 @@ Everything for this report is in one folder. The game ROM is not included.
 | `data/save.json` | Everything decoded from the save, including all 472 block and bean flags. |
 | `data/tables.json` | Item, gear, attack and place names, gear effects, level-up gains, and the block, object and event lists. |
 | `decode.py` | Save to `data/save.json`. |
-| `tables.py` | Rebuilds `data/tables.json` from your own ROM and a clone of the randomizer. |\n| `maps.py`, `maps/`, `data/maps.json` | Draws each room that still holds something, from your own ROM. |
+| `tables.py` | Rebuilds `data/tables.json` from your own ROM and a clone of the randomizer. |\n| `scripts.py` | Reads the game's scripts from your ROM to find where each flag and variable is written. |
+| `maps.py`, `maps/`, `data/maps.json` | Draws each room that still holds something, from your own ROM. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
 | `account.py`, `data/coverage.json` | What every non-blank byte of the save is. |
@@ -89,6 +90,20 @@ mean unused. Six of the rest lie outside their room's edges and get no mark on a
 Flags `0x960` upwards belong to room objects. Those of the large-object kind are listed by area; monsters
 use the same range and leave none set in this save.
 
+## Where flags are written
+
+An event script is a run of commands: an opcode byte, then arguments packed high bit first, with their
+sizes in tables at `0x3B9704` to `0x3BA4A8`. A command that returns a value names where to put it: a
+register, a flag or a variable. `scripts.py` decodes each room's script block (`0x3D7458`), follows every
+pointer to more code, and then the scripts that only object data points to, giving those the room whose
+object data holds the pointer. All 65,299 commands decode. Writes of a constant zero are left out.
+
+This says which areas write a flag, not that it was set there, or what it means. 562 of file 1's 1,031
+story flags have a write; the other 469, mostly numbered 1,792 to 2,303 and 4,448 to 4,607, do not.
+Of the 62 named events 61 have one, and where a name states a place the area agrees for the groups
+`verify.py` checks. Scripts found through object data were placed correctly in 108 of 138 cases where the
+room was already known; many of the rest may be scripts that several rooms share.
+
 ## Bros. Attacks and gear
 
 Each brother has nine ability bits, with names in a table at `0x4FE470`. Four per brother are attacks; the
@@ -104,8 +119,9 @@ recovered, as the base stat minus the table.
 
 ## Not decoded
 
-- The names of most story flags and script variables. The event scripts that set them were not parsed.
-- The counters in byte variables 64 to 74. Zeroing them changes nothing in the Bros. attack menu.
+- What most story flags and script variables mean. Scripts give the areas that write them, not names.
+- Byte variables 64 to 74 hold small counts, each written in a single area. Zeroing them changes nothing
+  in the Bros. attack menu.
 - What the "Adv" mark and the 1 to 3 selector in that menu store.
 - A few words in each brother's record.
 - The second value stored beside the Mario Bros. top score.

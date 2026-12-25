@@ -92,6 +92,10 @@ def slot(raw, number, used, tables):
 
     blocks = [dict(b, area=tables["rooms"][b["room"]] or "Unnamed area", taken=bool(flag(BLOCK_FLAG + i)))
               for i, b in enumerate(tables["blocks"])]
+    def places(kind, i):
+        ids = tables["writers"][kind].get(str(i), [])
+        return sorted({tables["rooms"][r] or "Unnamed area" for r in ids})
+
     halfwords = struct.unpack_from(f"<{HALFWORD_COUNT}H", data, HALFWORDS)
     out.update({
         "time": clock(struct.unpack_from("<I", data, CLOCK)[0]),
@@ -105,10 +109,16 @@ def slot(raw, number, used, tables):
         "pants": gear(0xF2, 0x172, 0x38, "pants"),
         "accessories": gear(0x12A, 0x1AA, 0x10, "accessories"),
         "blocks": blocks,
-        "events": [{"name": e["name"], "set": bool(flag(e["flag"]))} for e in tables["events"]],
+        "events": [{"name": e["name"], "set": bool(flag(e["flag"])), "areas": places("flags", e["flag"])}
+                   for e in tables["events"]],
+        # Flags that are neither blocks nor room objects, with the areas whose scripts write them.
+        "story": [{"flag": i, "areas": places("flags", i)} for i in range(FLAG_BYTES * 8)
+                  if flag(i) and not (0x960 <= i < 0x960 + 0x800 or BLOCK_FLAG <= i < BLOCK_FLAG + len(blocks))],
         "flags_set": sum(bin(b).count("1") for b in flags),
         "objects": [{"flag": int(i), "area": tables["rooms"][rooms[0]] or "Unnamed area", "set": bool(flag(int(i)))}
                     for i, rooms in sorted(tables["objects"].items(), key=lambda x: int(x[0]))],
+        "variable_areas": {"halfwords": {i: places("halfwords", i) for i, v in enumerate(halfwords) if v},
+                           "bytes": {i: places("bytes", i) for i, v in enumerate(data[BYTES:BYTES + BYTE_COUNT]) if v}},
         "variables": {"halfwords": {i: v for i, v in enumerate(halfwords) if v},
                       "bytes": {i: v for i, v in enumerate(data[BYTES:BYTES + BYTE_COUNT]) if v}},
     })

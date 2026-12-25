@@ -272,6 +272,28 @@ def build(save, appendix, screens=True, only=None):
             every = Counter(o["area"] for o in s["objects"])
             doc.table(["Area", "Changed"], [[a, f"{c} of {every[a]}"] for a, c in changed.items()])
 
+        placed = [f for f in s["story"] if f["areas"]]
+        doc.heading(3, f"Story flags: {len(placed)} of {len(s['story'])} placed", f"story-{n}")
+        doc.para("Most flags have no name. Reading the game's scripts shows which areas write them, so this is "
+                 "where the file's story flags come from. A flag written from more than one area is counted "
+                 "once, under \"Several areas\"; the rest have no write in the scripts decoded.")
+        by_place = Counter(f["areas"][0] if len(f["areas"]) == 1 else "Several areas" for f in placed)
+        doc.table(["Area", "Flags set"], [list(r) for r in by_place.most_common()]
+                  + [["Not found in the scripts", len(s["story"]) - len(placed)]])
+
+        doc.heading(3, "Script variables", f"variables-{n}")
+        doc.para("Counters and states the scripts keep. None has a confirmed meaning; the areas are where "
+                 "scripts write each one.")
+        rows = []
+        for kind, label in (("bytes", "Byte"), ("halfwords", "Halfword")):
+            for i, v in s["variables"][kind].items():
+                areas_ = s["variable_areas"][kind][i]
+                rows.append([f"{label} {i}", v, ", ".join(areas_[:3]) + (f" and {len(areas_) - 3} more"
+                             if len(areas_) > 3 else "") or "no write found"])
+        doc.raw("<details><summary>Show the variables that are not zero</summary>")
+        doc.table(["Variable", "Value", "Written in"], rows)
+        doc.raw("</details>")
+
         done = [e["name"] for e in s["events"] if e["set"]]
         todo = [e["name"] for e in s["events"] if not e["set"]]
         doc.heading(3, f"Named events: {len(done)} of {len(s['events'])}", f"events-{n}")

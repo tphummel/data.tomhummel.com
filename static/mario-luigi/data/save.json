@@ -6148,251 +6148,5994 @@
    "events": [
     {
      "name": "Beanbean Outskirts Farm Room Mole Reward 1",
-     "set": true
+     "set": true,
+     "areas": [
+      "NE Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Farm Room Mole Reward 2",
-     "set": true
+     "set": true,
+     "areas": [
+      "NE Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Thunderhand Mole",
-     "set": true
+     "set": true,
+     "areas": [
+      "North Beanbean",
+      "Oho Ocean"
+     ]
     },
     {
      "name": "Hoohoo Village Hammers",
-     "set": true
+     "set": true,
+     "areas": [
+      "Beanbean Castle Town",
+      "Hoohoo Village",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Outskirts NE Solo Mario Mole 1",
-     "set": true
+     "set": true,
+     "areas": [
+      "North Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts NE Solo Mario Mole 2",
-     "set": true
+     "set": true,
+     "areas": [
+      "North Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Super Hammer Upgrade",
-     "set": true
+     "set": true,
+     "areas": [
+      "East Beanbean",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Outskirts Ultra Hammer Upgrade",
-     "set": true
+     "set": true,
+     "areas": [
+      "East Beanbean",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Hoohoo Mountain Peasley's Rose",
-     "set": true
+     "set": true,
+     "areas": [
+      "Hoohoo Mountain Summit",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Outskirts Solo Luigi Cave Mole",
-     "set": true
+     "set": true,
+     "areas": [
+      "NW Beanbean"
+     ]
     },
     {
      "name": "Hoohoo Village Mole Behind Turtle",
-     "set": false
+     "set": false,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
     },
     {
      "name": "Beanbean Outskirts Bean Fruit 7",
-     "set": true
+     "set": true,
+     "areas": [
+      "South Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Secret Scroll 1",
-     "set": true
+     "set": true,
+     "areas": [
+      "East Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Secret Scroll 2",
-     "set": true
+     "set": true,
+     "areas": [
+      "East Beanbean"
+     ]
     },
     {
      "name": "S.S. Chuckola Membership Card",
-     "set": true
+     "set": true,
+     "areas": [
+      "S.S. Chuckola Below Decks"
+     ]
     },
     {
      "name": "Hoohoo Mountain Base Mole Near Teehee Valley",
-     "set": true
+     "set": true,
+     "areas": [
+      "Guffawha Ruins Area",
+      "North Beanbean"
+     ]
     },
     {
      "name": "Harhall's Pants",
-     "set": false
+     "set": false,
+     "areas": [
+      "SE Beanbean",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanstar Piece Harhall",
-     "set": true
+     "set": true,
+     "areas": [
+      "SE Beanbean",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Outskirts Boostatue Mole",
-     "set": false
+     "set": false,
+     "areas": [
+      "North Beanbean"
+     ]
     },
     {
      "name": "Chateau Red Goblet",
-     "set": true
+     "set": true,
+     "areas": [
+      "Chateau de Chucklehuck"
+     ]
     },
     {
      "name": "Chateau Green Goblet",
-     "set": true
+     "set": true,
+     "areas": [
+      "Chateau de Chucklehuck"
+     ]
     },
     {
      "name": "Chucklehuck Woods Red Chuckola Fruit",
-     "set": true
+     "set": true,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Chucklehuck Woods Purple Chuckola Fruit",
-     "set": true
+     "set": true,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Chucklehuck Woods White Chuckola Fruit",
-     "set": true
+     "set": true,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 1",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 2",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 3",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 4",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 5",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet Reward",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 1",
-     "set": true
+     "set": true,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 2",
-     "set": true
+     "set": true,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 3",
-     "set": true
+     "set": true,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 4",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 5",
-     "set": true
+     "set": true,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 6",
-     "set": true
+     "set": true,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 7",
-     "set": true
+     "set": true,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Castle Peach's Extra Dress",
-     "set": true
+     "set": true,
+     "areas": [
+      "Beanbean Castle",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Castle Fake Beanstar",
-     "set": true
+     "set": true,
+     "areas": [
+      "Beanbean Castle",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanstar Piece Winkle Area",
-     "set": true
+     "set": true,
+     "areas": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola"
+     ]
     },
     {
      "name": "Beanbean Castle Beanbean Brooch",
-     "set": true
+     "set": true,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Sewers",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Surf Minigame",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "North Ocean Whirlpool Mole",
-     "set": true
+     "set": true,
+     "areas": [
+      "Joke's End",
+      "Oho Ocean"
+     ]
     },
     {
      "name": "Gwarhar Lagoon Green Pearl Bean",
-     "set": true
+     "set": true,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
     },
     {
      "name": "Gwarhar Lagoon Red Pearl Bean",
-     "set": true
+     "set": true,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
     },
     {
      "name": "Beanstar Piece Hermie",
-     "set": true
+     "set": true,
+     "areas": [
+      "Gwarhar Lagoon",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Gwarhar Lagoon Spangle",
-     "set": true
+     "set": true,
+     "areas": [
+      "Gwarhar Lagoon",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Gwarhar Lagoon Spangle Reward",
-     "set": true
+     "set": true,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
     },
     {
      "name": "Bowser's Castle Lemmy Room Mole",
-     "set": false
+     "set": false,
+     "areas": [
+      "Bowser's Castle"
+     ]
     },
     {
      "name": "Joke's End Mole Reward 1",
-     "set": true
+     "set": true,
+     "areas": [
+      "Joke's End"
+     ]
     },
     {
      "name": "Joke's End Mole Reward 2",
-     "set": true
+     "set": true,
+     "areas": [
+      "Joke's End"
+     ]
     },
     {
      "name": "Yoshi Theater Orange Yoshi",
-     "set": true
+     "set": true,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Red Yoshi",
-     "set": true
+     "set": true,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Blue Yoshi",
-     "set": true
+     "set": true,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Purple Yoshi",
-     "set": true
+     "set": true,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Green Yoshi",
-     "set": true
+     "set": true,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Azure Yoshi",
-     "set": true
+     "set": true,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Yellow Yoshi",
-     "set": true
+     "set": true,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Beanstar Piece Yoshi Theater",
-     "set": true
+     "set": true,
+     "areas": []
     },
     {
      "name": "Oho Oasis Firebrand",
-     "set": true
+     "set": true,
+     "areas": [
+      "Oho Oasis"
+     ]
     },
     {
      "name": "Oho Oasis Thunderhand",
-     "set": true
+     "set": true,
+     "areas": [
+      "Oho Oasis"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanstone Reward",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
+    }
+   ],
+   "story": [
+    {
+     "flag": 2,
+     "areas": [
+      "Stardust Fields",
+      "Stardust Fields Mushroom Side",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 3,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 4,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 5,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 6,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 7,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 8,
+     "areas": [
+      "Hoohoo Village",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 9,
+     "areas": [
+      "Hoohoo Mountain Summit",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 10,
+     "areas": [
+      "Beanbean Castle Town",
+      "Hoohoo Village",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 11,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 12,
+     "areas": [
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 13,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 14,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 15,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 16,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 17,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 18,
+     "areas": [
+      "Stardust Fields",
+      "Stardust Fields Beanbean Side"
+     ]
+    },
+    {
+     "flag": 19,
+     "areas": [
+      "Hoohoo Village"
+     ]
+    },
+    {
+     "flag": 21,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 28,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 29,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 30,
+     "areas": [
+      "Beanbean Castle Town",
+      "Hoohoo Village",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 31,
+     "areas": [
+      "Stardust Fields",
+      "Stardust Fields Beanbean Side",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 32,
+     "areas": [
+      "Stardust Fields",
+      "Stardust Fields Beanbean Side",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 33,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 34,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 35,
+     "areas": [
+      "Chucklehuck Woods",
+      "North Beanbean"
+     ]
+    },
+    {
+     "flag": 36,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 37,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 39,
+     "areas": [
+      "Beanbean Castle Town",
+      "NW Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 41,
+     "areas": [
+      "Chateau de Chucklehuck"
+     ]
+    },
+    {
+     "flag": 42,
+     "areas": [
+      "Chateau de Chucklehuck Cellars",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 43,
+     "areas": [
+      "Chateau de Chucklehuck Cellars"
+     ]
+    },
+    {
+     "flag": 44,
+     "areas": [
+      "Chateau de Chucklehuck Cellars"
+     ]
+    },
+    {
+     "flag": 45,
+     "areas": [
+      "Chateau de Chucklehuck Cellars"
+     ]
+    },
+    {
+     "flag": 46,
+     "areas": [
+      "Chateau de Chucklehuck Cellars"
+     ]
+    },
+    {
+     "flag": 47,
+     "areas": [
+      "Chateau de Chucklehuck",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 48,
+     "areas": [
+      "Chateau de Chucklehuck"
+     ]
+    },
+    {
+     "flag": 49,
+     "areas": [
+      "Chateau de Chucklehuck"
+     ]
+    },
+    {
+     "flag": 50,
+     "areas": [
+      "Chateau de Chucklehuck"
+     ]
+    },
+    {
+     "flag": 51,
+     "areas": [
+      "Chateau de Chucklehuck",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 52,
+     "areas": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Underground",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 53,
+     "areas": [
+      "Chateau de Chucklehuck Hallway"
+     ]
+    },
+    {
+     "flag": 54,
+     "areas": [
+      "Chateau de Chucklehuck Hallway"
+     ]
+    },
+    {
+     "flag": 55,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 62,
+     "areas": [
+      "Beanbean Castle Town",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 66,
+     "areas": [
+      "Beanbean Castle Town",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 67,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Sewers",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 68,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 69,
+     "areas": [
+      "Chucklehuck Woods Tiny Hole"
+     ]
+    },
+    {
+     "flag": 70,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Sewers",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 71,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 72,
+     "areas": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Tiny Hole"
+     ]
+    },
+    {
+     "flag": 73,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 74,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 76,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 77,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 78,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 79,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 80,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 82,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 83,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 94,
+     "areas": [
+      "Beanbean Castle",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 95,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Town"
+     ]
+    },
+    {
+     "flag": 96,
+     "areas": [
+      "Beanbean Castle Sewers"
+     ]
+    },
+    {
+     "flag": 97,
+     "areas": [
+      "Beanbean Castle Sewers"
+     ]
+    },
+    {
+     "flag": 98,
+     "areas": [
+      "Beanbean Castle Sewers"
+     ]
+    },
+    {
+     "flag": 99,
+     "areas": [
+      "Beanbean Castle Sewers"
+     ]
+    },
+    {
+     "flag": 100,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 101,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 102,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 103,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 104,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 105,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 106,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 111,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 112,
+     "areas": [
+      "Beanbean Castle Sewers"
+     ]
+    },
+    {
+     "flag": 113,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 115,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 116,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 117,
+     "areas": [
+      "Oho Ocean",
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 118,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 119,
+     "areas": [
+      "Unnamed area",
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 120,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 121,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 122,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 123,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 124,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 126,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 127,
+     "areas": [
+      "Unnamed area",
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 128,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 129,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 130,
+     "areas": [
+      "Unnamed area",
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 131,
+     "areas": [
+      "Beanbean Airport Entrance"
+     ]
+    },
+    {
+     "flag": 132,
+     "areas": [
+      "Beanbean Airport",
+      "Beanbean Airport Tarmac",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 133,
+     "areas": [
+      "Beanbean Airport"
+     ]
+    },
+    {
+     "flag": 134,
+     "areas": [
+      "Beanbean Airport"
+     ]
+    },
+    {
+     "flag": 135,
+     "areas": [
+      "Beanbean Airport Tarmac"
+     ]
+    },
+    {
+     "flag": 136,
+     "areas": [
+      "Beanbean Airport"
+     ]
+    },
+    {
+     "flag": 137,
+     "areas": [
+      "Beanbean Airport"
+     ]
+    },
+    {
+     "flag": 139,
+     "areas": [
+      "Beanbean Airport Tarmac",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 140,
+     "areas": [
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Basement"
+     ]
+    },
+    {
+     "flag": 141,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 142,
+     "areas": [
+      "Beanbean Airport",
+      "Beanbean Airport Tarmac",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 143,
+     "areas": [
+      "Beanbean Airport",
+      "Beanbean Airport Tarmac",
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Basement"
+     ]
+    },
+    {
+     "flag": 144,
+     "areas": [
+      "Beanbean Castle",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 145,
+     "areas": [
+      "S.S. Chuckola"
+     ]
+    },
+    {
+     "flag": 146,
+     "areas": [
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 147,
+     "areas": [
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 149,
+     "areas": [
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 150,
+     "areas": [
+      "S.S. Chuckola"
+     ]
+    },
+    {
+     "flag": 151,
+     "areas": [
+      "S.S. Chuckola"
+     ]
+    },
+    {
+     "flag": 152,
+     "areas": [
+      "S.S. Chuckola"
+     ]
+    },
+    {
+     "flag": 153,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 154,
+     "areas": [
+      "Beanbean Airport",
+      "Beanbean Airport Tarmac",
+      "Beanbean Castle",
+      "Little Fungitown",
+      "Little Fungitown Embassy",
+      "Teehee Valley",
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Basement"
+     ]
+    },
+    {
+     "flag": 155,
+     "areas": [
+      "Beanbean Castle",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 156,
+     "areas": [
+      "Beanbean Castle",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 157,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 158,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Town",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 159,
+     "areas": [
+      "Joke's End Reception Room"
+     ]
+    },
+    {
+     "flag": 160,
+     "areas": [
+      "Surfing Game Island"
+     ]
+    },
+    {
+     "flag": 161,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 162,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 163,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 166,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 167,
+     "areas": [
+      "Joke's End",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 168,
+     "areas": [
+      "Chucklehuck Woods Winkle Area"
+     ]
+    },
+    {
+     "flag": 169,
+     "areas": [
+      "Hoohoo Village"
+     ]
+    },
+    {
+     "flag": 170,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 171,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 172,
+     "areas": [
+      "Joke's End",
+      "Joke's End First Floor"
+     ]
+    },
+    {
+     "flag": 173,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 174,
+     "areas": [
+      "Joke's End Second Floor"
+     ]
+    },
+    {
+     "flag": 175,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 176,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 177,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 178,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 179,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 180,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 181,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 182,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 183,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 184,
+     "areas": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola"
+     ]
+    },
+    {
+     "flag": 185,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 186,
+     "areas": [
+      "Repaired Koopa Cruiser"
+     ]
+    },
+    {
+     "flag": 187,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 188,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 189,
+     "areas": [
+      "Repaired Koopa Cruiser",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 190,
+     "areas": [
+      "Joke's End",
+      "Joke's End Fifth Floor"
+     ]
+    },
+    {
+     "flag": 191,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 196,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 197,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 198,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 204,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 205,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 206,
+     "areas": [
+      "Joke's End Second Floor"
+     ]
+    },
+    {
+     "flag": 207,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 208,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Town",
+      "Bowser's Castle",
+      "Bowser's Castle Larry's Room",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 223,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 224,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 225,
+     "areas": [
+      "Joke's End First Floor"
+     ]
+    },
+    {
+     "flag": 226,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 227,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Town",
+      "Bowser's Castle",
+      "Bowser's Castle Entrance",
+      "Unnamed area",
+      "Woohoo Hooniversity Entrance"
+     ]
+    },
+    {
+     "flag": 228,
+     "areas": [
+      "Bowser's Castle Iggy's Room"
+     ]
+    },
+    {
+     "flag": 229,
+     "areas": [
+      "Bowser's Castle Iggy's Room"
+     ]
+    },
+    {
+     "flag": 230,
+     "areas": [
+      "Bowser's Castle",
+      "Bowser's Castle Morton's Room"
+     ]
+    },
+    {
+     "flag": 231,
+     "areas": [
+      "Bowser's Castle Lemmy's Room"
+     ]
+    },
+    {
+     "flag": 232,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 233,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 234,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 235,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 236,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 237,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 238,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 239,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 240,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 241,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 242,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 243,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 244,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 245,
+     "areas": [
+      "Beanbean Airport",
+      "Beanbean Airport Tarmac",
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Basement"
+     ]
+    },
+    {
+     "flag": 246,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 247,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Town",
+      "Hoohoo Village",
+      "NE Beanbean",
+      "NW Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 248,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 249,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 250,
+     "areas": [
+      "Woohoo Hooniversity Entrance"
+     ]
+    },
+    {
+     "flag": 251,
+     "areas": [
+      "Bowser's Castle Entrance"
+     ]
+    },
+    {
+     "flag": 252,
+     "areas": [
+      "Bowser's Castle Entrance"
+     ]
+    },
+    {
+     "flag": 253,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 254,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 255,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 261,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 262,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 263,
+     "areas": [
+      "Stardust Fields Beanbean Side"
+     ]
+    },
+    {
+     "flag": 264,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 265,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 266,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 268,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 270,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 271,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 273,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 274,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 275,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 276,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 277,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 278,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 279,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 280,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 281,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 283,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 284,
+     "areas": [
+      "Toadtown Square",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 285,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 286,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 287,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 288,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 291,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 292,
+     "areas": [
+      "Toadtown Square"
+     ]
+    },
+    {
+     "flag": 293,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 294,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 296,
+     "areas": [
+      "Toadtown Square"
+     ]
+    },
+    {
+     "flag": 298,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 300,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 301,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 388,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 389,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 401,
+     "areas": [
+      "Koopa Cruiser Hold #1",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 409,
+     "areas": [
+      "NW Beanbean"
+     ]
+    },
+    {
+     "flag": 410,
+     "areas": [
+      "Koopa Cruiser Hold #2",
+      "NW Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 411,
+     "areas": [
+      "SW Beanbean"
+     ]
+    },
+    {
+     "flag": 412,
+     "areas": [
+      "SW Beanbean",
+      "Unnamed area",
+      "West Beanbean"
+     ]
+    },
+    {
+     "flag": 414,
+     "areas": [
+      "North Beanbean"
+     ]
+    },
+    {
+     "flag": 415,
+     "areas": [
+      "North Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 417,
+     "areas": [
+      "SE Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 418,
+     "areas": [
+      "SE Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 419,
+     "areas": [
+      "SE Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 420,
+     "areas": [
+      "SE Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 421,
+     "areas": [
+      "SE Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 422,
+     "areas": [
+      "South Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 425,
+     "areas": [
+      "East Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 427,
+     "areas": [
+      "Little Fungitown",
+      "SE Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 428,
+     "areas": [
+      "SE Beanbean",
+      "South Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 429,
+     "areas": [
+      "South Beanbean"
+     ]
+    },
+    {
+     "flag": 430,
+     "areas": [
+      "Oho Oasis"
+     ]
+    },
+    {
+     "flag": 431,
+     "areas": [
+      "Oho Oasis"
+     ]
+    },
+    {
+     "flag": 432,
+     "areas": [
+      "Oho Oasis"
+     ]
+    },
+    {
+     "flag": 433,
+     "areas": [
+      "Oho Oasis"
+     ]
+    },
+    {
+     "flag": 436,
+     "areas": [
+      "SE Beanbean",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 481,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 482,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 483,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 491,
+     "areas": []
+    },
+    {
+     "flag": 493,
+     "areas": []
+    },
+    {
+     "flag": 494,
+     "areas": []
+    },
+    {
+     "flag": 495,
+     "areas": []
+    },
+    {
+     "flag": 497,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 498,
+     "areas": []
+    },
+    {
+     "flag": 499,
+     "areas": []
+    },
+    {
+     "flag": 500,
+     "areas": []
+    },
+    {
+     "flag": 501,
+     "areas": []
+    },
+    {
+     "flag": 502,
+     "areas": [
+      "South Beanbean"
+     ]
+    },
+    {
+     "flag": 503,
+     "areas": [
+      "Oho Oasis",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 505,
+     "areas": [
+      "Oho Oasis",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 506,
+     "areas": [
+      "Seabed Oho Oasis Side"
+     ]
+    },
+    {
+     "flag": 507,
+     "areas": [
+      "Oho Ocean Seabed"
+     ]
+    },
+    {
+     "flag": 508,
+     "areas": [
+      "Oho Ocean Seabed"
+     ]
+    },
+    {
+     "flag": 513,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 514,
+     "areas": [
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 515,
+     "areas": [
+      "Beanbean Castle Town",
+      "Hoohoo Village",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 516,
+     "areas": [
+      "East Beanbean"
+     ]
+    },
+    {
+     "flag": 517,
+     "areas": [
+      "East Beanbean"
+     ]
+    },
+    {
+     "flag": 518,
+     "areas": [
+      "Chateau de Chucklehuck Cellars"
+     ]
+    },
+    {
+     "flag": 519,
+     "areas": [
+      "Chateau de Chucklehuck",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 520,
+     "areas": [
+      "Oho Oasis"
+     ]
+    },
+    {
+     "flag": 521,
+     "areas": [
+      "Oho Oasis"
+     ]
+    },
+    {
+     "flag": 522,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 523,
+     "areas": [
+      "Gwarhar Lagoon",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 544,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
+    },
+    {
+     "flag": 545,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 546,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 547,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 548,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 549,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 550,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Town",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 551,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 552,
+     "areas": []
+    },
+    {
+     "flag": 553,
+     "areas": []
+    },
+    {
+     "flag": 554,
+     "areas": []
+    },
+    {
+     "flag": 555,
+     "areas": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola",
+      "Gwarhar Lagoon",
+      "SE Beanbean",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 556,
+     "areas": []
+    },
+    {
+     "flag": 559,
+     "areas": []
+    },
+    {
+     "flag": 560,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 562,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 563,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 564,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 565,
+     "areas": [
+      "East Beanbean"
+     ]
+    },
+    {
+     "flag": 566,
+     "areas": [
+      "East Beanbean"
+     ]
+    },
+    {
+     "flag": 567,
+     "areas": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola",
+      "Gwarhar Lagoon",
+      "SE Beanbean",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 569,
+     "areas": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola",
+      "Gwarhar Lagoon",
+      "SE Beanbean",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 577,
+     "areas": [
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Basement"
+     ]
+    },
+    {
+     "flag": 578,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 579,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 580,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 581,
+     "areas": [
+      "Gwarhar Lagoon",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 582,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 583,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 584,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 585,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 586,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 587,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 588,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 590,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 591,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 593,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 594,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 595,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 596,
+     "areas": [
+      "Little Fungitown",
+      "Little Fungitown Lift",
+      "Teehee Valley",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 597,
+     "areas": [
+      "Little Fungitown",
+      "Little Fungitown Embassy",
+      "Teehee Valley",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 598,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 599,
+     "areas": [
+      "Guffawha Ruins",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 600,
+     "areas": [
+      "Little Fungitown",
+      "Little Fungitown Embassy",
+      "Teehee Valley",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 601,
+     "areas": [
+      "Little Fungitown Lift"
+     ]
+    },
+    {
+     "flag": 602,
+     "areas": [
+      "Little Fungitown Lift"
+     ]
+    },
+    {
+     "flag": 604,
+     "areas": [
+      "Oho Ocean Seabed"
+     ]
+    },
+    {
+     "flag": 605,
+     "areas": [
+      "Oho Ocean Seabed"
+     ]
+    },
+    {
+     "flag": 606,
+     "areas": [
+      "Guffawha Ruins Exit",
+      "Little Fungitown",
+      "Teehee Valley Entrance",
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 607,
+     "areas": [
+      "Teehee Valley Entrance"
+     ]
+    },
+    {
+     "flag": 608,
+     "areas": [
+      "Teehee Valley Underground"
+     ]
+    },
+    {
+     "flag": 610,
+     "areas": [
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 611,
+     "areas": [
+      "South Beanbean"
+     ]
+    },
+    {
+     "flag": 612,
+     "areas": [
+      "South Beanbean"
+     ]
+    },
+    {
+     "flag": 613,
+     "areas": [
+      "South Beanbean"
+     ]
+    },
+    {
+     "flag": 615,
+     "areas": [
+      "East Beanbean"
+     ]
+    },
+    {
+     "flag": 616,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 617,
+     "areas": [
+      "South Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 618,
+     "areas": [
+      "Oho Oasis"
+     ]
+    },
+    {
+     "flag": 619,
+     "areas": [
+      "Oho Oasis"
+     ]
+    },
+    {
+     "flag": 621,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 622,
+     "areas": [
+      "Guffawha Ruins"
+     ]
+    },
+    {
+     "flag": 623,
+     "areas": [
+      "Guffawha Ruins"
+     ]
+    },
+    {
+     "flag": 624,
+     "areas": [
+      "Teehee Valley Fungitown Side",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 625,
+     "areas": [
+      "Teehee Valley",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 627,
+     "areas": [
+      "Relaxation Room"
+     ]
+    },
+    {
+     "flag": 628,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 629,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 630,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 631,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 632,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 633,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 634,
+     "areas": [
+      "Teehee Valley",
+      "Unnamed area",
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 635,
+     "areas": [
+      "Unnamed area",
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 636,
+     "areas": [
+      "Unnamed area",
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 637,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 638,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 639,
+     "areas": [
+      "North Beanbean"
+     ]
+    },
+    {
+     "flag": 640,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 641,
+     "areas": [
+      "Joke's End",
+      "NE Beanbean",
+      "Oho Oasis",
+      "Oho Ocean",
+      "Oho Ocean Seabed",
+      "Surfing Game Island",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 642,
+     "areas": [
+      "Gwarhar Lagoon",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 644,
+     "areas": [
+      "Oho Ocean Seabed"
+     ]
+    },
+    {
+     "flag": 645,
+     "areas": [
+      "Guffawha Ruins Exit",
+      "Little Fungitown",
+      "Teehee Valley Entrance",
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 647,
+     "areas": [
+      "Teehee Valley Underground"
+     ]
+    },
+    {
+     "flag": 648,
+     "areas": [
+      "Oho Ocean Seabed"
+     ]
+    },
+    {
+     "flag": 649,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 650,
+     "areas": [
+      "North Beanbean"
+     ]
+    },
+    {
+     "flag": 652,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 653,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 654,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 655,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 656,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 657,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 661,
+     "areas": [
+      "Oho Ocean Seabed"
+     ]
+    },
+    {
+     "flag": 662,
+     "areas": [
+      "Gwarhar Lagoon",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 663,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 664,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 665,
+     "areas": [
+      "NW Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 666,
+     "areas": [
+      "NW Beanbean"
+     ]
+    },
+    {
+     "flag": 668,
+     "areas": [
+      "North Beanbean"
+     ]
+    },
+    {
+     "flag": 669,
+     "areas": [
+      "North Beanbean"
+     ]
+    },
+    {
+     "flag": 670,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 672,
+     "areas": [
+      "Little Fungitown",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 673,
+     "areas": [
+      "Little Fungitown",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 675,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 676,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 677,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 678,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 679,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 680,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 681,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 682,
+     "areas": [
+      "South Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 685,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 686,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
+    },
+    {
+     "flag": 688,
+     "areas": [
+      "NE Beanbean"
+     ]
+    },
+    {
+     "flag": 689,
+     "areas": [
+      "East Beanbean"
+     ]
+    },
+    {
+     "flag": 690,
+     "areas": [
+      "East Beanbean"
+     ]
+    },
+    {
+     "flag": 759,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 760,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 761,
+     "areas": [
+      "Bowser's Castle Roy's Room"
+     ]
+    },
+    {
+     "flag": 762,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 763,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 764,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 765,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 767,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 768,
+     "areas": [
+      "Bowser's Castle",
+      "Bowser's Castle Larry's Room"
+     ]
+    },
+    {
+     "flag": 769,
+     "areas": [
+      "Bowser's Castle Larry's Room"
+     ]
+    },
+    {
+     "flag": 771,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 772,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 773,
+     "areas": [
+      "Bowser's Castle Larry's Room"
+     ]
+    },
+    {
+     "flag": 774,
+     "areas": [
+      "Bowser's Castle Great Door",
+      "Bowser's Castle Lava Passage"
+     ]
+    },
+    {
+     "flag": 777,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 778,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 779,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 781,
+     "areas": [
+      "East Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 782,
+     "areas": [
+      "East Beanbean",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 783,
+     "areas": [
+      "East Beanbean",
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 784,
+     "areas": [
+      "East Beanbean",
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 785,
+     "areas": [
+      "Beanbean Castle Town",
+      "East Beanbean",
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 787,
+     "areas": [
+      "Beanbean Castle Town",
+      "Chucklehuck Woods",
+      "East Beanbean",
+      "NW Beanbean",
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 788,
+     "areas": [
+      "Beanbean Castle Town",
+      "Chucklehuck Woods",
+      "East Beanbean",
+      "Little Fungitown",
+      "NW Beanbean",
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 789,
+     "areas": [
+      "Beanbean Castle Town",
+      "Chucklehuck Woods",
+      "East Beanbean",
+      "Little Fungitown",
+      "NW Beanbean",
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 790,
+     "areas": [
+      "Beanbean Castle Town",
+      "Chucklehuck Woods",
+      "East Beanbean",
+      "Little Fungitown",
+      "NW Beanbean",
+      "Oho Ocean Seabed",
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 791,
+     "areas": [
+      "Beanbean Castle Town",
+      "Chucklehuck Woods",
+      "East Beanbean",
+      "Little Fungitown",
+      "NW Beanbean",
+      "Oho Ocean Seabed",
+      "S.S. Chuckola",
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 794,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 795,
+     "areas": [
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Barrel Area"
+     ]
+    },
+    {
+     "flag": 796,
+     "areas": [
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Barrel Area"
+     ]
+    },
+    {
+     "flag": 797,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 798,
+     "areas": [
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Barrel Area"
+     ]
+    },
+    {
+     "flag": 799,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 800,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 801,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 802,
+     "areas": [
+      "Oho Ocean",
+      "South Beanbean",
+      "Teehee Valley",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 803,
+     "areas": [
+      "S.S. Chuckola"
+     ]
+    },
+    {
+     "flag": 804,
+     "areas": [
+      "S.S. Chuckola"
+     ]
+    },
+    {
+     "flag": 805,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 806,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 808,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 809,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 810,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 811,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 812,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 813,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 814,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 815,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 816,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 817,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 818,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 819,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 820,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 821,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 822,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 823,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 824,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 825,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 826,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 827,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 828,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 829,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 831,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 832,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 834,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 835,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 836,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 837,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 838,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 841,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 842,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 843,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 844,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 845,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 846,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 847,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 848,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 849,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 850,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 851,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 855,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 856,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 857,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 858,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 859,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 860,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 861,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 862,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 863,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 864,
+     "areas": [
+      "Teehee Valley"
+     ]
+    },
+    {
+     "flag": 865,
+     "areas": [
+      "Teehee Valley"
+     ]
+    },
+    {
+     "flag": 866,
+     "areas": [
+      "Teehee Valley"
+     ]
+    },
+    {
+     "flag": 867,
+     "areas": [
+      "Teehee Valley"
+     ]
+    },
+    {
+     "flag": 870,
+     "areas": [
+      "Guffawha Ruins Exit",
+      "Little Fungitown",
+      "Teehee Valley",
+      "Teehee Valley Entrance",
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 871,
+     "areas": [
+      "Teehee Valley",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 872,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 874,
+     "areas": [
+      "Bowser's Castle",
+      "Chucklehuck Woods",
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 876,
+     "areas": [
+      "Bowser's Castle",
+      "Chucklehuck Woods",
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 877,
+     "areas": [
+      "Guffawha Ruins Exit",
+      "Little Fungitown",
+      "Teehee Valley",
+      "Teehee Valley Entrance",
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 878,
+     "areas": [
+      "Teehee Valley"
+     ]
+    },
+    {
+     "flag": 879,
+     "areas": [
+      "Teehee Valley"
+     ]
+    },
+    {
+     "flag": 880,
+     "areas": [
+      "Teehee Valley"
+     ]
+    },
+    {
+     "flag": 881,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 882,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 885,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 896,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 897,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 900,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 901,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 902,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 915,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 916,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 917,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 918,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 919,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 920,
+     "areas": [
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 928,
+     "areas": [
+      "North Beanbean",
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 929,
+     "areas": [
+      "North Beanbean",
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 930,
+     "areas": [
+      "North Beanbean",
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 931,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 932,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 933,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 937,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 941,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 942,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 943,
+     "areas": [
+      "Beanbean Castle Town",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 946,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 947,
+     "areas": [
+      "Hoohoo Mountain Watering Hole"
+     ]
+    },
+    {
+     "flag": 948,
+     "areas": [
+      "Hoohoo Mountain Descent"
+     ]
+    },
+    {
+     "flag": 949,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 951,
+     "areas": [
+      "Beanbean Castle"
+     ]
+    },
+    {
+     "flag": 952,
+     "areas": [
+      "Chateau de Chucklehuck Cellars"
+     ]
+    },
+    {
+     "flag": 953,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 954,
+     "areas": [
+      "Chucklehuck Woods Winkle Area"
+     ]
+    },
+    {
+     "flag": 955,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 957,
+     "areas": [
+      "Oho Oasis"
+     ]
+    },
+    {
+     "flag": 958,
+     "areas": [
+      "Teehee Valley"
+     ]
+    },
+    {
+     "flag": 959,
+     "areas": [
+      "Little Fungitown"
+     ]
+    },
+    {
+     "flag": 960,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 961,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 962,
+     "areas": [
+      "Bowser's Castle"
+     ]
+    },
+    {
+     "flag": 963,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 965,
+     "areas": [
+      "Chucklehuck Woods"
+     ]
+    },
+    {
+     "flag": 966,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 967,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 968,
+     "areas": [
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 969,
+     "areas": [
+      "Beanbean Airport Entrance"
+     ]
+    },
+    {
+     "flag": 970,
+     "areas": [
+      "Little Fungitown"
+     ]
+    },
+    {
+     "flag": 971,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
+    },
+    {
+     "flag": 973,
+     "areas": [
+      "Bowser's Castle",
+      "Woohoo Hooniversity"
+     ]
+    },
+    {
+     "flag": 974,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 975,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 976,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 978,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 979,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 980,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 981,
+     "areas": [
+      "Bowser's Castle",
+      "Woohoo Hooniversity Entrance"
+     ]
+    },
+    {
+     "flag": 983,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 984,
+     "areas": [
+      "Joke's End",
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 987,
+     "areas": [
+      "North Beanbean",
+      "Oho Ocean"
+     ]
+    },
+    {
+     "flag": 988,
+     "areas": [
+      "Guffawha Ruins Area",
+      "North Beanbean"
+     ]
+    },
+    {
+     "flag": 991,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 992,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 993,
+     "areas": [
+      "Repaired Koopa Cruiser"
+     ]
+    },
+    {
+     "flag": 994,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 995,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 996,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 997,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 998,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 999,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 1000,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 1002,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 1003,
+     "areas": [
+      "S.S. Chuckola Below Decks"
+     ]
+    },
+    {
+     "flag": 1004,
+     "areas": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckleroot",
+      "Gwarhar Lagoon",
+      "Gwarhar Lagoon Pipe Entrance",
+      "Gwarhar Lagoon Southern Beach",
+      "Joke's End",
+      "Joke's End Fifth Floor",
+      "Oho Ocean Seabed",
+      "Seabed Near S.S. Chuckola",
+      "Teehee Valley",
+      "Teehee Valley Entrance",
+      "Teehee Valley Fungitown Side",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Barrel Area"
+     ]
+    },
+    {
+     "flag": 1005,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 1006,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 1007,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 1008,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 1009,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 1010,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 1014,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Sewers"
+     ]
+    },
+    {
+     "flag": 1015,
+     "areas": [
+      "Joke's End"
+     ]
+    },
+    {
+     "flag": 1539,
+     "areas": []
+    },
+    {
+     "flag": 1540,
+     "areas": []
+    },
+    {
+     "flag": 1825,
+     "areas": []
+    },
+    {
+     "flag": 1826,
+     "areas": []
+    },
+    {
+     "flag": 1829,
+     "areas": []
+    },
+    {
+     "flag": 1830,
+     "areas": []
+    },
+    {
+     "flag": 1832,
+     "areas": []
+    },
+    {
+     "flag": 1833,
+     "areas": []
+    },
+    {
+     "flag": 1834,
+     "areas": []
+    },
+    {
+     "flag": 1835,
+     "areas": []
+    },
+    {
+     "flag": 1836,
+     "areas": []
+    },
+    {
+     "flag": 1837,
+     "areas": []
+    },
+    {
+     "flag": 1838,
+     "areas": []
+    },
+    {
+     "flag": 1839,
+     "areas": []
+    },
+    {
+     "flag": 1840,
+     "areas": []
+    },
+    {
+     "flag": 1841,
+     "areas": []
+    },
+    {
+     "flag": 1842,
+     "areas": []
+    },
+    {
+     "flag": 1843,
+     "areas": []
+    },
+    {
+     "flag": 1844,
+     "areas": []
+    },
+    {
+     "flag": 1845,
+     "areas": []
+    },
+    {
+     "flag": 1846,
+     "areas": []
+    },
+    {
+     "flag": 1847,
+     "areas": []
+    },
+    {
+     "flag": 1849,
+     "areas": []
+    },
+    {
+     "flag": 1850,
+     "areas": []
+    },
+    {
+     "flag": 1851,
+     "areas": []
+    },
+    {
+     "flag": 1852,
+     "areas": []
+    },
+    {
+     "flag": 1855,
+     "areas": []
+    },
+    {
+     "flag": 1857,
+     "areas": []
+    },
+    {
+     "flag": 1858,
+     "areas": []
+    },
+    {
+     "flag": 1859,
+     "areas": []
+    },
+    {
+     "flag": 1860,
+     "areas": []
+    },
+    {
+     "flag": 1861,
+     "areas": []
+    },
+    {
+     "flag": 1862,
+     "areas": []
+    },
+    {
+     "flag": 1863,
+     "areas": []
+    },
+    {
+     "flag": 1864,
+     "areas": []
+    },
+    {
+     "flag": 1867,
+     "areas": []
+    },
+    {
+     "flag": 1869,
+     "areas": []
+    },
+    {
+     "flag": 1870,
+     "areas": []
+    },
+    {
+     "flag": 1873,
+     "areas": []
+    },
+    {
+     "flag": 1874,
+     "areas": []
+    },
+    {
+     "flag": 1875,
+     "areas": []
+    },
+    {
+     "flag": 1876,
+     "areas": []
+    },
+    {
+     "flag": 1878,
+     "areas": []
+    },
+    {
+     "flag": 1879,
+     "areas": []
+    },
+    {
+     "flag": 1884,
+     "areas": []
+    },
+    {
+     "flag": 1885,
+     "areas": []
+    },
+    {
+     "flag": 1886,
+     "areas": []
+    },
+    {
+     "flag": 1887,
+     "areas": []
+    },
+    {
+     "flag": 1893,
+     "areas": []
+    },
+    {
+     "flag": 1894,
+     "areas": []
+    },
+    {
+     "flag": 1896,
+     "areas": []
+    },
+    {
+     "flag": 1897,
+     "areas": []
+    },
+    {
+     "flag": 1898,
+     "areas": []
+    },
+    {
+     "flag": 1899,
+     "areas": []
+    },
+    {
+     "flag": 1900,
+     "areas": []
+    },
+    {
+     "flag": 1901,
+     "areas": []
+    },
+    {
+     "flag": 1902,
+     "areas": []
+    },
+    {
+     "flag": 1903,
+     "areas": []
+    },
+    {
+     "flag": 1904,
+     "areas": []
+    },
+    {
+     "flag": 1905,
+     "areas": []
+    },
+    {
+     "flag": 1906,
+     "areas": []
+    },
+    {
+     "flag": 1907,
+     "areas": []
+    },
+    {
+     "flag": 1908,
+     "areas": []
+    },
+    {
+     "flag": 1909,
+     "areas": []
+    },
+    {
+     "flag": 1910,
+     "areas": []
+    },
+    {
+     "flag": 1911,
+     "areas": []
+    },
+    {
+     "flag": 1912,
+     "areas": []
+    },
+    {
+     "flag": 1913,
+     "areas": []
+    },
+    {
+     "flag": 1914,
+     "areas": []
+    },
+    {
+     "flag": 1915,
+     "areas": []
+    },
+    {
+     "flag": 1916,
+     "areas": []
+    },
+    {
+     "flag": 1919,
+     "areas": []
+    },
+    {
+     "flag": 1920,
+     "areas": []
+    },
+    {
+     "flag": 1921,
+     "areas": []
+    },
+    {
+     "flag": 1922,
+     "areas": []
+    },
+    {
+     "flag": 1923,
+     "areas": []
+    },
+    {
+     "flag": 1924,
+     "areas": []
+    },
+    {
+     "flag": 1925,
+     "areas": []
+    },
+    {
+     "flag": 1926,
+     "areas": []
+    },
+    {
+     "flag": 1927,
+     "areas": []
+    },
+    {
+     "flag": 1928,
+     "areas": []
+    },
+    {
+     "flag": 1933,
+     "areas": []
+    },
+    {
+     "flag": 1934,
+     "areas": []
+    },
+    {
+     "flag": 1935,
+     "areas": []
+    },
+    {
+     "flag": 1936,
+     "areas": []
+    },
+    {
+     "flag": 1937,
+     "areas": []
+    },
+    {
+     "flag": 1938,
+     "areas": []
+    },
+    {
+     "flag": 1939,
+     "areas": []
+    },
+    {
+     "flag": 1940,
+     "areas": []
+    },
+    {
+     "flag": 1941,
+     "areas": []
+    },
+    {
+     "flag": 1942,
+     "areas": []
+    },
+    {
+     "flag": 1943,
+     "areas": []
+    },
+    {
+     "flag": 1944,
+     "areas": []
+    },
+    {
+     "flag": 1945,
+     "areas": []
+    },
+    {
+     "flag": 1946,
+     "areas": []
+    },
+    {
+     "flag": 1947,
+     "areas": []
+    },
+    {
+     "flag": 1948,
+     "areas": []
+    },
+    {
+     "flag": 1949,
+     "areas": []
+    },
+    {
+     "flag": 1950,
+     "areas": []
+    },
+    {
+     "flag": 1951,
+     "areas": []
+    },
+    {
+     "flag": 1952,
+     "areas": []
+    },
+    {
+     "flag": 1953,
+     "areas": []
+    },
+    {
+     "flag": 1954,
+     "areas": []
+    },
+    {
+     "flag": 1955,
+     "areas": []
+    },
+    {
+     "flag": 1956,
+     "areas": []
+    },
+    {
+     "flag": 1957,
+     "areas": []
+    },
+    {
+     "flag": 1958,
+     "areas": []
+    },
+    {
+     "flag": 1959,
+     "areas": []
+    },
+    {
+     "flag": 1960,
+     "areas": []
+    },
+    {
+     "flag": 1961,
+     "areas": []
+    },
+    {
+     "flag": 1962,
+     "areas": []
+    },
+    {
+     "flag": 1963,
+     "areas": []
+    },
+    {
+     "flag": 1964,
+     "areas": []
+    },
+    {
+     "flag": 1965,
+     "areas": []
+    },
+    {
+     "flag": 1966,
+     "areas": []
+    },
+    {
+     "flag": 1967,
+     "areas": []
+    },
+    {
+     "flag": 1968,
+     "areas": []
+    },
+    {
+     "flag": 1969,
+     "areas": []
+    },
+    {
+     "flag": 1970,
+     "areas": []
+    },
+    {
+     "flag": 1971,
+     "areas": []
+    },
+    {
+     "flag": 1972,
+     "areas": []
+    },
+    {
+     "flag": 1973,
+     "areas": []
+    },
+    {
+     "flag": 1974,
+     "areas": []
+    },
+    {
+     "flag": 1975,
+     "areas": []
+    },
+    {
+     "flag": 1976,
+     "areas": []
+    },
+    {
+     "flag": 1977,
+     "areas": []
+    },
+    {
+     "flag": 1978,
+     "areas": []
+    },
+    {
+     "flag": 1979,
+     "areas": []
+    },
+    {
+     "flag": 1980,
+     "areas": []
+    },
+    {
+     "flag": 1981,
+     "areas": []
+    },
+    {
+     "flag": 1982,
+     "areas": []
+    },
+    {
+     "flag": 1983,
+     "areas": []
+    },
+    {
+     "flag": 1984,
+     "areas": []
+    },
+    {
+     "flag": 1985,
+     "areas": []
+    },
+    {
+     "flag": 1986,
+     "areas": []
+    },
+    {
+     "flag": 1987,
+     "areas": []
+    },
+    {
+     "flag": 1988,
+     "areas": []
+    },
+    {
+     "flag": 1989,
+     "areas": []
+    },
+    {
+     "flag": 1990,
+     "areas": []
+    },
+    {
+     "flag": 1991,
+     "areas": []
+    },
+    {
+     "flag": 1992,
+     "areas": []
+    },
+    {
+     "flag": 1994,
+     "areas": []
+    },
+    {
+     "flag": 1996,
+     "areas": []
+    },
+    {
+     "flag": 1997,
+     "areas": []
+    },
+    {
+     "flag": 1998,
+     "areas": []
+    },
+    {
+     "flag": 1999,
+     "areas": []
+    },
+    {
+     "flag": 2000,
+     "areas": []
+    },
+    {
+     "flag": 2001,
+     "areas": []
+    },
+    {
+     "flag": 2002,
+     "areas": []
+    },
+    {
+     "flag": 2003,
+     "areas": []
+    },
+    {
+     "flag": 2004,
+     "areas": []
+    },
+    {
+     "flag": 2005,
+     "areas": []
+    },
+    {
+     "flag": 2006,
+     "areas": []
+    },
+    {
+     "flag": 2007,
+     "areas": []
+    },
+    {
+     "flag": 2008,
+     "areas": []
+    },
+    {
+     "flag": 2009,
+     "areas": []
+    },
+    {
+     "flag": 2010,
+     "areas": []
+    },
+    {
+     "flag": 2011,
+     "areas": []
+    },
+    {
+     "flag": 2012,
+     "areas": []
+    },
+    {
+     "flag": 2014,
+     "areas": []
+    },
+    {
+     "flag": 2015,
+     "areas": []
+    },
+    {
+     "flag": 2016,
+     "areas": []
+    },
+    {
+     "flag": 2017,
+     "areas": []
+    },
+    {
+     "flag": 2018,
+     "areas": []
+    },
+    {
+     "flag": 2019,
+     "areas": []
+    },
+    {
+     "flag": 2022,
+     "areas": []
+    },
+    {
+     "flag": 2023,
+     "areas": []
+    },
+    {
+     "flag": 2024,
+     "areas": []
+    },
+    {
+     "flag": 2025,
+     "areas": []
+    },
+    {
+     "flag": 2026,
+     "areas": []
+    },
+    {
+     "flag": 2027,
+     "areas": []
+    },
+    {
+     "flag": 2028,
+     "areas": []
+    },
+    {
+     "flag": 2029,
+     "areas": []
+    },
+    {
+     "flag": 2030,
+     "areas": []
+    },
+    {
+     "flag": 2031,
+     "areas": []
+    },
+    {
+     "flag": 2032,
+     "areas": []
+    },
+    {
+     "flag": 2033,
+     "areas": []
+    },
+    {
+     "flag": 2036,
+     "areas": []
+    },
+    {
+     "flag": 2038,
+     "areas": []
+    },
+    {
+     "flag": 2041,
+     "areas": []
+    },
+    {
+     "flag": 2044,
+     "areas": []
+    },
+    {
+     "flag": 2046,
+     "areas": []
+    },
+    {
+     "flag": 2047,
+     "areas": []
+    },
+    {
+     "flag": 2048,
+     "areas": []
+    },
+    {
+     "flag": 2049,
+     "areas": []
+    },
+    {
+     "flag": 2050,
+     "areas": []
+    },
+    {
+     "flag": 2051,
+     "areas": []
+    },
+    {
+     "flag": 2052,
+     "areas": []
+    },
+    {
+     "flag": 2053,
+     "areas": []
+    },
+    {
+     "flag": 2054,
+     "areas": []
+    },
+    {
+     "flag": 2057,
+     "areas": []
+    },
+    {
+     "flag": 2058,
+     "areas": []
+    },
+    {
+     "flag": 2059,
+     "areas": []
+    },
+    {
+     "flag": 2060,
+     "areas": []
+    },
+    {
+     "flag": 2063,
+     "areas": []
+    },
+    {
+     "flag": 2064,
+     "areas": []
+    },
+    {
+     "flag": 2065,
+     "areas": []
+    },
+    {
+     "flag": 2066,
+     "areas": []
+    },
+    {
+     "flag": 2068,
+     "areas": []
+    },
+    {
+     "flag": 2069,
+     "areas": []
+    },
+    {
+     "flag": 2070,
+     "areas": []
+    },
+    {
+     "flag": 2071,
+     "areas": []
+    },
+    {
+     "flag": 2072,
+     "areas": []
+    },
+    {
+     "flag": 2073,
+     "areas": []
+    },
+    {
+     "flag": 2074,
+     "areas": []
+    },
+    {
+     "flag": 2075,
+     "areas": []
+    },
+    {
+     "flag": 2076,
+     "areas": []
+    },
+    {
+     "flag": 2078,
+     "areas": []
+    },
+    {
+     "flag": 2079,
+     "areas": []
+    },
+    {
+     "flag": 2080,
+     "areas": []
+    },
+    {
+     "flag": 2081,
+     "areas": []
+    },
+    {
+     "flag": 2082,
+     "areas": []
+    },
+    {
+     "flag": 2083,
+     "areas": []
+    },
+    {
+     "flag": 2084,
+     "areas": []
+    },
+    {
+     "flag": 2086,
+     "areas": []
+    },
+    {
+     "flag": 2087,
+     "areas": []
+    },
+    {
+     "flag": 2089,
+     "areas": []
+    },
+    {
+     "flag": 2090,
+     "areas": []
+    },
+    {
+     "flag": 2091,
+     "areas": []
+    },
+    {
+     "flag": 2092,
+     "areas": []
+    },
+    {
+     "flag": 2093,
+     "areas": []
+    },
+    {
+     "flag": 2094,
+     "areas": []
+    },
+    {
+     "flag": 2095,
+     "areas": []
+    },
+    {
+     "flag": 2096,
+     "areas": []
+    },
+    {
+     "flag": 2097,
+     "areas": []
+    },
+    {
+     "flag": 2098,
+     "areas": []
+    },
+    {
+     "flag": 2099,
+     "areas": []
+    },
+    {
+     "flag": 2100,
+     "areas": []
+    },
+    {
+     "flag": 2101,
+     "areas": []
+    },
+    {
+     "flag": 2102,
+     "areas": []
+    },
+    {
+     "flag": 2103,
+     "areas": []
+    },
+    {
+     "flag": 2105,
+     "areas": []
+    },
+    {
+     "flag": 2106,
+     "areas": []
+    },
+    {
+     "flag": 2107,
+     "areas": []
+    },
+    {
+     "flag": 2108,
+     "areas": []
+    },
+    {
+     "flag": 2109,
+     "areas": []
+    },
+    {
+     "flag": 2110,
+     "areas": []
+    },
+    {
+     "flag": 2111,
+     "areas": []
+    },
+    {
+     "flag": 2112,
+     "areas": []
+    },
+    {
+     "flag": 2114,
+     "areas": []
+    },
+    {
+     "flag": 2115,
+     "areas": []
+    },
+    {
+     "flag": 2116,
+     "areas": []
+    },
+    {
+     "flag": 2117,
+     "areas": []
+    },
+    {
+     "flag": 2118,
+     "areas": []
+    },
+    {
+     "flag": 2119,
+     "areas": []
+    },
+    {
+     "flag": 2120,
+     "areas": []
+    },
+    {
+     "flag": 2121,
+     "areas": []
+    },
+    {
+     "flag": 2122,
+     "areas": []
+    },
+    {
+     "flag": 2124,
+     "areas": []
+    },
+    {
+     "flag": 2125,
+     "areas": []
+    },
+    {
+     "flag": 2126,
+     "areas": []
+    },
+    {
+     "flag": 2127,
+     "areas": []
+    },
+    {
+     "flag": 2128,
+     "areas": []
+    },
+    {
+     "flag": 2129,
+     "areas": []
+    },
+    {
+     "flag": 2130,
+     "areas": []
+    },
+    {
+     "flag": 2131,
+     "areas": []
+    },
+    {
+     "flag": 2132,
+     "areas": []
+    },
+    {
+     "flag": 2136,
+     "areas": []
+    },
+    {
+     "flag": 2137,
+     "areas": []
+    },
+    {
+     "flag": 2138,
+     "areas": []
+    },
+    {
+     "flag": 2139,
+     "areas": []
+    },
+    {
+     "flag": 2140,
+     "areas": []
+    },
+    {
+     "flag": 2141,
+     "areas": []
+    },
+    {
+     "flag": 2142,
+     "areas": []
+    },
+    {
+     "flag": 2144,
+     "areas": []
+    },
+    {
+     "flag": 2145,
+     "areas": []
+    },
+    {
+     "flag": 2146,
+     "areas": []
+    },
+    {
+     "flag": 2147,
+     "areas": []
+    },
+    {
+     "flag": 2148,
+     "areas": []
+    },
+    {
+     "flag": 2149,
+     "areas": []
+    },
+    {
+     "flag": 2150,
+     "areas": []
+    },
+    {
+     "flag": 2151,
+     "areas": []
+    },
+    {
+     "flag": 2152,
+     "areas": []
+    },
+    {
+     "flag": 2153,
+     "areas": []
+    },
+    {
+     "flag": 2154,
+     "areas": []
+    },
+    {
+     "flag": 2155,
+     "areas": []
+    },
+    {
+     "flag": 2156,
+     "areas": []
+    },
+    {
+     "flag": 2157,
+     "areas": []
+    },
+    {
+     "flag": 2158,
+     "areas": []
+    },
+    {
+     "flag": 2159,
+     "areas": []
+    },
+    {
+     "flag": 2162,
+     "areas": []
+    },
+    {
+     "flag": 2163,
+     "areas": []
+    },
+    {
+     "flag": 2164,
+     "areas": []
+    },
+    {
+     "flag": 2165,
+     "areas": []
+    },
+    {
+     "flag": 2166,
+     "areas": []
+    },
+    {
+     "flag": 2167,
+     "areas": []
+    },
+    {
+     "flag": 2168,
+     "areas": []
+    },
+    {
+     "flag": 2169,
+     "areas": []
+    },
+    {
+     "flag": 2170,
+     "areas": []
+    },
+    {
+     "flag": 2171,
+     "areas": []
+    },
+    {
+     "flag": 2172,
+     "areas": []
+    },
+    {
+     "flag": 2175,
+     "areas": []
+    },
+    {
+     "flag": 2176,
+     "areas": []
+    },
+    {
+     "flag": 2177,
+     "areas": []
+    },
+    {
+     "flag": 2178,
+     "areas": []
+    },
+    {
+     "flag": 2179,
+     "areas": []
+    },
+    {
+     "flag": 2183,
+     "areas": []
+    },
+    {
+     "flag": 2184,
+     "areas": []
+    },
+    {
+     "flag": 2185,
+     "areas": []
+    },
+    {
+     "flag": 2186,
+     "areas": []
+    },
+    {
+     "flag": 2188,
+     "areas": []
+    },
+    {
+     "flag": 2190,
+     "areas": []
+    },
+    {
+     "flag": 2191,
+     "areas": []
+    },
+    {
+     "flag": 2194,
+     "areas": []
+    },
+    {
+     "flag": 2198,
+     "areas": []
+    },
+    {
+     "flag": 2199,
+     "areas": []
+    },
+    {
+     "flag": 2200,
+     "areas": []
+    },
+    {
+     "flag": 2201,
+     "areas": []
+    },
+    {
+     "flag": 2202,
+     "areas": []
+    },
+    {
+     "flag": 2204,
+     "areas": []
+    },
+    {
+     "flag": 2205,
+     "areas": []
+    },
+    {
+     "flag": 2206,
+     "areas": []
+    },
+    {
+     "flag": 2207,
+     "areas": []
+    },
+    {
+     "flag": 2208,
+     "areas": []
+    },
+    {
+     "flag": 2209,
+     "areas": []
+    },
+    {
+     "flag": 2210,
+     "areas": []
+    },
+    {
+     "flag": 2211,
+     "areas": []
+    },
+    {
+     "flag": 2212,
+     "areas": []
+    },
+    {
+     "flag": 2213,
+     "areas": []
+    },
+    {
+     "flag": 2214,
+     "areas": []
+    },
+    {
+     "flag": 2215,
+     "areas": []
+    },
+    {
+     "flag": 2217,
+     "areas": []
+    },
+    {
+     "flag": 2218,
+     "areas": []
+    },
+    {
+     "flag": 2220,
+     "areas": []
+    },
+    {
+     "flag": 2221,
+     "areas": []
+    },
+    {
+     "flag": 2222,
+     "areas": []
+    },
+    {
+     "flag": 2223,
+     "areas": []
+    },
+    {
+     "flag": 2224,
+     "areas": []
+    },
+    {
+     "flag": 2225,
+     "areas": []
+    },
+    {
+     "flag": 2226,
+     "areas": []
+    },
+    {
+     "flag": 2227,
+     "areas": []
+    },
+    {
+     "flag": 2228,
+     "areas": []
+    },
+    {
+     "flag": 2236,
+     "areas": []
+    },
+    {
+     "flag": 2237,
+     "areas": []
+    },
+    {
+     "flag": 2238,
+     "areas": []
+    },
+    {
+     "flag": 2239,
+     "areas": []
+    },
+    {
+     "flag": 2240,
+     "areas": []
+    },
+    {
+     "flag": 2241,
+     "areas": []
+    },
+    {
+     "flag": 2242,
+     "areas": []
+    },
+    {
+     "flag": 2243,
+     "areas": []
+    },
+    {
+     "flag": 2250,
+     "areas": []
+    },
+    {
+     "flag": 2251,
+     "areas": []
+    },
+    {
+     "flag": 2253,
+     "areas": []
+    },
+    {
+     "flag": 2255,
+     "areas": []
+    },
+    {
+     "flag": 2256,
+     "areas": []
+    },
+    {
+     "flag": 2259,
+     "areas": []
+    },
+    {
+     "flag": 2260,
+     "areas": []
+    },
+    {
+     "flag": 2261,
+     "areas": []
+    },
+    {
+     "flag": 2262,
+     "areas": []
+    },
+    {
+     "flag": 2263,
+     "areas": []
+    },
+    {
+     "flag": 2264,
+     "areas": []
+    },
+    {
+     "flag": 2267,
+     "areas": []
+    },
+    {
+     "flag": 2268,
+     "areas": []
+    },
+    {
+     "flag": 2270,
+     "areas": []
+    },
+    {
+     "flag": 2272,
+     "areas": []
+    },
+    {
+     "flag": 2275,
+     "areas": []
+    },
+    {
+     "flag": 2276,
+     "areas": []
+    },
+    {
+     "flag": 2278,
+     "areas": []
+    },
+    {
+     "flag": 2294,
+     "areas": []
+    },
+    {
+     "flag": 2295,
+     "areas": []
+    },
+    {
+     "flag": 2296,
+     "areas": []
+    },
+    {
+     "flag": 2297,
+     "areas": []
+    },
+    {
+     "flag": 2298,
+     "areas": []
+    },
+    {
+     "flag": 2299,
+     "areas": []
+    },
+    {
+     "flag": 2300,
+     "areas": []
+    },
+    {
+     "flag": 2301,
+     "areas": []
+    },
+    {
+     "flag": 2302,
+     "areas": []
+    },
+    {
+     "flag": 2303,
+     "areas": []
+    },
+    {
+     "flag": 2304,
+     "areas": []
+    },
+    {
+     "flag": 2305,
+     "areas": []
+    },
+    {
+     "flag": 2306,
+     "areas": []
+    },
+    {
+     "flag": 2307,
+     "areas": []
+    },
+    {
+     "flag": 2308,
+     "areas": []
+    },
+    {
+     "flag": 2310,
+     "areas": []
+    },
+    {
+     "flag": 2311,
+     "areas": []
+    },
+    {
+     "flag": 2315,
+     "areas": []
+    },
+    {
+     "flag": 2322,
+     "areas": []
+    },
+    {
+     "flag": 2334,
+     "areas": []
+    },
+    {
+     "flag": 2335,
+     "areas": []
+    },
+    {
+     "flag": 2338,
+     "areas": []
+    },
+    {
+     "flag": 2347,
+     "areas": []
+    },
+    {
+     "flag": 4448,
+     "areas": []
+    },
+    {
+     "flag": 4449,
+     "areas": []
+    },
+    {
+     "flag": 4450,
+     "areas": []
+    },
+    {
+     "flag": 4453,
+     "areas": []
+    },
+    {
+     "flag": 4454,
+     "areas": []
+    },
+    {
+     "flag": 4455,
+     "areas": []
+    },
+    {
+     "flag": 4456,
+     "areas": []
+    },
+    {
+     "flag": 4457,
+     "areas": []
+    },
+    {
+     "flag": 4458,
+     "areas": []
+    },
+    {
+     "flag": 4459,
+     "areas": []
+    },
+    {
+     "flag": 4460,
+     "areas": []
+    },
+    {
+     "flag": 4461,
+     "areas": []
+    },
+    {
+     "flag": 4462,
+     "areas": []
+    },
+    {
+     "flag": 4463,
+     "areas": []
+    },
+    {
+     "flag": 4464,
+     "areas": []
+    },
+    {
+     "flag": 4465,
+     "areas": []
+    },
+    {
+     "flag": 4466,
+     "areas": []
+    },
+    {
+     "flag": 4467,
+     "areas": []
+    },
+    {
+     "flag": 4468,
+     "areas": []
+    },
+    {
+     "flag": 4469,
+     "areas": []
+    },
+    {
+     "flag": 4470,
+     "areas": []
+    },
+    {
+     "flag": 4471,
+     "areas": []
+    },
+    {
+     "flag": 4472,
+     "areas": []
+    },
+    {
+     "flag": 4473,
+     "areas": []
+    },
+    {
+     "flag": 4474,
+     "areas": []
+    },
+    {
+     "flag": 4475,
+     "areas": []
+    },
+    {
+     "flag": 4476,
+     "areas": []
+    },
+    {
+     "flag": 4477,
+     "areas": []
+    },
+    {
+     "flag": 4478,
+     "areas": []
+    },
+    {
+     "flag": 4479,
+     "areas": []
+    },
+    {
+     "flag": 4480,
+     "areas": []
+    },
+    {
+     "flag": 4481,
+     "areas": []
+    },
+    {
+     "flag": 4482,
+     "areas": []
+    },
+    {
+     "flag": 4483,
+     "areas": []
+    },
+    {
+     "flag": 4484,
+     "areas": []
+    },
+    {
+     "flag": 4485,
+     "areas": []
+    },
+    {
+     "flag": 4486,
+     "areas": []
+    },
+    {
+     "flag": 4487,
+     "areas": []
+    },
+    {
+     "flag": 4488,
+     "areas": []
+    },
+    {
+     "flag": 4489,
+     "areas": []
+    },
+    {
+     "flag": 4490,
+     "areas": []
+    },
+    {
+     "flag": 4491,
+     "areas": []
+    },
+    {
+     "flag": 4492,
+     "areas": []
+    },
+    {
+     "flag": 4493,
+     "areas": []
+    },
+    {
+     "flag": 4494,
+     "areas": []
+    },
+    {
+     "flag": 4495,
+     "areas": []
+    },
+    {
+     "flag": 4496,
+     "areas": []
+    },
+    {
+     "flag": 4497,
+     "areas": []
+    },
+    {
+     "flag": 4498,
+     "areas": []
+    },
+    {
+     "flag": 4499,
+     "areas": []
+    },
+    {
+     "flag": 4500,
+     "areas": []
+    },
+    {
+     "flag": 4501,
+     "areas": []
+    },
+    {
+     "flag": 4502,
+     "areas": []
+    },
+    {
+     "flag": 4503,
+     "areas": []
+    },
+    {
+     "flag": 4504,
+     "areas": []
+    },
+    {
+     "flag": 4505,
+     "areas": []
+    },
+    {
+     "flag": 4506,
+     "areas": []
+    },
+    {
+     "flag": 4507,
+     "areas": []
+    },
+    {
+     "flag": 4508,
+     "areas": []
+    },
+    {
+     "flag": 4509,
+     "areas": []
+    },
+    {
+     "flag": 4510,
+     "areas": []
+    },
+    {
+     "flag": 4511,
+     "areas": []
+    },
+    {
+     "flag": 4512,
+     "areas": []
+    },
+    {
+     "flag": 4513,
+     "areas": []
+    },
+    {
+     "flag": 4514,
+     "areas": []
+    },
+    {
+     "flag": 4515,
+     "areas": []
+    },
+    {
+     "flag": 4516,
+     "areas": []
+    },
+    {
+     "flag": 4517,
+     "areas": []
+    },
+    {
+     "flag": 4518,
+     "areas": []
+    },
+    {
+     "flag": 4519,
+     "areas": []
+    },
+    {
+     "flag": 4520,
+     "areas": []
+    },
+    {
+     "flag": 4521,
+     "areas": []
+    },
+    {
+     "flag": 4522,
+     "areas": []
+    },
+    {
+     "flag": 4523,
+     "areas": []
+    },
+    {
+     "flag": 4524,
+     "areas": []
     }
    ],
    "flags_set": 1336,
@@ -8078,6 +13821,265 @@
      "set": false
     }
    ],
+   "variable_areas": {
+    "halfwords": {
+     "1": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ],
+     "2": [],
+     "3": [
+      "Unnamed area"
+     ],
+     "5": [],
+     "6": [],
+     "7": [
+      "Unnamed area"
+     ],
+     "8": [],
+     "9": [],
+     "10": [],
+     "11": [],
+     "12": [],
+     "13": [],
+     "14": [],
+     "16": [],
+     "17": [],
+     "18": [],
+     "19": []
+    },
+    "bytes": {
+     "0": [
+      "Beanbean Castle Town",
+      "Hoohoo Mountain Hoohooros Gate",
+      "Hoohoo Village",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "Unnamed area"
+     ],
+     "2": [
+      "Beanbean Castle Sewers"
+     ],
+     "7": [
+      "Beanbean Castle"
+     ],
+     "8": [
+      "Beanbean Castle"
+     ],
+     "9": [
+      "Beanbean Airport",
+      "Beanbean Airport Tarmac"
+     ],
+     "10": [
+      "Beanbean Airport",
+      "Beanbean Airport Tarmac",
+      "Beanbean Castle",
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola",
+      "Gwarhar Lagoon",
+      "Little Fungitown",
+      "Little Fungitown Embassy",
+      "Oho Ocean Seabed",
+      "SE Beanbean",
+      "Seabed Near S.S. Chuckola",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Teehee Valley",
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Basement",
+      "Yoshi Theater Lobby"
+     ],
+     "12": [
+      "Unnamed area",
+      "Yoshi Theater Lobby"
+     ],
+     "14": [
+      "East Beanbean",
+      "Koopa Cruiser Hold #2",
+      "NW Beanbean",
+      "North Beanbean",
+      "SW Beanbean",
+      "South Beanbean",
+      "West Beanbean",
+      "Yoshi Theater Lobby"
+     ],
+     "15": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola",
+      "Gwarhar Lagoon",
+      "SE Beanbean",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Unnamed area"
+     ],
+     "27": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ],
+     "28": [],
+     "29": [],
+     "30": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ],
+     "32": [
+      "Unnamed area"
+     ],
+     "33": [
+      "Unnamed area"
+     ],
+     "41": [
+      "Unnamed area"
+     ],
+     "42": [
+      "Unnamed area"
+     ],
+     "43": [
+      "Repaired Koopa Cruiser",
+      "Unnamed area"
+     ],
+     "45": [
+      "Bowser's Castle"
+     ],
+     "46": [
+      "Oho Oasis"
+     ],
+     "47": [
+      "Beanbean Airport"
+     ],
+     "48": [
+      "Beanbean Castle",
+      "Guffawha Ruins Exit",
+      "Little Fungitown",
+      "Teehee Valley",
+      "Teehee Valley Entrance",
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ],
+     "49": [
+      "East Beanbean",
+      "Guffawha Ruins Exit",
+      "Gwarhar Lagoon",
+      "Gwarhar Lagoon Cross Beach",
+      "Gwarhar Lagoon Stone Bridge",
+      "Little Fungitown",
+      "NE Beanbean",
+      "Oho Oasis",
+      "Oho Ocean",
+      "Oho Ocean Seabed",
+      "Seabed Near S.S. Chuckola",
+      "Teehee Valley Entrance",
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ],
+     "50": [
+      "Guffawha Ruins Exit",
+      "Little Fungitown",
+      "Teehee Valley",
+      "Teehee Valley Entrance",
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ],
+     "51": [
+      "Hoohoo Mountain Hoohooros Gate",
+      "Joke's End",
+      "Little Fungitown",
+      "S.S. Chuckola Below Decks",
+      "Stardust Fields",
+      "Unnamed area"
+     ],
+     "52": [
+      "Beanbean Airport",
+      "Beanbean Airport Tarmac",
+      "Beanbean Castle",
+      "Little Fungitown",
+      "Little Fungitown Embassy",
+      "Teehee Valley",
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Basement"
+     ],
+     "56": [
+      "Beanbean Castle",
+      "Beanbean Castle Sewers",
+      "Beanbean Castle Town",
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola",
+      "Guffawha Ruins",
+      "Guffawha Ruins Exit",
+      "Gwarhar Lagoon",
+      "Hoohoo Mountain Summit",
+      "Hoohoo Village",
+      "Little Fungitown",
+      "NE Beanbean",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "SE Beanbean",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Teehee Valley Entrance",
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ],
+     "64": [
+      "Little Fungitown"
+     ],
+     "65": [
+      "Gwarhar Lagoon Stone Bridge"
+     ],
+     "66": [
+      "Bowser's Castle"
+     ],
+     "68": [
+      "Unnamed area"
+     ],
+     "69": [
+      "Bowser's Castle"
+     ],
+     "70": [
+      "North Beanbean",
+      "Oho Ocean"
+     ],
+     "71": [
+      "Joke's End"
+     ],
+     "72": [
+      "S.S. Chuckola"
+     ],
+     "73": [
+      "Joke's End"
+     ],
+     "74": [
+      "Woohoo Hooniversity Corridor"
+     ],
+     "84": [
+      "Yoshi Theater Lobby"
+     ],
+     "85": [
+      "Beanbean Airport",
+      "Beanbean Airport Tarmac",
+      "Beanbean Castle",
+      "Beanbean Castle Sewers",
+      "Beanbean Castle Town",
+      "Guffawha Ruins",
+      "Guffawha Ruins Exit",
+      "Hoohoo Village",
+      "Little Fungitown",
+      "Little Fungitown Embassy",
+      "NE Beanbean",
+      "NW Beanbean",
+      "Teehee Valley",
+      "Teehee Valley Entrance",
+      "Teehee Valley Fungitown Side",
+      "Teehee Valley Underground",
+      "Unnamed area",
+      "Woohoo Hooniversity",
+      "Woohoo Hooniversity Basement"
+     ],
+     "256": [],
+     "257": []
+    }
+   },
    "variables": {
     "halfwords": {
      "1": 6,
@@ -13988,251 +19990,933 @@
    "events": [
     {
      "name": "Beanbean Outskirts Farm Room Mole Reward 1",
-     "set": false
+     "set": false,
+     "areas": [
+      "NE Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Farm Room Mole Reward 2",
-     "set": false
+     "set": false,
+     "areas": [
+      "NE Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Thunderhand Mole",
-     "set": false
+     "set": false,
+     "areas": [
+      "North Beanbean",
+      "Oho Ocean"
+     ]
     },
     {
      "name": "Hoohoo Village Hammers",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town",
+      "Hoohoo Village",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Outskirts NE Solo Mario Mole 1",
-     "set": false
+     "set": false,
+     "areas": [
+      "North Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts NE Solo Mario Mole 2",
-     "set": false
+     "set": false,
+     "areas": [
+      "North Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Super Hammer Upgrade",
-     "set": false
+     "set": false,
+     "areas": [
+      "East Beanbean",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Outskirts Ultra Hammer Upgrade",
-     "set": false
+     "set": false,
+     "areas": [
+      "East Beanbean",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Hoohoo Mountain Peasley's Rose",
-     "set": false
+     "set": false,
+     "areas": [
+      "Hoohoo Mountain Summit",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Outskirts Solo Luigi Cave Mole",
-     "set": false
+     "set": false,
+     "areas": [
+      "NW Beanbean"
+     ]
     },
     {
      "name": "Hoohoo Village Mole Behind Turtle",
-     "set": false
+     "set": false,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
     },
     {
      "name": "Beanbean Outskirts Bean Fruit 7",
-     "set": false
+     "set": false,
+     "areas": [
+      "South Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Secret Scroll 1",
-     "set": false
+     "set": false,
+     "areas": [
+      "East Beanbean"
+     ]
     },
     {
      "name": "Beanbean Outskirts Secret Scroll 2",
-     "set": false
+     "set": false,
+     "areas": [
+      "East Beanbean"
+     ]
     },
     {
      "name": "S.S. Chuckola Membership Card",
-     "set": false
+     "set": false,
+     "areas": [
+      "S.S. Chuckola Below Decks"
+     ]
     },
     {
      "name": "Hoohoo Mountain Base Mole Near Teehee Valley",
-     "set": false
+     "set": false,
+     "areas": [
+      "Guffawha Ruins Area",
+      "North Beanbean"
+     ]
     },
     {
      "name": "Harhall's Pants",
-     "set": false
+     "set": false,
+     "areas": [
+      "SE Beanbean",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanstar Piece Harhall",
-     "set": false
+     "set": false,
+     "areas": [
+      "SE Beanbean",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Outskirts Boostatue Mole",
-     "set": false
+     "set": false,
+     "areas": [
+      "North Beanbean"
+     ]
     },
     {
      "name": "Chateau Red Goblet",
-     "set": false
+     "set": false,
+     "areas": [
+      "Chateau de Chucklehuck"
+     ]
     },
     {
      "name": "Chateau Green Goblet",
-     "set": false
+     "set": false,
+     "areas": [
+      "Chateau de Chucklehuck"
+     ]
     },
     {
      "name": "Chucklehuck Woods Red Chuckola Fruit",
-     "set": false
+     "set": false,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Chucklehuck Woods Purple Chuckola Fruit",
-     "set": false
+     "set": false,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Chucklehuck Woods White Chuckola Fruit",
-     "set": false
+     "set": false,
+     "areas": [
+      "Chucklehuck Woods",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 1",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 2",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 3",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 4",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet 5",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanlet Reward",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 1",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 2",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 3",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 4",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 5",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 6",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Coffee Shop Brew Reward 7",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Castle Peach's Extra Dress",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanbean Castle Fake Beanstar",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Beanstar Piece Winkle Area",
-     "set": false
+     "set": false,
+     "areas": [
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola"
+     ]
     },
     {
      "name": "Beanbean Castle Beanbean Brooch",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle",
+      "Beanbean Castle Sewers",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Surf Minigame",
-     "set": false
+     "set": false,
+     "areas": [
+      "Unnamed area"
+     ]
     },
     {
      "name": "North Ocean Whirlpool Mole",
-     "set": false
+     "set": false,
+     "areas": [
+      "Joke's End",
+      "Oho Ocean"
+     ]
     },
     {
      "name": "Gwarhar Lagoon Green Pearl Bean",
-     "set": false
+     "set": false,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
     },
     {
      "name": "Gwarhar Lagoon Red Pearl Bean",
-     "set": false
+     "set": false,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
     },
     {
      "name": "Beanstar Piece Hermie",
-     "set": false
+     "set": false,
+     "areas": [
+      "Gwarhar Lagoon",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Gwarhar Lagoon Spangle",
-     "set": false
+     "set": false,
+     "areas": [
+      "Gwarhar Lagoon",
+      "Unnamed area"
+     ]
     },
     {
      "name": "Gwarhar Lagoon Spangle Reward",
-     "set": false
+     "set": false,
+     "areas": [
+      "Gwarhar Lagoon"
+     ]
     },
     {
      "name": "Bowser's Castle Lemmy Room Mole",
-     "set": false
+     "set": false,
+     "areas": [
+      "Bowser's Castle"
+     ]
     },
     {
      "name": "Joke's End Mole Reward 1",
-     "set": false
+     "set": false,
+     "areas": [
+      "Joke's End"
+     ]
     },
     {
      "name": "Joke's End Mole Reward 2",
-     "set": false
+     "set": false,
+     "areas": [
+      "Joke's End"
+     ]
     },
     {
      "name": "Yoshi Theater Orange Yoshi",
-     "set": false
+     "set": false,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Red Yoshi",
-     "set": false
+     "set": false,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Blue Yoshi",
-     "set": false
+     "set": false,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Purple Yoshi",
-     "set": false
+     "set": false,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Green Yoshi",
-     "set": false
+     "set": false,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Azure Yoshi",
-     "set": false
+     "set": false,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Yoshi Theater Yellow Yoshi",
-     "set": false
+     "set": false,
+     "areas": [
+      "Yoshi Theater Lobby"
+     ]
     },
     {
      "name": "Beanstar Piece Yoshi Theater",
-     "set": false
+     "set": false,
+     "areas": []
     },
     {
      "name": "Oho Oasis Firebrand",
-     "set": false
+     "set": false,
+     "areas": [
+      "Oho Oasis"
+     ]
     },
     {
      "name": "Oho Oasis Thunderhand",
-     "set": false
+     "set": false,
+     "areas": [
+      "Oho Oasis"
+     ]
     },
     {
      "name": "Beanbean Castle Town Beanstone Reward",
-     "set": false
+     "set": false,
+     "areas": [
+      "Beanbean Castle Town"
+     ]
+    }
+   ],
+   "story": [
+    {
+     "flag": 2,
+     "areas": [
+      "Stardust Fields",
+      "Stardust Fields Mushroom Side",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 3,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 4,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 5,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 6,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 7,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 8,
+     "areas": [
+      "Hoohoo Village",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 12,
+     "areas": [
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 17,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 18,
+     "areas": [
+      "Stardust Fields",
+      "Stardust Fields Beanbean Side"
+     ]
+    },
+    {
+     "flag": 19,
+     "areas": [
+      "Hoohoo Village"
+     ]
+    },
+    {
+     "flag": 29,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 30,
+     "areas": [
+      "Beanbean Castle Town",
+      "Hoohoo Village",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 31,
+     "areas": [
+      "Stardust Fields",
+      "Stardust Fields Beanbean Side",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 32,
+     "areas": [
+      "Stardust Fields",
+      "Stardust Fields Beanbean Side",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 249,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 261,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 262,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 263,
+     "areas": [
+      "Stardust Fields Beanbean Side"
+     ]
+    },
+    {
+     "flag": 264,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 265,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 266,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 268,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 270,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 271,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 273,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 274,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 275,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 277,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 278,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 279,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 280,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 281,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 282,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 284,
+     "areas": [
+      "Toadtown Square",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 285,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 286,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 287,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 288,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 292,
+     "areas": [
+      "Toadtown Square"
+     ]
+    },
+    {
+     "flag": 293,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 294,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 296,
+     "areas": [
+      "Toadtown Square"
+     ]
+    },
+    {
+     "flag": 297,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 298,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 300,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 301,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 388,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 389,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 401,
+     "areas": [
+      "Koopa Cruiser Hold #1",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 500,
+     "areas": []
+    },
+    {
+     "flag": 501,
+     "areas": []
+    },
+    {
+     "flag": 513,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 514,
+     "areas": [
+      "Stardust Fields",
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 545,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 547,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 548,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 549,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 551,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 559,
+     "areas": []
+    },
+    {
+     "flag": 562,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 563,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 564,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 783,
+     "areas": [
+      "East Beanbean",
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 873,
+     "areas": [
+      "Bowser's Castle",
+      "Chucklehuck Woods",
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 874,
+     "areas": [
+      "Bowser's Castle",
+      "Chucklehuck Woods",
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 876,
+     "areas": [
+      "Bowser's Castle",
+      "Chucklehuck Woods",
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 881,
+     "areas": [
+      "Unnamed area"
+     ]
+    },
+    {
+     "flag": 946,
+     "areas": [
+      "Hoohoo Mountain Hoohooros Gate"
+     ]
+    },
+    {
+     "flag": 1002,
+     "areas": [
+      "Stardust Fields"
+     ]
+    },
+    {
+     "flag": 1539,
+     "areas": []
+    },
+    {
+     "flag": 1540,
+     "areas": []
+    },
+    {
+     "flag": 1825,
+     "areas": []
+    },
+    {
+     "flag": 1826,
+     "areas": []
+    },
+    {
+     "flag": 1829,
+     "areas": []
+    },
+    {
+     "flag": 1847,
+     "areas": []
+    },
+    {
+     "flag": 2048,
+     "areas": []
+    },
+    {
+     "flag": 2237,
+     "areas": []
     }
    ],
    "flags_set": 128,
@@ -15918,6 +22602,58 @@
      "set": false
     }
    ],
+   "variable_areas": {
+    "halfwords": {
+     "6": [],
+     "12": []
+    },
+    "bytes": {
+     "0": [
+      "Beanbean Castle Town",
+      "Hoohoo Mountain Hoohooros Gate",
+      "Hoohoo Village",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "Unnamed area"
+     ],
+     "33": [
+      "Unnamed area"
+     ],
+     "51": [
+      "Hoohoo Mountain Hoohooros Gate",
+      "Joke's End",
+      "Little Fungitown",
+      "S.S. Chuckola Below Decks",
+      "Stardust Fields",
+      "Unnamed area"
+     ],
+     "56": [
+      "Beanbean Castle",
+      "Beanbean Castle Sewers",
+      "Beanbean Castle Town",
+      "Chucklehuck Woods",
+      "Chucklehuck Woods Chuckalola",
+      "Guffawha Ruins",
+      "Guffawha Ruins Exit",
+      "Gwarhar Lagoon",
+      "Hoohoo Mountain Summit",
+      "Hoohoo Village",
+      "Little Fungitown",
+      "NE Beanbean",
+      "S.S. Chuckola",
+      "S.S. Chuckola Below Decks",
+      "S.S. Chuckola Entrance",
+      "SE Beanbean",
+      "South Beanbean",
+      "South Beanbean Harhall's Studio",
+      "Teehee Valley Entrance",
+      "Teehee Valley Underground",
+      "Unnamed area"
+     ],
+     "256": []
+    }
+   },
    "variables": {
     "halfwords": {
      "6": 4,

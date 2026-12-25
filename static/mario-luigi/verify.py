@@ -76,6 +76,13 @@ def main():
               all(b["outside"] != (0 <= b["x"] <= sizes[str(b["room"])][0]
                                    and 0 <= b["y"] - b["height"] <= sizes[str(b["room"])][1])
                   for b in one["blocks"] if str(b["room"]) in sizes))
+    # Events whose names say where they happen should be written by that area's scripts.
+    written = {e["name"]: e["areas"] for e in one["events"]}
+    for part in (" Yoshi", "Joke's End Mole", "Gwarhar Lagoon", "Oho Oasis", "Castle Town Bean"):
+        names = [n for n in written if (n.endswith(part) if part == " Yoshi" else part in n)]
+        area = part.replace(" Yoshi", "Yoshi Theater").replace(" Mole", "").replace("Castle Town Bean", "Beanbean Castle Town")
+        check(f"scripts place the {len(names)} '{part}' events there",
+              bool(names) and all(any(area in a for a in written[n]) for n in names))
     print(f"{len(failed)} failed")
     raise SystemExit(bool(failed))
 

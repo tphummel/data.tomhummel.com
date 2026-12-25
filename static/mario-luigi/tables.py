@@ -10,6 +10,8 @@ source is parsed, never run.
 import argparse, ast, json, struct
 from pathlib import Path
 
+from scripts import Scripts
+
 HERE = Path(__file__).parent
 
 
@@ -92,6 +94,12 @@ def main():
             if (rom[record + 0x12] >> 3) & 7 == 3:
                 objects.setdefault(0x960 + (u32(record + 12) >> 10 & 0xFFF), []).append(room)
     t["objects"] = objects
+    written, t["script_commands"] = Scripts(rom).writers()
+    # Flags are 0-7007; saved byte variables follow the 48 unsaved flags; halfwords come last.
+    t["writers"] = {
+        "flags": {i: sorted(r) for i, r in sorted(written.items()) if i < 7008},
+        "bytes": {i - 7056: sorted(r) for i, r in sorted(written.items()) if 7056 <= i < 7352},
+        "halfwords": {i - 7384: sorted(r) for i, r in sorted(written.items()) if i >= 7384}}
     t["levels"] = []
     for bro in range(2):
         rows = []
@@ -152,7 +160,7 @@ def main():
                    if address < 0x42F8 + 0x36C and ref in names
                    for bit in [mask.bit_length() - 1]]
     (HERE / "data/tables.json").write_text(json.dumps(t, indent=1) + "\n")
-    print({k: len(v) for k, v in t.items()})
+    print({k: v if isinstance(v, int) else len(v) for k, v in t.items()})
 
 
 if __name__ == "__main__":

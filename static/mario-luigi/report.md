@@ -406,6 +406,135 @@ Some large objects in rooms keep a flag of their own. The game's code gives thei
 | SW Beanbean | 2 of 9 |
 | NW Beanbean | 1 of 9 |
 
+### Story flags: 562 of 1031 placed
+
+Most flags have no name. Reading the game's scripts shows which areas write them, so this is where the file's story flags come from. A flag written from more than one area is counted once, under "Several areas"; the rest have no write in the scripts decoded.
+
+| Area | Flags set |
+| --- | --- |
+| Several areas | 136 |
+| Unnamed area | 68 |
+| Oho Ocean | 59 |
+| Bowser's Castle | 33 |
+| Joke's End | 29 |
+| Gwarhar Lagoon | 27 |
+| Hoohoo Mountain Hoohooros Gate | 19 |
+| Woohoo Hooniversity | 19 |
+| Beanbean Castle | 15 |
+| Chucklehuck Woods | 14 |
+| NE Beanbean | 11 |
+| Yoshi Theater Lobby | 10 |
+| Stardust Fields | 9 |
+| Oho Oasis | 9 |
+| Teehee Valley | 8 |
+| Oho Ocean Seabed | 7 |
+| East Beanbean | 7 |
+| Chateau de Chucklehuck Cellars | 6 |
+| S.S. Chuckola | 6 |
+| Beanbean Castle Sewers | 5 |
+| North Beanbean | 5 |
+| South Beanbean | 5 |
+| Chateau de Chucklehuck | 4 |
+| Beanbean Airport | 4 |
+| Hoohoo Village | 2 |
+| Chateau de Chucklehuck Hallway | 2 |
+| Beanbean Airport Entrance | 2 |
+| Chucklehuck Woods Winkle Area | 2 |
+| Joke's End Second Floor | 2 |
+| Repaired Koopa Cruiser | 2 |
+| Bowser's Castle Iggy's Room | 2 |
+| Bowser's Castle Entrance | 2 |
+| Toadtown Square | 2 |
+| NW Beanbean | 2 |
+| Little Fungitown Lift | 2 |
+| Teehee Valley Underground | 2 |
+| Guffawha Ruins | 2 |
+| Bowser's Castle Larry's Room | 2 |
+| Little Fungitown | 2 |
+| Chucklehuck Woods Tiny Hole | 1 |
+| Beanbean Airport Tarmac | 1 |
+| Joke's End Reception Room | 1 |
+| Surfing Game Island | 1 |
+| Joke's End First Floor | 1 |
+| Bowser's Castle Lemmy's Room | 1 |
+| Woohoo Hooniversity Entrance | 1 |
+| Stardust Fields Beanbean Side | 1 |
+| SW Beanbean | 1 |
+| Seabed Oho Oasis Side | 1 |
+| Beanbean Castle Town | 1 |
+| Teehee Valley Entrance | 1 |
+| Relaxation Room | 1 |
+| Bowser's Castle Roy's Room | 1 |
+| Hoohoo Mountain Watering Hole | 1 |
+| Hoohoo Mountain Descent | 1 |
+| S.S. Chuckola Below Decks | 1 |
+| Not found in the scripts | 469 |
+
+### Script variables
+
+Counters and states the scripts keep. None has a confirmed meaning; the areas are where scripts write each one.
+
+| Variable | Value | Written in |
+| --- | --- | --- |
+| Byte 0 | 15 | Beanbean Castle Town, Hoohoo Mountain Hoohooros Gate, Hoohoo Village and 4 more |
+| Byte 2 | 7 | Beanbean Castle Sewers |
+| Byte 7 | 3 | Beanbean Castle |
+| Byte 8 | 3 | Beanbean Castle |
+| Byte 9 | 31 | Beanbean Airport, Beanbean Airport Tarmac |
+| Byte 10 | 79 | Beanbean Airport, Beanbean Airport Tarmac, Beanbean Castle and 15 more |
+| Byte 12 | 7 | Unnamed area, Yoshi Theater Lobby |
+| Byte 14 | 127 | East Beanbean, Koopa Cruiser Hold #2, NW Beanbean and 5 more |
+| Byte 15 | 4 | Chucklehuck Woods, Chucklehuck Woods Chuckalola, Gwarhar Lagoon and 4 more |
+| Byte 27 | 6 | Hoohoo Mountain Hoohooros Gate |
+| Byte 28 | 1 | no write found |
+| Byte 29 | 1 | no write found |
+| Byte 30 | 1 | Hoohoo Mountain Hoohooros Gate |
+| Byte 32 | 1 | Unnamed area |
+| Byte 33 | 2 | Unnamed area |
+| Byte 41 | 3 | Unnamed area |
+| Byte 42 | 7 | Unnamed area |
+| Byte 43 | 7 | Repaired Koopa Cruiser, Unnamed area |
+| Byte 45 | 3 | Bowser's Castle |
+| Byte 46 | 3 | Oho Oasis |
+| Byte 47 | 3 | Beanbean Airport |
+| Byte 48 | 5 | Beanbean Castle, Guffawha Ruins Exit, Little Fungitown and 4 more |
+| Byte 49 | 10 | East Beanbean, Guffawha Ruins Exit, Gwarhar Lagoon and 11 more |
+| Byte 50 | 39 | Guffawha Ruins Exit, Little Fungitown, Teehee Valley and 3 more |
+| Byte 51 | 6 | Hoohoo Mountain Hoohooros Gate, Joke's End, Little Fungitown and 3 more |
+| Byte 52 | 3 | Beanbean Airport, Beanbean Airport Tarmac, Beanbean Castle and 6 more |
+| Byte 56 | 24 | Beanbean Castle, Beanbean Castle Sewers, Beanbean Castle Town and 18 more |
+| Byte 64 | 3 | Little Fungitown |
+| Byte 65 | 3 | Gwarhar Lagoon Stone Bridge |
+| Byte 66 | 1 | Bowser's Castle |
+| Byte 68 | 5 | Unnamed area |
+| Byte 69 | 4 | Bowser's Castle |
+| Byte 70 | 3 | North Beanbean, Oho Ocean |
+| Byte 71 | 3 | Joke's End |
+| Byte 72 | 3 | S.S. Chuckola |
+| Byte 73 | 3 | Joke's End |
+| Byte 74 | 3 | Woohoo Hooniversity Corridor |
+| Byte 84 | 7 | Yoshi Theater Lobby |
+| Byte 85 | 1 | Beanbean Airport, Beanbean Airport Tarmac, Beanbean Castle and 16 more |
+| Byte 256 | 10 | no write found |
+| Byte 257 | 2 | no write found |
+| Halfword 1 | 6 | Hoohoo Mountain Hoohooros Gate |
+| Halfword 2 | 1 | no write found |
+| Halfword 3 | 31 | Unnamed area |
+| Halfword 5 | 213 | no write found |
+| Halfword 6 | 4 | no write found |
+| Halfword 7 | 6 | Unnamed area |
+| Halfword 8 | 30 | no write found |
+| Halfword 9 | 31 | no write found |
+| Halfword 10 | 10 | no write found |
+| Halfword 11 | 351 | no write found |
+| Halfword 12 | 27 | no write found |
+| Halfword 13 | 277 | no write found |
+| Halfword 14 | 35 | no write found |
+| Halfword 16 | 35 | no write found |
+| Halfword 17 | 217 | no write found |
+| Halfword 18 | 26 | no write found |
+| Halfword 19 | 104 | no write found |
+
 ### Named events: 49 of 62
 
 **Done (49):** Beanbean Outskirts Farm Room Mole Reward 1, Beanbean Outskirts Farm Room Mole Reward 2, Beanbean Outskirts Thunderhand Mole, Hoohoo Village Hammers, Beanbean Outskirts NE Solo Mario Mole 1, Beanbean Outskirts NE Solo Mario Mole 2, Beanbean Outskirts Super Hammer Upgrade, Beanbean Outskirts Ultra Hammer Upgrade, Hoohoo Mountain Peasley's Rose, Beanbean Outskirts Solo Luigi Cave Mole, Beanbean Outskirts Bean Fruit 7, Beanbean Outskirts Secret Scroll 1, Beanbean Outskirts Secret Scroll 2, S.S. Chuckola Membership Card, Hoohoo Mountain Base Mole Near Teehee Valley, Beanstar Piece Harhall, Chateau Red Goblet, Chateau Green Goblet, Chucklehuck Woods Red Chuckola Fruit, Chucklehuck Woods Purple Chuckola Fruit, Chucklehuck Woods White Chuckola Fruit, Coffee Shop Brew Reward 1, Coffee Shop Brew Reward 2, Coffee Shop Brew Reward 3, Coffee Shop Brew Reward 5, Coffee Shop Brew Reward 6, Coffee Shop Brew Reward 7, Beanbean Castle Peach's Extra Dress, Beanbean Castle Fake Beanstar, Beanstar Piece Winkle Area, Beanbean Castle Beanbean Brooch, North Ocean Whirlpool Mole, Gwarhar Lagoon Green Pearl Bean, Gwarhar Lagoon Red Pearl Bean, Beanstar Piece Hermie, Gwarhar Lagoon Spangle, Gwarhar Lagoon Spangle Reward, Joke's End Mole Reward 1, Joke's End Mole Reward 2, Yoshi Theater Orange Yoshi, Yoshi Theater Red Yoshi, Yoshi Theater Blue Yoshi, Yoshi Theater Purple Yoshi, Yoshi Theater Green Yoshi, Yoshi Theater Azure Yoshi, Yoshi Theater Yellow Yoshi, Beanstar Piece Yoshi Theater, Oho Oasis Firebrand, Oho Oasis Thunderhand
@@ -591,7 +720,8 @@ Everything for this report is in one folder. The game ROM is not included.
 | `data/save.json` | Everything decoded from the save, including all 472 block and bean flags. |
 | `data/tables.json` | Item, gear, attack and place names, gear effects, level-up gains, and the block, object and event lists. |
 | `decode.py` | Save to `data/save.json`. |
-| `tables.py` | Rebuilds `data/tables.json` from your own ROM and a clone of the randomizer. |\n| `maps.py`, `maps/`, `data/maps.json` | Draws each room that still holds something, from your own ROM. |
+| `tables.py` | Rebuilds `data/tables.json` from your own ROM and a clone of the randomizer. |\n| `scripts.py` | Reads the game's scripts from your ROM to find where each flag and variable is written. |
+| `maps.py`, `maps/`, `data/maps.json` | Draws each room that still holds something, from your own ROM. |
 | `render.py` | `data/save.json` and this file to the report. |
 | `verify.py` | Checks on the decoding. |
 | `account.py`, `data/coverage.json` | What every non-blank byte of the save is. |
@@ -668,6 +798,20 @@ mean unused. Six of the rest lie outside their room's edges and get no mark on a
 Flags `0x960` upwards belong to room objects. Those of the large-object kind are listed by area; monsters
 use the same range and leave none set in this save.
 
+### Where flags are written
+
+An event script is a run of commands: an opcode byte, then arguments packed high bit first, with their
+sizes in tables at `0x3B9704` to `0x3BA4A8`. A command that returns a value names where to put it: a
+register, a flag or a variable. `scripts.py` decodes each room's script block (`0x3D7458`), follows every
+pointer to more code, and then the scripts that only object data points to, giving those the room whose
+object data holds the pointer. All 65,299 commands decode. Writes of a constant zero are left out.
+
+This says which areas write a flag, not that it was set there, or what it means. 562 of file 1's 1,031
+story flags have a write; the other 469, mostly numbered 1,792 to 2,303 and 4,448 to 4,607, do not.
+Of the 62 named events 61 have one, and where a name states a place the area agrees for the groups
+`verify.py` checks. Scripts found through object data were placed correctly in 108 of 138 cases where the
+room was already known; many of the rest may be scripts that several rooms share.
+
 ### Bros. Attacks and gear
 
 Each brother has nine ability bits, with names in a table at `0x4FE470`. Four per brother are attacks; the
@@ -683,8 +827,9 @@ recovered, as the base stat minus the table.
 
 ### Not decoded
 
-- The names of most story flags and script variables. The event scripts that set them were not parsed.
-- The counters in byte variables 64 to 74. Zeroing them changes nothing in the Bros. attack menu.
+- What most story flags and script variables mean. Scripts give the areas that write them, not names.
+- Byte variables 64 to 74 hold small counts, each written in a single area. Zeroing them changes nothing
+  in the Bros. attack menu.
 - What the "Adv" mark and the 1 to 3 selector in that menu store.
 - A few words in each brother's record.
 - The second value stored beside the Mario Bros. top score.
