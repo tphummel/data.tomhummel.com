@@ -136,7 +136,9 @@ def decode(data, tables):
                                   "seconds": round(frames / tables["frames_per_second"], 2),
                                   "beaten": frames != default,
                                   "boo": BOO_COLOURS[colour] if colour < 4 else "?",
-                                  "finish_x": word(data, 0x3F2 + 2 * i)})
+                                  "goal_x": word(data, 0x3F2 + 2 * i),
+                                  "next_frames": tables["boo_limits"][i][colour] if colour < 3 else None,
+                                  "next_boo": BOO_COLOURS[colour + 1] if colour < 3 else None})
 
     captions = [caption(data[CAPTIONS + CAPTION_SIZE * i:CAPTIONS + CAPTION_SIZE * (i + 1)])
                 for i in range(CAPTION_COUNT)]

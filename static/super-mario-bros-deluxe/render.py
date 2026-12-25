@@ -239,11 +239,16 @@ def races(doc, d):
         return
     doc.heading(2, "You vs. Boo", "boo")
     won = [r for r in d["races"] if r["beaten"]]
-    doc.para("A race on each of the first eight levels. The save keeps the best time and Boo's colour, which "
-             "changes once you beat it. " + (f"Beaten: {join(r['level'] for r in won)}." if won else "None beaten."))
-    doc.table(["Course", "Time to beat", "Frames", "Factory time", "Boo"],
+    doc.para("A race on each of the first eight levels. Boo flies to the end of the course in the best time on "
+             "record, so beating Boo is beating that time. Boo also changes colour, from white to green, pink and "
+             "black, as the best time drops under three limits. "
+             + (f"Beaten: {join(r['level'] for r in won)}." if won else "None beaten."))
+    rate = 4194304 / 70224
+    doc.table(["Course", "Time to beat", "Frames", "Factory time", "Boo", "Next colour"],
               [[r["level"], f"{r['seconds']:.2f} s" + ("" if r["beaten"] else " (factory)"), r["frames"],
-                f"{r['default_frames']}", r["boo"]] for r in d["races"]], numeric=(1, 2, 3))
+                f"{r['default_frames']}", r["boo"],
+                f"{r['next_boo']} under {r['next_frames'] / rate:.2f} s" if r["next_boo"] else ""]
+               for r in d["races"]], numeric=(1, 2, 3))
 
 
 def album(doc, d):

@@ -1,6 +1,7 @@
 /* Headless mGBA driver for Game Boy Color: reads commands from stdin.
  * usage: emu ROM SAVE < commands
  *   run N | tap KEYS [hold] [after] | shot FILE.ppm | state FILE | restore FILE
+ *   keys KEYS|NONE (stay pressed) | hold ADDR VAL (rewrite every frame) | release (let go of every held address)
  *   dump FILE (32 KiB work RAM) | peek ADDR LEN | poke ADDR BYTE
  * Build (Debian/Ubuntu, package libmgba-dev):  cc -O2 emu.c -o emu -lmgba
  * Run it on copies of the ROM and save: the game writes to the save file.
@@ -20,7 +21,14 @@ static void quiet(struct mLogger* l, int c, enum mLogLevel v, const char* f, va_
 static struct mLogger logger = { .log = quiet };
 static const char* KEYS[] = {"A","B","SELECT","START","RIGHT","LEFT","UP","DOWN","R","L"};
 
+static unsigned held_at[64], held_to[64], nheld;
+static void frame(struct mCore* core) {
+    for (unsigned i = 0; i < nheld; ++i) core->busWrite8(core, held_at[i], held_to[i]);
+    core->runFrame(core);
+}
+
 int main(int argc, char** argv) {
+    setvbuf(stdout, NULL, _IOLBF, 0);
     mLogSetDefaultLogger(&logger);
     struct mCore* core = mCoreFind(argv[1]);
     if (!core || !core->init(core)) return fprintf(stderr, "no core\n"), 1;
@@ -37,17 +45,29 @@ int main(int argc, char** argv) {
     while (fgets(line, sizeof line, stdin)) {
         int hold = 4, after = 30;
         unsigned addr, n;
-        if (sscanf(line, "%15s %899s %d %d", cmd, a, &hold, &after) < 2) continue;
+        int nf = sscanf(line, "%15s %899s %d %d", cmd, a, &hold, &after);
+        if (nf < 1 || (nf < 2 && strcmp(cmd, "release"))) continue;
         if (!strcmp(cmd, "run")) {
-            for (int i = atoi(a); i > 0; --i) core->runFrame(core);
+            for (int i = atoi(a); i > 0; --i) frame(core);
         } else if (!strcmp(cmd, "tap")) {
             uint32_t mask = 0;
             for (char* k = strtok(a, "+"); k; k = strtok(NULL, "+"))
                 for (int i = 0; i < 10; ++i) if (!strcmp(k, KEYS[i])) mask |= 1 << i;
             core->setKeys(core, mask);
-            while (hold--) core->runFrame(core);
+            while (hold--) frame(core);
             core->setKeys(core, 0);
-            while (after--) core->runFrame(core);
+            while (after--) frame(core);
+        } else if (!strcmp(cmd, "keys")) {
+            uint32_t mask = 0;
+            for (char* k = strtok(a, "+"); k; k = strtok(NULL, "+"))
+                for (int i = 0; i < 10; ++i) if (!strcmp(k, KEYS[i])) mask |= 1 << i;
+            core->setKeys(core, mask);
+        } else if (!strcmp(cmd, "hold") && sscanf(line, "%*s %x %x", &addr, &n) == 2) {
+            int i = 0;
+            while (i < nheld && held_at[i] != addr) ++i;
+            if (i < 64) held_at[i] = addr, held_to[i] = n, nheld += i == nheld;
+        } else if (!strcmp(cmd, "release")) {
+            nheld = 0;
         } else if (!strcmp(cmd, "shot")) {
             FILE* f = fopen(a, "wb");
             unsigned cw, ch;

@@ -14,8 +14,7 @@ KINDS = {"progress": "Progress and records, decoded in this report",
          "check": "Checksums, written flags and the game's name",
          "default": "Text or values the game copies from its ROM, unchanged",
          "ignored": "Written when the game saves, ignored or zeroed when it loads",
-         "unused": "Cleared or never written by the game",
-         "unknown": "Read back by the game, meaning not established"}
+         "unused": "Cleared or never written by the game"}
 
 
 def regions():
@@ -38,7 +37,7 @@ def regions():
             (0x3BC, 2, "unused", "Unlocks: unused"), (0x3BE, 1, "check", "Unlocks: written flag"),
             (0x3BF, 1, "progress", "Title screen picture"), (0x3C0, 2, "check", "Unlocks: checksum"),
             (0x3C2, 0x30, "unused", "Link error log, empty"),
-            (0x3F2, 0x10, "unknown", "You vs. Boo: player position at each record"),
+            (0x3F2, 0x10, "default", "You vs. Boo: where each course ends, which sets how fast Boo flies"),
             (0x402, 0x20, "progress", "You vs. Boo: best times and Boo colours"),
             (0x422, 3, "check", "You vs. Boo: written flag and checksum")]
     for i in range(decode.CAPTION_COUNT):

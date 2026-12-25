@@ -730,7 +730,9 @@
    "seconds": 45.74,
    "beaten": true,
    "boo": "green",
-   "finish_x": 4665
+   "goal_x": 4665,
+   "next_frames": 2467,
+   "next_boo": "pink"
   },
   {
    "level": "1-2",
@@ -739,7 +741,9 @@
    "seconds": 50.6,
    "beaten": false,
    "boo": "white",
-   "finish_x": 3897
+   "goal_x": 3897,
+   "next_frames": 2640,
+   "next_boo": "green"
   },
   {
    "level": "1-3",
@@ -748,7 +752,9 @@
    "seconds": 49.96,
    "beaten": false,
    "boo": "white",
-   "finish_x": 3865
+   "goal_x": 3865,
+   "next_frames": 2594,
+   "next_boo": "green"
   },
   {
    "level": "1-4",
@@ -757,7 +763,9 @@
    "seconds": 58.18,
    "beaten": false,
    "boo": "white",
-   "finish_x": 3524
+   "goal_x": 3524,
+   "next_frames": 2918,
+   "next_boo": "green"
   },
   {
    "level": "2-1",
@@ -766,7 +774,9 @@
    "seconds": 56.42,
    "beaten": false,
    "boo": "white",
-   "finish_x": 3929
+   "goal_x": 3929,
+   "next_frames": 3010,
+   "next_boo": "green"
   },
   {
    "level": "2-2",
@@ -775,7 +785,9 @@
    "seconds": 57.86,
    "beaten": false,
    "boo": "white",
-   "finish_x": 3977
+   "goal_x": 3977,
+   "next_frames": 3279,
+   "next_boo": "green"
   },
   {
    "level": "2-3",
@@ -784,7 +796,9 @@
    "seconds": 55.74,
    "beaten": false,
    "boo": "white",
-   "finish_x": 3929
+   "goal_x": 3929,
+   "next_frames": 2786,
+   "next_boo": "green"
   },
   {
    "level": "2-4",
@@ -793,7 +807,9 @@
    "seconds": 60.29,
    "beaten": false,
    "boo": "white",
-   "finish_x": 3788
+   "goal_x": 3788,
+   "next_frames": 3007,
+   "next_boo": "green"
   }
  ],
  "captions_edited": [

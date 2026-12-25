@@ -35,6 +35,10 @@ def consistency(d, tables):
     check("viewed pictures are all unlocked", all(a["unlocked"] or not a["viewed"] for a in d["album"]))
     cleared = {v for f in d["files"][:3] for v in f["cleared_levels"]}
     check("every level a file has cleared is open in Challenge", cleared <= set(d["unlocks"]["challenge_levels"]))
+    beaten = [sum(r["frames"] < limit for limit in tables["boo_limits"][i]) for i, r in enumerate(d["races"])]
+    check("each Boo's colour fits its best time",
+          [decode.BOO_COLOURS[n] for n in beaten] == [r["boo"] for r in d["races"]])
+    check("every course ends where the ROM says", [r["goal_x"] for r in d["races"]] == tables["race_goals"])
     check("only one caption differs from the ROM", d["captions_edited"] == [34])
 
 
@@ -49,6 +53,8 @@ def screens(d):
     c = d["challenge"]
     check("Challenge total", sum(x["score"] for x in c) == s["challenge_total"])
     check("Challenge 1-1", {k: c[0][k] for k in ("score", "target", "red_coins")} == s["challenge_level_1_1"])
+    check(f"Challenge: score, target and red coins on {len(s['challenge_levels'])} level screens",
+          {x["level"]: [x["score"], x["target"], x["red_coins"]] for x in c if x["score"]} == s["challenge_levels"])
     grid = s["challenge_grid"]
     check("red coin medals on the grid", [x["level"] for x in c if x["red_coins"] >= 5] == grid["red_coin"])
     check("score medals on the grid", [x["level"] for x in c if x["score_medal"]] == grid["score"])

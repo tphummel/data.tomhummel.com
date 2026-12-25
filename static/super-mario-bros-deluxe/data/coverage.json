@@ -4,8 +4,7 @@
   "check": "Checksums, written flags and the game's name",
   "default": "Text or values the game copies from its ROM, unchanged",
   "ignored": "Written when the game saves, ignored or zeroed when it loads",
-  "unused": "Cleared or never written by the game",
-  "unknown": "Read back by the game, meaning not established"
+  "unused": "Cleared or never written by the game"
  },
  "totals": {
   "progress": {
@@ -17,8 +16,8 @@
    "non_blank": 30
   },
   "default": {
-   "bytes": 4653,
-   "non_blank": 898
+   "bytes": 4669,
+   "non_blank": 914
   },
   "ignored": {
    "bytes": 48,
@@ -27,10 +26,6 @@
   "unused": {
    "bytes": 2817,
    "non_blank": 0
-  },
-  "unknown": {
-   "bytes": 16,
-   "non_blank": 16
   }
  },
  "regions": [
@@ -359,8 +354,8 @@
   {
    "offset": 1010,
    "length": 16,
-   "kind": "unknown",
-   "name": "You vs. Boo: player position at each record",
+   "kind": "default",
+   "name": "You vs. Boo: where each course ends, which sets how fast Boo flies",
    "non_blank": 16
   },
   {

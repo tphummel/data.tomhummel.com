@@ -17,6 +17,7 @@ uv run tables.py /path/to/rom.gbc                       # -> data/tables.json
 cc -O2 emu.c -o emu -lmgba                              # headless mGBA driver
 uv run screens.py --rom /path/to/rom.gbc --emu ./emu    # -> screens/
 uv run verify.py --rom /path/to/rom.gbc --emu ./emu     # adds work RAM checks
+uv run experiments.py --rom /path/to/rom.gbc --emu ./emu  # plays copies to test the claims
 ```
 
 Give the ROM a `.gbc` name if mGBA does not treat it as a colour game.

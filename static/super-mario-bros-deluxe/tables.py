@@ -37,6 +37,10 @@ def main():
              "score": word(defaults + 120 + 3 * i, 3) * 10, "level": decode.level(rom[defaults + 150 + i])}
             for i in range(10)],
         "race_times": [word(at(7, 0x5C26) + 2 * i) for i in range(8)],
+        # Data075C16: where each course's race ends.
+        "race_goals": [word(at(7, 0x5C16) + 2 * i) for i in range(8)],
+        # Data1368AC, BC and CC: the Boo changes colour for a best time under each, in turn.
+        "boo_limits": [[word(at(0x13, a) + 2 * i) for a in (0x68AC, 0x68BC, 0x68CC)] for i in range(8)],
         "calendar_defaults": [f"{rom[a] << 8 | rom[a + 1]:04}-{rom[a + 2]:02}-{rom[a + 3]:02}"
                               for a in range(calendar, calendar + 56, 4) if rom[a] or rom[a + 1]],
         "captions": [decode.caption(rom[at(0x0B, 0x62F0) + 108 * i:at(0x0B, 0x62F0) + 108 * (i + 1)])
