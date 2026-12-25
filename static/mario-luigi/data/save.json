@@ -1,0 +1,7830 @@
+{
+ "source": "mario-luigi.sav",
+ "sha256": "26fbb8d57c64eec8372982c20df3f83719367c15dcbf2856f830eacbf1202fe4",
+ "options": {
+  "easy_sleep": true,
+  "rumble": false,
+  "auto_sleep": true,
+  "checksum_ok": true
+ },
+ "mario_bros": {
+  "top_score": 79530,
+  "second_value": 11,
+  "checksum_ok": true
+ },
+ "slots": [
+  {
+   "slot": 1,
+   "used": true,
+   "checksum_ok": true,
+   "time": {
+    "frames": 6626721,
+    "text": "30:40"
+   },
+   "coins": 9999,
+   "room": 415,
+   "location": "Bowser's Castle Great Door",
+   "leader": "Mario",
+   "brothers": [
+    {
+     "name": "Mario",
+     "level": 45,
+     "exp": 85941,
+     "next": 1864,
+     "hp": 124,
+     "bp": 79,
+     "base": {
+      "hp": 124,
+      "bp": 79,
+      "pow": 107,
+      "speed": 113,
+      "def": 107,
+      "stache": 102
+     },
+     "total": {
+      "hp": 124,
+      "bp": 79,
+      "pow": 157,
+      "speed": 113,
+      "def": 177,
+      "stache": 102
+     },
+     "level_table": {
+      "hp": 60,
+      "bp": 30,
+      "pow": 107,
+      "speed": 106,
+      "stache": 102,
+      "def": 98
+     },
+     "above_table": {
+      "hp": 64,
+      "bp": 49,
+      "pow": 0,
+      "speed": 7,
+      "def": 9,
+      "stache": 0
+     },
+     "pants": "Peasley Slacks",
+     "badge": "Spiny Badge AA",
+     "accessory": "Great Force",
+     "ability_bits": [
+      0,
+      1,
+      3,
+      6
+     ]
+    },
+    {
+     "name": "Luigi",
+     "level": 45,
+     "exp": 86971,
+     "next": 927,
+     "hp": 139,
+     "bp": 97,
+     "base": {
+      "hp": 125,
+      "bp": 82,
+      "pow": 108,
+      "speed": 98,
+      "def": 121,
+      "stache": 105
+     },
+     "total": {
+      "hp": 139,
+      "bp": 97,
+      "pow": 153,
+      "speed": 98,
+      "def": 196,
+      "stache": 105
+     },
+     "level_table": {
+      "hp": 70,
+      "bp": 39,
+      "pow": 94,
+      "speed": 79,
+      "stache": 100,
+      "def": 108
+     },
+     "above_table": {
+      "hp": 55,
+      "bp": 43,
+      "pow": 14,
+      "speed": 19,
+      "def": 13,
+      "stache": 5
+     },
+     "pants": "Queen B. Jeans",
+     "badge": "General Badge",
+     "accessory": "Bonus Ring",
+     "ability_bits": [
+      0,
+      3,
+      4,
+      6
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": 0,
+     "name": "Mushrooms",
+     "count": 20
+    },
+    {
+     "id": 1,
+     "name": "Super Mushrooms",
+     "count": 14
+    },
+    {
+     "id": 2,
+     "name": "Ultra Mushrooms",
+     "count": 23
+    },
+    {
+     "id": 3,
+     "name": "Max Mushrooms",
+     "count": 2
+    },
+    {
+     "id": 4,
+     "name": "Nuts",
+     "count": 25
+    },
+    {
+     "id": 5,
+     "name": "Super Nuts",
+     "count": 22
+    },
+    {
+     "id": 6,
+     "name": "Ultra Nuts",
+     "count": 3
+    },
+    {
+     "id": 7,
+     "name": "Max Nuts",
+     "count": 3
+    },
+    {
+     "id": 9,
+     "name": "Super Syrup",
+     "count": 32
+    },
+    {
+     "id": 10,
+     "name": "Ultra Syrup",
+     "count": 36
+    },
+    {
+     "id": 11,
+     "name": "Max Syrup",
+     "count": 2
+    },
+    {
+     "id": 12,
+     "name": "1-Up Mushrooms",
+     "count": 19
+    },
+    {
+     "id": 13,
+     "name": "1-Up Supers",
+     "count": 13
+    },
+    {
+     "id": 14,
+     "name": "Golden Mushrooms",
+     "count": 2
+    },
+    {
+     "id": 15,
+     "name": "Refreshing Herbs",
+     "count": 10
+    },
+    {
+     "id": 16,
+     "name": "Red Peppers",
+     "count": 4
+    },
+    {
+     "id": 17,
+     "name": "Green Peppers",
+     "count": 3
+    }
+   ],
+   "beans": [
+    {
+     "id": 0,
+     "name": "Woo Beans",
+     "count": 6
+    },
+    {
+     "id": 1,
+     "name": "Hoo Beans",
+     "count": 3
+    },
+    {
+     "id": 2,
+     "name": "Chuckle Beans",
+     "count": 4
+    },
+    {
+     "id": 3,
+     "name": "Hee Beans",
+     "count": 6
+    }
+   ],
+   "key_items": [
+    "Beanbean Map",
+    "Peasley's Rose",
+    "Beanbean Brooch",
+    "Membership Card",
+    "Winkle Card",
+    "Secret Scroll 1",
+    "Secret Scroll 2"
+   ],
+   "badges": [
+    {
+     "id": 0,
+     "name": "Bean Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 1,
+     "name": "Castle Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 2,
+     "name": "Pea Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 3,
+     "name": "Bean B. Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 4,
+     "name": "Counter Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 5,
+     "name": "Charity Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 42,
+     "name": "Spike Badge",
+     "held": 6,
+     "worn_by": []
+    },
+    {
+     "id": 28,
+     "name": "Spiny Badge A",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 35,
+     "name": "High-End Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 8,
+     "name": "Ohoracle Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 6,
+     "name": "Bros. Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 11,
+     "name": "Muscle Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 30,
+     "name": "Piranha Swing",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 21,
+     "name": "Brilliant Badge",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 34,
+     "name": "Soulful Bros.",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 12,
+     "name": "Spiny Badge AA",
+     "held": 1,
+     "worn_by": [
+      "Mario"
+     ]
+    },
+    {
+     "id": 23,
+     "name": "General Badge",
+     "held": 1,
+     "worn_by": [
+      "Luigi"
+     ]
+    }
+   ],
+   "pants": [
+    {
+     "id": 0,
+     "name": "Work Pants",
+     "held": 0,
+     "worn_by": []
+    },
+    {
+     "id": 1,
+     "name": "Work Jeans",
+     "held": 0,
+     "worn_by": []
+    },
+    {
+     "id": 4,
+     "name": "Blue Jeans",
+     "held": 0,
+     "worn_by": []
+    },
+    {
+     "id": 3,
+     "name": "Bean Trousers",
+     "held": 0,
+     "worn_by": []
+    },
+    {
+     "id": 30,
+     "name": "School Slacks",
+     "held": 0,
+     "worn_by": []
+    },
+    {
+     "id": 41,
+     "name": "Wool Trousers",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 8,
+     "name": "Plaid Trousers",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 12,
+     "name": "Shroom Bells",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 18,
+     "name": "Street Jeans",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 23,
+     "name": "Queen B. Jeans",
+     "held": 1,
+     "worn_by": [
+      "Luigi"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "Peasley Slacks",
+     "held": 1,
+     "worn_by": [
+      "Mario"
+     ]
+    }
+   ],
+   "accessories": [
+    {
+     "id": 0,
+     "name": "Greed Wallet",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 1,
+     "name": "Bonus Ring",
+     "held": 1,
+     "worn_by": [
+      "Luigi"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Excite Spring",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 3,
+     "name": "Great Force",
+     "held": 1,
+     "worn_by": [
+      "Mario"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "Power Grip",
+     "held": 1,
+     "worn_by": []
+    },
+    {
+     "id": 5,
+     "name": "Cobalt Necktie",
+     "held": 1,
+     "worn_by": []
+    }
+   ],
+   "blocks": [
+    {
+     "room": 21,
+     "name": "Stardust Fields Room 1 Block 1",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 21,
+     "name": "Stardust Fields Room 1 Block 2",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 24,
+     "name": "Stardust Fields Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 24,
+     "name": "Stardust Fields Room 2 Coin Block 1",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 24,
+     "name": "Stardust Fields Room 2 Coin Block 2",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 24,
+     "name": "Stardust Fields Room 2 Coin Block 3",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 25,
+     "name": "Stardust Fields Room 3 Coin Block 1",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 25,
+     "name": "Stardust Fields Room 3 Coin Block 2",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 25,
+     "name": "Stardust Fields Room 3 Block",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 26,
+     "name": "Stardust Fields Room 4 Block 3",
+     "holds": "Syrup",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 26,
+     "name": "Stardust Fields Room 4 Block 2",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 26,
+     "name": "Stardust Fields Room 4 Block 1",
+     "holds": "Syrup",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 27,
+     "name": "Stardust Fields Room 5 Coin Block 1",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 27,
+     "name": "Stardust Fields Room 5 Coin Block 2",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 30,
+     "name": "Cackletta's Soul",
+     "holds": "Syrup",
+     "area": "Unnamed area",
+     "taken": false
+    },
+    {
+     "room": 35,
+     "name": "Stardust Fields Room 7 Coin Block 1",
+     "holds": "Coins",
+     "area": "Stardust Fields Beanbean Side",
+     "taken": true
+    },
+    {
+     "room": 35,
+     "name": "Stardust Fields Room 5 Block",
+     "holds": "Syrup",
+     "area": "Stardust Fields Beanbean Side",
+     "taken": true
+    },
+    {
+     "room": 35,
+     "name": "Stardust Fields Room 7 Coin Block 2",
+     "holds": "Coins",
+     "area": "Stardust Fields Beanbean Side",
+     "taken": true
+    },
+    {
+     "room": 39,
+     "name": "Hoohoo Village Hammer House Block",
+     "holds": "Nuts",
+     "area": "Hoohoo Village",
+     "taken": true
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 4",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 5",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 3",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 1",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 2",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 10",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 6",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 7",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 8",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 9",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 46,
+     "name": "Beanbean Castle Town West Side House Block 1",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 46,
+     "name": "Beanbean Castle Town West Side House Block 2",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 46,
+     "name": "Beanbean Castle Town West Side House Block 3",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 46,
+     "name": "Beanbean Castle Town West Side House Block 4",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle Town",
+     "taken": true
+    },
+    {
+     "room": 52,
+     "name": "Beanbean Castle Town East Side House Block 1",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": true
+    },
+    {
+     "room": 52,
+     "name": "Beanbean Castle Town East Side House Block 2",
+     "holds": "Syrup",
+     "area": "Beanbean Castle Town",
+     "taken": true
+    },
+    {
+     "room": 52,
+     "name": "Beanbean Castle Town East Side House Block 3",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": true
+    },
+    {
+     "room": 52,
+     "name": "Beanbean Castle Town East Side House Block 4",
+     "holds": "Super Mushroom",
+     "area": "Beanbean Castle Town",
+     "taken": true
+    },
+    {
+     "room": 55,
+     "name": "Beanbean Castle Town Passport Photo Room Coin Block",
+     "holds": "Coins",
+     "area": "Beanbean Castle",
+     "taken": true
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 1",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 2",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 3",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 4",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 5",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 68,
+     "name": "Hoohoo Mountain Summit Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Summit",
+     "taken": true
+    },
+    {
+     "room": 69,
+     "name": "Hoohoo Mountain Below Summit Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 69,
+     "name": "Hoohoo Mountain Below Summit Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 69,
+     "name": "Hoohoo Mountain Below Summit Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 69,
+     "name": "Hoohoo Mountain Below Summit Block 3",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 70,
+     "name": "Hoohoo Mountain Past Hoohooros Block 1",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 70,
+     "name": "Hoohoo Mountain Past Hoohooros Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 70,
+     "name": "Hoohoo Mountain Past Hoohooros Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 71,
+     "name": "Hoohoo Mountain Hoohooros Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 71,
+     "name": "Hoohoo Mountain Hoohooros Room Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 71,
+     "name": "Hoohoo Mountain Hoohooros Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 71,
+     "name": "Hoohoo Mountain Hoohooros Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 72,
+     "name": "Hoohoo Mountain Before Hoohooros Block",
+     "holds": "1-UP Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 72,
+     "name": "Hoohoo Mountain Before Hoohooros Coin Block",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 72,
+     "name": "Hoohoo Mountain Before Hoohooros Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 74,
+     "name": "Hoohoo Mountain Fountain Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Watering Hole",
+     "taken": false
+    },
+    {
+     "room": 74,
+     "name": "Hoohoo Mountain Fountain Room Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Watering Hole",
+     "taken": true
+    },
+    {
+     "room": 75,
+     "name": "Hoohoo Mountain Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 75,
+     "name": "Hoohoo Mountain Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 76,
+     "name": "Hoohoo Mountain Room 1 Block 1",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 76,
+     "name": "Hoohoo Mountain Room 1 Block 2",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 76,
+     "name": "Hoohoo Mountain Room 1 Block 3",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 77,
+     "name": "Hoohoo Mountain Base Room 1 Block",
+     "holds": "Nuts",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 77,
+     "name": "Hoohoo Mountain Base Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 81,
+     "name": "Hoohoo Village Eastside Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Village",
+     "taken": true
+    },
+    {
+     "room": 81,
+     "name": "Hoohoo Village Eastside Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Village",
+     "taken": true
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Coin Block 1",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Coin Block 2",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Block 3",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Block 3",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Block 4",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Block 2",
+     "holds": "Nuts",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Digspot 3 (Right Side)",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 86,
+     "name": "Hoohoo Mountain Base Grassy Area Block 2",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 86,
+     "name": "Hoohoo Mountain Base Grassy Area Block 1",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 87,
+     "name": "Hoohoo Mountain Base Guffawha Ruins Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 88,
+     "name": "Hoohoo Mountain Base Teehee Valley Entrance Block",
+     "holds": "1-UP Mushroom",
+     "area": "Guffawha Ruins Area",
+     "taken": true
+    },
+    {
+     "room": 88,
+     "name": "Hoohoo Mountain Base Teehee Valley Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Guffawha Ruins Area",
+     "taken": true
+    },
+    {
+     "room": 89,
+     "name": "Hoohoo Mountain Base Past Minecart Minigame Block 2",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Track's End",
+     "taken": true
+    },
+    {
+     "room": 89,
+     "name": "Hoohoo Mountain Base Past Minecart Minigame Block 1",
+     "holds": "Nuts",
+     "area": "Hoohoo Mountain Track's End",
+     "taken": true
+    },
+    {
+     "room": 90,
+     "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 90,
+     "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 90,
+     "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 3",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 99,
+     "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 1",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 99,
+     "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 2",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 104,
+     "name": "Hoohoo Village North Cave Room 1 Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 104,
+     "name": "Hoohoo Village North Cave Room 1 Coin Block",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 105,
+     "name": "Hoohoo Village North Cave Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 105,
+     "name": "Hoohoo Village North Cave Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 107,
+     "name": "Hoohoo Village South Cave Coin Block 1",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 107,
+     "name": "Hoohoo Village South Cave Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 107,
+     "name": "Hoohoo Village South Cave Coin Block 2",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 1",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Village Super Hammer Cave Block",
+     "holds": "Super Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 2",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 3",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Village Super Hammer Cave Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 109,
+     "name": "Hoohoo Mountain Base Minecart Cave Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 112,
+     "name": "Beanbean Outskirts Farm Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 112,
+     "name": "Beanbean Outskirts Farm Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 112,
+     "name": "Beanbean Outskirts Farm Room Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 116,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 1",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods Underground",
+     "taken": true
+    },
+    {
+     "room": 116,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 2",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods Underground",
+     "taken": true
+    },
+    {
+     "room": 117,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 1",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 117,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 2",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 118,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 119,
+     "name": "Beanbean Outskirts Bean Fruit 6",
+     "holds": "Coins",
+     "area": "NW Beanbean",
+     "taken": true
+    },
+    {
+     "room": 119,
+     "name": "Beanbean Outskirts NW Block",
+     "holds": "1-UP Mushroom",
+     "area": "NW Beanbean",
+     "taken": true
+    },
+    {
+     "room": 119,
+     "name": "Beanbean Outskirts NW Coin Block",
+     "holds": "Coins",
+     "area": "NW Beanbean",
+     "taken": true
+    },
+    {
+     "room": 119,
+     "name": "Beanbean Outskirts NW Digspot",
+     "holds": "Chuckle Bean",
+     "area": "NW Beanbean",
+     "taken": true
+    },
+    {
+     "room": 120,
+     "name": "Beanbean Outskirts Bean Fruit 5",
+     "holds": "Coins",
+     "area": "West Beanbean",
+     "taken": true
+    },
+    {
+     "room": 120,
+     "name": "Beanbean Outskirts W Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "West Beanbean",
+     "taken": true
+    },
+    {
+     "room": 120,
+     "name": "Beanbean Outskirts W Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "West Beanbean",
+     "taken": false
+    },
+    {
+     "room": 120,
+     "name": "Beanbean Outskirts W Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "West Beanbean",
+     "taken": false
+    },
+    {
+     "room": 121,
+     "name": "Beanbean Outskirts SW Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": true
+    },
+    {
+     "room": 121,
+     "name": "Beanbean Outskirts Bean Fruit 3",
+     "holds": "Coins",
+     "area": "SW Beanbean",
+     "taken": true
+    },
+    {
+     "room": 121,
+     "name": "Beanbean Outskirts SW Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 121,
+     "name": "Beanbean Outskirts SW Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 122,
+     "name": "Beanbean Outskirts N Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "North Beanbean",
+     "taken": true
+    },
+    {
+     "room": 123,
+     "name": "Beanbean Outskirts N Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "North Beanbean",
+     "taken": true
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts S Room 1 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": true
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts Bean Fruit 4",
+     "holds": "Coins",
+     "area": "South Beanbean",
+     "taken": true
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts S Room 1 Coin Block",
+     "holds": "Coins",
+     "area": "South Beanbean",
+     "taken": true
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts S Room 1 Block",
+     "holds": "1-UP Mushroom",
+     "area": "South Beanbean",
+     "taken": true
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts S Room 1 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": true
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Coin Block",
+     "holds": "Coins",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Block 2",
+     "holds": "Hoo Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Block 1",
+     "holds": "Hoo Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Cackletta's Soul",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 126,
+     "name": "Beanbean Outskirts Bean Fruit 1",
+     "holds": "Coins",
+     "area": "NE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 126,
+     "name": "Beanbean Outskirts NE Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 126,
+     "name": "Beanbean Outskirts NE Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 127,
+     "name": "Beanbean Outskirts E Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "East Beanbean",
+     "taken": true
+    },
+    {
+     "room": 127,
+     "name": "Beanbean Outskirts E Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "East Beanbean",
+     "taken": true
+    },
+    {
+     "room": 127,
+     "name": "Beanbean Outskirts E Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "East Beanbean",
+     "taken": true
+    },
+    {
+     "room": 128,
+     "name": "Beanbean Outskirts SE Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 128,
+     "name": "Beanbean Outskirts Bean Fruit 2",
+     "holds": "Coins",
+     "area": "SE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 128,
+     "name": "Beanbean Outskirts SE Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 128,
+     "name": "Beanbean Outskirts SE Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 129,
+     "name": "Beanbean Outskirts North Beach Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 129,
+     "name": "Beanbean Outskirts North Beach Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 129,
+     "name": "Beanbean Outskirts North Beach Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 130,
+     "name": "Beanbean Outskirts South Beach Digspot",
+     "holds": "Chuckle Bean",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 131,
+     "name": "Beanbean Outskirts Surf Beach Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 131,
+     "name": "Beanbean Outskirts Surf Beach Block",
+     "holds": "Hoo Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 131,
+     "name": "Beanbean Outskirts Surf Beach Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 131,
+     "name": "Beanbean Outskirts Surf Beach Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 132,
+     "name": "Chateau Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chateau de Chucklehuck Hallway",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Room Coin Block 1",
+     "holds": "Coins",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Fight Room Block 1",
+     "holds": "Super Syrup",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Room Coin Block 2",
+     "holds": "Coins",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Fight Room Block 2",
+     "holds": "Super Nuts",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Fight Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chateau de Chucklehuck",
+     "taken": true
+    },
+    {
+     "room": 135,
+     "name": "Chateau Barrel Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chateau de Chucklehuck Cellars",
+     "taken": false
+    },
+    {
+     "room": 137,
+     "name": "Chateau Goblet Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 138,
+     "name": "Chucklehuck Woods Cave Room 1 Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 138,
+     "name": "Chucklehuck Woods Cave Room 1 Block 1",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 138,
+     "name": "Chucklehuck Woods Cave Room 1 Block 2",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 139,
+     "name": "Chucklehuck Woods Cave Room 2 Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 139,
+     "name": "Chucklehuck Woods Cave Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 140,
+     "name": "Chucklehuck Woods Cave Room 3 Block",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 140,
+     "name": "Chucklehuck Woods Cave Room 3 Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 141,
+     "name": "Chucklehuck Woods Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 141,
+     "name": "Chucklehuck Woods Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe Room Block 1",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe Room Block 2",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe 5 Room Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 144,
+     "name": "Chucklehuck Woods Room 4 Block 1",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods Tiny Hole",
+     "taken": true
+    },
+    {
+     "room": 144,
+     "name": "Chucklehuck Woods Room 4 Block 2",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods Tiny Hole",
+     "taken": true
+    },
+    {
+     "room": 144,
+     "name": "Chucklehuck Woods Room 4 Block 3",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods Tiny Hole",
+     "taken": true
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Block 1",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Block 2",
+     "holds": "Refreshing Herb",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 148,
+     "name": "Chucklehuck Woods Room 8 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 150,
+     "name": "Chucklehuck Woods East of Chuckleroot Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 151,
+     "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 151,
+     "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 151,
+     "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 151,
+     "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 152,
+     "name": "Chucklehuck Woods White Fruit Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 152,
+     "name": "Chucklehuck Woods White Fruit Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 152,
+     "name": "Chucklehuck Woods White Fruit Room Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 153,
+     "name": "Chucklehuck Woods West of Chuckleroot Block",
+     "holds": "Refreshing Herb",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 154,
+     "name": "Chucklehuck Woods Southwest of Chuckleroot Block",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 155,
+     "name": "Chucklehuck Woods Wiggler room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 155,
+     "name": "Chucklehuck Woods Wiggler room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 1",
+     "holds": "1-UP Mushroom",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": true
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 2",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 3",
+     "holds": "Refreshing Herb",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": true
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 4",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 5",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 6",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": true
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": true
+    },
+    {
+     "room": 157,
+     "name": "Winkle Area Beanstar Room Block",
+     "holds": "Nuts",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 158,
+     "name": "Winkle Area Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods Winkle Area",
+     "taken": false
+    },
+    {
+     "room": 159,
+     "name": "Winkle Area Outside Colloseum Block",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 161,
+     "name": "Chucklehuck Woods Koopa Room Block 1",
+     "holds": "1-UP Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 161,
+     "name": "Chucklehuck Woods Koopa Room Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 161,
+     "name": "Chucklehuck Woods Koopa Room Block 2",
+     "holds": "Refreshing Herb",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 161,
+     "name": "Chucklehuck Woods Koopa Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 162,
+     "name": "Chucklehuck Woods Winkle Cave Block 1",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 162,
+     "name": "Chucklehuck Woods Winkle Cave Block 2",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 162,
+     "name": "Chucklehuck Woods Winkle Area Cave Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": true
+    },
+    {
+     "room": 169,
+     "name": "Oho Oasis West Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Oho Oasis",
+     "taken": false
+    },
+    {
+     "room": 176,
+     "name": "Oho Oasis Fire Palace Block",
+     "holds": "Hoo Bean",
+     "area": "Oho Oasis",
+     "taken": false
+    },
+    {
+     "room": 186,
+     "name": "Sewers Room 3 Block 1",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": true
+    },
+    {
+     "room": 186,
+     "name": "Sewers Room 3 Block 2",
+     "holds": "Syrup",
+     "area": "Beanbean Castle",
+     "taken": true
+    },
+    {
+     "room": 186,
+     "name": "Sewers Room 3 Block 3",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": true
+    },
+    {
+     "room": 188,
+     "name": "Sewers Room 5 Block 1",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": true
+    },
+    {
+     "room": 188,
+     "name": "Sewers Room 5 Block 2",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": true
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Coin Block",
+     "holds": "Coins",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Block 1",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Block 2",
+     "holds": "Syrup",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Block 3",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Block 4",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 195,
+     "name": "Oho Ocean Fire Puzzle Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": true
+    },
+    {
+     "room": 198,
+     "name": "Oho Ocean South Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": true
+    },
+    {
+     "room": 199,
+     "name": "Oho Ocean South Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": true
+    },
+    {
+     "room": 202,
+     "name": "Oho Ocean Spike Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": true
+    },
+    {
+     "room": 202,
+     "name": "Oho Ocean Spike Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Block 1",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Block 2",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Block 3",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Block 4",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": true
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": true
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": true
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": true
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 5",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 6",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 207,
+     "name": "Oho Ocean South Whirlpool Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": true
+    },
+    {
+     "room": 219,
+     "name": "Woohoo Hooniversity Star Room Block 1",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 219,
+     "name": "Woohoo Hooniversity Star Room Block 2",
+     "holds": "Syrup",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 219,
+     "name": "Woohoo Hooniversity Star Room Block 3",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 220,
+     "name": "Woohoo Hooniversity Sun Door Block 1",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 220,
+     "name": "Woohoo Hooniversity Sun Door Block 2",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 221,
+     "name": "Woohoo Hooniversity South Of Star Room Block",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 223,
+     "name": "Woohoo Hooniversity West of Star Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity Shutter #2",
+     "taken": false
+    },
+    {
+     "room": 223,
+     "name": "Woohoo Hooniversity West of Star Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity Shutter #2",
+     "taken": false
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 1",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 2",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 3",
+     "holds": "Syrup",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 4",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 225,
+     "name": "Chucklehuck Woods Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 226,
+     "name": "Woohoo Hooniversity West of Star Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 227,
+     "name": "Woohoo Hooniversity West of Star Room 3 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Block 1",
+     "holds": "Nuts",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Block 2",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Block 3",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 229,
+     "name": "Woohoo Hooniversity West of Star Room 5 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 230,
+     "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 230,
+     "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 231,
+     "name": "Woohoo Hooniversity Entrance to Mini Mario Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity Corridor",
+     "taken": false
+    },
+    {
+     "room": 232,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Block",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 232,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 233,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 1",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 233,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 2",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 233,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 3",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 233,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 4",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 236,
+     "name": "Woohoo Hooniversity Past Sun Door Block 1",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity Main Lab",
+     "taken": true
+    },
+    {
+     "room": 236,
+     "name": "Woohoo Hooniversity Past Sun Door Block 2",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity Main Lab",
+     "taken": true
+    },
+    {
+     "room": 236,
+     "name": "Woohoo Hooniversity Past Sun Door Block 3",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity Main Lab",
+     "taken": true
+    },
+    {
+     "room": 238,
+     "name": "Woohoo Hooniversity Past Cackletta Room 1 Block",
+     "holds": "Nuts",
+     "area": "Woohoo Hooniversity Corridor",
+     "taken": true
+    },
+    {
+     "room": 241,
+     "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 1",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 241,
+     "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 2",
+     "holds": "Super Nuts",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 241,
+     "name": "Woohoo Hooniversity Past Cackletta Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 242,
+     "name": "Airport Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Entrance",
+     "taken": false
+    },
+    {
+     "room": 243,
+     "name": "Airport Lobby Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": true
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": true
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": true
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": true
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 5",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": true
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": true
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": true
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": true
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 5",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": false
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": true
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": true
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": true
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": true
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 5",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 247,
+     "name": "Gwarhar Lagoon Pipe Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 252,
+     "name": "Gwarhar Lagoon Massage Parlor Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 254,
+     "name": "Gwarhar Lagoon Past Hermie Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 258,
+     "name": "Gwarhar Lagoon Entrance to West Underwater Area Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 259,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 259,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 260,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon Southern Beach",
+     "taken": true
+    },
+    {
+     "room": 261,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 261,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 263,
+     "name": "Gwarhar Lagoon East of Stone Bridge Block",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 263,
+     "name": "Gwarhar Lagoon North of Spangle Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 265,
+     "name": "Gwarhar Lagoon West of Spangle Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 266,
+     "name": "Gwarhar Lagoon Spangle Room Block",
+     "holds": "Syrup",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 268,
+     "name": "Gwarhar Lagoon First Underwater Area Room 1 Block",
+     "holds": "Mushroom",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 269,
+     "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 1",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 269,
+     "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 2",
+     "holds": "Super Mushroom",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 269,
+     "name": "Gwarhar Lagoon First Underwater Area Room 2 Coin Block",
+     "holds": "item 0x7",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 270,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 4 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 271,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 271,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 272,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 1",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 272,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 2",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 272,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 3",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 273,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": true
+    },
+    {
+     "room": 274,
+     "name": "Cackletta's Soul",
+     "holds": "Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 274,
+     "name": "Cackletta's Soul",
+     "holds": "Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 276,
+     "name": "Woohoo Hooniversity Basement Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 277,
+     "name": "Woohoo Hooniversity Basement Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 278,
+     "name": "Woohoo Hooniversity Basement Room 3 Block",
+     "holds": "Super Syrup",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 279,
+     "name": "Woohoo Hooniversity Basement Room 4 Block",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity Basement",
+     "taken": true
+    },
+    {
+     "room": 280,
+     "name": "Woohoo Hooniversity Popple Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 280,
+     "name": "Woohoo Hooniversity Popple Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 286,
+     "name": "Teehee Valley Room 1 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Entrance",
+     "taken": true
+    },
+    {
+     "room": 286,
+     "name": "Teehee Valley Room 1 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Entrance",
+     "taken": false
+    },
+    {
+     "room": 286,
+     "name": "Teehee Valley Room 1 Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Entrance",
+     "taken": true
+    },
+    {
+     "room": 287,
+     "name": "Teehee Valley Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": true
+    },
+    {
+     "room": 287,
+     "name": "Teehee Valley Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": true
+    },
+    {
+     "room": 287,
+     "name": "Teehee Valley Room 2 Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": true
+    },
+    {
+     "room": 289,
+     "name": "Teehee Valley Before Birdo Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 289,
+     "name": "Teehee Valley Before Birdo Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 289,
+     "name": "Teehee Valley Before Birdo Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 289,
+     "name": "Teehee Valley Before Birdo Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Block 1",
+     "holds": "Super Mushroom",
+     "area": "Teehee Valley Landing Site",
+     "taken": true
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rocks Coin Block",
+     "holds": "Coins",
+     "area": "Teehee Valley Landing Site",
+     "taken": true
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Block 2",
+     "holds": "1-UP Mushroom",
+     "area": "Teehee Valley Landing Site",
+     "taken": true
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Landing Site",
+     "taken": true
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Digspot 2 (Post-Birdo)",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Landing Site",
+     "taken": false
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Landing Site",
+     "taken": false
+    },
+    {
+     "room": 291,
+     "name": "Teehee Valley Entrance To Hoohoo Mountain Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 294,
+     "name": "Teehee Valley Upper Maze Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 294,
+     "name": "Teehee Valley Upper Maze Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 296,
+     "name": "Teehee Valley Upper Maze Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 298,
+     "name": "Teehee Valley Before Trunkle Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Fungitown Side",
+     "taken": false
+    },
+    {
+     "room": 299,
+     "name": "Teehee Valley Trunkle Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 302,
+     "name": "S.S. Chuckola Storage Room Block 1",
+     "holds": "Refreshing Herb",
+     "area": "S.S. Chuckola",
+     "taken": true
+    },
+    {
+     "room": 302,
+     "name": "S.S. Chuckola Storage Room Coin Block 1",
+     "holds": "Coins",
+     "area": "S.S. Chuckola",
+     "taken": true
+    },
+    {
+     "room": 302,
+     "name": "S.S. Chuckola Storage Room Coin Block 2",
+     "holds": "Coins",
+     "area": "S.S. Chuckola",
+     "taken": true
+    },
+    {
+     "room": 302,
+     "name": "S.S. Chuckola Storage Room Block 2",
+     "holds": "1-UP Mushroom",
+     "area": "S.S. Chuckola",
+     "taken": true
+    },
+    {
+     "room": 313,
+     "name": "Cackletta's Soul",
+     "holds": "Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 313,
+     "name": "Cackletta's Soul",
+     "holds": "Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 315,
+     "name": "Fungitown Embassy Room Block",
+     "holds": "Hoo Bean",
+     "area": "Little Fungitown Embassy",
+     "taken": false
+    },
+    {
+     "room": 318,
+     "name": "Fungitown Entrance Room Block",
+     "holds": "Hoo Bean",
+     "area": "Little Fungitown Lift",
+     "taken": false
+    },
+    {
+     "room": 327,
+     "name": "Guffawha Ruins Block",
+     "holds": "Super Mushroom",
+     "area": "Guffawha Ruins",
+     "taken": true
+    },
+    {
+     "room": 334,
+     "name": "Joke's End Pipe Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 335,
+     "name": "Joke's End Staircase Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 339,
+     "name": "Joke's End West of First Boiler Room Block 1",
+     "holds": "Super Syrup",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 339,
+     "name": "Joke's End West of First Boiler Room Block 2",
+     "holds": "Super Mushroom",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 340,
+     "name": "Joke's End First Boiler Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 340,
+     "name": "Joke's End First Boiler Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 341,
+     "name": "Joke's End Furnace Room 1 Block 1",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 341,
+     "name": "Joke's End Furnace Room 1 Block 2",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 341,
+     "name": "Joke's End Furnace Room 1 Block 3",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 344,
+     "name": "Joke's End Northeast of Boiler Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Joke's End First Floor",
+     "taken": true
+    },
+    {
+     "room": 345,
+     "name": "Joke's End Northeast of Boiler Room 3 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 346,
+     "name": "Joke's End Northeast of Boiler Room 2 Block",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 346,
+     "name": "Joke's End Northeast of Boiler Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Block 1",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Block 2",
+     "holds": "Refreshing Herb",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Coin Block",
+     "holds": "Coins",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Block 3",
+     "holds": "Super Mushroom",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Block 4",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 350,
+     "name": "Joke's End Second Floor East Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End Second Floor",
+     "taken": true
+    },
+    {
+     "room": 353,
+     "name": "Joke's End Final Split up Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 354,
+     "name": "Joke's End South of Bridge Room Block",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 356,
+     "name": "Joke's End Solo Luigi Room 1 Block",
+     "holds": "Ultra Nuts",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 356,
+     "name": "Joke's End Solo Luigi Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 357,
+     "name": "Joke's End Solo Mario Final Room Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 357,
+     "name": "Joke's End Solo Mario Final Room Block 2",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 357,
+     "name": "Joke's End Solo Mario Final Room Block 3",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 360,
+     "name": "Joke's End Solo Luigi Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 361,
+     "name": "Joke's End Solo Mario Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 363,
+     "name": "Joke's End Solo Mario Room 2 Block 1",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 363,
+     "name": "Joke's End Solo Mario Room 2 Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 363,
+     "name": "Joke's End Solo Mario Room 2 Block 3",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 364,
+     "name": "Joke's End North of Bridge Room Coin Block",
+     "holds": "item 0x7",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 369,
+     "name": "Joke's End Second Boiler Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 369,
+     "name": "Joke's End Second Boiler Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 370,
+     "name": "Joke's End North of Second Boiler Room Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 370,
+     "name": "Joke's End North of Second Boiler Room Block 2",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": true
+    },
+    {
+     "room": 385,
+     "name": "Winkle Area Colloseum Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 390,
+     "name": "Cackletta's Soul",
+     "holds": "Super Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 390,
+     "name": "Cackletta's Soul",
+     "holds": "Super Nuts",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 390,
+     "name": "Cackletta's Soul",
+     "holds": "Ultra Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 391,
+     "name": "Cackletta's Soul",
+     "holds": "Super Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 397,
+     "name": "Hoohoo Mountain Fountain Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 397,
+     "name": "Hoohoo Mountain Fountain Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 398,
+     "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 398,
+     "name": "Hoohoo Mountain Past Hoohooros Connector Room Block",
+     "holds": "1-UP Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 398,
+     "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 399,
+     "name": "Joke's End Before Jojora Room Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Joke's End Fifth Floor",
+     "taken": true
+    },
+    {
+     "room": 399,
+     "name": "Joke's End Before Jojora Room Block 2",
+     "holds": "Hoo Bean",
+     "area": "Joke's End Fifth Floor",
+     "taken": true
+    },
+    {
+     "room": 399,
+     "name": "Joke's End Before Jojora Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End Fifth Floor",
+     "taken": true
+    },
+    {
+     "room": 400,
+     "name": "Joke's End Jojora Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 401,
+     "name": "Beanbean Outskirts Before Harhall Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean Harhall's Studio",
+     "taken": true
+    },
+    {
+     "room": 401,
+     "name": "Beanbean Outskirts Before Harhall Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean Harhall's Studio",
+     "taken": false
+    },
+    {
+     "room": 402,
+     "name": "Beanbean Outskirts Brooch Guards Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 402,
+     "name": "Beanbean Outskirts Brooch Guards Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": true
+    },
+    {
+     "room": 403,
+     "name": "Beanbean Outskirts Chateau Entrance Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 403,
+     "name": "Beanbean Outskirts Chateau Entrance Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 404,
+     "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 404,
+     "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": true
+    },
+    {
+     "room": 404,
+     "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 405,
+     "name": "Outside Woohoo Hooniversity Coin Block 1",
+     "holds": "Coins",
+     "area": "Woohoo Hooniversity Entrance",
+     "taken": true
+    },
+    {
+     "room": 405,
+     "name": "Outside Woohoo Hooniversity Block",
+     "holds": "Super Syrup",
+     "area": "Woohoo Hooniversity Entrance",
+     "taken": true
+    },
+    {
+     "room": 405,
+     "name": "Outside Woohoo Hooniversity Coin Block 2",
+     "holds": "Coins",
+     "area": "Woohoo Hooniversity Entrance",
+     "taken": true
+    },
+    {
+     "room": 405,
+     "name": "Outside Woohoo Hooniversity Coin Block 3",
+     "holds": "Coins",
+     "area": "Woohoo Hooniversity Entrance",
+     "taken": true
+    },
+    {
+     "room": 406,
+     "name": "Bowser's Castle Entrance Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle Entrance",
+     "taken": true
+    },
+    {
+     "room": 406,
+     "name": "Bowser's Castle Entrance Block 2",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle Entrance",
+     "taken": true
+    },
+    {
+     "room": 406,
+     "name": "Bowser's Castle Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle Entrance",
+     "taken": false
+    },
+    {
+     "room": 407,
+     "name": "Bowser's Castle Iggy & Morton Hallway Block 1",
+     "holds": "1-UP Mushroom",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 407,
+     "name": "Bowser's Castle Iggy & Morton Hallway Block 2",
+     "holds": "Hoo Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 407,
+     "name": "Bowser's Castle Iggy & Morton Hallway Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 408,
+     "name": "Bowser's Castle Past Morton Block",
+     "holds": "Hoo Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 410,
+     "name": "Bowser's Castle Ludwig & Roy Hallway Block 1",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle",
+     "taken": true
+    },
+    {
+     "room": 410,
+     "name": "Bowser's Castle Ludwig & Roy Hallway Block 2",
+     "holds": "Super Mushroom",
+     "area": "Bowser's Castle",
+     "taken": true
+    },
+    {
+     "room": 411,
+     "name": "Bowser's Castle Roy Corridor Block 1",
+     "holds": "Super Syrup",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 411,
+     "name": "Bowser's Castle Roy Corridor Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 412,
+     "name": "Bowser's Castle Wendy & Larry Hallway Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 414,
+     "name": "Bowser's Castle Before Fawful Fight Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle Lava Passage",
+     "taken": true
+    },
+    {
+     "room": 414,
+     "name": "Bowser's Castle Before Fawful Fight Block 2",
+     "holds": "Ultra Nuts",
+     "area": "Bowser's Castle Lava Passage",
+     "taken": true
+    },
+    {
+     "room": 415,
+     "name": "Bowser's Castle Great Door Block 1",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle Great Door",
+     "taken": true
+    },
+    {
+     "room": 415,
+     "name": "Bowser's Castle Great Door Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle Great Door",
+     "taken": true
+    },
+    {
+     "room": 419,
+     "name": "Bowser's Castle Morton Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 422,
+     "name": "Bowser's Castle Lemmy Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Bowser's Castle",
+     "taken": true
+    },
+    {
+     "room": 422,
+     "name": "Bowser's Castle Lemmy Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle",
+     "taken": true
+    },
+    {
+     "room": 426,
+     "name": "Bowser's Castle Ludwig Room 1 Block",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle",
+     "taken": true
+    },
+    {
+     "room": 432,
+     "name": "Bowser's Castle Mini Mario Sidescroller Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle",
+     "taken": true
+    },
+    {
+     "room": 432,
+     "name": "Bowser's Castle Mini Mario Sidescroller Block 2",
+     "holds": "Ultra Nuts",
+     "area": "Bowser's Castle",
+     "taken": true
+    },
+    {
+     "room": 433,
+     "name": "Bowser's Castle Mini Mario Maze Block 1",
+     "holds": "1-UP Mushroom",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 433,
+     "name": "Bowser's Castle Mini Mario Maze Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle",
+     "taken": true
+    },
+    {
+     "room": 440,
+     "name": "Bowser's Castle Before Wendy Fight Block 1",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle Wendy's Room",
+     "taken": true
+    },
+    {
+     "room": 440,
+     "name": "Bowser's Castle Before Wendy Fight Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle Wendy's Room",
+     "taken": true
+    },
+    {
+     "room": 458,
+     "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "NW Beanbean",
+     "taken": true
+    },
+    {
+     "room": 458,
+     "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "NW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 465,
+     "name": "Cackletta's Soul",
+     "holds": "Super Nuts",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 465,
+     "name": "Cackletta's Soul",
+     "holds": "item 0x7",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 466,
+     "name": "Cackletta's Soul",
+     "holds": "Super Mushroom",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 466,
+     "name": "Cackletta's Soul",
+     "holds": "Super Syrup",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 466,
+     "name": "Cackletta's Soul",
+     "holds": "item 0x7",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 468,
+     "name": "Bowser's Castle Larry Room Block",
+     "holds": "Hoo Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 491,
+     "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 1",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 491,
+     "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 2",
+     "holds": "Syrup",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 491,
+     "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 3",
+     "holds": "Refreshing Herb",
+     "area": "Woohoo Hooniversity",
+     "taken": true
+    },
+    {
+     "room": 502,
+     "name": "Beanbean Outskirts Pipe 2 Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "NW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 503,
+     "name": "Beanbean Outskirts Pipe 4 Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    }
+   ],
+   "events": [
+    {
+     "name": "Beanbean Outskirts Farm Room Mole Reward 1",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts Farm Room Mole Reward 2",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts Thunderhand Mole",
+     "set": true
+    },
+    {
+     "name": "Hoohoo Village Hammers",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts NE Solo Mario Mole 1",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts NE Solo Mario Mole 2",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts Super Hammer Upgrade",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts Ultra Hammer Upgrade",
+     "set": true
+    },
+    {
+     "name": "Hoohoo Mountain Peasley's Rose",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts Solo Luigi Cave Mole",
+     "set": true
+    },
+    {
+     "name": "Hoohoo Village Mole Behind Turtle",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Bean Fruit 7",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts Secret Scroll 1",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts Secret Scroll 2",
+     "set": true
+    },
+    {
+     "name": "S.S. Chuckola Membership Card",
+     "set": true
+    },
+    {
+     "name": "Hoohoo Mountain Base Mole Near Teehee Valley",
+     "set": true
+    },
+    {
+     "name": "Harhall's Pants",
+     "set": false
+    },
+    {
+     "name": "Beanstar Piece Harhall",
+     "set": true
+    },
+    {
+     "name": "Beanbean Outskirts Boostatue Mole",
+     "set": false
+    },
+    {
+     "name": "Chateau Red Goblet",
+     "set": true
+    },
+    {
+     "name": "Chateau Green Goblet",
+     "set": true
+    },
+    {
+     "name": "Chucklehuck Woods Red Chuckola Fruit",
+     "set": true
+    },
+    {
+     "name": "Chucklehuck Woods Purple Chuckola Fruit",
+     "set": true
+    },
+    {
+     "name": "Chucklehuck Woods White Chuckola Fruit",
+     "set": true
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 1",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 2",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 3",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 4",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 5",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet Reward",
+     "set": false
+    },
+    {
+     "name": "Coffee Shop Brew Reward 1",
+     "set": true
+    },
+    {
+     "name": "Coffee Shop Brew Reward 2",
+     "set": true
+    },
+    {
+     "name": "Coffee Shop Brew Reward 3",
+     "set": true
+    },
+    {
+     "name": "Coffee Shop Brew Reward 4",
+     "set": false
+    },
+    {
+     "name": "Coffee Shop Brew Reward 5",
+     "set": true
+    },
+    {
+     "name": "Coffee Shop Brew Reward 6",
+     "set": true
+    },
+    {
+     "name": "Coffee Shop Brew Reward 7",
+     "set": true
+    },
+    {
+     "name": "Beanbean Castle Peach's Extra Dress",
+     "set": true
+    },
+    {
+     "name": "Beanbean Castle Fake Beanstar",
+     "set": true
+    },
+    {
+     "name": "Beanstar Piece Winkle Area",
+     "set": true
+    },
+    {
+     "name": "Beanbean Castle Beanbean Brooch",
+     "set": true
+    },
+    {
+     "name": "Surf Minigame",
+     "set": false
+    },
+    {
+     "name": "North Ocean Whirlpool Mole",
+     "set": true
+    },
+    {
+     "name": "Gwarhar Lagoon Green Pearl Bean",
+     "set": true
+    },
+    {
+     "name": "Gwarhar Lagoon Red Pearl Bean",
+     "set": true
+    },
+    {
+     "name": "Beanstar Piece Hermie",
+     "set": true
+    },
+    {
+     "name": "Gwarhar Lagoon Spangle",
+     "set": true
+    },
+    {
+     "name": "Gwarhar Lagoon Spangle Reward",
+     "set": true
+    },
+    {
+     "name": "Bowser's Castle Lemmy Room Mole",
+     "set": false
+    },
+    {
+     "name": "Joke's End Mole Reward 1",
+     "set": true
+    },
+    {
+     "name": "Joke's End Mole Reward 2",
+     "set": true
+    },
+    {
+     "name": "Yoshi Theater Orange Yoshi",
+     "set": true
+    },
+    {
+     "name": "Yoshi Theater Red Yoshi",
+     "set": true
+    },
+    {
+     "name": "Yoshi Theater Blue Yoshi",
+     "set": true
+    },
+    {
+     "name": "Yoshi Theater Purple Yoshi",
+     "set": true
+    },
+    {
+     "name": "Yoshi Theater Green Yoshi",
+     "set": true
+    },
+    {
+     "name": "Yoshi Theater Azure Yoshi",
+     "set": true
+    },
+    {
+     "name": "Yoshi Theater Yellow Yoshi",
+     "set": true
+    },
+    {
+     "name": "Beanstar Piece Yoshi Theater",
+     "set": true
+    },
+    {
+     "name": "Oho Oasis Firebrand",
+     "set": true
+    },
+    {
+     "name": "Oho Oasis Thunderhand",
+     "set": true
+    },
+    {
+     "name": "Beanbean Castle Town Beanstone Reward",
+     "set": false
+    }
+   ],
+   "flags_set": 1336,
+   "variables": {
+    "halfwords": {
+     "1": 6,
+     "2": 1,
+     "3": 31,
+     "5": 213,
+     "6": 4,
+     "7": 6,
+     "8": 30,
+     "9": 31,
+     "10": 10,
+     "11": 351,
+     "12": 27,
+     "13": 277,
+     "14": 35,
+     "16": 35,
+     "17": 217,
+     "18": 26,
+     "19": 104
+    },
+    "bytes": {
+     "0": 15,
+     "2": 7,
+     "7": 3,
+     "8": 3,
+     "9": 31,
+     "10": 79,
+     "12": 7,
+     "14": 127,
+     "15": 4,
+     "27": 6,
+     "28": 1,
+     "29": 1,
+     "30": 1,
+     "32": 1,
+     "33": 2,
+     "41": 3,
+     "42": 7,
+     "43": 7,
+     "45": 3,
+     "46": 3,
+     "47": 3,
+     "48": 5,
+     "49": 10,
+     "50": 39,
+     "51": 6,
+     "52": 3,
+     "56": 24,
+     "64": 3,
+     "65": 3,
+     "66": 1,
+     "68": 5,
+     "69": 4,
+     "70": 3,
+     "71": 3,
+     "72": 3,
+     "73": 3,
+     "74": 3,
+     "84": 7,
+     "85": 1,
+     "256": 10,
+     "257": 2
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "used": false,
+   "checksum_ok": false
+  },
+  {
+   "slot": 3,
+   "used": true,
+   "checksum_ok": true,
+   "time": {
+    "frames": 415145,
+    "text": "1:55"
+   },
+   "coins": 201,
+   "room": 74,
+   "location": "Hoohoo Mountain Watering Hole",
+   "leader": "Luigi",
+   "brothers": [
+    {
+     "name": "Mario",
+     "level": 5,
+     "exp": 206,
+     "next": 12,
+     "hp": 15,
+     "bp": 2,
+     "base": {
+      "hp": 18,
+      "bp": 18,
+      "pow": 20,
+      "speed": 23,
+      "def": 16,
+      "stache": 10
+     },
+     "total": {
+      "hp": 18,
+      "bp": 18,
+      "pow": 20,
+      "speed": 23,
+      "def": 20,
+      "stache": 10
+     },
+     "level_table": {
+      "hp": 15,
+      "bp": 12,
+      "pow": 20,
+      "speed": 23,
+      "stache": 10,
+      "def": 16
+     },
+     "above_table": {
+      "hp": 3,
+      "bp": 6,
+      "pow": 0,
+      "speed": 0,
+      "def": 0,
+      "stache": 0
+     },
+     "pants": "Work Pants",
+     "badge": null,
+     "accessory": null,
+     "ability_bits": [
+      0
+     ]
+    },
+    {
+     "name": "Luigi",
+     "level": 5,
+     "exp": 206,
+     "next": 27,
+     "hp": 13,
+     "bp": 2,
+     "base": {
+      "hp": 20,
+      "bp": 18,
+      "pow": 18,
+      "speed": 15,
+      "def": 17,
+      "stache": 8
+     },
+     "total": {
+      "hp": 20,
+      "bp": 18,
+      "pow": 18,
+      "speed": 15,
+      "def": 22,
+      "stache": 8
+     },
+     "level_table": {
+      "hp": 18,
+      "bp": 14,
+      "pow": 18,
+      "speed": 15,
+      "stache": 8,
+      "def": 17
+     },
+     "above_table": {
+      "hp": 2,
+      "bp": 4,
+      "pow": 0,
+      "speed": 0,
+      "def": 0,
+      "stache": 0
+     },
+     "pants": "Work Jeans",
+     "badge": null,
+     "accessory": null,
+     "ability_bits": [
+      0
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": 0,
+     "name": "Mushrooms",
+     "count": 18
+    },
+    {
+     "id": 1,
+     "name": "Super Mushrooms",
+     "count": 1
+    },
+    {
+     "id": 8,
+     "name": "Syrup",
+     "count": 4
+    },
+    {
+     "id": 12,
+     "name": "1-Up Mushrooms",
+     "count": 3
+    }
+   ],
+   "beans": [
+    {
+     "id": 0,
+     "name": "Woo Beans",
+     "count": 7
+    },
+    {
+     "id": 3,
+     "name": "Hee Beans",
+     "count": 5
+    }
+   ],
+   "key_items": [
+    "Beanbean Map"
+   ],
+   "badges": [],
+   "pants": [
+    {
+     "id": 0,
+     "name": "Work Pants",
+     "held": 1,
+     "worn_by": [
+      "Mario"
+     ]
+    },
+    {
+     "id": 1,
+     "name": "Work Jeans",
+     "held": 1,
+     "worn_by": [
+      "Luigi"
+     ]
+    }
+   ],
+   "accessories": [],
+   "blocks": [
+    {
+     "room": 21,
+     "name": "Stardust Fields Room 1 Block 1",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 21,
+     "name": "Stardust Fields Room 1 Block 2",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 24,
+     "name": "Stardust Fields Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 24,
+     "name": "Stardust Fields Room 2 Coin Block 1",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 24,
+     "name": "Stardust Fields Room 2 Coin Block 2",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 24,
+     "name": "Stardust Fields Room 2 Coin Block 3",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": false
+    },
+    {
+     "room": 25,
+     "name": "Stardust Fields Room 3 Coin Block 1",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 25,
+     "name": "Stardust Fields Room 3 Coin Block 2",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": false
+    },
+    {
+     "room": 25,
+     "name": "Stardust Fields Room 3 Block",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 26,
+     "name": "Stardust Fields Room 4 Block 3",
+     "holds": "Syrup",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 26,
+     "name": "Stardust Fields Room 4 Block 2",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 26,
+     "name": "Stardust Fields Room 4 Block 1",
+     "holds": "Syrup",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 27,
+     "name": "Stardust Fields Room 5 Coin Block 1",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 27,
+     "name": "Stardust Fields Room 5 Coin Block 2",
+     "holds": "Coins",
+     "area": "Stardust Fields",
+     "taken": false
+    },
+    {
+     "room": 30,
+     "name": "Cackletta's Soul",
+     "holds": "Syrup",
+     "area": "Unnamed area",
+     "taken": false
+    },
+    {
+     "room": 35,
+     "name": "Stardust Fields Room 7 Coin Block 1",
+     "holds": "Coins",
+     "area": "Stardust Fields Beanbean Side",
+     "taken": true
+    },
+    {
+     "room": 35,
+     "name": "Stardust Fields Room 5 Block",
+     "holds": "Syrup",
+     "area": "Stardust Fields Beanbean Side",
+     "taken": true
+    },
+    {
+     "room": 35,
+     "name": "Stardust Fields Room 7 Coin Block 2",
+     "holds": "Coins",
+     "area": "Stardust Fields Beanbean Side",
+     "taken": true
+    },
+    {
+     "room": 39,
+     "name": "Hoohoo Village Hammer House Block",
+     "holds": "Nuts",
+     "area": "Hoohoo Village",
+     "taken": false
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 4",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 5",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 3",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 1",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 40,
+     "name": "Beanbean Castle Town Beanstone 2",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 10",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 6",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 7",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 8",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 41,
+     "name": "Beanbean Castle Town Beanstone 9",
+     "holds": "Coins",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 46,
+     "name": "Beanbean Castle Town West Side House Block 1",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 46,
+     "name": "Beanbean Castle Town West Side House Block 2",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 46,
+     "name": "Beanbean Castle Town West Side House Block 3",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 46,
+     "name": "Beanbean Castle Town West Side House Block 4",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 52,
+     "name": "Beanbean Castle Town East Side House Block 1",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 52,
+     "name": "Beanbean Castle Town East Side House Block 2",
+     "holds": "Syrup",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 52,
+     "name": "Beanbean Castle Town East Side House Block 3",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 52,
+     "name": "Beanbean Castle Town East Side House Block 4",
+     "holds": "Super Mushroom",
+     "area": "Beanbean Castle Town",
+     "taken": false
+    },
+    {
+     "room": 55,
+     "name": "Beanbean Castle Town Passport Photo Room Coin Block",
+     "holds": "Coins",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 1",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 2",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 3",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 4",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 57,
+     "name": "Beanbean Castle Town Mini Mario Block 5",
+     "holds": "Hoo Bean",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 68,
+     "name": "Hoohoo Mountain Summit Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Summit",
+     "taken": false
+    },
+    {
+     "room": 69,
+     "name": "Hoohoo Mountain Below Summit Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 69,
+     "name": "Hoohoo Mountain Below Summit Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 69,
+     "name": "Hoohoo Mountain Below Summit Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 69,
+     "name": "Hoohoo Mountain Below Summit Block 3",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 70,
+     "name": "Hoohoo Mountain Past Hoohooros Block 1",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 70,
+     "name": "Hoohoo Mountain Past Hoohooros Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 70,
+     "name": "Hoohoo Mountain Past Hoohooros Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 71,
+     "name": "Hoohoo Mountain Hoohooros Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 71,
+     "name": "Hoohoo Mountain Hoohooros Room Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 71,
+     "name": "Hoohoo Mountain Hoohooros Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 71,
+     "name": "Hoohoo Mountain Hoohooros Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 72,
+     "name": "Hoohoo Mountain Before Hoohooros Block",
+     "holds": "1-UP Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 72,
+     "name": "Hoohoo Mountain Before Hoohooros Coin Block",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 72,
+     "name": "Hoohoo Mountain Before Hoohooros Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 74,
+     "name": "Hoohoo Mountain Fountain Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Watering Hole",
+     "taken": false
+    },
+    {
+     "room": 74,
+     "name": "Hoohoo Mountain Fountain Room Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Watering Hole",
+     "taken": true
+    },
+    {
+     "room": 75,
+     "name": "Hoohoo Mountain Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 75,
+     "name": "Hoohoo Mountain Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 76,
+     "name": "Hoohoo Mountain Room 1 Block 1",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 76,
+     "name": "Hoohoo Mountain Room 1 Block 2",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 76,
+     "name": "Hoohoo Mountain Room 1 Block 3",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 77,
+     "name": "Hoohoo Mountain Base Room 1 Block",
+     "holds": "Nuts",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 77,
+     "name": "Hoohoo Mountain Base Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 81,
+     "name": "Hoohoo Village Eastside Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Village",
+     "taken": true
+    },
+    {
+     "room": 81,
+     "name": "Hoohoo Village Eastside Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Village",
+     "taken": false
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Coin Block 1",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Coin Block 2",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 83,
+     "name": "Hoohoo Village Bridge Room Block 3",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Block 3",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Block 4",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 84,
+     "name": "Hoohoo Mountain Base Bridge Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Block 2",
+     "holds": "Nuts",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 85,
+     "name": "Hoohoo Mountain Base Boostatue Room Digspot 3 (Right Side)",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 86,
+     "name": "Hoohoo Mountain Base Grassy Area Block 2",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 86,
+     "name": "Hoohoo Mountain Base Grassy Area Block 1",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 87,
+     "name": "Hoohoo Mountain Base Guffawha Ruins Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 88,
+     "name": "Hoohoo Mountain Base Teehee Valley Entrance Block",
+     "holds": "1-UP Mushroom",
+     "area": "Guffawha Ruins Area",
+     "taken": false
+    },
+    {
+     "room": 88,
+     "name": "Hoohoo Mountain Base Teehee Valley Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Guffawha Ruins Area",
+     "taken": false
+    },
+    {
+     "room": 89,
+     "name": "Hoohoo Mountain Base Past Minecart Minigame Block 2",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Track's End",
+     "taken": false
+    },
+    {
+     "room": 89,
+     "name": "Hoohoo Mountain Base Past Minecart Minigame Block 1",
+     "holds": "Nuts",
+     "area": "Hoohoo Mountain Track's End",
+     "taken": false
+    },
+    {
+     "room": 90,
+     "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 1",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 90,
+     "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 2",
+     "holds": "Syrup",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 90,
+     "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 3",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 99,
+     "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 1",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 99,
+     "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 2",
+     "holds": "Mushroom",
+     "area": "Stardust Fields",
+     "taken": true
+    },
+    {
+     "room": 104,
+     "name": "Hoohoo Village North Cave Room 1 Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 104,
+     "name": "Hoohoo Village North Cave Room 1 Coin Block",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 105,
+     "name": "Hoohoo Village North Cave Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": true
+    },
+    {
+     "room": 105,
+     "name": "Hoohoo Village North Cave Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 107,
+     "name": "Hoohoo Village South Cave Coin Block 1",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 107,
+     "name": "Hoohoo Village South Cave Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 107,
+     "name": "Hoohoo Village South Cave Coin Block 2",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 1",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Village Super Hammer Cave Block",
+     "holds": "Super Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 2",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 3",
+     "holds": "Coins",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 108,
+     "name": "Hoohoo Village Super Hammer Cave Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 109,
+     "name": "Hoohoo Mountain Base Minecart Cave Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 112,
+     "name": "Beanbean Outskirts Farm Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 112,
+     "name": "Beanbean Outskirts Farm Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 112,
+     "name": "Beanbean Outskirts Farm Room Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 116,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 1",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods Underground",
+     "taken": false
+    },
+    {
+     "room": 116,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 2",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods Underground",
+     "taken": false
+    },
+    {
+     "room": 117,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 1",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 117,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 2",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 118,
+     "name": "Chucklehuck Woods Solo Luigi Cave Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 119,
+     "name": "Beanbean Outskirts Bean Fruit 6",
+     "holds": "Coins",
+     "area": "NW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 119,
+     "name": "Beanbean Outskirts NW Block",
+     "holds": "1-UP Mushroom",
+     "area": "NW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 119,
+     "name": "Beanbean Outskirts NW Coin Block",
+     "holds": "Coins",
+     "area": "NW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 119,
+     "name": "Beanbean Outskirts NW Digspot",
+     "holds": "Chuckle Bean",
+     "area": "NW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 120,
+     "name": "Beanbean Outskirts Bean Fruit 5",
+     "holds": "Coins",
+     "area": "West Beanbean",
+     "taken": false
+    },
+    {
+     "room": 120,
+     "name": "Beanbean Outskirts W Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "West Beanbean",
+     "taken": false
+    },
+    {
+     "room": 120,
+     "name": "Beanbean Outskirts W Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "West Beanbean",
+     "taken": false
+    },
+    {
+     "room": 120,
+     "name": "Beanbean Outskirts W Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "West Beanbean",
+     "taken": false
+    },
+    {
+     "room": 121,
+     "name": "Beanbean Outskirts SW Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 121,
+     "name": "Beanbean Outskirts Bean Fruit 3",
+     "holds": "Coins",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 121,
+     "name": "Beanbean Outskirts SW Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 121,
+     "name": "Beanbean Outskirts SW Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 122,
+     "name": "Beanbean Outskirts N Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "North Beanbean",
+     "taken": false
+    },
+    {
+     "room": 123,
+     "name": "Beanbean Outskirts N Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "North Beanbean",
+     "taken": false
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts S Room 1 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts Bean Fruit 4",
+     "holds": "Coins",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts S Room 1 Coin Block",
+     "holds": "Coins",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts S Room 1 Block",
+     "holds": "1-UP Mushroom",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 124,
+     "name": "Beanbean Outskirts S Room 1 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Coin Block",
+     "holds": "Coins",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Block 2",
+     "holds": "Hoo Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Block 1",
+     "holds": "Hoo Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Cackletta's Soul",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 125,
+     "name": "Beanbean Outskirts S Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean",
+     "taken": false
+    },
+    {
+     "room": 126,
+     "name": "Beanbean Outskirts Bean Fruit 1",
+     "holds": "Coins",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 126,
+     "name": "Beanbean Outskirts NE Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 126,
+     "name": "Beanbean Outskirts NE Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 127,
+     "name": "Beanbean Outskirts E Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 127,
+     "name": "Beanbean Outskirts E Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 127,
+     "name": "Beanbean Outskirts E Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 128,
+     "name": "Beanbean Outskirts SE Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 128,
+     "name": "Beanbean Outskirts Bean Fruit 2",
+     "holds": "Coins",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 128,
+     "name": "Beanbean Outskirts SE Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 128,
+     "name": "Beanbean Outskirts SE Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 129,
+     "name": "Beanbean Outskirts North Beach Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 129,
+     "name": "Beanbean Outskirts North Beach Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 129,
+     "name": "Beanbean Outskirts North Beach Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "NE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 130,
+     "name": "Beanbean Outskirts South Beach Digspot",
+     "holds": "Chuckle Bean",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 131,
+     "name": "Beanbean Outskirts Surf Beach Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 131,
+     "name": "Beanbean Outskirts Surf Beach Block",
+     "holds": "Hoo Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 131,
+     "name": "Beanbean Outskirts Surf Beach Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 131,
+     "name": "Beanbean Outskirts Surf Beach Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 132,
+     "name": "Chateau Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chateau de Chucklehuck Hallway",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Room Coin Block 1",
+     "holds": "Coins",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Fight Room Block 1",
+     "holds": "Super Syrup",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Room Coin Block 2",
+     "holds": "Coins",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Fight Room Block 2",
+     "holds": "Super Nuts",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 134,
+     "name": "Chateau Popple Fight Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 135,
+     "name": "Chateau Barrel Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chateau de Chucklehuck Cellars",
+     "taken": false
+    },
+    {
+     "room": 137,
+     "name": "Chateau Goblet Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chateau de Chucklehuck",
+     "taken": false
+    },
+    {
+     "room": 138,
+     "name": "Chucklehuck Woods Cave Room 1 Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 138,
+     "name": "Chucklehuck Woods Cave Room 1 Block 1",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 138,
+     "name": "Chucklehuck Woods Cave Room 1 Block 2",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 139,
+     "name": "Chucklehuck Woods Cave Room 2 Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 139,
+     "name": "Chucklehuck Woods Cave Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 140,
+     "name": "Chucklehuck Woods Cave Room 3 Block",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 140,
+     "name": "Chucklehuck Woods Cave Room 3 Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 141,
+     "name": "Chucklehuck Woods Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 141,
+     "name": "Chucklehuck Woods Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe Room Block 1",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe Room Block 2",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe 5 Room Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 142,
+     "name": "Chucklehuck Woods Pipe Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 144,
+     "name": "Chucklehuck Woods Room 4 Block 1",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods Tiny Hole",
+     "taken": false
+    },
+    {
+     "room": 144,
+     "name": "Chucklehuck Woods Room 4 Block 2",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods Tiny Hole",
+     "taken": false
+    },
+    {
+     "room": 144,
+     "name": "Chucklehuck Woods Room 4 Block 3",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods Tiny Hole",
+     "taken": false
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Block 1",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Block 2",
+     "holds": "Refreshing Herb",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 147,
+     "name": "Chucklehuck Woods Room 7 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 148,
+     "name": "Chucklehuck Woods Room 8 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 150,
+     "name": "Chucklehuck Woods East of Chuckleroot Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 151,
+     "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 151,
+     "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 151,
+     "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 151,
+     "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 152,
+     "name": "Chucklehuck Woods White Fruit Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 152,
+     "name": "Chucklehuck Woods White Fruit Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 152,
+     "name": "Chucklehuck Woods White Fruit Room Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 153,
+     "name": "Chucklehuck Woods West of Chuckleroot Block",
+     "holds": "Refreshing Herb",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 154,
+     "name": "Chucklehuck Woods Southwest of Chuckleroot Block",
+     "holds": "Syrup",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 155,
+     "name": "Chucklehuck Woods Wiggler room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 155,
+     "name": "Chucklehuck Woods Wiggler room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 1",
+     "holds": "1-UP Mushroom",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 2",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 3",
+     "holds": "Refreshing Herb",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 4",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 5",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Block 6",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 156,
+     "name": "Chucklehuck Woods Past Chuckleroot Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods Chuckalola",
+     "taken": false
+    },
+    {
+     "room": 157,
+     "name": "Winkle Area Beanstar Room Block",
+     "holds": "Nuts",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 158,
+     "name": "Winkle Area Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods Winkle Area",
+     "taken": false
+    },
+    {
+     "room": 159,
+     "name": "Winkle Area Outside Colloseum Block",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 161,
+     "name": "Chucklehuck Woods Koopa Room Block 1",
+     "holds": "1-UP Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 161,
+     "name": "Chucklehuck Woods Koopa Room Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 161,
+     "name": "Chucklehuck Woods Koopa Room Block 2",
+     "holds": "Refreshing Herb",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 161,
+     "name": "Chucklehuck Woods Koopa Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 162,
+     "name": "Chucklehuck Woods Winkle Cave Block 1",
+     "holds": "Hoo Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 162,
+     "name": "Chucklehuck Woods Winkle Cave Block 2",
+     "holds": "Mushroom",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 162,
+     "name": "Chucklehuck Woods Winkle Area Cave Coin Block",
+     "holds": "Coins",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 169,
+     "name": "Oho Oasis West Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Oho Oasis",
+     "taken": false
+    },
+    {
+     "room": 176,
+     "name": "Oho Oasis Fire Palace Block",
+     "holds": "Hoo Bean",
+     "area": "Oho Oasis",
+     "taken": false
+    },
+    {
+     "room": 186,
+     "name": "Sewers Room 3 Block 1",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 186,
+     "name": "Sewers Room 3 Block 2",
+     "holds": "Syrup",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 186,
+     "name": "Sewers Room 3 Block 3",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 188,
+     "name": "Sewers Room 5 Block 1",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 188,
+     "name": "Sewers Room 5 Block 2",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Coin Block",
+     "holds": "Coins",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Block 1",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Block 2",
+     "holds": "Syrup",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Block 3",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 190,
+     "name": "Sewers Prison Room Block 4",
+     "holds": "Mushroom",
+     "area": "Beanbean Castle",
+     "taken": false
+    },
+    {
+     "room": 195,
+     "name": "Oho Ocean Fire Puzzle Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 198,
+     "name": "Oho Ocean South Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 199,
+     "name": "Oho Ocean South Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 202,
+     "name": "Oho Ocean Spike Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 202,
+     "name": "Oho Ocean Spike Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Block 1",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Block 2",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Block 3",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Block 4",
+     "holds": "Hoo Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 205,
+     "name": "Oho Ocean North Whirlpool Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 5",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 206,
+     "name": "Oho Ocean South Whirlpool Digspot 6",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 207,
+     "name": "Oho Ocean South Whirlpool Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Oho Ocean Seabed",
+     "taken": false
+    },
+    {
+     "room": 219,
+     "name": "Woohoo Hooniversity Star Room Block 1",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 219,
+     "name": "Woohoo Hooniversity Star Room Block 2",
+     "holds": "Syrup",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 219,
+     "name": "Woohoo Hooniversity Star Room Block 3",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 220,
+     "name": "Woohoo Hooniversity Sun Door Block 1",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 220,
+     "name": "Woohoo Hooniversity Sun Door Block 2",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 221,
+     "name": "Woohoo Hooniversity South Of Star Room Block",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 223,
+     "name": "Woohoo Hooniversity West of Star Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity Shutter #2",
+     "taken": false
+    },
+    {
+     "room": 223,
+     "name": "Woohoo Hooniversity West of Star Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity Shutter #2",
+     "taken": false
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 1",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 2",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 3",
+     "holds": "Syrup",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 4",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 224,
+     "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 225,
+     "name": "Chucklehuck Woods Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 226,
+     "name": "Woohoo Hooniversity West of Star Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 227,
+     "name": "Woohoo Hooniversity West of Star Room 3 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Block 1",
+     "holds": "Nuts",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Block 2",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Block 3",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 228,
+     "name": "Woohoo Hooniversity West of Star Room 4 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 229,
+     "name": "Woohoo Hooniversity West of Star Room 5 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 230,
+     "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 230,
+     "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 231,
+     "name": "Woohoo Hooniversity Entrance to Mini Mario Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity Corridor",
+     "taken": false
+    },
+    {
+     "room": 232,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Block",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 232,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 233,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 1",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 233,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 2",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 233,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 3",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 233,
+     "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 4",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 236,
+     "name": "Woohoo Hooniversity Past Sun Door Block 1",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity Main Lab",
+     "taken": false
+    },
+    {
+     "room": 236,
+     "name": "Woohoo Hooniversity Past Sun Door Block 2",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity Main Lab",
+     "taken": false
+    },
+    {
+     "room": 236,
+     "name": "Woohoo Hooniversity Past Sun Door Block 3",
+     "holds": "Hoo Bean",
+     "area": "Woohoo Hooniversity Main Lab",
+     "taken": false
+    },
+    {
+     "room": 238,
+     "name": "Woohoo Hooniversity Past Cackletta Room 1 Block",
+     "holds": "Nuts",
+     "area": "Woohoo Hooniversity Corridor",
+     "taken": false
+    },
+    {
+     "room": 241,
+     "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 1",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 241,
+     "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 2",
+     "holds": "Super Nuts",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 241,
+     "name": "Woohoo Hooniversity Past Cackletta Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 242,
+     "name": "Airport Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Entrance",
+     "taken": false
+    },
+    {
+     "room": 243,
+     "name": "Airport Lobby Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 244,
+     "name": "Airport Westside Digspot 5",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": false
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": false
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": false
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": false
+    },
+    {
+     "room": 245,
+     "name": "Airport Center Digspot 5",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport Tarmac",
+     "taken": false
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 246,
+     "name": "Airport Eastside Digspot 5",
+     "holds": "Chuckle Bean",
+     "area": "Beanbean Airport",
+     "taken": false
+    },
+    {
+     "room": 247,
+     "name": "Gwarhar Lagoon Pipe Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 252,
+     "name": "Gwarhar Lagoon Massage Parlor Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 254,
+     "name": "Gwarhar Lagoon Past Hermie Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 258,
+     "name": "Gwarhar Lagoon Entrance to West Underwater Area Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 259,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 259,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 260,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon Southern Beach",
+     "taken": false
+    },
+    {
+     "room": 261,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 261,
+     "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 263,
+     "name": "Gwarhar Lagoon East of Stone Bridge Block",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 263,
+     "name": "Gwarhar Lagoon North of Spangle Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 265,
+     "name": "Gwarhar Lagoon West of Spangle Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 266,
+     "name": "Gwarhar Lagoon Spangle Room Block",
+     "holds": "Syrup",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 268,
+     "name": "Gwarhar Lagoon First Underwater Area Room 1 Block",
+     "holds": "Mushroom",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 269,
+     "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 1",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 269,
+     "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 2",
+     "holds": "Super Mushroom",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 269,
+     "name": "Gwarhar Lagoon First Underwater Area Room 2 Coin Block",
+     "holds": "item 0x7",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 270,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 4 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 271,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 271,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 272,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 1",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 272,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 2",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 272,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 3",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 273,
+     "name": "Gwarhar Lagoon Second Underwater Area Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Gwarhar Lagoon",
+     "taken": false
+    },
+    {
+     "room": 274,
+     "name": "Cackletta's Soul",
+     "holds": "Mushroom",
+     "area": "Unnamed area",
+     "taken": false
+    },
+    {
+     "room": 274,
+     "name": "Cackletta's Soul",
+     "holds": "Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 276,
+     "name": "Woohoo Hooniversity Basement Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 277,
+     "name": "Woohoo Hooniversity Basement Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 278,
+     "name": "Woohoo Hooniversity Basement Room 3 Block",
+     "holds": "Super Syrup",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 279,
+     "name": "Woohoo Hooniversity Basement Room 4 Block",
+     "holds": "Super Mushroom",
+     "area": "Woohoo Hooniversity Basement",
+     "taken": false
+    },
+    {
+     "room": 280,
+     "name": "Woohoo Hooniversity Popple Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 280,
+     "name": "Woohoo Hooniversity Popple Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 286,
+     "name": "Teehee Valley Room 1 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Entrance",
+     "taken": false
+    },
+    {
+     "room": 286,
+     "name": "Teehee Valley Room 1 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Entrance",
+     "taken": false
+    },
+    {
+     "room": 286,
+     "name": "Teehee Valley Room 1 Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Entrance",
+     "taken": false
+    },
+    {
+     "room": 287,
+     "name": "Teehee Valley Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 287,
+     "name": "Teehee Valley Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 287,
+     "name": "Teehee Valley Room 2 Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 289,
+     "name": "Teehee Valley Before Birdo Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 289,
+     "name": "Teehee Valley Before Birdo Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 289,
+     "name": "Teehee Valley Before Birdo Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 289,
+     "name": "Teehee Valley Before Birdo Digspot 4",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Block 1",
+     "holds": "Super Mushroom",
+     "area": "Teehee Valley Landing Site",
+     "taken": false
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rocks Coin Block",
+     "holds": "Coins",
+     "area": "Teehee Valley Landing Site",
+     "taken": false
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Block 2",
+     "holds": "1-UP Mushroom",
+     "area": "Teehee Valley Landing Site",
+     "taken": false
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Landing Site",
+     "taken": false
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Digspot 2 (Post-Birdo)",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Landing Site",
+     "taken": false
+    },
+    {
+     "room": 290,
+     "name": "Teehee Valley Past Ultra Hammer Rock Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Landing Site",
+     "taken": false
+    },
+    {
+     "room": 291,
+     "name": "Teehee Valley Entrance To Hoohoo Mountain Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 294,
+     "name": "Teehee Valley Upper Maze Room 2 Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 294,
+     "name": "Teehee Valley Upper Maze Room 2 Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 296,
+     "name": "Teehee Valley Upper Maze Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 298,
+     "name": "Teehee Valley Before Trunkle Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley Fungitown Side",
+     "taken": false
+    },
+    {
+     "room": 299,
+     "name": "Teehee Valley Trunkle Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Teehee Valley",
+     "taken": false
+    },
+    {
+     "room": 302,
+     "name": "S.S. Chuckola Storage Room Block 1",
+     "holds": "Refreshing Herb",
+     "area": "S.S. Chuckola",
+     "taken": false
+    },
+    {
+     "room": 302,
+     "name": "S.S. Chuckola Storage Room Coin Block 1",
+     "holds": "Coins",
+     "area": "S.S. Chuckola",
+     "taken": false
+    },
+    {
+     "room": 302,
+     "name": "S.S. Chuckola Storage Room Coin Block 2",
+     "holds": "Coins",
+     "area": "S.S. Chuckola",
+     "taken": false
+    },
+    {
+     "room": 302,
+     "name": "S.S. Chuckola Storage Room Block 2",
+     "holds": "1-UP Mushroom",
+     "area": "S.S. Chuckola",
+     "taken": false
+    },
+    {
+     "room": 313,
+     "name": "Cackletta's Soul",
+     "holds": "Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 313,
+     "name": "Cackletta's Soul",
+     "holds": "Mushroom",
+     "area": "Unnamed area",
+     "taken": true
+    },
+    {
+     "room": 315,
+     "name": "Fungitown Embassy Room Block",
+     "holds": "Hoo Bean",
+     "area": "Little Fungitown Embassy",
+     "taken": false
+    },
+    {
+     "room": 318,
+     "name": "Fungitown Entrance Room Block",
+     "holds": "Hoo Bean",
+     "area": "Little Fungitown Lift",
+     "taken": false
+    },
+    {
+     "room": 327,
+     "name": "Guffawha Ruins Block",
+     "holds": "Super Mushroom",
+     "area": "Guffawha Ruins",
+     "taken": false
+    },
+    {
+     "room": 334,
+     "name": "Joke's End Pipe Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 335,
+     "name": "Joke's End Staircase Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 339,
+     "name": "Joke's End West of First Boiler Room Block 1",
+     "holds": "Super Syrup",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 339,
+     "name": "Joke's End West of First Boiler Room Block 2",
+     "holds": "Super Mushroom",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 340,
+     "name": "Joke's End First Boiler Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 340,
+     "name": "Joke's End First Boiler Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 341,
+     "name": "Joke's End Furnace Room 1 Block 1",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 341,
+     "name": "Joke's End Furnace Room 1 Block 2",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 341,
+     "name": "Joke's End Furnace Room 1 Block 3",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 344,
+     "name": "Joke's End Northeast of Boiler Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Joke's End First Floor",
+     "taken": false
+    },
+    {
+     "room": 345,
+     "name": "Joke's End Northeast of Boiler Room 3 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 346,
+     "name": "Joke's End Northeast of Boiler Room 2 Block",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 346,
+     "name": "Joke's End Northeast of Boiler Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Block 1",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Block 2",
+     "holds": "Refreshing Herb",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Coin Block",
+     "holds": "Coins",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Block 3",
+     "holds": "Super Mushroom",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 347,
+     "name": "Joke's End Second Floor West Room Block 4",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 350,
+     "name": "Joke's End Second Floor East Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End Second Floor",
+     "taken": false
+    },
+    {
+     "room": 353,
+     "name": "Joke's End Final Split up Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 354,
+     "name": "Joke's End South of Bridge Room Block",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 356,
+     "name": "Joke's End Solo Luigi Room 1 Block",
+     "holds": "Ultra Nuts",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 356,
+     "name": "Joke's End Solo Luigi Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 357,
+     "name": "Joke's End Solo Mario Final Room Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 357,
+     "name": "Joke's End Solo Mario Final Room Block 2",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 357,
+     "name": "Joke's End Solo Mario Final Room Block 3",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 360,
+     "name": "Joke's End Solo Luigi Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 361,
+     "name": "Joke's End Solo Mario Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 363,
+     "name": "Joke's End Solo Mario Room 2 Block 1",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 363,
+     "name": "Joke's End Solo Mario Room 2 Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 363,
+     "name": "Joke's End Solo Mario Room 2 Block 3",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 364,
+     "name": "Joke's End North of Bridge Room Coin Block",
+     "holds": "item 0x7",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 369,
+     "name": "Joke's End Second Boiler Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 369,
+     "name": "Joke's End Second Boiler Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 370,
+     "name": "Joke's End North of Second Boiler Room Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 370,
+     "name": "Joke's End North of Second Boiler Room Block 2",
+     "holds": "Hoo Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 385,
+     "name": "Winkle Area Colloseum Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Chucklehuck Woods",
+     "taken": false
+    },
+    {
+     "room": 390,
+     "name": "Cackletta's Soul",
+     "holds": "Super Mushroom",
+     "area": "Unnamed area",
+     "taken": false
+    },
+    {
+     "room": 390,
+     "name": "Cackletta's Soul",
+     "holds": "Super Nuts",
+     "area": "Unnamed area",
+     "taken": false
+    },
+    {
+     "room": 390,
+     "name": "Cackletta's Soul",
+     "holds": "Ultra Mushroom",
+     "area": "Unnamed area",
+     "taken": false
+    },
+    {
+     "room": 391,
+     "name": "Cackletta's Soul",
+     "holds": "Super Mushroom",
+     "area": "Unnamed area",
+     "taken": false
+    },
+    {
+     "room": 397,
+     "name": "Hoohoo Mountain Fountain Room 2 Block",
+     "holds": "Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 397,
+     "name": "Hoohoo Mountain Fountain Room 2 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 398,
+     "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 398,
+     "name": "Hoohoo Mountain Past Hoohooros Connector Room Block",
+     "holds": "1-UP Mushroom",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 398,
+     "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "Hoohoo Mountain Hoohooros Gate",
+     "taken": false
+    },
+    {
+     "room": 399,
+     "name": "Joke's End Before Jojora Room Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Joke's End Fifth Floor",
+     "taken": false
+    },
+    {
+     "room": 399,
+     "name": "Joke's End Before Jojora Room Block 2",
+     "holds": "Hoo Bean",
+     "area": "Joke's End Fifth Floor",
+     "taken": false
+    },
+    {
+     "room": 399,
+     "name": "Joke's End Before Jojora Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End Fifth Floor",
+     "taken": false
+    },
+    {
+     "room": 400,
+     "name": "Joke's End Jojora Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Joke's End",
+     "taken": false
+    },
+    {
+     "room": 401,
+     "name": "Beanbean Outskirts Before Harhall Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean Harhall's Studio",
+     "taken": false
+    },
+    {
+     "room": 401,
+     "name": "Beanbean Outskirts Before Harhall Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "South Beanbean Harhall's Studio",
+     "taken": false
+    },
+    {
+     "room": 402,
+     "name": "Beanbean Outskirts Brooch Guards Room Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 402,
+     "name": "Beanbean Outskirts Brooch Guards Room Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 403,
+     "name": "Beanbean Outskirts Chateau Entrance Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 403,
+     "name": "Beanbean Outskirts Chateau Entrance Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 404,
+     "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 404,
+     "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 404,
+     "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 3",
+     "holds": "Chuckle Bean",
+     "area": "SE Beanbean",
+     "taken": false
+    },
+    {
+     "room": 405,
+     "name": "Outside Woohoo Hooniversity Coin Block 1",
+     "holds": "Coins",
+     "area": "Woohoo Hooniversity Entrance",
+     "taken": false
+    },
+    {
+     "room": 405,
+     "name": "Outside Woohoo Hooniversity Block",
+     "holds": "Super Syrup",
+     "area": "Woohoo Hooniversity Entrance",
+     "taken": false
+    },
+    {
+     "room": 405,
+     "name": "Outside Woohoo Hooniversity Coin Block 2",
+     "holds": "Coins",
+     "area": "Woohoo Hooniversity Entrance",
+     "taken": false
+    },
+    {
+     "room": 405,
+     "name": "Outside Woohoo Hooniversity Coin Block 3",
+     "holds": "Coins",
+     "area": "Woohoo Hooniversity Entrance",
+     "taken": false
+    },
+    {
+     "room": 406,
+     "name": "Bowser's Castle Entrance Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle Entrance",
+     "taken": false
+    },
+    {
+     "room": 406,
+     "name": "Bowser's Castle Entrance Block 2",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle Entrance",
+     "taken": false
+    },
+    {
+     "room": 406,
+     "name": "Bowser's Castle Entrance Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle Entrance",
+     "taken": false
+    },
+    {
+     "room": 407,
+     "name": "Bowser's Castle Iggy & Morton Hallway Block 1",
+     "holds": "1-UP Mushroom",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 407,
+     "name": "Bowser's Castle Iggy & Morton Hallway Block 2",
+     "holds": "Hoo Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 407,
+     "name": "Bowser's Castle Iggy & Morton Hallway Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 408,
+     "name": "Bowser's Castle Past Morton Block",
+     "holds": "Hoo Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 410,
+     "name": "Bowser's Castle Ludwig & Roy Hallway Block 1",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 410,
+     "name": "Bowser's Castle Ludwig & Roy Hallway Block 2",
+     "holds": "Super Mushroom",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 411,
+     "name": "Bowser's Castle Roy Corridor Block 1",
+     "holds": "Super Syrup",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 411,
+     "name": "Bowser's Castle Roy Corridor Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 412,
+     "name": "Bowser's Castle Wendy & Larry Hallway Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 414,
+     "name": "Bowser's Castle Before Fawful Fight Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle Lava Passage",
+     "taken": false
+    },
+    {
+     "room": 414,
+     "name": "Bowser's Castle Before Fawful Fight Block 2",
+     "holds": "Ultra Nuts",
+     "area": "Bowser's Castle Lava Passage",
+     "taken": false
+    },
+    {
+     "room": 415,
+     "name": "Bowser's Castle Great Door Block 1",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle Great Door",
+     "taken": false
+    },
+    {
+     "room": 415,
+     "name": "Bowser's Castle Great Door Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle Great Door",
+     "taken": false
+    },
+    {
+     "room": 419,
+     "name": "Bowser's Castle Morton Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 422,
+     "name": "Bowser's Castle Lemmy Room 1 Block",
+     "holds": "Hoo Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 422,
+     "name": "Bowser's Castle Lemmy Room 1 Digspot",
+     "holds": "Chuckle Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 426,
+     "name": "Bowser's Castle Ludwig Room 1 Block",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 432,
+     "name": "Bowser's Castle Mini Mario Sidescroller Block 1",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 432,
+     "name": "Bowser's Castle Mini Mario Sidescroller Block 2",
+     "holds": "Ultra Nuts",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 433,
+     "name": "Bowser's Castle Mini Mario Maze Block 1",
+     "holds": "1-UP Mushroom",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 433,
+     "name": "Bowser's Castle Mini Mario Maze Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 440,
+     "name": "Bowser's Castle Before Wendy Fight Block 1",
+     "holds": "Ultra Syrup",
+     "area": "Bowser's Castle Wendy's Room",
+     "taken": false
+    },
+    {
+     "room": 440,
+     "name": "Bowser's Castle Before Wendy Fight Block 2",
+     "holds": "Ultra Mushroom",
+     "area": "Bowser's Castle Wendy's Room",
+     "taken": false
+    },
+    {
+     "room": 458,
+     "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 1",
+     "holds": "Chuckle Bean",
+     "area": "NW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 458,
+     "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 2",
+     "holds": "Chuckle Bean",
+     "area": "NW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 465,
+     "name": "Cackletta's Soul",
+     "holds": "Super Nuts",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 465,
+     "name": "Cackletta's Soul",
+     "holds": "item 0x7",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 466,
+     "name": "Cackletta's Soul",
+     "holds": "Super Mushroom",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 466,
+     "name": "Cackletta's Soul",
+     "holds": "Super Syrup",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 466,
+     "name": "Cackletta's Soul",
+     "holds": "item 0x7",
+     "area": "East Beanbean",
+     "taken": false
+    },
+    {
+     "room": 468,
+     "name": "Bowser's Castle Larry Room Block",
+     "holds": "Hoo Bean",
+     "area": "Bowser's Castle",
+     "taken": false
+    },
+    {
+     "room": 491,
+     "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 1",
+     "holds": "Mushroom",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 491,
+     "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 2",
+     "holds": "Syrup",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 491,
+     "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 3",
+     "holds": "Refreshing Herb",
+     "area": "Woohoo Hooniversity",
+     "taken": false
+    },
+    {
+     "room": 502,
+     "name": "Beanbean Outskirts Pipe 2 Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "NW Beanbean",
+     "taken": false
+    },
+    {
+     "room": 503,
+     "name": "Beanbean Outskirts Pipe 4 Room Digspot",
+     "holds": "Chuckle Bean",
+     "area": "SW Beanbean",
+     "taken": false
+    }
+   ],
+   "events": [
+    {
+     "name": "Beanbean Outskirts Farm Room Mole Reward 1",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Farm Room Mole Reward 2",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Thunderhand Mole",
+     "set": false
+    },
+    {
+     "name": "Hoohoo Village Hammers",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts NE Solo Mario Mole 1",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts NE Solo Mario Mole 2",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Super Hammer Upgrade",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Ultra Hammer Upgrade",
+     "set": false
+    },
+    {
+     "name": "Hoohoo Mountain Peasley's Rose",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Solo Luigi Cave Mole",
+     "set": false
+    },
+    {
+     "name": "Hoohoo Village Mole Behind Turtle",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Bean Fruit 7",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Secret Scroll 1",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Secret Scroll 2",
+     "set": false
+    },
+    {
+     "name": "S.S. Chuckola Membership Card",
+     "set": false
+    },
+    {
+     "name": "Hoohoo Mountain Base Mole Near Teehee Valley",
+     "set": false
+    },
+    {
+     "name": "Harhall's Pants",
+     "set": false
+    },
+    {
+     "name": "Beanstar Piece Harhall",
+     "set": false
+    },
+    {
+     "name": "Beanbean Outskirts Boostatue Mole",
+     "set": false
+    },
+    {
+     "name": "Chateau Red Goblet",
+     "set": false
+    },
+    {
+     "name": "Chateau Green Goblet",
+     "set": false
+    },
+    {
+     "name": "Chucklehuck Woods Red Chuckola Fruit",
+     "set": false
+    },
+    {
+     "name": "Chucklehuck Woods Purple Chuckola Fruit",
+     "set": false
+    },
+    {
+     "name": "Chucklehuck Woods White Chuckola Fruit",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 1",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 2",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 3",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 4",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet 5",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanlet Reward",
+     "set": false
+    },
+    {
+     "name": "Coffee Shop Brew Reward 1",
+     "set": false
+    },
+    {
+     "name": "Coffee Shop Brew Reward 2",
+     "set": false
+    },
+    {
+     "name": "Coffee Shop Brew Reward 3",
+     "set": false
+    },
+    {
+     "name": "Coffee Shop Brew Reward 4",
+     "set": false
+    },
+    {
+     "name": "Coffee Shop Brew Reward 5",
+     "set": false
+    },
+    {
+     "name": "Coffee Shop Brew Reward 6",
+     "set": false
+    },
+    {
+     "name": "Coffee Shop Brew Reward 7",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Peach's Extra Dress",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Fake Beanstar",
+     "set": false
+    },
+    {
+     "name": "Beanstar Piece Winkle Area",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Beanbean Brooch",
+     "set": false
+    },
+    {
+     "name": "Surf Minigame",
+     "set": false
+    },
+    {
+     "name": "North Ocean Whirlpool Mole",
+     "set": false
+    },
+    {
+     "name": "Gwarhar Lagoon Green Pearl Bean",
+     "set": false
+    },
+    {
+     "name": "Gwarhar Lagoon Red Pearl Bean",
+     "set": false
+    },
+    {
+     "name": "Beanstar Piece Hermie",
+     "set": false
+    },
+    {
+     "name": "Gwarhar Lagoon Spangle",
+     "set": false
+    },
+    {
+     "name": "Gwarhar Lagoon Spangle Reward",
+     "set": false
+    },
+    {
+     "name": "Bowser's Castle Lemmy Room Mole",
+     "set": false
+    },
+    {
+     "name": "Joke's End Mole Reward 1",
+     "set": false
+    },
+    {
+     "name": "Joke's End Mole Reward 2",
+     "set": false
+    },
+    {
+     "name": "Yoshi Theater Orange Yoshi",
+     "set": false
+    },
+    {
+     "name": "Yoshi Theater Red Yoshi",
+     "set": false
+    },
+    {
+     "name": "Yoshi Theater Blue Yoshi",
+     "set": false
+    },
+    {
+     "name": "Yoshi Theater Purple Yoshi",
+     "set": false
+    },
+    {
+     "name": "Yoshi Theater Green Yoshi",
+     "set": false
+    },
+    {
+     "name": "Yoshi Theater Azure Yoshi",
+     "set": false
+    },
+    {
+     "name": "Yoshi Theater Yellow Yoshi",
+     "set": false
+    },
+    {
+     "name": "Beanstar Piece Yoshi Theater",
+     "set": false
+    },
+    {
+     "name": "Oho Oasis Firebrand",
+     "set": false
+    },
+    {
+     "name": "Oho Oasis Thunderhand",
+     "set": false
+    },
+    {
+     "name": "Beanbean Castle Town Beanstone Reward",
+     "set": false
+    }
+   ],
+   "flags_set": 128,
+   "variables": {
+    "halfwords": {
+     "6": 4,
+     "12": 7
+    },
+    "bytes": {
+     "0": 15,
+     "33": 2,
+     "51": 1,
+     "56": 3,
+     "256": 24
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mario &amp; Luigi: Superstar Saga</title><style>
+:root{--bg:#f2efe8;--card:#fffdf8;--ink:#23201c;--mute:#726a5e;--line:#dbd3c2;--accent:#b4521f;--gold:#2f6f62}
+@media (prefers-color-scheme:dark){:root{--bg:#12151a;--card:#1b1f26;--ink:#e6e2d8;--mute:#958f82;--line:#333945;--accent:#f08a4b;--gold:#63c3ad}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1080px;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.2}
+h1{font-size:2.8rem;margin:.1em 0}
+h2{font-size:1.8rem;margin:2.2em 0 .6em;border-bottom:3px double var(--accent);padding-bottom:.2em}
+h3{font-size:1.2rem;margin:1.8em 0 .4em;color:var(--gold)}
+a{color:var(--accent)}
+header{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--accent);border-radius:8px;padding:28px}
+.kicker{margin:0;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--mute)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 0}
+dl div{border-left:3px solid var(--gold);padding-left:10px}
+dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+dd{margin:0;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);margin:.6em 0;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top}
+thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.screens,.maps{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:18px}
+.screens figure{margin:0;width:min(480px,100%)}
+.screens img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
+figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
+.maps figure{margin:0}
+.maps img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px}
+.chip{display:inline-block;margin:2px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);font-size:.82rem}
+.chip.off{color:var(--mute);border-style:dashed;text-decoration:line-through}
+details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
+pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
+code{font-size:.9em}
+</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Mario &amp; Luigi: Superstar Saga</h1><dl><div><dt>Time on file</dt><dd>30:40</dd></div><div><dt>Levels</dt><dd>45 / 45</dd></div><div><dt>Coins</dt><dd>9,999</dd></div><div><dt>Blocks and beans</dt><dd>278 of 472</dd></div><div><dt>Saved at</dt><dd>Bowser&#x27;s Castle Great Door</dd></div></dl><p class="kicker">Figures above are file 1</p></header>
+<p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
+<h2>From the game</h2>
+<div class="screens"><figure><img src="screens/files.png" width="480" height="320" alt="File 1 on the file select screen"><figcaption>File 1 on the file select screen</figcaption></figure><figure><img src="screens/ingame.png" width="480" height="320" alt="Where file 1 picks up"><figcaption>Where file 1 picks up</figcaption></figure><figure><img src="screens/status.png" width="480" height="320" alt="Mario&#x27;s status in file 1"><figcaption>Mario&#x27;s status in file 1</figcaption></figure><figure><img src="screens/items.png" width="480" height="320" alt="The item pocket in file 1"><figcaption>The item pocket in file 1</figcaption></figure></div><p class="kicker">Game artwork © Nintendo</p>
+<h2 id="files">At a glance</h2>
+<div class="scroll"><table><thead><tr><th></th><th>File 1</th></tr></thead><tbody><tr><td>Play time</td><td>30:40</td></tr><tr><td>Saved at</td><td>Bowser&#x27;s Castle Great Door</td></tr><tr><td>Leading</td><td>Mario</td></tr><tr><td>Mario level</td><td>45</td></tr><tr><td>Luigi level</td><td>45</td></tr><tr><td>Coins</td><td>9,999</td></tr><tr><td>Blocks and beans</td><td>278 of 472</td></tr><tr><td>Named events done</td><td>49 of 62</td></tr><tr><td>Flags set, of 7,008</td><td>1,336</td></tr></tbody></table></div>
+<h2 id="file-1">File 1</h2>
+<h3>The brothers</h3>
+<div class="scroll"><table><thead><tr><th></th><th>Mario</th><th>Luigi</th></tr></thead><tbody><tr><td>Level</td><td>45</td><td>45</td></tr><tr><td>Experience</td><td>85,941</td><td>86,971</td></tr><tr><td>To next level</td><td>1,864</td><td>927</td></tr><tr><td>HP</td><td>124</td><td>139 (125 without gear)</td></tr><tr><td>BP</td><td>79</td><td>97 (82 without gear)</td></tr><tr><td>POW</td><td>157 (107 without gear)</td><td>153 (108 without gear)</td></tr><tr><td>DEF</td><td>177 (107 without gear)</td><td>196 (121 without gear)</td></tr><tr><td>SPEED</td><td>113</td><td>98</td></tr><tr><td>STACHE</td><td>102</td><td>105</td></tr><tr><td>HP left</td><td>124</td><td>139</td></tr><tr><td>BP left</td><td>79</td><td>97</td></tr><tr><td>Pants</td><td>Peasley Slacks</td><td>Queen B. Jeans</td></tr><tr><td>Badge</td><td>Spiny Badge AA</td><td>General Badge</td></tr><tr><td>Accessory</td><td>Great Force</td><td>Bonus Ring</td></tr></tbody></table></div>
+<h3 id="bonus-1">Where the stats came from</h3>
+<p>The game gives fixed gains at each level and then lets you add a bonus to one stat. Coffee raises stats too. Base stats minus the fixed gains leaves what was added on top: 278 points here, 211 of them in HP and BP.</p>
+<div class="scroll"><table><thead><tr><th>Stat</th><th>Mario: fixed</th><th>Mario: added</th><th>Luigi: fixed</th><th>Luigi: added</th></tr></thead><tbody><tr><td>HP</td><td>60</td><td>+64</td><td>70</td><td>+55</td></tr><tr><td>BP</td><td>30</td><td>+49</td><td>39</td><td>+43</td></tr><tr><td>POW</td><td>107</td><td>+0</td><td>94</td><td>+14</td></tr><tr><td>DEF</td><td>98</td><td>+9</td><td>108</td><td>+13</td></tr><tr><td>SPEED</td><td>106</td><td>+7</td><td>79</td><td>+19</td></tr><tr><td>STACHE</td><td>102</td><td>+0</td><td>100</td><td>+5</td></tr></tbody></table></div>
+<h3>Suitcase</h3>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Held</th></tr></thead><tbody><tr><td>Mushrooms</td><td>20</td></tr><tr><td>Super Mushrooms</td><td>14</td></tr><tr><td>Ultra Mushrooms</td><td>23</td></tr><tr><td>Max Mushrooms</td><td>2</td></tr><tr><td>Nuts</td><td>25</td></tr><tr><td>Super Nuts</td><td>22</td></tr><tr><td>Ultra Nuts</td><td>3</td></tr><tr><td>Max Nuts</td><td>3</td></tr><tr><td>Super Syrup</td><td>32</td></tr><tr><td>Ultra Syrup</td><td>36</td></tr><tr><td>Max Syrup</td><td>2</td></tr><tr><td>1-Up Mushrooms</td><td>19</td></tr><tr><td>1-Up Supers</td><td>13</td></tr><tr><td>Golden Mushrooms</td><td>2</td></tr><tr><td>Refreshing Herbs</td><td>10</td></tr><tr><td>Red Peppers</td><td>4</td></tr><tr><td>Green Peppers</td><td>3</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Bean</th><th>Held</th></tr></thead><tbody><tr><td>Woo Beans</td><td>6</td></tr><tr><td>Hoo Beans</td><td>3</td></tr><tr><td>Chuckle Beans</td><td>4</td></tr><tr><td>Hee Beans</td><td>6</td></tr></tbody></table></div>
+<p>Key items:</p>
+<p><span class="chip">Beanbean Map</span><span class="chip">Peasley&#x27;s Rose</span><span class="chip">Beanbean Brooch</span><span class="chip">Membership Card</span><span class="chip">Winkle Card</span><span class="chip">Secret Scroll 1</span><span class="chip">Secret Scroll 2</span></p>
+<h3>Badges, in the order first got</h3>
+<div class="scroll"><table><thead><tr><th>#</th><th>Name</th><th>Held</th><th>Worn by</th></tr></thead><tbody><tr><td>1</td><td>Bean Badge</td><td>1</td><td></td></tr><tr><td>2</td><td>Castle Badge</td><td>1</td><td></td></tr><tr><td>3</td><td>Pea Badge</td><td>1</td><td></td></tr><tr><td>4</td><td>Bean B. Badge</td><td>1</td><td></td></tr><tr><td>5</td><td>Counter Badge</td><td>1</td><td></td></tr><tr><td>6</td><td>Charity Badge</td><td>1</td><td></td></tr><tr><td>7</td><td>Spike Badge</td><td>6</td><td></td></tr><tr><td>8</td><td>Spiny Badge A</td><td>1</td><td></td></tr><tr><td>9</td><td>High-End Badge</td><td>1</td><td></td></tr><tr><td>10</td><td>Ohoracle Badge</td><td>1</td><td></td></tr><tr><td>11</td><td>Bros. Badge</td><td>1</td><td></td></tr><tr><td>12</td><td>Muscle Badge</td><td>1</td><td></td></tr><tr><td>13</td><td>Piranha Swing</td><td>1</td><td></td></tr><tr><td>14</td><td>Brilliant Badge</td><td>1</td><td></td></tr><tr><td>15</td><td>Soulful Bros.</td><td>1</td><td></td></tr><tr><td>16</td><td>Spiny Badge AA</td><td>1</td><td>Mario</td></tr><tr><td>17</td><td>General Badge</td><td>1</td><td>Luigi</td></tr></tbody></table></div>
+<h3>Pants, in the order first got</h3>
+<div class="scroll"><table><thead><tr><th>#</th><th>Name</th><th>Held</th><th>Worn by</th></tr></thead><tbody><tr><td>1</td><td>Work Pants</td><td>0</td><td></td></tr><tr><td>2</td><td>Work Jeans</td><td>0</td><td></td></tr><tr><td>3</td><td>Blue Jeans</td><td>0</td><td></td></tr><tr><td>4</td><td>Bean Trousers</td><td>0</td><td></td></tr><tr><td>5</td><td>School Slacks</td><td>0</td><td></td></tr><tr><td>6</td><td>Wool Trousers</td><td>1</td><td></td></tr><tr><td>7</td><td>Plaid Trousers</td><td>1</td><td></td></tr><tr><td>8</td><td>Shroom Bells</td><td>1</td><td></td></tr><tr><td>9</td><td>Street Jeans</td><td>1</td><td></td></tr><tr><td>10</td><td>Queen B. Jeans</td><td>1</td><td>Luigi</td></tr><tr><td>11</td><td>Peasley Slacks</td><td>1</td><td>Mario</td></tr></tbody></table></div>
+<h3>Accessories, in the order first got</h3>
+<div class="scroll"><table><thead><tr><th>#</th><th>Name</th><th>Held</th><th>Worn by</th></tr></thead><tbody><tr><td>1</td><td>Greed Wallet</td><td>1</td><td></td></tr><tr><td>2</td><td>Bonus Ring</td><td>1</td><td>Luigi</td></tr><tr><td>3</td><td>Excite Spring</td><td>1</td><td></td></tr><tr><td>4</td><td>Great Force</td><td>1</td><td>Mario</td></tr><tr><td>5</td><td>Power Grip</td><td>1</td><td></td></tr><tr><td>6</td><td>Cobalt Necktie</td><td>1</td><td></td></tr></tbody></table></div>
+<h3 id="blocks-1">Blocks and beans: 278 of 472</h3>
+<div class="scroll"><table><thead><tr><th>Area</th><th>Collected</th><th>Left</th></tr></thead><tbody><tr><td>Stardust Fields</td><td>16 / 16</td><td>0</td></tr><tr><td>Unnamed area</td><td>8 / 9</td><td>1</td></tr><tr><td>Stardust Fields Beanbean Side</td><td>3 / 3</td><td>0</td></tr><tr><td>Hoohoo Village</td><td>3 / 3</td><td>0</td></tr><tr><td>Beanbean Castle Town</td><td>5 / 18</td><td>13</td></tr><tr><td>Beanbean Castle</td><td>6 / 16</td><td>10</td></tr><tr><td>Hoohoo Mountain Summit</td><td>1 / 1</td><td>0</td></tr><tr><td>Hoohoo Mountain Hoohooros Gate</td><td>44 / 60</td><td>16</td></tr><tr><td>Hoohoo Mountain Watering Hole</td><td>1 / 2</td><td>1</td></tr><tr><td>Guffawha Ruins Area</td><td>2 / 2</td><td>0</td></tr><tr><td>Hoohoo Mountain Track&#x27;s End</td><td>2 / 2</td><td>0</td></tr><tr><td>NE Beanbean</td><td>6 / 9</td><td>3</td></tr><tr><td>Chucklehuck Woods Underground</td><td>2 / 2</td><td>0</td></tr><tr><td>Chucklehuck Woods</td><td>22 / 46</td><td>24</td></tr><tr><td>NW Beanbean</td><td>5 / 7</td><td>2</td></tr><tr><td>West Beanbean</td><td>2 / 4</td><td>2</td></tr><tr><td>SW Beanbean</td><td>3 / 9</td><td>6</td></tr><tr><td>North Beanbean</td><td>2 / 2</td><td>0</td></tr><tr><td>South Beanbean</td><td>5 / 12</td><td>7</td></tr><tr><td>East Beanbean</td><td>3 / 9</td><td>6</td></tr><tr><td>SE Beanbean</td><td>4 / 11</td><td>7</td></tr><tr><td>Chateau de Chucklehuck Hallway</td><td>0 / 1</td><td>1</td></tr><tr><td>Chateau de Chucklehuck</td><td>1 / 6</td><td>5</td></tr><tr><td>Chateau de Chucklehuck Cellars</td><td>0 / 1</td><td>1</td></tr><tr><td>Chucklehuck Woods Tiny Hole</td><td>3 / 3</td><td>0</td></tr><tr><td>Chucklehuck Woods Chuckalola</td><td>4 / 7</td><td>3</td></tr><tr><td>Chucklehuck Woods Winkle Area</td><td>0 / 1</td><td>1</td></tr><tr><td>Oho Oasis</td><td>0 / 2</td><td>2</td></tr><tr><td>Oho Ocean Seabed</td><td>9 / 18</td><td>9</td></tr><tr><td>Woohoo Hooniversity</td><td>18 / 39</td><td>21</td></tr><tr><td>Woohoo Hooniversity Shutter #2</td><td>0 / 2</td><td>2</td></tr><tr><td>Woohoo Hooniversity Corridor</td><td>1 / 2</td><td>1</td></tr><tr><td>Woohoo Hooniversity Main Lab</td><td>3 / 3</td><td>0</td></tr><tr><td>Beanbean Airport Entrance</td><td>0 / 1</td><td>1</td></tr><tr><td>Beanbean Airport</td><td>8 / 11</td><td>3</td></tr><tr><td>Beanbean Airport Tarmac</td><td>4 / 5</td><td>1</td></tr><tr><td>Gwarhar Lagoon</td><td>13 / 23</td><td>10</td></tr><tr><td>Gwarhar Lagoon Southern Beach</td><td>1 / 1</td><td>0</td></tr><tr><td>Woohoo Hooniversity Basement</td><td>1 / 1</td><td>0</td></tr><tr><td>Teehee Valley Entrance</td><td>2 / 3</td><td>1</td></tr><tr><td>Teehee Valley</td><td>3 / 12</td><td>9</td></tr><tr><td>Teehee Valley Landing Site</td><td>4 / 6</td><td>2</td></tr><tr><td>Teehee Valley Fungitown Side</td><td>0 / 1</td><td>1</td></tr><tr><td>S.S. Chuckola</td><td>4 / 4</td><td>0</td></tr><tr><td>Little Fungitown Embassy</td><td>0 / 1</td><td>1</td></tr><tr><td>Little Fungitown Lift</td><td>0 / 1</td><td>1</td></tr><tr><td>Guffawha Ruins</td><td>1 / 1</td><td>0</td></tr><tr><td>Joke&#x27;s End</td><td>27 / 35</td><td>8</td></tr><tr><td>Joke&#x27;s End First Floor</td><td>1 / 1</td><td>0</td></tr><tr><td>Joke&#x27;s End Second Floor</td><td>1 / 1</td><td>0</td></tr><tr><td>Joke&#x27;s End Fifth Floor</td><td>3 / 3</td><td>0</td></tr><tr><td>South Beanbean Harhall&#x27;s Studio</td><td>1 / 2</td><td>1</td></tr><tr><td>Woohoo Hooniversity Entrance</td><td>4 / 4</td><td>0</td></tr><tr><td>Bowser&#x27;s Castle Entrance</td><td>2 / 3</td><td>1</td></tr><tr><td>Bowser&#x27;s Castle</td><td>8 / 18</td><td>10</td></tr><tr><td>Bowser&#x27;s Castle Lava Passage</td><td>2 / 2</td><td>0</td></tr><tr><td>Bowser&#x27;s Castle Great Door</td><td>2 / 2</td><td>0</td></tr><tr><td>Bowser&#x27;s Castle Wendy&#x27;s Room</td><td>2 / 2</td><td>0</td></tr></tbody></table></div>
+<p>Still waiting, in areas where something was collected:</p>
+<details><summary>Unnamed area (1)</summary><p><span class="chip">Cackletta&#x27;s Soul</span></p></details>
+<details><summary>Beanbean Castle Town (13)</summary><p><span class="chip">Beanbean Castle Town Beanstone 4</span><span class="chip">Beanbean Castle Town Beanstone 5</span><span class="chip">Beanbean Castle Town Beanstone 3</span><span class="chip">Beanbean Castle Town Beanstone 1</span><span class="chip">Beanbean Castle Town Beanstone 2</span><span class="chip">Beanbean Castle Town Beanstone 10</span><span class="chip">Beanbean Castle Town Beanstone 6</span><span class="chip">Beanbean Castle Town Beanstone 7</span><span class="chip">Beanbean Castle Town Beanstone 8</span><span class="chip">Beanbean Castle Town Beanstone 9</span><span class="chip">Beanbean Castle Town West Side House Block 1</span><span class="chip">Beanbean Castle Town West Side House Block 2</span><span class="chip">Beanbean Castle Town West Side House Block 3</span></p></details>
+<details><summary>Beanbean Castle (10)</summary><p><span class="chip">Beanbean Castle Town Mini Mario Block 1</span><span class="chip">Beanbean Castle Town Mini Mario Block 2</span><span class="chip">Beanbean Castle Town Mini Mario Block 3</span><span class="chip">Beanbean Castle Town Mini Mario Block 4</span><span class="chip">Beanbean Castle Town Mini Mario Block 5</span><span class="chip">Sewers Prison Room Coin Block</span><span class="chip">Sewers Prison Room Block 1</span><span class="chip">Sewers Prison Room Block 2</span><span class="chip">Sewers Prison Room Block 3</span><span class="chip">Sewers Prison Room Block 4</span></p></details>
+<details><summary>Hoohoo Mountain Hoohooros Gate (16)</summary><p><span class="chip">Hoohoo Mountain Hoohooros Room Digspot 1</span><span class="chip">Hoohoo Mountain Hoohooros Room Digspot 2</span><span class="chip">Hoohoo Mountain Before Hoohooros Block</span><span class="chip">Hoohoo Mountain Before Hoohooros Coin Block</span><span class="chip">Hoohoo Mountain Before Hoohooros Digspot</span><span class="chip">Hoohoo Mountain Room 2 Digspot 2</span><span class="chip">Hoohoo Mountain Base Boostatue Room Digspot 2</span><span class="chip">Hoohoo Mountain Base Boostatue Room Digspot 3 (Right Side)</span><span class="chip">Hoohoo Village North Cave Room 2 Digspot</span><span class="chip">Hoohoo Village Super Hammer Cave Block</span><span class="chip">Hoohoo Mountain Base Boostatue Cave Coin Block 2</span><span class="chip">Hoohoo Village Super Hammer Cave Digspot</span><span class="chip">Hoohoo Mountain Base Minecart Cave Digspot</span><span class="chip">Hoohoo Mountain Fountain Room 2 Block</span><span class="chip">Hoohoo Mountain Fountain Room 2 Digspot</span><span class="chip">Hoohoo Mountain Past Hoohooros Connector Room Digspot 2</span></p></details>
+<details><summary>Hoohoo Mountain Watering Hole (1)</summary><p><span class="chip">Hoohoo Mountain Fountain Room Block 1</span></p></details>
+<details><summary>NE Beanbean (3)</summary><p><span class="chip">Beanbean Outskirts NE Digspot 2</span><span class="chip">Beanbean Outskirts North Beach Digspot 1</span><span class="chip">Beanbean Outskirts North Beach Digspot 2</span></p></details>
+<details><summary>Chucklehuck Woods (24)</summary><p><span class="chip">Chucklehuck Woods Solo Luigi Cave Room 2 Block</span><span class="chip">Chucklehuck Woods Room 2 Block</span><span class="chip">Chucklehuck Woods Room 2 Digspot</span><span class="chip">Chucklehuck Woods Pipe Room Digspot 1</span><span class="chip">Chucklehuck Woods Pipe Room Digspot 2</span><span class="chip">Chucklehuck Woods Room 7 Digspot 1</span><span class="chip">Chucklehuck Woods Room 7 Digspot 2</span><span class="chip">Chucklehuck Woods Room 8 Digspot</span><span class="chip">Chucklehuck Woods East of Chuckleroot Digspot</span><span class="chip">Chucklehuck Woods Northeast of Chuckleroot Digspot 1</span><span class="chip">Chucklehuck Woods Northeast of Chuckleroot Digspot 2</span><span class="chip">Chucklehuck Woods Northeast of Chuckleroot Digspot 3</span><span class="chip">Chucklehuck Woods Northeast of Chuckleroot Digspot 4</span><span class="chip">Chucklehuck Woods White Fruit Room Digspot 1</span><span class="chip">Chucklehuck Woods White Fruit Room Digspot 2</span><span class="chip">Chucklehuck Woods White Fruit Room Digspot 3</span><span class="chip">Chucklehuck Woods Southwest of Chuckleroot Block</span><span class="chip">Chucklehuck Woods Wiggler room Digspot 1</span><span class="chip">Chucklehuck Woods Wiggler room Digspot 2</span><span class="chip">Winkle Area Outside Colloseum Block</span><span class="chip">Chucklehuck Woods Koopa Room Digspot</span><span class="chip">Chucklehuck Woods Winkle Cave Block 1</span><span class="chip">Chucklehuck Woods Room 1 Digspot</span><span class="chip">Winkle Area Colloseum Digspot</span></p></details>
+<details><summary>NW Beanbean (2)</summary><p><span class="chip">Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 2</span><span class="chip">Beanbean Outskirts Pipe 2 Room Digspot</span></p></details>
+<details><summary>West Beanbean (2)</summary><p><span class="chip">Beanbean Outskirts W Digspot 2</span><span class="chip">Beanbean Outskirts W Digspot 3</span></p></details>
+<details><summary>SW Beanbean (6)</summary><p><span class="chip">Beanbean Outskirts SW Digspot 2</span><span class="chip">Beanbean Outskirts SW Digspot 3</span><span class="chip">Beanbean Outskirts Brooch Guards Room Digspot 1</span><span class="chip">Beanbean Outskirts Chateau Entrance Digspot 1</span><span class="chip">Beanbean Outskirts Chateau Entrance Digspot 2</span><span class="chip">Beanbean Outskirts Pipe 4 Room Digspot</span></p></details>
+<details><summary>South Beanbean (7)</summary><p><span class="chip">Beanbean Outskirts S Room 2 Digspot 3</span><span class="chip">Beanbean Outskirts S Room 2 Coin Block</span><span class="chip">Beanbean Outskirts S Room 2 Block 2</span><span class="chip">Beanbean Outskirts S Room 2 Block 1</span><span class="chip">Cackletta&#x27;s Soul</span><span class="chip">Beanbean Outskirts S Room 2 Digspot 2</span><span class="chip">Beanbean Outskirts S Room 2 Digspot 1</span></p></details>
+<details><summary>East Beanbean (6)</summary><p><span class="chip">Beanbean Outskirts South Beach Digspot</span><span class="chip">Cackletta&#x27;s Soul</span><span class="chip">Cackletta&#x27;s Soul</span><span class="chip">Cackletta&#x27;s Soul</span><span class="chip">Cackletta&#x27;s Soul</span><span class="chip">Cackletta&#x27;s Soul</span></p></details>
+<details><summary>SE Beanbean (7)</summary><p><span class="chip">Beanbean Outskirts SE Digspot 3</span><span class="chip">Beanbean Outskirts Surf Beach Digspot 1</span><span class="chip">Beanbean Outskirts Surf Beach Block</span><span class="chip">Beanbean Outskirts Surf Beach Digspot 2</span><span class="chip">Beanbean Outskirts Surf Beach Digspot 3</span><span class="chip">Beanbean Outskirts South of Hooniversity Guards Digspot 1</span><span class="chip">Beanbean Outskirts South of Hooniversity Guards Digspot 3</span></p></details>
+<details><summary>Chateau de Chucklehuck (5)</summary><p><span class="chip">Chateau Popple Room Coin Block 1</span><span class="chip">Chateau Popple Fight Room Block 1</span><span class="chip">Chateau Popple Room Coin Block 2</span><span class="chip">Chateau Popple Fight Room Block 2</span><span class="chip">Chateau Goblet Room Digspot</span></p></details>
+<details><summary>Chucklehuck Woods Chuckalola (3)</summary><p><span class="chip">Chucklehuck Woods Past Chuckleroot Block 2</span><span class="chip">Chucklehuck Woods Past Chuckleroot Block 4</span><span class="chip">Chucklehuck Woods Past Chuckleroot Block 5</span></p></details>
+<details><summary>Oho Ocean Seabed (9)</summary><p><span class="chip">Oho Ocean Spike Room Digspot 2</span><span class="chip">Oho Ocean North Whirlpool Block 1</span><span class="chip">Oho Ocean North Whirlpool Block 2</span><span class="chip">Oho Ocean North Whirlpool Block 3</span><span class="chip">Oho Ocean North Whirlpool Block 4</span><span class="chip">Oho Ocean North Whirlpool Digspot 1</span><span class="chip">Oho Ocean North Whirlpool Digspot 2</span><span class="chip">Oho Ocean South Whirlpool Digspot 5</span><span class="chip">Oho Ocean South Whirlpool Digspot 6</span></p></details>
+<details><summary>Woohoo Hooniversity (21)</summary><p><span class="chip">Woohoo Hooniversity Star Room Block 3</span><span class="chip">Woohoo Hooniversity South Of Star Room Block</span><span class="chip">Woohoo Hooniversity Barrel Puzzle Entrance Digspot 1</span><span class="chip">Woohoo Hooniversity Barrel Puzzle Entrance Digspot 2</span><span class="chip">Woohoo Hooniversity West of Star Room 2 Digspot</span><span class="chip">Woohoo Hooniversity West of Star Room 3 Digspot</span><span class="chip">Woohoo Hooniversity West of Star Room 4 Digspot 1</span><span class="chip">Woohoo Hooniversity West of Star Room 4 Digspot 2</span><span class="chip">Woohoo Hooniversity West of Star Room 5 Digspot</span><span class="chip">Woohoo Hooniversity Entrance to Mini Mario Room Digspot 1</span><span class="chip">Woohoo Hooniversity Entrance to Mini Mario Room Digspot 2</span><span class="chip">Woohoo Hooniversity Mini Mario Puzzle Digspot</span><span class="chip">Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 1</span><span class="chip">Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 2</span><span class="chip">Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 3</span><span class="chip">Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 4</span><span class="chip">Woohoo Hooniversity Past Cackletta Room 2 Digspot</span><span class="chip">Woohoo Hooniversity Basement Room 1 Digspot</span><span class="chip">Woohoo Hooniversity Basement Room 2 Digspot</span><span class="chip">Woohoo Hooniversity Popple Room Digspot 1</span><span class="chip">Woohoo Hooniversity Popple Room Digspot 2</span></p></details>
+<details><summary>Woohoo Hooniversity Corridor (1)</summary><p><span class="chip">Woohoo Hooniversity Entrance to Mini Mario Room 2 Digspot</span></p></details>
+<details><summary>Beanbean Airport (3)</summary><p><span class="chip">Airport Lobby Digspot</span><span class="chip">Airport Westside Digspot 5</span><span class="chip">Airport Eastside Digspot 5</span></p></details>
+<details><summary>Beanbean Airport Tarmac (1)</summary><p><span class="chip">Airport Center Digspot 5</span></p></details>
+<details><summary>Gwarhar Lagoon (10)</summary><p><span class="chip">Gwarhar Lagoon Massage Parlor Entrance Digspot</span><span class="chip">Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 1</span><span class="chip">Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 2</span><span class="chip">Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 1</span><span class="chip">Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 2</span><span class="chip">Gwarhar Lagoon East of Stone Bridge Block</span><span class="chip">Gwarhar Lagoon First Underwater Area Room 1 Block</span><span class="chip">Gwarhar Lagoon Second Underwater Area Room 3 Block 1</span><span class="chip">Gwarhar Lagoon Second Underwater Area Room 3 Block 2</span><span class="chip">Gwarhar Lagoon Second Underwater Area Room 3 Block 3</span></p></details>
+<details><summary>Teehee Valley Entrance (1)</summary><p><span class="chip">Teehee Valley Room 1 Digspot 2</span></p></details>
+<details><summary>Teehee Valley (9)</summary><p><span class="chip">Teehee Valley Before Birdo Digspot 1</span><span class="chip">Teehee Valley Before Birdo Digspot 2</span><span class="chip">Teehee Valley Before Birdo Digspot 3</span><span class="chip">Teehee Valley Before Birdo Digspot 4</span><span class="chip">Teehee Valley Entrance To Hoohoo Mountain Digspot</span><span class="chip">Teehee Valley Upper Maze Room 2 Digspot 1</span><span class="chip">Teehee Valley Upper Maze Room 2 Digspot 2</span><span class="chip">Teehee Valley Upper Maze Room 1 Block</span><span class="chip">Teehee Valley Trunkle Room Digspot</span></p></details>
+<details><summary>Teehee Valley Landing Site (2)</summary><p><span class="chip">Teehee Valley Past Ultra Hammer Rock Digspot 2 (Post-Birdo)</span><span class="chip">Teehee Valley Past Ultra Hammer Rock Digspot 3</span></p></details>
+<details><summary>Joke&#x27;s End (8)</summary><p><span class="chip">Joke&#x27;s End Pipe Digspot</span><span class="chip">Joke&#x27;s End Staircase Digspot</span><span class="chip">Joke&#x27;s End First Boiler Room Digspot 2</span><span class="chip">Joke&#x27;s End Furnace Room 1 Block 3</span><span class="chip">Joke&#x27;s End South of Bridge Room Block</span><span class="chip">Joke&#x27;s End Solo Mario Room 2 Block 3</span><span class="chip">Joke&#x27;s End Second Boiler Room Digspot 2</span><span class="chip">Joke&#x27;s End Jojora Room Digspot</span></p></details>
+<details><summary>South Beanbean Harhall&#x27;s Studio (1)</summary><p><span class="chip">Beanbean Outskirts Before Harhall Digspot 2</span></p></details>
+<details><summary>Bowser&#x27;s Castle Entrance (1)</summary><p><span class="chip">Bowser&#x27;s Castle Entrance Digspot</span></p></details>
+<details><summary>Bowser&#x27;s Castle (10)</summary><p><span class="chip">Bowser&#x27;s Castle Iggy &amp; Morton Hallway Block 1</span><span class="chip">Bowser&#x27;s Castle Iggy &amp; Morton Hallway Block 2</span><span class="chip">Bowser&#x27;s Castle Iggy &amp; Morton Hallway Digspot</span><span class="chip">Bowser&#x27;s Castle Past Morton Block</span><span class="chip">Bowser&#x27;s Castle Roy Corridor Block 1</span><span class="chip">Bowser&#x27;s Castle Roy Corridor Block 2</span><span class="chip">Bowser&#x27;s Castle Wendy &amp; Larry Hallway Digspot</span><span class="chip">Bowser&#x27;s Castle Morton Room 1 Digspot</span><span class="chip">Bowser&#x27;s Castle Mini Mario Maze Block 1</span><span class="chip">Bowser&#x27;s Castle Larry Room Block</span></p></details>
+<h3 id="events-1">Named events: 49 of 62</h3>
+<details><summary>Done (49)</summary><p><span class="chip">Beanbean Outskirts Farm Room Mole Reward 1</span><span class="chip">Beanbean Outskirts Farm Room Mole Reward 2</span><span class="chip">Beanbean Outskirts Thunderhand Mole</span><span class="chip">Hoohoo Village Hammers</span><span class="chip">Beanbean Outskirts NE Solo Mario Mole 1</span><span class="chip">Beanbean Outskirts NE Solo Mario Mole 2</span><span class="chip">Beanbean Outskirts Super Hammer Upgrade</span><span class="chip">Beanbean Outskirts Ultra Hammer Upgrade</span><span class="chip">Hoohoo Mountain Peasley&#x27;s Rose</span><span class="chip">Beanbean Outskirts Solo Luigi Cave Mole</span><span class="chip">Beanbean Outskirts Bean Fruit 7</span><span class="chip">Beanbean Outskirts Secret Scroll 1</span><span class="chip">Beanbean Outskirts Secret Scroll 2</span><span class="chip">S.S. Chuckola Membership Card</span><span class="chip">Hoohoo Mountain Base Mole Near Teehee Valley</span><span class="chip">Beanstar Piece Harhall</span><span class="chip">Chateau Red Goblet</span><span class="chip">Chateau Green Goblet</span><span class="chip">Chucklehuck Woods Red Chuckola Fruit</span><span class="chip">Chucklehuck Woods Purple Chuckola Fruit</span><span class="chip">Chucklehuck Woods White Chuckola Fruit</span><span class="chip">Coffee Shop Brew Reward 1</span><span class="chip">Coffee Shop Brew Reward 2</span><span class="chip">Coffee Shop Brew Reward 3</span><span class="chip">Coffee Shop Brew Reward 5</span><span class="chip">Coffee Shop Brew Reward 6</span><span class="chip">Coffee Shop Brew Reward 7</span><span class="chip">Beanbean Castle Peach&#x27;s Extra Dress</span><span class="chip">Beanbean Castle Fake Beanstar</span><span class="chip">Beanstar Piece Winkle Area</span><span class="chip">Beanbean Castle Beanbean Brooch</span><span class="chip">North Ocean Whirlpool Mole</span><span class="chip">Gwarhar Lagoon Green Pearl Bean</span><span class="chip">Gwarhar Lagoon Red Pearl Bean</span><span class="chip">Beanstar Piece Hermie</span><span class="chip">Gwarhar Lagoon Spangle</span><span class="chip">Gwarhar Lagoon Spangle Reward</span><span class="chip">Joke&#x27;s End Mole Reward 1</span><span class="chip">Joke&#x27;s End Mole Reward 2</span><span class="chip">Yoshi Theater Orange Yoshi</span><span class="chip">Yoshi Theater Red Yoshi</span><span class="chip">Yoshi Theater Blue Yoshi</span><span class="chip">Yoshi Theater Purple Yoshi</span><span class="chip">Yoshi Theater Green Yoshi</span><span class="chip">Yoshi Theater Azure Yoshi</span><span class="chip">Yoshi Theater Yellow Yoshi</span><span class="chip">Beanstar Piece Yoshi Theater</span><span class="chip">Oho Oasis Firebrand</span><span class="chip">Oho Oasis Thunderhand</span></p></details>
+<details><summary>Not done (13)</summary><p><span class="chip">Hoohoo Village Mole Behind Turtle</span><span class="chip">Harhall&#x27;s Pants</span><span class="chip">Beanbean Outskirts Boostatue Mole</span><span class="chip">Beanbean Castle Town Beanlet 1</span><span class="chip">Beanbean Castle Town Beanlet 2</span><span class="chip">Beanbean Castle Town Beanlet 3</span><span class="chip">Beanbean Castle Town Beanlet 4</span><span class="chip">Beanbean Castle Town Beanlet 5</span><span class="chip">Beanbean Castle Town Beanlet Reward</span><span class="chip">Coffee Shop Brew Reward 4</span><span class="chip">Surf Minigame</span><span class="chip">Bowser&#x27;s Castle Lemmy Room Mole</span><span class="chip">Beanbean Castle Town Beanstone Reward</span></p></details>
+<h2 id="left">What is left</h2>
+<p>For file 1. The save is at the last save point before the finale, and holds nothing that says whether the final battle was ever won.</p>
+<div class="scroll"><table><thead><tr><th>What</th><th>Left</th></tr></thead><tbody><tr><td>Blocks and bean spots</td><td>194</td></tr><tr><td>Named events</td><td>13</td></tr></tbody></table></div>
+<details><summary>Badges never held (26)</summary><p><span class="chip">Beauty Badge</span><span class="chip">Bowser Fang</span><span class="chip">Bowser Fist</span><span class="chip">Bros. Life</span><span class="chip">Bros. Respect</span><span class="chip">Bros. Rock</span><span class="chip">Chuckola Badge</span><span class="chip">Grab Badge</span><span class="chip">Hand Aura</span><span class="chip">Lucky Bros.</span><span class="chip">Lucky Ribbon</span><span class="chip">Mari-Lui Badge</span><span class="chip">Miracle Badge</span><span class="chip">Mush Badge</span><span class="chip">Mush Badge A</span><span class="chip">Mush Badge AA</span><span class="chip">Oh-Pah Badge</span><span class="chip">Oho Jee Symbol</span><span class="chip">Power Badge</span><span class="chip">Salvage Badge</span><span class="chip">Sarge Badge</span><span class="chip">School Emblem</span><span class="chip">Sledge Heart</span><span class="chip">Steady Badge</span><span class="chip">Tank Badge</span><span class="chip">Wonder Badge</span></p></details>
+<details><summary>Pants never held (35)</summary><p><span class="chip">#1 Trousers</span><span class="chip">Ancient Pants</span><span class="chip">Anuboo Jeans</span><span class="chip">B. Brand Jeans</span><span class="chip">Bean Pants</span><span class="chip">Beanstar Pants</span><span class="chip">Bubbles&#x27;s Gear</span><span class="chip">Casual Coral</span><span class="chip">Casual Slacks</span><span class="chip">Chuckola Pants</span><span class="chip">Hard Pants</span><span class="chip">Harhall&#x27;s Pants</span><span class="chip">Heart Jeans</span><span class="chip">Heart Slacks</span><span class="chip">Heavy Slacks</span><span class="chip">Hermetic Pants</span><span class="chip">Iron Pants</span><span class="chip">Jeanie Jeans</span><span class="chip">Jeaniest Jeans</span><span class="chip">Light Slacks</span><span class="chip">Mushluck Pants</span><span class="chip">Mushwin Pants</span><span class="chip">Oho Gear</span><span class="chip">Oho Jee Wear</span><span class="chip">Parasol Pants</span><span class="chip">Peachy Jeans</span><span class="chip">Piranha Suit</span><span class="chip">Random Slacks</span><span class="chip">Safe Guard</span><span class="chip">Safety Slacks</span><span class="chip">Scandal Jeans</span><span class="chip">Shroom Pants</span><span class="chip">Shroom Slacks</span><span class="chip">Smart Pants</span><span class="chip">Tropic Slacks</span></p></details>
+<details><summary>Accessories never held (1)</summary><p><span class="chip">Game Boy Horror SP</span></p></details>
+<h2 id="shared">Shared settings and records</h2>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Mario Bros. top score</td><td>79,530</td></tr><tr><td>Easy Sleep</td><td>on</td></tr><tr><td>Rumble</td><td>off</td></tr><tr><td>Mario Bros. Auto Sleep</td><td>on</td></tr></tbody></table></div>
+<h2 id="bytes">Every byte</h2>
+<p>The save has 575 bytes that are neither 0x00 nor 0xFF. This is what each of them is.</p>
+<div class="scroll"><table><thead><tr><th>Kind</th><th>Bytes</th><th>Share</th></tr></thead><tbody><tr><td>Progress, decoded in this report</td><td>195</td><td>33.9%</td></tr><tr><td>Markers and checksums</td><td>11</td><td>1.9%</td></tr><tr><td>Named, but not progress (positions, menu copies)</td><td>30</td><td>5.2%</td></tr><tr><td>Story flags and script variables with no known name</td><td>197</td><td>34.3%</td></tr><tr><td>Not identified</td><td>16</td><td>2.8%</td></tr><tr><td>Another file, not covered by this report</td><td>126</td><td>21.9%</td></tr></tbody></table></div>
+<details><summary>Block by block</summary>
+<div class="scroll"><table><thead><tr><th>Block</th><th>Kind</th><th>Bytes</th></tr></thead><tbody><tr><td>File 1: block and bean flags</td><td>Progress, decoded in this report</td><td>52</td></tr><tr><td>File 1: items</td><td>Progress, decoded in this report</td><td>17</td></tr><tr><td>File 1: badge counts</td><td>Progress, decoded in this report</td><td>17</td></tr><tr><td>File 1: badges in order got</td><td>Progress, decoded in this report</td><td>16</td></tr><tr><td>File 1: Mario: stats</td><td>Progress, decoded in this report</td><td>14</td></tr><tr><td>File 1: Luigi: stats</td><td>Progress, decoded in this report</td><td>14</td></tr><tr><td>File 1: pants in order got</td><td>Progress, decoded in this report</td><td>10</td></tr><tr><td>File 1: pants counts</td><td>Progress, decoded in this report</td><td>6</td></tr><tr><td>File 1: accessory counts</td><td>Progress, decoded in this report</td><td>6</td></tr><tr><td>File 1: accessories in order got</td><td>Progress, decoded in this report</td><td>5</td></tr><tr><td>File 1: Mario: level and gear</td><td>Progress, decoded in this report</td><td>4</td></tr><tr><td>File 1: Luigi: level and gear</td><td>Progress, decoded in this report</td><td>4</td></tr><tr><td>File 1: beans</td><td>Progress, decoded in this report</td><td>4</td></tr><tr><td>Mario Bros. record</td><td>Progress, decoded in this report</td><td>4</td></tr><tr><td>File 1: Mario: experience</td><td>Progress, decoded in this report</td><td>3</td></tr><tr><td>File 1: Mario: ability bits</td><td>Progress, decoded in this report</td><td>3</td></tr><tr><td>File 1: Luigi: experience</td><td>Progress, decoded in this report</td><td>3</td></tr><tr><td>File 1: Luigi: ability bits</td><td>Progress, decoded in this report</td><td>3</td></tr><tr><td>File 1: key items</td><td>Progress, decoded in this report</td><td>3</td></tr><tr><td>File 1: play time</td><td>Progress, decoded in this report</td><td>3</td></tr><tr><td>File 1: coins</td><td>Progress, decoded in this report</td><td>2</td></tr><tr><td>Which files exist</td><td>Progress, decoded in this report</td><td>1</td></tr><tr><td>Options</td><td>Progress, decoded in this report</td><td>1</td></tr><tr><td>Game marker</td><td>Markers and checksums</td><td>6</td></tr><tr><td>File 1: slot number, checksum, marker</td><td>Markers and checksums</td><td>3</td></tr><tr><td>Options checksum</td><td>Markers and checksums</td><td>1</td></tr><tr><td>Mario Bros. record checksum</td><td>Markers and checksums</td><td>1</td></tr><tr><td>File 1: where each brother stands</td><td>Named, but not progress (positions, menu copies)</td><td>12</td></tr><tr><td>File 1: status shown on the file screen</td><td>Named, but not progress (positions, menu copies)</td><td>8</td></tr><tr><td>File 1: Mario: copied gear effects</td><td>Named, but not progress (positions, menu copies)</td><td>4</td></tr><tr><td>File 1: Luigi: copied gear effects</td><td>Named, but not progress (positions, menu copies)</td><td>4</td></tr><tr><td>File 1: who leads, and field state</td><td>Named, but not progress (positions, menu copies)</td><td>2</td></tr><tr><td>File 1: story flags</td><td>Story flags and script variables with no known name</td><td>137</td></tr><tr><td>File 1: script variables</td><td>Story flags and script variables with no known name</td><td>60</td></tr><tr><td>File 1: Mario: unidentified</td><td>Not identified</td><td>6</td></tr><tr><td>File 1: Luigi: unidentified</td><td>Not identified</td><td>6</td></tr><tr><td>File 1: Mario: unidentified word</td><td>Not identified</td><td>2</td></tr><tr><td>File 1: Luigi: unidentified word</td><td>Not identified</td><td>2</td></tr><tr><td>File 3</td><td>Another file, not covered by this report</td><td>126</td></tr></tbody></table></div>
+</details>
+<h2 id="save">Save file</h2>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>File</td><td>mario-luigi.sav</td></tr><tr><td>SHA-256</td><td>26fbb8d57c64eec8372982c20df3f83719367c15dcbf2856f830eacbf1202fe4</td></tr><tr><td>File 1</td><td>passes its checksum</td></tr></tbody></table></div>
+<h2 id="appendix">Appendix: files and methodology</h2>
+<h3>Files</h3>
+<p>This report covers file 1. The save also holds an early-game file 3, which is left out.</p>
+<p>Everything for this report is in one folder. The game ROM is not included.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code>, <code>report.md</code></td>
+<td>The report.</td>
+</tr>
+<tr>
+<td><code>input/mario-luigi.sav</code></td>
+<td>The 8 KiB cartridge save, as dumped from the cartridge with an Epilogue GB Operator.</td>
+</tr>
+<tr>
+<td><code>input/screen.json</code></td>
+<td>Values read from the game's own screens, compared with the decoding by <code>verify.py</code>.</td>
+</tr>
+<tr>
+<td><code>data/save.json</code></td>
+<td>Everything decoded from the save, including all 472 block and bean flags.</td>
+</tr>
+<tr>
+<td><code>data/tables.json</code></td>
+<td>Item, gear and place names, level-up gains, and the block and event lists.</td>
+</tr>
+<tr>
+<td><code>decode.py</code></td>
+<td>Save to <code>data/save.json</code>.</td>
+</tr>
+<tr>
+<td><code>tables.py</code></td>
+<td>Rebuilds <code>data/tables.json</code> from your own ROM and a clone of the randomizer.</td>
+</tr>
+<tr>
+<td><code>render.py</code></td>
+<td><code>data/save.json</code> and this file to the report.</td>
+</tr>
+<tr>
+<td><code>verify.py</code></td>
+<td>Checks on the decoding.</td>
+</tr>
+<tr>
+<td><code>account.py</code>, <code>data/coverage.json</code></td>
+<td>What every non-blank byte of the save is.</td>
+</tr>
+<tr>
+<td><code>screens/</code>, <code>screens.py</code>, <code>emu.c</code></td>
+<td>The screenshots, the script that captures them, and the small mGBA driver it uses.</td>
+</tr>
+<tr>
+<td><code>tool/</code></td>
+<td>A browser page that builds this report from any save, running <code>decode.py</code> and <code>render.py</code> with <a href="https://pyodide.org">Pyodide</a>. The save stays in the browser.</td>
+</tr>
+<tr>
+<td><code>README.md</code></td>
+<td>How to run the scripts.</td>
+</tr>
+</tbody>
+</table>
+<p>The ROM used has SHA-256 <code>af9066e7eacdab919e92987db8856d038e4b75d4ed011259c893702085a886be</code>, and the save
+<code>26fbb8d57c64eec8372982c20df3f83719367c15dcbf2856f830eacbf1202fe4</code>.</p>
+<h3>Sources</h3>
+<ul>
+<li><a href="https://github.com/jellees/mlss">jellees/mlss</a>, a community decompilation (commit <code>2c847b9</code>): the save
+  container and checksums (<code>src/menu/save.cpp</code>), the structures (<code>include/common.h</code>), the script engine's
+  flag store (<code>src/event/event.h</code>) and the ROM addresses of the name tables.</li>
+<li>The Mario &amp; Luigi world in <a href="https://github.com/ArchipelagoMW/Archipelago">Archipelago</a> (commit
+  <code>9694ed3</code>), a randomizer: which flag belongs to which block, bean spot or event, and what they are called.</li>
+</ul>
+<p>Only names, numbers and addresses were copied into this folder.</p>
+<h3>Save layout</h3>
+<p>An EEPROM dump holds every 8-byte block backwards. Offsets here are after turning each block round.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x0000</code></td>
+<td><code>MALRPG</code>, which files exist, options, and a checksum of <code>0x08</code> to <code>0x0E</code>.</td>
+</tr>
+<tr>
+<td><code>0x0010</code></td>
+<td>Files 1, 2 and 3, <code>0x6F8</code> bytes each.</td>
+</tr>
+<tr>
+<td><code>0x1FF8</code></td>
+<td>Mario Bros. top score, a second byte, and a checksum.</td>
+</tr>
+</tbody>
+</table>
+<p>Each file is its number, a checksum, <code>AD</code>, then <code>0x6F0</code> bytes of data. The checksum is the low byte of
+the sum of the data.</p>
+<table>
+<thead>
+<tr>
+<th>Offset in a file's data</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x000</code></td>
+<td>Who is leading, and where each brother stands.</td>
+</tr>
+<tr>
+<td><code>0x01C</code></td>
+<td>Mario then Luigi, <code>0x3C</code> bytes each: experience, stats, level, pants, badge, accessory.</td>
+</tr>
+<tr>
+<td><code>0x0A4</code></td>
+<td>Coins, items, beans, key items, gear counts, and the order gear was first got.</td>
+</tr>
+<tr>
+<td><code>0x1D8</code></td>
+<td>7,008 flags. The 472 block and bean-spot flags start 4,960 flags in.</td>
+</tr>
+<tr>
+<td><code>0x544</code></td>
+<td>Script variables.</td>
+</tr>
+<tr>
+<td><code>0x6EC</code></td>
+<td>Play time in frames, 60 to a second.</td>
+</tr>
+</tbody>
+</table>
+<p>The flags and variables are a straight copy of the script engine's memory, so a randomizer that
+watches work RAM to see what a player has collected also says where each thing is in the save.</p>
+<h3>Checks</h3>
+<p><code>verify.py</code> confirms the checksums, that no brother's base stat is below the fixed level-up gains, that
+base stats plus the worn pants and badge give the stored totals, and that the decoding matches the game.</p>
+<p>For the last part, copies of the game and save were run in mGBA 0.10.2. The file select screen, the
+status, item, bean and key item screens and the options screen were read by eye. After loading file 1,
+all three copied regions (stats and inventory, flags, variables) matched work RAM byte for byte, and the
+Mario Bros. record matched the game's own copy at <code>0x0203FFF8</code>.</p>
+<p>The block flags were not tested one by one. The evidence for them is that the early-game file 3 has flags
+set only in the early areas.</p>
+<h3>Where the stats came from</h3>
+<p>The level-up table holds fixed gains for each brother and level, and level 1 holds the starting stats.
+What the player picks at each level-up, and what coffee adds, are not stored apart: only the sum can be
+recovered, as the base stat minus the table.</p>
+<h3>Not decoded</h3>
+<ul>
+<li>The names of most of the 7,008 story flags and of the script variables.</li>
+<li>What the nine ability bits per brother stand for.</li>
+<li>A few words in each brother's record.</li>
+<li>The second value stored beside the Mario Bros. top score.</li>
+<li>Coffee blends and the Winkle card count, which the randomizer reads from variables that were not
+  confirmed to mean the same in the original game.</li>
+<li>Whether the final battle was won. The game offers no save afterwards.</li>
+</ul>
+<h3>Reproducing</h3>
+<pre><code class="language-sh">uv run tables.py --rom /path/to/mario-luigi.gba --randomizer /path/to/Archipelago
+uv run decode.py
+uv run account.py
+uv run render.py
+uv run verify.py
+cc -O2 emu.c -o emu -lmgba
+uv run screens.py --rom /path/to/mario-luigi.gba --emu ./emu
+</code></pre>
+<p>The screenshots show the game's artwork, which belongs to Nintendo. This analysis was done with
+Claude Code.</p></body></html>

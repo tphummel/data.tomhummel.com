@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mario &amp; Luigi: Superstar Saga save report builder</title>
+<style>
+:root{--bg:#f2efe8;--card:#fffdf8;--ink:#23201c;--mute:#726a5e;--line:#dbd3c2;--accent:#b4521f;--gold:#2f6f62}
+@media (prefers-color-scheme:dark){:root{--bg:#12151a;--card:#1b1f26;--ink:#e6e2d8;--mute:#958f82;--line:#333945;--accent:#f08a4b;--gold:#63c3ad}}
+body{margin:0 auto;max-width:640px;padding:24px;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+h1{font-family:Palatino,Georgia,serif;line-height:1.2}
+a{color:var(--accent)}
+.box{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:8px;padding:20px}
+#links a{display:block;margin:.3em 0;font-weight:600}
+.mute{color:var(--mute);font-size:.9rem}
+</style>
+<body>
+<h1>Mario &amp; Luigi: Superstar Saga save report builder</h1>
+<p>Turn a <em>Mario &amp; Luigi: Superstar Saga</em> cartridge save into a report: each file's stats, gear, items and the blocks and beans still uncollected.
+<a href="../">See an example.</a></p>
+<div class="box">
+  <p><label for="save">Choose a <code>.sav</code> file</label></p>
+  <input type="file" id="save" accept=".sav,.srm" disabled>
+  <p id="status" role="status">Loading Python, which takes a few seconds the first time…</p>
+  <div id="links"></div>
+</div>
+<p class="mute">Your save is read in this browser and is not uploaded. Python itself loads from
+cdn.jsdelivr.net.</p>
+<p class="mute">Experimental: it has been tested on one save from the US release. Saves from other
+regions, or from early in the game, may give wrong results.</p>
+<script src="https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.js"></script>
+<script type="module">
+const $ = id => document.getElementById(id);
+const say = text => { $("status").textContent = text; };
+let build, urls = [];
+
+async function start() {
+  const python = await loadPyodide();
+  python.FS.mkdirTree("/app/data");
+  for (const file of ["decode.py", "render.py", "data/tables.json"]) {
+    const reply = await fetch("../" + file);
+    if (!reply.ok) throw new Error(`could not load ${file}`);
+    python.FS.writeFile("/app/" + file, await reply.text());
+  }
+  python.FS.writeFile("/app/builder.py", await (await fetch("builder.py")).text());
+  python.runPython("import sys; sys.path.insert(0, '/app'); import builder");
+  build = python.pyimport("builder").build;
+  $("save").disabled = false;
+  say("Ready.");
+}
+
+function link(label, name, type, text) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  urls.push(a.href);
+  a.textContent = label;
+  if (name) a.download = name; else a.target = "_blank";
+  $("links").append(a);
+}
+
+$("save").addEventListener("change", async () => {
+  const file = $("save").files[0];
+  if (!file) return;
+  urls.forEach(URL.revokeObjectURL);
+  urls = [];
+  $("links").replaceChildren();
+  if (file.size > 1 << 20) return say("That file is too large to be a cartridge save.");
+  say("Reading the save…");
+  await new Promise(resolve => setTimeout(resolve, 30));
+  try {
+    const result = build(new Uint8Array(await file.arrayBuffer()), file.name);
+    const [ok, message, page, markdown, json] = result.toJs();
+    result.destroy();
+    say(message);
+    if (!ok) return;
+    link("Open the report", null, "text/html", page);
+    link("Download the report (HTML)", "mario-luigi-report.html", "text/html", page);
+    link("Download as Markdown", "mario-luigi-report.md", "text/markdown", markdown);
+    link("Download the decoded data (JSON)", "mario-luigi-save.json", "application/json", json);
+  } catch (error) {
+    console.error(error);
+    say("Something went wrong while reading that save.");
+  }
+});
+
+start().catch(error => { console.error(error); say("The builder could not load: " + error.message); });
+</script>
+</body>
+</html>

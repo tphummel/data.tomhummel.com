@@ -14,6 +14,12 @@ Three save files. The first run at Eliwood's story stuck at the final boss after
 
 The [full Fire Emblem report](/fire-emblem/) covers each file's army, items, battle records and chapter log, plus the rankings and supports, and [compares the two runs](/fire-emblem/#runs).
 
+## Mario & Luigi: Superstar Saga
+
+File 1 stands at Bowser's Castle Great Door, the last save before the finale, after 30 hours 40 minutes with both brothers at level 45, 9,999 coins and 278 of 472 blocks and bean spots collected. Most of the level-up bonuses and coffee went into HP and BP.
+
+The [full Superstar Saga report](/mario-luigi/) covers each file's stats, gear, items, blocks left to collect and named events.
+
 ## Metroid: Zero Mission
 
 Three save files. The furthest is cleared on Normal in 4 hours 14 minutes, with 53% of the items.

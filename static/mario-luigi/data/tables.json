@@ -1,0 +1,6282 @@
+{
+ "items": [
+  "Mushrooms",
+  "Super Mushrooms",
+  "Ultra Mushrooms",
+  "Max Mushrooms",
+  "Nuts",
+  "Super Nuts",
+  "Ultra Nuts",
+  "Max Nuts",
+  "Syrup",
+  "Super Syrup",
+  "Ultra Syrup",
+  "Max Syrup",
+  "1-Up Mushrooms",
+  "1-Up Supers",
+  "Golden Mushrooms",
+  "Refreshing Herbs",
+  "Red Peppers",
+  "Green Peppers",
+  "Woohoo Blend",
+  "Hoohoo Blend",
+  "Chuckle Blend",
+  "Teehee Blend",
+  "Hoolumbian",
+  "Chuckoccino",
+  "Teeheespresso"
+ ],
+ "key_items": [
+  "Beanbean Map",
+  "Peasley's Rose",
+  "Beanbean Brooch",
+  "Red Goblet",
+  "Green Goblet",
+  "Red Chuckola Fruit",
+  "White Chuckola Fruit",
+  "Purple Chuckola Fruit",
+  "Membership Card",
+  "Winkle Card",
+  "Peach's Extra Dress",
+  "Fake Beanstar",
+  "Crabbie Grass",
+  "Red Pearl Bean",
+  "Green Pearl Bean",
+  "Bean Fruit",
+  "Bean Fruit",
+  "Bean Fruit",
+  "Bean Fruit",
+  "Bean Fruit",
+  "Bean Fruit",
+  "Bean Fruit",
+  "Blue Neon Egg",
+  "Red Neon Egg",
+  "Green Neon Egg",
+  "Yellow Neon Egg",
+  "Purple Neon Egg",
+  "Orange Neon Egg",
+  "Azure Neon Egg",
+  "Beanstar Piece",
+  "Beanstar Piece",
+  "Beanstar Piece",
+  "Beanstar Piece",
+  "Beanstar",
+  "Spangle",
+  "Beanlet",
+  "Beanlet",
+  "Beanlet",
+  "Beanlet",
+  "Beanlet",
+  "Beanstone",
+  "Beanstone",
+  "Beanstone",
+  "Beanstone",
+  "Beanstone",
+  "Beanstone",
+  "Beanstone",
+  "Beanstone",
+  "Beanstone",
+  "Beanstone",
+  "Secret Scroll 1",
+  "Secret Scroll 2"
+ ],
+ "beans": [
+  "Woo Beans",
+  "Hoo Beans",
+  "Chuckle Beans",
+  "Hee Beans"
+ ],
+ "badges": [
+  {
+   "name": "Bean Badge",
+   "stats": [
+    [
+     102,
+     8
+    ],
+    [
+     101,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Castle Badge",
+   "stats": [
+    [
+     102,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Pea Badge",
+   "stats": [
+    [
+     102,
+     12
+    ],
+    [
+     101,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Bean B. Badge",
+   "stats": [
+    [
+     102,
+     10
+    ],
+    [
+     101,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Counter Badge",
+   "stats": [
+    [
+     102,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Charity Badge",
+   "stats": [
+    [
+     102,
+     15
+    ]
+   ]
+  },
+  {
+   "name": "Bros. Badge",
+   "stats": [
+    [
+     102,
+     25
+    ],
+    [
+     101,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Miracle Badge",
+   "stats": [
+    [
+     102,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Ohoracle Badge",
+   "stats": [
+    [
+     102,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Mush Badge",
+   "stats": [
+    [
+     102,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Mari-Lui Badge",
+   "stats": [
+    [
+     102,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Muscle Badge",
+   "stats": [
+    [
+     102,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "Spiny Badge AA",
+   "stats": [
+    [
+     102,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Mush Badge A",
+   "stats": [
+    [
+     102,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Grab Badge",
+   "stats": [
+    [
+     102,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Mush Badge AA",
+   "stats": [
+    [
+     102,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Power Badge",
+   "stats": [
+    [
+     102,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Wonder Badge",
+   "stats": [
+    [
+     102,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Beauty Badge",
+   "stats": [
+    [
+     102,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "Salvage Badge",
+   "stats": [
+    [
+     102,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Oh-Pah Badge",
+   "stats": [
+    [
+     102,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Brilliant Badge",
+   "stats": [
+    [
+     102,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Sarge Badge",
+   "stats": [
+    [
+     101,
+     15
+    ]
+   ]
+  },
+  {
+   "name": "General Badge",
+   "stats": [
+    [
+     102,
+     45
+    ],
+    [
+     101,
+     15
+    ]
+   ]
+  },
+  {
+   "name": "Tank Badge",
+   "stats": [
+    [
+     102,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "School Emblem",
+   "stats": [
+    [
+     102,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "Steady Badge",
+   "stats": [
+    [
+     102,
+     25
+    ],
+    [
+     101,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "Oho Jee Symbol",
+   "stats": [
+    [
+     102,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "Spiny Badge A",
+   "stats": [
+    [
+     102,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Bros. Life",
+   "stats": [
+    [
+     102,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Piranha Swing",
+   "stats": [
+    [
+     102,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "Bros. Rock",
+   "stats": [
+    [
+     102,
+     20
+    ],
+    [
+     101,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Lucky Ribbon",
+   "stats": [
+    [
+     101,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Mush Badge A",
+   "stats": [
+    [
+     102,
+     42
+    ]
+   ]
+  },
+  {
+   "name": "Soulful Bros.",
+   "stats": [
+    [
+     101,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "High-End Badge",
+   "stats": [
+    [
+     101,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "Hand Aura",
+   "stats": [
+    [
+     102,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Sledge Heart",
+   "stats": [
+    [
+     102,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "Lucky Bros.",
+   "stats": [
+    [
+     102,
+     26
+    ]
+   ]
+  },
+  {
+   "name": "Bros. Respect",
+   "stats": [
+    [
+     102,
+     72
+    ]
+   ]
+  },
+  {
+   "name": "Bowser Fist",
+   "stats": [
+    [
+     102,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Bowser Fang",
+   "stats": [
+    [
+     101,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Spike Badge",
+   "stats": [
+    [
+     102,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Chuckola Badge",
+   "stats": [
+    [
+     102,
+     28
+    ]
+   ]
+  }
+ ],
+ "pants": [
+  {
+   "name": "Work Pants",
+   "stats": [
+    [
+     103,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Work Jeans",
+   "stats": [
+    [
+     103,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Bean Pants",
+   "stats": [
+    [
+     103,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "Bean Trousers",
+   "stats": [
+    [
+     103,
+     10
+    ],
+    [
+     100,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Blue Jeans",
+   "stats": [
+    [
+     103,
+     16
+    ],
+    [
+     100,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Parasol Pants",
+   "stats": [
+    [
+     100,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "Hard Pants",
+   "stats": [
+    [
+     103,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "Heart Jeans",
+   "stats": [
+    [
+     103,
+     10
+    ],
+    [
+     100,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Plaid Trousers",
+   "stats": [
+    [
+     103,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "#1 Trousers",
+   "stats": [
+    [
+     103,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Safety Slacks",
+   "stats": [
+    [
+     103,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Shroom Pants",
+   "stats": [
+    [
+     103,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Shroom Bells",
+   "stats": [
+    [
+     103,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Shroom Slacks",
+   "stats": [
+    [
+     103,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Peachy Jeans",
+   "stats": [
+    [
+     103,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Mushwin Pants",
+   "stats": [
+    [
+     103,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Mushluck Pants",
+   "stats": [
+    [
+     103,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Scandal Jeans",
+   "stats": [
+    [
+     103,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Street Jeans",
+   "stats": [
+    [
+     103,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Tropic Slacks",
+   "stats": [
+    [
+     103,
+     30
+    ],
+    [
+     100,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "Hermetic Pants",
+   "stats": [
+    [
+     103,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Beanstar Pants",
+   "stats": [
+    [
+     103,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Peasley Slacks",
+   "stats": [
+    [
+     103,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Queen B. Jeans",
+   "stats": [
+    [
+     103,
+     75
+    ],
+    [
+     100,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "B. Brand Jeans",
+   "stats": [
+    [
+     103,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Heart Slacks",
+   "stats": [
+    [
+     103,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Casual Slacks",
+   "stats": [
+    [
+     103,
+     70
+    ],
+    [
+     100,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Bubbles's Gear",
+   "stats": [
+    [
+     103,
+     45
+    ],
+    [
+     100,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Chuckola Pants",
+   "stats": [
+    [
+     103,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Smart Pants",
+   "stats": [
+    [
+     103,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "School Slacks",
+   "stats": [
+    [
+     103,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "Oho Jee Wear",
+   "stats": [
+    [
+     103,
+     16
+    ],
+    [
+     100,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Oho Gear",
+   "stats": [
+    [
+     103,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "Casual Coral",
+   "stats": [
+    [
+     103,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Piranha Suit",
+   "stats": [
+    [
+     103,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Anuboo Jeans",
+   "stats": [
+    [
+     103,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Ancient Pants",
+   "stats": [
+    [
+     103,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Heavy Slacks",
+   "stats": [
+    [
+     103,
+     48
+    ]
+   ]
+  },
+  {
+   "name": "Light Slacks",
+   "stats": [
+    [
+     103,
+     48
+    ]
+   ]
+  },
+  {
+   "name": "Harhall's Pants",
+   "stats": [
+    [
+     100,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Jeanie Jeans",
+   "stats": [
+    [
+     103,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Wool Trousers",
+   "stats": [
+    [
+     103,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "Random Slacks",
+   "stats": [
+    [
+     103,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Jeaniest Jeans",
+   "stats": [
+    [
+     103,
+     74
+    ]
+   ]
+  },
+  {
+   "name": "Safe Guard",
+   "stats": [
+    [
+     103,
+     78
+    ]
+   ]
+  },
+  {
+   "name": "Iron Pants",
+   "stats": [
+    [
+     103,
+     70
+    ]
+   ]
+  }
+ ],
+ "accessories": [
+  "Greed Wallet",
+  "Bonus Ring",
+  "Excite Spring",
+  "Great Force",
+  "Power Grip",
+  "Cobalt Necktie",
+  "Game Boy Horror SP"
+ ],
+ "levels": [
+  [
+   {
+    "gain": [
+     10,
+     10,
+     12,
+     13,
+     6,
+     9
+    ],
+    "next": 7
+   },
+   {
+    "gain": [
+     2,
+     0,
+     1,
+     3,
+     1,
+     2
+    ],
+    "next": 32
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     2,
+     2,
+     1
+    ],
+    "next": 68
+   },
+   {
+    "gain": [
+     1,
+     0,
+     3,
+     2,
+     0,
+     2
+    ],
+    "next": 108
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     3,
+     1,
+     2
+    ],
+    "next": 218
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "next": 336
+   },
+   {
+    "gain": [
+     2,
+     1,
+     3,
+     2,
+     2,
+     2
+    ],
+    "next": 470
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     0,
+     1
+    ],
+    "next": 694
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     3,
+     1,
+     2
+    ],
+    "next": 962
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     2,
+     0,
+     2
+    ],
+    "next": 1254
+   },
+   {
+    "gain": [
+     2,
+     0,
+     4,
+     1,
+     1,
+     2
+    ],
+    "next": 1578
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "next": 1924
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     3,
+     3,
+     2
+    ],
+    "next": 2306
+   },
+   {
+    "gain": [
+     2,
+     1,
+     2,
+     2,
+     2,
+     3
+    ],
+    "next": 2756
+   },
+   {
+    "gain": [
+     1,
+     0,
+     3,
+     2,
+     1,
+     2
+    ],
+    "next": 3256
+   },
+   {
+    "gain": [
+     1,
+     0,
+     3,
+     1,
+     3,
+     3
+    ],
+    "next": 3830
+   },
+   {
+    "gain": [
+     2,
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "next": 4480
+   },
+   {
+    "gain": [
+     1,
+     0,
+     3,
+     2,
+     2,
+     1
+    ],
+    "next": 5195
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     3,
+     2,
+     2
+    ],
+    "next": 5975
+   },
+   {
+    "gain": [
+     2,
+     0,
+     3,
+     2,
+     3,
+     3
+    ],
+    "next": 6845
+   },
+   {
+    "gain": [
+     1,
+     1,
+     3,
+     2,
+     2,
+     2
+    ],
+    "next": 7805
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     2,
+     4,
+     2
+    ],
+    "next": 8805
+   },
+   {
+    "gain": [
+     2,
+     1,
+     2,
+     3,
+     3,
+     3
+    ],
+    "next": 9845
+   },
+   {
+    "gain": [
+     1,
+     0,
+     3,
+     2,
+     3,
+     3
+    ],
+    "next": 10925
+   },
+   {
+    "gain": [
+     2,
+     1,
+     2,
+     1,
+     4,
+     2
+    ],
+    "next": 12025
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 13225
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     3,
+     1,
+     2
+    ],
+    "next": 14575
+   },
+   {
+    "gain": [
+     2,
+     0,
+     3,
+     3,
+     0,
+     3
+    ],
+    "next": 16085
+   },
+   {
+    "gain": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     1
+    ],
+    "next": 17765
+   },
+   {
+    "gain": [
+     2,
+     0,
+     3,
+     2,
+     1,
+     2
+    ],
+    "next": 19625
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     2,
+     5,
+     2
+    ],
+    "next": 21685
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     2,
+     2,
+     3
+    ],
+    "next": 23965
+   },
+   {
+    "gain": [
+     2,
+     0,
+     3,
+     1,
+     5,
+     2
+    ],
+    "next": 26485
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     3,
+     2,
+     2
+    ],
+    "next": 29265
+   },
+   {
+    "gain": [
+     2,
+     0,
+     3,
+     1,
+     2,
+     3
+    ],
+    "next": 32325
+   },
+   {
+    "gain": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     1
+    ],
+    "next": 35685
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     1,
+     4,
+     4
+    ],
+    "next": 39365
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     2
+    ],
+    "next": 43385
+   },
+   {
+    "gain": [
+     2,
+     0,
+     2,
+     1,
+     5,
+     2
+    ],
+    "next": 47805
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     4,
+     1
+    ],
+    "next": 52805
+   },
+   {
+    "gain": [
+     2,
+     1,
+     1,
+     3,
+     4,
+     2
+    ],
+    "next": 58305
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     1,
+     2,
+     3
+    ],
+    "next": 64405
+   },
+   {
+    "gain": [
+     1,
+     0,
+     3,
+     4,
+     2,
+     1
+    ],
+    "next": 71905
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "next": 79705
+   },
+   {
+    "gain": [
+     0,
+     0,
+     3,
+     3,
+     2,
+     1
+    ],
+    "next": 87805
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     4,
+     2,
+     1
+    ],
+    "next": 96205
+   },
+   {
+    "gain": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3
+    ],
+    "next": 104905
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     3,
+     1
+    ],
+    "next": 113905
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     1,
+     1,
+     2
+    ],
+    "next": 123205
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     3,
+     2,
+     1
+    ],
+    "next": 132805
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     3,
+     3,
+     2
+    ],
+    "next": 142705
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     1,
+     1,
+     3
+    ],
+    "next": 152905
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "next": 163405
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     1,
+     1,
+     2
+    ],
+    "next": 174205
+   },
+   {
+    "gain": [
+     1,
+     1,
+     3,
+     3,
+     2,
+     1
+    ],
+    "next": 185305
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     3,
+     2,
+     1
+    ],
+    "next": 196705
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     3,
+     1,
+     1
+    ],
+    "next": 208405
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "next": 220405
+   },
+   {
+    "gain": [
+     0,
+     1,
+     2,
+     1,
+     1,
+     1
+    ],
+    "next": 232705
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     3,
+     2,
+     1
+    ],
+    "next": 245305
+   },
+   {
+    "gain": [
+     2,
+     1,
+     1,
+     3,
+     2,
+     1
+    ],
+    "next": 258205
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 271405
+   },
+   {
+    "gain": [
+     2,
+     0,
+     2,
+     2,
+     2,
+     1
+    ],
+    "next": 284905
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "next": 298705
+   },
+   {
+    "gain": [
+     1,
+     1,
+     3,
+     2,
+     2,
+     1
+    ],
+    "next": 312805
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     1
+    ],
+    "next": 327205
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     3,
+     1,
+     1
+    ],
+    "next": 341905
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 356905
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     1,
+     2,
+     2
+    ],
+    "next": 372205
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 387805
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 403705
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 419905
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     2,
+     2,
+     1
+    ],
+    "next": 436405
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "next": 453205
+   },
+   {
+    "gain": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     1
+    ],
+    "next": 470305
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     3,
+     1,
+     0
+    ],
+    "next": 487705
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 505405
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 523405
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     1,
+     1,
+     2
+    ],
+    "next": 541705
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 560305
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     1
+    ],
+    "next": 579205
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 598405
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     1,
+     2,
+     0
+    ],
+    "next": 617905
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     1
+    ],
+    "next": 637705
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     3,
+     2,
+     2
+    ],
+    "next": 657805
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     1,
+     1,
+     1
+    ],
+    "next": 678205
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     3,
+     2,
+     0
+    ],
+    "next": 698905
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "next": 719905
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     1,
+     1,
+     1
+    ],
+    "next": 741205
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 762805
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 784705
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     1,
+     2,
+     1
+    ],
+    "next": 806905
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "next": 829405
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     0
+    ],
+    "next": 852205
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     1
+    ],
+    "next": 875305
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 898705
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     1
+    ],
+    "next": 922405
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     0
+    ],
+    "next": 946405
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "next": 0
+   }
+  ],
+  [
+   {
+    "gain": [
+     12,
+     10,
+     11,
+     9,
+     5,
+     9
+    ],
+    "next": 10
+   },
+   {
+    "gain": [
+     2,
+     1,
+     2,
+     2,
+     1,
+     3
+    ],
+    "next": 37
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 77
+   },
+   {
+    "gain": [
+     1,
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    "next": 123
+   },
+   {
+    "gain": [
+     2,
+     0,
+     2,
+     1,
+     0,
+     2
+    ],
+    "next": 233
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "next": 353
+   },
+   {
+    "gain": [
+     2,
+     0,
+     2,
+     2,
+     0,
+     1
+    ],
+    "next": 493
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     0,
+     2,
+     3
+    ],
+    "next": 699
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     2
+    ],
+    "next": 969
+   },
+   {
+    "gain": [
+     2,
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "next": 1272
+   },
+   {
+    "gain": [
+     2,
+     0,
+     3,
+     1,
+     1,
+     2
+    ],
+    "next": 1552
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     1,
+     3,
+     3
+    ],
+    "next": 1898
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "next": 2280
+   },
+   {
+    "gain": [
+     2,
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "next": 2730
+   },
+   {
+    "gain": [
+     2,
+     0,
+     2,
+     0,
+     2,
+     3
+    ],
+    "next": 3239
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     2,
+     3,
+     3
+    ],
+    "next": 3813
+   },
+   {
+    "gain": [
+     2,
+     0,
+     2,
+     1,
+     2,
+     3
+    ],
+    "next": 4463
+   },
+   {
+    "gain": [
+     2,
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "next": 5178
+   },
+   {
+    "gain": [
+     1,
+     0,
+     3,
+     1,
+     1,
+     3
+    ],
+    "next": 5958
+   },
+   {
+    "gain": [
+     2,
+     1,
+     2,
+     2,
+     3,
+     1
+    ],
+    "next": 6858
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     2,
+     1,
+     2
+    ],
+    "next": 7818
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     2,
+     0,
+     3
+    ],
+    "next": 8838
+   },
+   {
+    "gain": [
+     2,
+     2,
+     2,
+     1,
+     2,
+     3
+    ],
+    "next": 9878
+   },
+   {
+    "gain": [
+     1,
+     0,
+     3,
+     3,
+     1,
+     2
+    ],
+    "next": 10958
+   },
+   {
+    "gain": [
+     2,
+     1,
+     2,
+     1,
+     1,
+     3
+    ],
+    "next": 12118
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     2,
+     3,
+     2
+    ],
+    "next": 13318
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     1,
+     4,
+     2
+    ],
+    "next": 14668
+   },
+   {
+    "gain": [
+     2,
+     0,
+     1,
+     2,
+     3,
+     3
+    ],
+    "next": 16178
+   },
+   {
+    "gain": [
+     1,
+     1,
+     3,
+     1,
+     2,
+     2
+    ],
+    "next": 17858
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     4,
+     1
+    ],
+    "next": 19718
+   },
+   {
+    "gain": [
+     2,
+     1,
+     1,
+     2,
+     5,
+     2
+    ],
+    "next": 21778
+   },
+   {
+    "gain": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     3
+    ],
+    "next": 24058
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     1,
+     3,
+     3
+    ],
+    "next": 26578
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     3,
+     4,
+     2
+    ],
+    "next": 29358
+   },
+   {
+    "gain": [
+     2,
+     0,
+     3,
+     1,
+     2,
+     3
+    ],
+    "next": 32418
+   },
+   {
+    "gain": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     2
+    ],
+    "next": 35778
+   },
+   {
+    "gain": [
+     2,
+     0,
+     2,
+     1,
+     4,
+     3
+    ],
+    "next": 39458
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     2,
+     3,
+     3
+    ],
+    "next": 43478
+   },
+   {
+    "gain": [
+     2,
+     0,
+     2,
+     1,
+     5,
+     2
+    ],
+    "next": 47898
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     2,
+     2,
+     1
+    ],
+    "next": 52898
+   },
+   {
+    "gain": [
+     2,
+     0,
+     1,
+     3,
+     4,
+     2
+    ],
+    "next": 58398
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     1,
+     2,
+     3
+    ],
+    "next": 64498
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     5,
+     1
+    ],
+    "next": 71998
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     2,
+     2,
+     3
+    ],
+    "next": 79798
+   },
+   {
+    "gain": [
+     0,
+     0,
+     3,
+     1,
+     2,
+     1
+    ],
+    "next": 87898
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     3,
+     3,
+     2
+    ],
+    "next": 96298
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     1,
+     4,
+     3
+    ],
+    "next": 104998
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     2,
+     3,
+     1
+    ],
+    "next": 113998
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     1,
+     4,
+     2
+    ],
+    "next": 123298
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     3,
+     4,
+     1
+    ],
+    "next": 132898
+   },
+   {
+    "gain": [
+     2,
+     1,
+     1,
+     1,
+     4,
+     2
+    ],
+    "next": 142798
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     1,
+     1,
+     3
+    ],
+    "next": 152998
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     1
+    ],
+    "next": 163498
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     1,
+     2,
+     2
+    ],
+    "next": 174298
+   },
+   {
+    "gain": [
+     1,
+     1,
+     3,
+     2,
+     2,
+     1
+    ],
+    "next": 185398
+   },
+   {
+    "gain": [
+     0,
+     0,
+     2,
+     2,
+     3,
+     2
+    ],
+    "next": 196798
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     3,
+     1,
+     1
+    ],
+    "next": 208498
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2
+    ],
+    "next": 220498
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "next": 232798
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "next": 245398
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     3,
+     4,
+     1
+    ],
+    "next": 258298
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 271498
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     2,
+     2,
+     1
+    ],
+    "next": 284998
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "next": 298798
+   },
+   {
+    "gain": [
+     1,
+     1,
+     3,
+     2,
+     2,
+     1
+    ],
+    "next": 312898
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     1
+    ],
+    "next": 327298
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     1,
+     1,
+     2
+    ],
+    "next": 341998
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 356998
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     1,
+     4,
+     2
+    ],
+    "next": 372298
+   },
+   {
+    "gain": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 387898
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 403798
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 419998
+   },
+   {
+    "gain": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     1
+    ],
+    "next": 436498
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "next": 453298
+   },
+   {
+    "gain": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     1
+    ],
+    "next": 470398
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     3,
+     1,
+     1
+    ],
+    "next": 487798
+   },
+   {
+    "gain": [
+     1,
+     1,
+     0,
+     2,
+     2,
+     1
+    ],
+    "next": 505498
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 523498
+   },
+   {
+    "gain": [
+     0,
+     1,
+     2,
+     1,
+     1,
+     2
+    ],
+    "next": 541798
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 560398
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     0,
+     3,
+     1
+    ],
+    "next": 579298
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 598498
+   },
+   {
+    "gain": [
+     1,
+     1,
+     2,
+     1,
+     2,
+     1
+    ],
+    "next": 617998
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     1,
+     1
+    ],
+    "next": 637798
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "next": 657898
+   },
+   {
+    "gain": [
+     1,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "next": 678298
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "next": 698998
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "next": 719998
+   },
+   {
+    "gain": [
+     1,
+     0,
+     2,
+     1,
+     1,
+     1
+    ],
+    "next": 741298
+   },
+   {
+    "gain": [
+     1,
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    "next": 762898
+   },
+   {
+    "gain": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 784798
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     1
+    ],
+    "next": 806998
+   },
+   {
+    "gain": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "next": 829498
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     1
+    ],
+    "next": 852298
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     1
+    ],
+    "next": 875398
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "next": 898798
+   },
+   {
+    "gain": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "next": 922498
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    "next": 946498
+   },
+   {
+    "gain": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "next": 0
+   }
+  ]
+ ],
+ "rooms": [
+  "",
+  "",
+  "Chucklehuck Woods",
+  "Beanbean Castle Town",
+  "",
+  "",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "",
+  "",
+  "",
+  "North Beanbean",
+  "",
+  "",
+  "Bowser's Castle",
+  "",
+  "",
+  "",
+  "",
+  "NW Beanbean",
+  "",
+  "Stardust Fields",
+  "Stardust Fields",
+  "Stardust Fields Mushroom Side",
+  "Stardust Fields",
+  "Stardust Fields",
+  "Stardust Fields",
+  "Stardust Fields",
+  "Stardust Fields",
+  "North Beanbean",
+  "",
+  "Beanbean Castle",
+  "",
+  "North Beanbean",
+  "North Beanbean",
+  "Stardust Fields Beanbean Side",
+  "Hoohoo Village",
+  "Hoohoo Village",
+  "Hoohoo Village",
+  "Hoohoo Village",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Town",
+  "Beanbean Castle Gates",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle Corridor",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle Town",
+  "Hoohoo Mountain Summit",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Watering Hole",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Descent",
+  "Hoohoo Village",
+  "Hoohoo Village",
+  "Hoohoo Village",
+  "Hoohoo Village",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Guffawha Ruins Area",
+  "Hoohoo Mountain Track's End",
+  "Hoohoo Mountain Hoohooros Gate",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "Stardust Fields Beanbean Side",
+  "Stardust Fields Beanbean Side",
+  "Stardust Fields",
+  "",
+  "Stardust Fields",
+  "Stardust Fields",
+  "North Beanbean",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Koopa Cruiser Hold #1",
+  "NE Beanbean",
+  "",
+  "Koopa Cruiser Hold #2",
+  "",
+  "Chucklehuck Woods Underground",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "NW Beanbean",
+  "West Beanbean",
+  "SW Beanbean",
+  "North Beanbean",
+  "North Beanbean",
+  "South Beanbean",
+  "South Beanbean",
+  "NE Beanbean",
+  "East Beanbean",
+  "SE Beanbean",
+  "NE Beanbean",
+  "East Beanbean",
+  "SE Beanbean",
+  "Chateau de Chucklehuck Hallway",
+  "Chateau de Chucklehuck",
+  "Chateau de Chucklehuck",
+  "Chateau de Chucklehuck Cellars",
+  "Chateau de Chucklehuck",
+  "Chateau de Chucklehuck",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods Tiny Hole",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods Chuckleroot",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods Chuckalola",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods Winkle Area",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "Chucklehuck Woods",
+  "South Beanbean",
+  "NE Beanbean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Oasis",
+  "Oho Oasis",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Oasis",
+  "Oho Oasis",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Oasis",
+  "Oho Oasis",
+  "Oho Oasis",
+  "Oho Oasis",
+  "Oho Oasis",
+  "Oho Oasis",
+  "Oho Oasis",
+  "Oho Oasis",
+  "Beanbean Castle Sewers",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Beanbean Castle Sewers",
+  "Beanbean Castle",
+  "Beanbean Castle",
+  "Seabed Oho Oasis Side",
+  "Oho Ocean Seabed",
+  "Oho Ocean Seabed",
+  "Oho Ocean Seabed",
+  "Oho Ocean Seabed",
+  "Seabed Castle Side",
+  "Oho Ocean Seabed",
+  "Oho Ocean Seabed",
+  "Oho Ocean Seabed",
+  "Seabed Under Gwarhar Lagoon",
+  "Oho Ocean Seabed",
+  "Oho Ocean Seabed",
+  "Seabed Near S.S. Chuckola",
+  "Oho Ocean Seabed",
+  "Oho Ocean Seabed",
+  "Oho Ocean Seabed",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity Shutter #2",
+  "Woohoo Hooniversity",
+  "Chucklehuck Woods",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity Corridor",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity Main Lab",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity Corridor",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Beanbean Airport Entrance",
+  "Beanbean Airport",
+  "Beanbean Airport",
+  "Beanbean Airport Tarmac",
+  "Beanbean Airport",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon Cross Beach",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Relaxation Room",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon Stone Bridge",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon Southern Beach",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon Pipe Entrance",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "",
+  "Toadtown Square",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity Basement",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "",
+  "Guffawha Ruins",
+  "Guffawha Ruins Exit",
+  "Oho Ocean",
+  "Teehee Valley Entrance",
+  "Teehee Valley",
+  "Teehee Valley",
+  "Teehee Valley",
+  "Teehee Valley Landing Site",
+  "Teehee Valley",
+  "Teehee Valley",
+  "Teehee Valley",
+  "Teehee Valley",
+  "Teehee Valley",
+  "Teehee Valley",
+  "Teehee Valley",
+  "Teehee Valley Fungitown Side",
+  "Teehee Valley",
+  "Teehee Valley",
+  "Teehee Valley",
+  "S.S. Chuckola",
+  "S.S. Chuckola",
+  "S.S. Chuckola",
+  "S.S. Chuckola Entrance",
+  "S.S. Chuckola",
+  "S.S. Chuckola",
+  "S.S. Chuckola",
+  "S.S. Chuckola",
+  "S.S. Chuckola Below Decks",
+  "S.S. Chuckola",
+  "S.S. Chuckola",
+  "",
+  "",
+  "Little Fungitown Embassy",
+  "Little Fungitown",
+  "Little Fungitown",
+  "Little Fungitown Lift",
+  "Little Fungitown",
+  "Teehee Valley",
+  "Teehee Valley Underground",
+  "Teehee Valley",
+  "Guffawha Ruins Gate",
+  "Guffawha Ruins",
+  "Guffawha Ruins",
+  "Guffawha Ruins",
+  "Guffawha Ruins",
+  "Guffawha Ruins",
+  "Guffawha Ruins Puzzle Switch",
+  "Guffawha Ruins",
+  "Guffawha Ruins",
+  "Guffawha Ruins",
+  "",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End First Floor",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End First Floor",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Oho Ocean",
+  "Joke's End Second Floor",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End Third Floor",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Surfing Game Island",
+  "Joke's End Reception Room",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Little Fungitown",
+  "Little Fungitown",
+  "Little Fungitown",
+  "Little Fungitown",
+  "Little Fungitown",
+  "Little Fungitown",
+  "Chucklehuck Woods",
+  "Little Fungitown",
+  "Little Fungitown",
+  "",
+  "Repaired Koopa Cruiser",
+  "",
+  "",
+  "",
+  "Repaired Koopa Cruiser",
+  "",
+  "",
+  "",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Joke's End Fifth Floor",
+  "Joke's End",
+  "South Beanbean Harhall's Studio",
+  "SW Beanbean",
+  "SW Beanbean",
+  "SE Beanbean",
+  "Woohoo Hooniversity Entrance",
+  "Bowser's Castle Entrance",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle Lava Passage",
+  "Bowser's Castle Great Door",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle Iggy's Room",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle Morton's Room",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle Lemmy's Room",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle Ludwig's Room",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle Roy's Room",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle Wendy's Room",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle Larry's Room",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "Teehee Valley",
+  "NW Beanbean",
+  "Hoohoo Mountain Hoohooros Gate",
+  "Yoshi Theater Lobby",
+  "Yoshi Theater Lobby",
+  "Yoshi Theater Lobby",
+  "Beanbean Outskirts East Cave",
+  "East Beanbean",
+  "East Beanbean",
+  "East Beanbean",
+  "Bowser's Castle",
+  "Bowser's Castle",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "",
+  "",
+  "",
+  "",
+  "Gwarhar Lagoon",
+  "Gwarhar Lagoon",
+  "",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity Barrel Area",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity Barrel Area",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Woohoo Hooniversity",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "Joke's End",
+  "",
+  "",
+  "Little Fungitown",
+  "East Beanbean",
+  "NW Beanbean",
+  "SW Beanbean",
+  "",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  "Oho Ocean",
+  ""
+ ],
+ "blocks": [
+  {
+   "room": 21,
+   "name": "Stardust Fields Room 1 Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 21,
+   "name": "Stardust Fields Room 1 Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 24,
+   "name": "Stardust Fields Room 2 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 24,
+   "name": "Stardust Fields Room 2 Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 24,
+   "name": "Stardust Fields Room 2 Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 24,
+   "name": "Stardust Fields Room 2 Coin Block 3",
+   "holds": "Coins"
+  },
+  {
+   "room": 25,
+   "name": "Stardust Fields Room 3 Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 25,
+   "name": "Stardust Fields Room 3 Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 25,
+   "name": "Stardust Fields Room 3 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 26,
+   "name": "Stardust Fields Room 4 Block 3",
+   "holds": "Syrup"
+  },
+  {
+   "room": 26,
+   "name": "Stardust Fields Room 4 Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 26,
+   "name": "Stardust Fields Room 4 Block 1",
+   "holds": "Syrup"
+  },
+  {
+   "room": 27,
+   "name": "Stardust Fields Room 5 Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 27,
+   "name": "Stardust Fields Room 5 Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 30,
+   "name": "Cackletta's Soul",
+   "holds": "Syrup"
+  },
+  {
+   "room": 35,
+   "name": "Stardust Fields Room 7 Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 35,
+   "name": "Stardust Fields Room 5 Block",
+   "holds": "Syrup"
+  },
+  {
+   "room": 35,
+   "name": "Stardust Fields Room 7 Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 39,
+   "name": "Hoohoo Village Hammer House Block",
+   "holds": "Nuts"
+  },
+  {
+   "room": 40,
+   "name": "Beanbean Castle Town Beanstone 4",
+   "holds": "Coins"
+  },
+  {
+   "room": 40,
+   "name": "Beanbean Castle Town Beanstone 5",
+   "holds": "Coins"
+  },
+  {
+   "room": 40,
+   "name": "Beanbean Castle Town Beanstone 3",
+   "holds": "Coins"
+  },
+  {
+   "room": 40,
+   "name": "Beanbean Castle Town Beanstone 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 40,
+   "name": "Beanbean Castle Town Beanstone 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 41,
+   "name": "Beanbean Castle Town Beanstone 10",
+   "holds": "Coins"
+  },
+  {
+   "room": 41,
+   "name": "Beanbean Castle Town Beanstone 6",
+   "holds": "Coins"
+  },
+  {
+   "room": 41,
+   "name": "Beanbean Castle Town Beanstone 7",
+   "holds": "Coins"
+  },
+  {
+   "room": 41,
+   "name": "Beanbean Castle Town Beanstone 8",
+   "holds": "Coins"
+  },
+  {
+   "room": 41,
+   "name": "Beanbean Castle Town Beanstone 9",
+   "holds": "Coins"
+  },
+  {
+   "room": 46,
+   "name": "Beanbean Castle Town West Side House Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 46,
+   "name": "Beanbean Castle Town West Side House Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 46,
+   "name": "Beanbean Castle Town West Side House Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 46,
+   "name": "Beanbean Castle Town West Side House Block 4",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 52,
+   "name": "Beanbean Castle Town East Side House Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 52,
+   "name": "Beanbean Castle Town East Side House Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 52,
+   "name": "Beanbean Castle Town East Side House Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 52,
+   "name": "Beanbean Castle Town East Side House Block 4",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 55,
+   "name": "Beanbean Castle Town Passport Photo Room Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 57,
+   "name": "Beanbean Castle Town Mini Mario Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 57,
+   "name": "Beanbean Castle Town Mini Mario Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 57,
+   "name": "Beanbean Castle Town Mini Mario Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 57,
+   "name": "Beanbean Castle Town Mini Mario Block 4",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 57,
+   "name": "Beanbean Castle Town Mini Mario Block 5",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 68,
+   "name": "Hoohoo Mountain Summit Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 69,
+   "name": "Hoohoo Mountain Below Summit Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 69,
+   "name": "Hoohoo Mountain Below Summit Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 69,
+   "name": "Hoohoo Mountain Below Summit Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 69,
+   "name": "Hoohoo Mountain Below Summit Block 3",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 70,
+   "name": "Hoohoo Mountain Past Hoohooros Block 1",
+   "holds": "Syrup"
+  },
+  {
+   "room": 70,
+   "name": "Hoohoo Mountain Past Hoohooros Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 70,
+   "name": "Hoohoo Mountain Past Hoohooros Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 71,
+   "name": "Hoohoo Mountain Hoohooros Room Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 71,
+   "name": "Hoohoo Mountain Hoohooros Room Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 71,
+   "name": "Hoohoo Mountain Hoohooros Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 71,
+   "name": "Hoohoo Mountain Hoohooros Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 72,
+   "name": "Hoohoo Mountain Before Hoohooros Block",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 72,
+   "name": "Hoohoo Mountain Before Hoohooros Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 72,
+   "name": "Hoohoo Mountain Before Hoohooros Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 74,
+   "name": "Hoohoo Mountain Fountain Room Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 74,
+   "name": "Hoohoo Mountain Fountain Room Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 75,
+   "name": "Hoohoo Mountain Room 2 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 75,
+   "name": "Hoohoo Mountain Room 2 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 76,
+   "name": "Hoohoo Mountain Room 1 Block 1",
+   "holds": "Syrup"
+  },
+  {
+   "room": 76,
+   "name": "Hoohoo Mountain Room 1 Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 76,
+   "name": "Hoohoo Mountain Room 1 Block 3",
+   "holds": "Syrup"
+  },
+  {
+   "room": 77,
+   "name": "Hoohoo Mountain Base Room 1 Block",
+   "holds": "Nuts"
+  },
+  {
+   "room": 77,
+   "name": "Hoohoo Mountain Base Room 1 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 81,
+   "name": "Hoohoo Village Eastside Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 81,
+   "name": "Hoohoo Village Eastside Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 83,
+   "name": "Hoohoo Village Bridge Room Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 83,
+   "name": "Hoohoo Village Bridge Room Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 83,
+   "name": "Hoohoo Village Bridge Room Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 83,
+   "name": "Hoohoo Village Bridge Room Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 83,
+   "name": "Hoohoo Village Bridge Room Block 3",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 84,
+   "name": "Hoohoo Mountain Base Bridge Room Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 84,
+   "name": "Hoohoo Mountain Base Bridge Room Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 84,
+   "name": "Hoohoo Mountain Base Bridge Room Block 3",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 84,
+   "name": "Hoohoo Mountain Base Bridge Room Block 4",
+   "holds": "Syrup"
+  },
+  {
+   "room": 84,
+   "name": "Hoohoo Mountain Base Bridge Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 85,
+   "name": "Hoohoo Mountain Base Boostatue Room Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 85,
+   "name": "Hoohoo Mountain Base Boostatue Room Block 2",
+   "holds": "Nuts"
+  },
+  {
+   "room": 85,
+   "name": "Hoohoo Mountain Base Boostatue Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 85,
+   "name": "Hoohoo Mountain Base Boostatue Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 85,
+   "name": "Hoohoo Mountain Base Boostatue Room Digspot 3 (Right Side)",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 86,
+   "name": "Hoohoo Mountain Base Grassy Area Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 86,
+   "name": "Hoohoo Mountain Base Grassy Area Block 1",
+   "holds": "Syrup"
+  },
+  {
+   "room": 87,
+   "name": "Hoohoo Mountain Base Guffawha Ruins Entrance Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 88,
+   "name": "Hoohoo Mountain Base Teehee Valley Entrance Block",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 88,
+   "name": "Hoohoo Mountain Base Teehee Valley Entrance Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 89,
+   "name": "Hoohoo Mountain Base Past Minecart Minigame Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 89,
+   "name": "Hoohoo Mountain Base Past Minecart Minigame Block 1",
+   "holds": "Nuts"
+  },
+  {
+   "room": 90,
+   "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 90,
+   "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 90,
+   "name": "Hoohoo Mountain Base Past Ultra Hammer Rocks Block 3",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 99,
+   "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 99,
+   "name": "Cave Connecting Stardust Fields and Hoohoo Village Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 104,
+   "name": "Hoohoo Village North Cave Room 1 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 104,
+   "name": "Hoohoo Village North Cave Room 1 Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 105,
+   "name": "Hoohoo Village North Cave Room 2 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 105,
+   "name": "Hoohoo Village North Cave Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 107,
+   "name": "Hoohoo Village South Cave Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 107,
+   "name": "Hoohoo Village South Cave Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 107,
+   "name": "Hoohoo Village South Cave Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 108,
+   "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 108,
+   "name": "Hoohoo Village Super Hammer Cave Block",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 108,
+   "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 108,
+   "name": "Hoohoo Mountain Base Boostatue Cave Coin Block 3",
+   "holds": "Coins"
+  },
+  {
+   "room": 108,
+   "name": "Hoohoo Village Super Hammer Cave Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 109,
+   "name": "Hoohoo Mountain Base Minecart Cave Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 112,
+   "name": "Beanbean Outskirts Farm Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 112,
+   "name": "Beanbean Outskirts Farm Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 112,
+   "name": "Beanbean Outskirts Farm Room Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 116,
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 116,
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 1 Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 117,
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 117,
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 3 Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 118,
+   "name": "Chucklehuck Woods Solo Luigi Cave Room 2 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 119,
+   "name": "Beanbean Outskirts Bean Fruit 6",
+   "holds": "Coins"
+  },
+  {
+   "room": 119,
+   "name": "Beanbean Outskirts NW Block",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 119,
+   "name": "Beanbean Outskirts NW Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 119,
+   "name": "Beanbean Outskirts NW Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 120,
+   "name": "Beanbean Outskirts Bean Fruit 5",
+   "holds": "Coins"
+  },
+  {
+   "room": 120,
+   "name": "Beanbean Outskirts W Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 120,
+   "name": "Beanbean Outskirts W Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 120,
+   "name": "Beanbean Outskirts W Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 121,
+   "name": "Beanbean Outskirts SW Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 121,
+   "name": "Beanbean Outskirts Bean Fruit 3",
+   "holds": "Coins"
+  },
+  {
+   "room": 121,
+   "name": "Beanbean Outskirts SW Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 121,
+   "name": "Beanbean Outskirts SW Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 122,
+   "name": "Beanbean Outskirts N Room 1 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 123,
+   "name": "Beanbean Outskirts N Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 124,
+   "name": "Beanbean Outskirts S Room 1 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 124,
+   "name": "Beanbean Outskirts Bean Fruit 4",
+   "holds": "Coins"
+  },
+  {
+   "room": 124,
+   "name": "Beanbean Outskirts S Room 1 Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 124,
+   "name": "Beanbean Outskirts S Room 1 Block",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 124,
+   "name": "Beanbean Outskirts S Room 1 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 125,
+   "name": "Beanbean Outskirts S Room 2 Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 125,
+   "name": "Beanbean Outskirts S Room 2 Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 125,
+   "name": "Beanbean Outskirts S Room 2 Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 125,
+   "name": "Beanbean Outskirts S Room 2 Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 125,
+   "name": "Cackletta's Soul",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 125,
+   "name": "Beanbean Outskirts S Room 2 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 125,
+   "name": "Beanbean Outskirts S Room 2 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 126,
+   "name": "Beanbean Outskirts Bean Fruit 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 126,
+   "name": "Beanbean Outskirts NE Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 126,
+   "name": "Beanbean Outskirts NE Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 127,
+   "name": "Beanbean Outskirts E Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 127,
+   "name": "Beanbean Outskirts E Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 127,
+   "name": "Beanbean Outskirts E Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 128,
+   "name": "Beanbean Outskirts SE Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 128,
+   "name": "Beanbean Outskirts Bean Fruit 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 128,
+   "name": "Beanbean Outskirts SE Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 128,
+   "name": "Beanbean Outskirts SE Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 129,
+   "name": "Beanbean Outskirts North Beach Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 129,
+   "name": "Beanbean Outskirts North Beach Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 129,
+   "name": "Beanbean Outskirts North Beach Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 130,
+   "name": "Beanbean Outskirts South Beach Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 131,
+   "name": "Beanbean Outskirts Surf Beach Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 131,
+   "name": "Beanbean Outskirts Surf Beach Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 131,
+   "name": "Beanbean Outskirts Surf Beach Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 131,
+   "name": "Beanbean Outskirts Surf Beach Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 132,
+   "name": "Chateau Room 1 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 134,
+   "name": "Chateau Popple Room Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 134,
+   "name": "Chateau Popple Fight Room Block 1",
+   "holds": "Super Syrup"
+  },
+  {
+   "room": 134,
+   "name": "Chateau Popple Room Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 134,
+   "name": "Chateau Popple Fight Room Block 2",
+   "holds": "Super Nuts"
+  },
+  {
+   "room": 134,
+   "name": "Chateau Popple Fight Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 135,
+   "name": "Chateau Barrel Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 137,
+   "name": "Chateau Goblet Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 138,
+   "name": "Chucklehuck Woods Cave Room 1 Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 138,
+   "name": "Chucklehuck Woods Cave Room 1 Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 138,
+   "name": "Chucklehuck Woods Cave Room 1 Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 139,
+   "name": "Chucklehuck Woods Cave Room 2 Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 139,
+   "name": "Chucklehuck Woods Cave Room 2 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 140,
+   "name": "Chucklehuck Woods Cave Room 3 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 140,
+   "name": "Chucklehuck Woods Cave Room 3 Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 141,
+   "name": "Chucklehuck Woods Room 2 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 141,
+   "name": "Chucklehuck Woods Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 142,
+   "name": "Chucklehuck Woods Pipe Room Block 1",
+   "holds": "Syrup"
+  },
+  {
+   "room": 142,
+   "name": "Chucklehuck Woods Pipe Room Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 142,
+   "name": "Chucklehuck Woods Pipe 5 Room Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 142,
+   "name": "Chucklehuck Woods Pipe Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 142,
+   "name": "Chucklehuck Woods Pipe Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 144,
+   "name": "Chucklehuck Woods Room 4 Block 1",
+   "holds": "Syrup"
+  },
+  {
+   "room": 144,
+   "name": "Chucklehuck Woods Room 4 Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 144,
+   "name": "Chucklehuck Woods Room 4 Block 3",
+   "holds": "Syrup"
+  },
+  {
+   "room": 147,
+   "name": "Chucklehuck Woods Room 7 Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 147,
+   "name": "Chucklehuck Woods Room 7 Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 147,
+   "name": "Chucklehuck Woods Room 7 Block 2",
+   "holds": "Refreshing Herb"
+  },
+  {
+   "room": 147,
+   "name": "Chucklehuck Woods Room 7 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 147,
+   "name": "Chucklehuck Woods Room 7 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 148,
+   "name": "Chucklehuck Woods Room 8 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 150,
+   "name": "Chucklehuck Woods East of Chuckleroot Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 151,
+   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 151,
+   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 151,
+   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 151,
+   "name": "Chucklehuck Woods Northeast of Chuckleroot Digspot 4",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 152,
+   "name": "Chucklehuck Woods White Fruit Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 152,
+   "name": "Chucklehuck Woods White Fruit Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 152,
+   "name": "Chucklehuck Woods White Fruit Room Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 153,
+   "name": "Chucklehuck Woods West of Chuckleroot Block",
+   "holds": "Refreshing Herb"
+  },
+  {
+   "room": 154,
+   "name": "Chucklehuck Woods Southwest of Chuckleroot Block",
+   "holds": "Syrup"
+  },
+  {
+   "room": 155,
+   "name": "Chucklehuck Woods Wiggler room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 155,
+   "name": "Chucklehuck Woods Wiggler room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 156,
+   "name": "Chucklehuck Woods Past Chuckleroot Block 1",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 156,
+   "name": "Chucklehuck Woods Past Chuckleroot Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 156,
+   "name": "Chucklehuck Woods Past Chuckleroot Block 3",
+   "holds": "Refreshing Herb"
+  },
+  {
+   "room": 156,
+   "name": "Chucklehuck Woods Past Chuckleroot Block 4",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 156,
+   "name": "Chucklehuck Woods Past Chuckleroot Block 5",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 156,
+   "name": "Chucklehuck Woods Past Chuckleroot Block 6",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 156,
+   "name": "Chucklehuck Woods Past Chuckleroot Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 157,
+   "name": "Winkle Area Beanstar Room Block",
+   "holds": "Nuts"
+  },
+  {
+   "room": 158,
+   "name": "Winkle Area Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 159,
+   "name": "Winkle Area Outside Colloseum Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 161,
+   "name": "Chucklehuck Woods Koopa Room Block 1",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 161,
+   "name": "Chucklehuck Woods Koopa Room Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 161,
+   "name": "Chucklehuck Woods Koopa Room Block 2",
+   "holds": "Refreshing Herb"
+  },
+  {
+   "room": 161,
+   "name": "Chucklehuck Woods Koopa Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 162,
+   "name": "Chucklehuck Woods Winkle Cave Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 162,
+   "name": "Chucklehuck Woods Winkle Cave Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 162,
+   "name": "Chucklehuck Woods Winkle Area Cave Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 169,
+   "name": "Oho Oasis West Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 176,
+   "name": "Oho Oasis Fire Palace Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 186,
+   "name": "Sewers Room 3 Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 186,
+   "name": "Sewers Room 3 Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 186,
+   "name": "Sewers Room 3 Block 3",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 188,
+   "name": "Sewers Room 5 Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 188,
+   "name": "Sewers Room 5 Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 190,
+   "name": "Sewers Prison Room Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 190,
+   "name": "Sewers Prison Room Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 190,
+   "name": "Sewers Prison Room Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 190,
+   "name": "Sewers Prison Room Block 3",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 190,
+   "name": "Sewers Prison Room Block 4",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 195,
+   "name": "Oho Ocean Fire Puzzle Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 198,
+   "name": "Oho Ocean South Room 1 Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 199,
+   "name": "Oho Ocean South Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 202,
+   "name": "Oho Ocean Spike Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 202,
+   "name": "Oho Ocean Spike Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 205,
+   "name": "Oho Ocean North Whirlpool Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 205,
+   "name": "Oho Ocean North Whirlpool Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 205,
+   "name": "Oho Ocean North Whirlpool Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 205,
+   "name": "Oho Ocean North Whirlpool Block 4",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 205,
+   "name": "Oho Ocean North Whirlpool Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 205,
+   "name": "Oho Ocean North Whirlpool Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 206,
+   "name": "Oho Ocean South Whirlpool Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 206,
+   "name": "Oho Ocean South Whirlpool Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 206,
+   "name": "Oho Ocean South Whirlpool Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 206,
+   "name": "Oho Ocean South Whirlpool Digspot 4",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 206,
+   "name": "Oho Ocean South Whirlpool Digspot 5",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 206,
+   "name": "Oho Ocean South Whirlpool Digspot 6",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 207,
+   "name": "Oho Ocean South Whirlpool Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 219,
+   "name": "Woohoo Hooniversity Star Room Block 1",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 219,
+   "name": "Woohoo Hooniversity Star Room Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 219,
+   "name": "Woohoo Hooniversity Star Room Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 220,
+   "name": "Woohoo Hooniversity Sun Door Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 220,
+   "name": "Woohoo Hooniversity Sun Door Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 221,
+   "name": "Woohoo Hooniversity South Of Star Room Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 223,
+   "name": "Woohoo Hooniversity West of Star Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 223,
+   "name": "Woohoo Hooniversity West of Star Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 224,
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 224,
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 224,
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 224,
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 3",
+   "holds": "Syrup"
+  },
+  {
+   "room": 224,
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Block 4",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 224,
+   "name": "Woohoo Hooniversity Barrel Puzzle Entrance Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 225,
+   "name": "Chucklehuck Woods Room 1 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 226,
+   "name": "Woohoo Hooniversity West of Star Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 227,
+   "name": "Woohoo Hooniversity West of Star Room 3 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 228,
+   "name": "Woohoo Hooniversity West of Star Room 4 Block 1",
+   "holds": "Nuts"
+  },
+  {
+   "room": 228,
+   "name": "Woohoo Hooniversity West of Star Room 4 Block 2",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 228,
+   "name": "Woohoo Hooniversity West of Star Room 4 Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 228,
+   "name": "Woohoo Hooniversity West of Star Room 4 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 228,
+   "name": "Woohoo Hooniversity West of Star Room 4 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 229,
+   "name": "Woohoo Hooniversity West of Star Room 5 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 230,
+   "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 230,
+   "name": "Woohoo Hooniversity Entrance to Mini Mario Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 231,
+   "name": "Woohoo Hooniversity Entrance to Mini Mario Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 232,
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 232,
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 233,
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 233,
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 233,
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 233,
+   "name": "Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 4",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 236,
+   "name": "Woohoo Hooniversity Past Sun Door Block 1",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 236,
+   "name": "Woohoo Hooniversity Past Sun Door Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 236,
+   "name": "Woohoo Hooniversity Past Sun Door Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 238,
+   "name": "Woohoo Hooniversity Past Cackletta Room 1 Block",
+   "holds": "Nuts"
+  },
+  {
+   "room": 241,
+   "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 1",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 241,
+   "name": "Woohoo Hooniversity Past Cackletta Room 2 Block 2",
+   "holds": "Super Nuts"
+  },
+  {
+   "room": 241,
+   "name": "Woohoo Hooniversity Past Cackletta Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 242,
+   "name": "Airport Entrance Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 243,
+   "name": "Airport Lobby Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 244,
+   "name": "Airport Westside Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 244,
+   "name": "Airport Westside Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 244,
+   "name": "Airport Westside Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 244,
+   "name": "Airport Westside Digspot 4",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 244,
+   "name": "Airport Westside Digspot 5",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 245,
+   "name": "Airport Center Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 245,
+   "name": "Airport Center Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 245,
+   "name": "Airport Center Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 245,
+   "name": "Airport Center Digspot 4",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 245,
+   "name": "Airport Center Digspot 5",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 246,
+   "name": "Airport Eastside Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 246,
+   "name": "Airport Eastside Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 246,
+   "name": "Airport Eastside Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 246,
+   "name": "Airport Eastside Digspot 4",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 246,
+   "name": "Airport Eastside Digspot 5",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 247,
+   "name": "Gwarhar Lagoon Pipe Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 252,
+   "name": "Gwarhar Lagoon Massage Parlor Entrance Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 254,
+   "name": "Gwarhar Lagoon Past Hermie Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 258,
+   "name": "Gwarhar Lagoon Entrance to West Underwater Area Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 259,
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 259,
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 260,
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 261,
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 261,
+   "name": "Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 263,
+   "name": "Gwarhar Lagoon East of Stone Bridge Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 263,
+   "name": "Gwarhar Lagoon North of Spangle Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 265,
+   "name": "Gwarhar Lagoon West of Spangle Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 266,
+   "name": "Gwarhar Lagoon Spangle Room Block",
+   "holds": "Syrup"
+  },
+  {
+   "room": 268,
+   "name": "Gwarhar Lagoon First Underwater Area Room 1 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 269,
+   "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 269,
+   "name": "Gwarhar Lagoon First Underwater Area Room 2 Block 2",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 269,
+   "name": "Gwarhar Lagoon First Underwater Area Room 2 Coin Block",
+   "holds": "item 0x7"
+  },
+  {
+   "room": 270,
+   "name": "Gwarhar Lagoon Second Underwater Area Room 4 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 271,
+   "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 271,
+   "name": "Gwarhar Lagoon Second Underwater Area Room 2 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 272,
+   "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 272,
+   "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 272,
+   "name": "Gwarhar Lagoon Second Underwater Area Room 3 Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 273,
+   "name": "Gwarhar Lagoon Second Underwater Area Room 1 Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 274,
+   "name": "Cackletta's Soul",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 274,
+   "name": "Cackletta's Soul",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 276,
+   "name": "Woohoo Hooniversity Basement Room 1 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 277,
+   "name": "Woohoo Hooniversity Basement Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 278,
+   "name": "Woohoo Hooniversity Basement Room 3 Block",
+   "holds": "Super Syrup"
+  },
+  {
+   "room": 279,
+   "name": "Woohoo Hooniversity Basement Room 4 Block",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 280,
+   "name": "Woohoo Hooniversity Popple Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 280,
+   "name": "Woohoo Hooniversity Popple Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 286,
+   "name": "Teehee Valley Room 1 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 286,
+   "name": "Teehee Valley Room 1 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 286,
+   "name": "Teehee Valley Room 1 Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 287,
+   "name": "Teehee Valley Room 2 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 287,
+   "name": "Teehee Valley Room 2 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 287,
+   "name": "Teehee Valley Room 2 Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 289,
+   "name": "Teehee Valley Before Birdo Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 289,
+   "name": "Teehee Valley Before Birdo Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 289,
+   "name": "Teehee Valley Before Birdo Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 289,
+   "name": "Teehee Valley Before Birdo Digspot 4",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 290,
+   "name": "Teehee Valley Past Ultra Hammer Rock Block 1",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 290,
+   "name": "Teehee Valley Past Ultra Hammer Rocks Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 290,
+   "name": "Teehee Valley Past Ultra Hammer Rock Block 2",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 290,
+   "name": "Teehee Valley Past Ultra Hammer Rock Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 290,
+   "name": "Teehee Valley Past Ultra Hammer Rock Digspot 2 (Post-Birdo)",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 290,
+   "name": "Teehee Valley Past Ultra Hammer Rock Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 291,
+   "name": "Teehee Valley Entrance To Hoohoo Mountain Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 294,
+   "name": "Teehee Valley Upper Maze Room 2 Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 294,
+   "name": "Teehee Valley Upper Maze Room 2 Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 296,
+   "name": "Teehee Valley Upper Maze Room 1 Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 298,
+   "name": "Teehee Valley Before Trunkle Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 299,
+   "name": "Teehee Valley Trunkle Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 302,
+   "name": "S.S. Chuckola Storage Room Block 1",
+   "holds": "Refreshing Herb"
+  },
+  {
+   "room": 302,
+   "name": "S.S. Chuckola Storage Room Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 302,
+   "name": "S.S. Chuckola Storage Room Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 302,
+   "name": "S.S. Chuckola Storage Room Block 2",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 313,
+   "name": "Cackletta's Soul",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 313,
+   "name": "Cackletta's Soul",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 315,
+   "name": "Fungitown Embassy Room Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 318,
+   "name": "Fungitown Entrance Room Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 327,
+   "name": "Guffawha Ruins Block",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 334,
+   "name": "Joke's End Pipe Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 335,
+   "name": "Joke's End Staircase Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 339,
+   "name": "Joke's End West of First Boiler Room Block 1",
+   "holds": "Super Syrup"
+  },
+  {
+   "room": 339,
+   "name": "Joke's End West of First Boiler Room Block 2",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 340,
+   "name": "Joke's End First Boiler Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 340,
+   "name": "Joke's End First Boiler Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 341,
+   "name": "Joke's End Furnace Room 1 Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 341,
+   "name": "Joke's End Furnace Room 1 Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 341,
+   "name": "Joke's End Furnace Room 1 Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 344,
+   "name": "Joke's End Northeast of Boiler Room 1 Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 345,
+   "name": "Joke's End Northeast of Boiler Room 3 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 346,
+   "name": "Joke's End Northeast of Boiler Room 2 Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 346,
+   "name": "Joke's End Northeast of Boiler Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 347,
+   "name": "Joke's End Second Floor West Room Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 347,
+   "name": "Joke's End Second Floor West Room Block 2",
+   "holds": "Refreshing Herb"
+  },
+  {
+   "room": 347,
+   "name": "Joke's End Second Floor West Room Coin Block",
+   "holds": "Coins"
+  },
+  {
+   "room": 347,
+   "name": "Joke's End Second Floor West Room Block 3",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 347,
+   "name": "Joke's End Second Floor West Room Block 4",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 350,
+   "name": "Joke's End Second Floor East Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 353,
+   "name": "Joke's End Final Split up Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 354,
+   "name": "Joke's End South of Bridge Room Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 356,
+   "name": "Joke's End Solo Luigi Room 1 Block",
+   "holds": "Ultra Nuts"
+  },
+  {
+   "room": 356,
+   "name": "Joke's End Solo Luigi Room 1 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 357,
+   "name": "Joke's End Solo Mario Final Room Block 1",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 357,
+   "name": "Joke's End Solo Mario Final Room Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 357,
+   "name": "Joke's End Solo Mario Final Room Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 360,
+   "name": "Joke's End Solo Luigi Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 361,
+   "name": "Joke's End Solo Mario Room 1 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 363,
+   "name": "Joke's End Solo Mario Room 2 Block 1",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 363,
+   "name": "Joke's End Solo Mario Room 2 Block 2",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 363,
+   "name": "Joke's End Solo Mario Room 2 Block 3",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 364,
+   "name": "Joke's End North of Bridge Room Coin Block",
+   "holds": "item 0x7"
+  },
+  {
+   "room": 369,
+   "name": "Joke's End Second Boiler Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 369,
+   "name": "Joke's End Second Boiler Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 370,
+   "name": "Joke's End North of Second Boiler Room Block 1",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 370,
+   "name": "Joke's End North of Second Boiler Room Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 385,
+   "name": "Winkle Area Colloseum Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 390,
+   "name": "Cackletta's Soul",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 390,
+   "name": "Cackletta's Soul",
+   "holds": "Super Nuts"
+  },
+  {
+   "room": 390,
+   "name": "Cackletta's Soul",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 391,
+   "name": "Cackletta's Soul",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 397,
+   "name": "Hoohoo Mountain Fountain Room 2 Block",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 397,
+   "name": "Hoohoo Mountain Fountain Room 2 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 398,
+   "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 398,
+   "name": "Hoohoo Mountain Past Hoohooros Connector Room Block",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 398,
+   "name": "Hoohoo Mountain Past Hoohooros Connector Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 399,
+   "name": "Joke's End Before Jojora Room Block 1",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 399,
+   "name": "Joke's End Before Jojora Room Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 399,
+   "name": "Joke's End Before Jojora Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 400,
+   "name": "Joke's End Jojora Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 401,
+   "name": "Beanbean Outskirts Before Harhall Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 401,
+   "name": "Beanbean Outskirts Before Harhall Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 402,
+   "name": "Beanbean Outskirts Brooch Guards Room Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 402,
+   "name": "Beanbean Outskirts Brooch Guards Room Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 403,
+   "name": "Beanbean Outskirts Chateau Entrance Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 403,
+   "name": "Beanbean Outskirts Chateau Entrance Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 404,
+   "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 404,
+   "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 404,
+   "name": "Beanbean Outskirts South of Hooniversity Guards Digspot 3",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 405,
+   "name": "Outside Woohoo Hooniversity Coin Block 1",
+   "holds": "Coins"
+  },
+  {
+   "room": 405,
+   "name": "Outside Woohoo Hooniversity Block",
+   "holds": "Super Syrup"
+  },
+  {
+   "room": 405,
+   "name": "Outside Woohoo Hooniversity Coin Block 2",
+   "holds": "Coins"
+  },
+  {
+   "room": 405,
+   "name": "Outside Woohoo Hooniversity Coin Block 3",
+   "holds": "Coins"
+  },
+  {
+   "room": 406,
+   "name": "Bowser's Castle Entrance Block 1",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 406,
+   "name": "Bowser's Castle Entrance Block 2",
+   "holds": "Ultra Syrup"
+  },
+  {
+   "room": 406,
+   "name": "Bowser's Castle Entrance Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 407,
+   "name": "Bowser's Castle Iggy & Morton Hallway Block 1",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 407,
+   "name": "Bowser's Castle Iggy & Morton Hallway Block 2",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 407,
+   "name": "Bowser's Castle Iggy & Morton Hallway Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 408,
+   "name": "Bowser's Castle Past Morton Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 410,
+   "name": "Bowser's Castle Ludwig & Roy Hallway Block 1",
+   "holds": "Ultra Syrup"
+  },
+  {
+   "room": 410,
+   "name": "Bowser's Castle Ludwig & Roy Hallway Block 2",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 411,
+   "name": "Bowser's Castle Roy Corridor Block 1",
+   "holds": "Super Syrup"
+  },
+  {
+   "room": 411,
+   "name": "Bowser's Castle Roy Corridor Block 2",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 412,
+   "name": "Bowser's Castle Wendy & Larry Hallway Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 414,
+   "name": "Bowser's Castle Before Fawful Fight Block 1",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 414,
+   "name": "Bowser's Castle Before Fawful Fight Block 2",
+   "holds": "Ultra Nuts"
+  },
+  {
+   "room": 415,
+   "name": "Bowser's Castle Great Door Block 1",
+   "holds": "Ultra Syrup"
+  },
+  {
+   "room": 415,
+   "name": "Bowser's Castle Great Door Block 2",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 419,
+   "name": "Bowser's Castle Morton Room 1 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 422,
+   "name": "Bowser's Castle Lemmy Room 1 Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 422,
+   "name": "Bowser's Castle Lemmy Room 1 Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 426,
+   "name": "Bowser's Castle Ludwig Room 1 Block",
+   "holds": "Ultra Syrup"
+  },
+  {
+   "room": 432,
+   "name": "Bowser's Castle Mini Mario Sidescroller Block 1",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 432,
+   "name": "Bowser's Castle Mini Mario Sidescroller Block 2",
+   "holds": "Ultra Nuts"
+  },
+  {
+   "room": 433,
+   "name": "Bowser's Castle Mini Mario Maze Block 1",
+   "holds": "1-UP Mushroom"
+  },
+  {
+   "room": 433,
+   "name": "Bowser's Castle Mini Mario Maze Block 2",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 440,
+   "name": "Bowser's Castle Before Wendy Fight Block 1",
+   "holds": "Ultra Syrup"
+  },
+  {
+   "room": 440,
+   "name": "Bowser's Castle Before Wendy Fight Block 2",
+   "holds": "Ultra Mushroom"
+  },
+  {
+   "room": 458,
+   "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 1",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 458,
+   "name": "Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 2",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 465,
+   "name": "Cackletta's Soul",
+   "holds": "Super Nuts"
+  },
+  {
+   "room": 465,
+   "name": "Cackletta's Soul",
+   "holds": "item 0x7"
+  },
+  {
+   "room": 466,
+   "name": "Cackletta's Soul",
+   "holds": "Super Mushroom"
+  },
+  {
+   "room": 466,
+   "name": "Cackletta's Soul",
+   "holds": "Super Syrup"
+  },
+  {
+   "room": 466,
+   "name": "Cackletta's Soul",
+   "holds": "item 0x7"
+  },
+  {
+   "room": 468,
+   "name": "Bowser's Castle Larry Room Block",
+   "holds": "Hoo Bean"
+  },
+  {
+   "room": 491,
+   "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 1",
+   "holds": "Mushroom"
+  },
+  {
+   "room": 491,
+   "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 2",
+   "holds": "Syrup"
+  },
+  {
+   "room": 491,
+   "name": "Woohoo Hooniversity Solo Mario Barrel Area Block 3",
+   "holds": "Refreshing Herb"
+  },
+  {
+   "room": 502,
+   "name": "Beanbean Outskirts Pipe 2 Room Digspot",
+   "holds": "Chuckle Bean"
+  },
+  {
+   "room": 503,
+   "name": "Beanbean Outskirts Pipe 4 Room Digspot",
+   "holds": "Chuckle Bean"
+  }
+ ],
+ "events": [
+  {
+   "flag": 664,
+   "name": "Beanbean Outskirts Farm Room Mole Reward 1"
+  },
+  {
+   "flag": 664,
+   "name": "Beanbean Outskirts Farm Room Mole Reward 2"
+  },
+  {
+   "flag": 987,
+   "name": "Beanbean Outskirts Thunderhand Mole"
+  },
+  {
+   "flag": 10,
+   "name": "Hoohoo Village Hammers"
+  },
+  {
+   "flag": 668,
+   "name": "Beanbean Outskirts NE Solo Mario Mole 1"
+  },
+  {
+   "flag": 669,
+   "name": "Beanbean Outskirts NE Solo Mario Mole 2"
+  },
+  {
+   "flag": 781,
+   "name": "Beanbean Outskirts Super Hammer Upgrade"
+  },
+  {
+   "flag": 782,
+   "name": "Beanbean Outskirts Ultra Hammer Upgrade"
+  },
+  {
+   "flag": 9,
+   "name": "Hoohoo Mountain Peasley's Rose"
+  },
+  {
+   "flag": 666,
+   "name": "Beanbean Outskirts Solo Luigi Cave Mole"
+  },
+  {
+   "flag": 989,
+   "name": "Hoohoo Village Mole Behind Turtle"
+  },
+  {
+   "flag": 429,
+   "name": "Beanbean Outskirts Bean Fruit 7"
+  },
+  {
+   "flag": 689,
+   "name": "Beanbean Outskirts Secret Scroll 1"
+  },
+  {
+   "flag": 690,
+   "name": "Beanbean Outskirts Secret Scroll 2"
+  },
+  {
+   "flag": 1003,
+   "name": "S.S. Chuckola Membership Card"
+  },
+  {
+   "flag": 988,
+   "name": "Hoohoo Mountain Base Mole Near Teehee Valley"
+  },
+  {
+   "flag": 683,
+   "name": "Harhall's Pants"
+  },
+  {
+   "flag": 436,
+   "name": "Beanstar Piece Harhall"
+  },
+  {
+   "flag": 667,
+   "name": "Beanbean Outskirts Boostatue Mole"
+  },
+  {
+   "flag": 49,
+   "name": "Chateau Red Goblet"
+  },
+  {
+   "flag": 50,
+   "name": "Chateau Green Goblet"
+  },
+  {
+   "flag": 76,
+   "name": "Chucklehuck Woods Red Chuckola Fruit"
+  },
+  {
+   "flag": 55,
+   "name": "Chucklehuck Woods Purple Chuckola Fruit"
+  },
+  {
+   "flag": 82,
+   "name": "Chucklehuck Woods White Chuckola Fruit"
+  },
+  {
+   "flag": 59,
+   "name": "Beanbean Castle Town Beanlet 1"
+  },
+  {
+   "flag": 61,
+   "name": "Beanbean Castle Town Beanlet 2"
+  },
+  {
+   "flag": 60,
+   "name": "Beanbean Castle Town Beanlet 3"
+  },
+  {
+   "flag": 58,
+   "name": "Beanbean Castle Town Beanlet 4"
+  },
+  {
+   "flag": 57,
+   "name": "Beanbean Castle Town Beanlet 5"
+  },
+  {
+   "flag": 56,
+   "name": "Beanbean Castle Town Beanlet Reward"
+  },
+  {
+   "flag": 974,
+   "name": "Coffee Shop Brew Reward 1"
+  },
+  {
+   "flag": 975,
+   "name": "Coffee Shop Brew Reward 2"
+  },
+  {
+   "flag": 976,
+   "name": "Coffee Shop Brew Reward 3"
+  },
+  {
+   "flag": 977,
+   "name": "Coffee Shop Brew Reward 4"
+  },
+  {
+   "flag": 978,
+   "name": "Coffee Shop Brew Reward 5"
+  },
+  {
+   "flag": 979,
+   "name": "Coffee Shop Brew Reward 6"
+  },
+  {
+   "flag": 980,
+   "name": "Coffee Shop Brew Reward 7"
+  },
+  {
+   "flag": 156,
+   "name": "Beanbean Castle Peach's Extra Dress"
+  },
+  {
+   "flag": 156,
+   "name": "Beanbean Castle Fake Beanstar"
+  },
+  {
+   "flag": 184,
+   "name": "Beanstar Piece Winkle Area"
+  },
+  {
+   "flag": 70,
+   "name": "Beanbean Castle Beanbean Brooch"
+  },
+  {
+   "flag": 1001,
+   "name": "Surf Minigame"
+  },
+  {
+   "flag": 984,
+   "name": "North Ocean Whirlpool Mole"
+  },
+  {
+   "flag": 630,
+   "name": "Gwarhar Lagoon Green Pearl Bean"
+  },
+  {
+   "flag": 631,
+   "name": "Gwarhar Lagoon Red Pearl Bean"
+  },
+  {
+   "flag": 581,
+   "name": "Beanstar Piece Hermie"
+  },
+  {
+   "flag": 662,
+   "name": "Gwarhar Lagoon Spangle"
+  },
+  {
+   "flag": 663,
+   "name": "Gwarhar Lagoon Spangle Reward"
+  },
+  {
+   "flag": 990,
+   "name": "Bowser's Castle Lemmy Room Mole"
+  },
+  {
+   "flag": 983,
+   "name": "Joke's End Mole Reward 1"
+  },
+  {
+   "flag": 983,
+   "name": "Joke's End Mole Reward 2"
+  },
+  {
+   "flag": 679,
+   "name": "Yoshi Theater Orange Yoshi"
+  },
+  {
+   "flag": 680,
+   "name": "Yoshi Theater Red Yoshi"
+  },
+  {
+   "flag": 678,
+   "name": "Yoshi Theater Blue Yoshi"
+  },
+  {
+   "flag": 681,
+   "name": "Yoshi Theater Purple Yoshi"
+  },
+  {
+   "flag": 675,
+   "name": "Yoshi Theater Green Yoshi"
+  },
+  {
+   "flag": 676,
+   "name": "Yoshi Theater Azure Yoshi"
+  },
+  {
+   "flag": 677,
+   "name": "Yoshi Theater Yellow Yoshi"
+  },
+  {
+   "flag": 2163,
+   "name": "Beanstar Piece Yoshi Theater"
+  },
+  {
+   "flag": 619,
+   "name": "Oho Oasis Firebrand"
+  },
+  {
+   "flag": 618,
+   "name": "Oho Oasis Thunderhand"
+  },
+  {
+   "flag": 63,
+   "name": "Beanbean Castle Town Beanstone Reward"
+  }
+ ]
+}

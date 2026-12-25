@@ -1,0 +1,470 @@
+# Mario & Luigi: Superstar Saga
+
+**Time on file:** 30:40 · **Levels:** 45 / 45 · **Coins:** 9,999 · **Blocks and beans:** 278 of 472 · **Saved at:** Bowser's Castle Great Door
+
+Figures above are file 1.
+
+Have a save of your own? [Build a report from it](tool/index.html).
+
+## From the game
+
+![File 1 on the file select screen](screens/files.png)
+
+![Where file 1 picks up](screens/ingame.png)
+
+![Mario's status in file 1](screens/status.png)
+
+![The item pocket in file 1](screens/items.png)
+
+Game artwork © Nintendo.
+
+## At a glance
+
+|  | File 1 |
+| --- | --- |
+| Play time | 30:40 |
+| Saved at | Bowser's Castle Great Door |
+| Leading | Mario |
+| Mario level | 45 |
+| Luigi level | 45 |
+| Coins | 9,999 |
+| Blocks and beans | 278 of 472 |
+| Named events done | 49 of 62 |
+| Flags set, of 7,008 | 1,336 |
+
+## File 1
+
+### The brothers
+
+|  | Mario | Luigi |
+| --- | --- | --- |
+| Level | 45 | 45 |
+| Experience | 85,941 | 86,971 |
+| To next level | 1,864 | 927 |
+| HP | 124 | 139 (125 without gear) |
+| BP | 79 | 97 (82 without gear) |
+| POW | 157 (107 without gear) | 153 (108 without gear) |
+| DEF | 177 (107 without gear) | 196 (121 without gear) |
+| SPEED | 113 | 98 |
+| STACHE | 102 | 105 |
+| HP left | 124 | 139 |
+| BP left | 79 | 97 |
+| Pants | Peasley Slacks | Queen B. Jeans |
+| Badge | Spiny Badge AA | General Badge |
+| Accessory | Great Force | Bonus Ring |
+
+### Where the stats came from
+
+The game gives fixed gains at each level and then lets you add a bonus to one stat. Coffee raises stats too. Base stats minus the fixed gains leaves what was added on top: 278 points here, 211 of them in HP and BP.
+
+| Stat | Mario: fixed | Mario: added | Luigi: fixed | Luigi: added |
+| --- | --- | --- | --- | --- |
+| HP | 60 | +64 | 70 | +55 |
+| BP | 30 | +49 | 39 | +43 |
+| POW | 107 | +0 | 94 | +14 |
+| DEF | 98 | +9 | 108 | +13 |
+| SPEED | 106 | +7 | 79 | +19 |
+| STACHE | 102 | +0 | 100 | +5 |
+
+### Suitcase
+
+| Item | Held |
+| --- | --- |
+| Mushrooms | 20 |
+| Super Mushrooms | 14 |
+| Ultra Mushrooms | 23 |
+| Max Mushrooms | 2 |
+| Nuts | 25 |
+| Super Nuts | 22 |
+| Ultra Nuts | 3 |
+| Max Nuts | 3 |
+| Super Syrup | 32 |
+| Ultra Syrup | 36 |
+| Max Syrup | 2 |
+| 1-Up Mushrooms | 19 |
+| 1-Up Supers | 13 |
+| Golden Mushrooms | 2 |
+| Refreshing Herbs | 10 |
+| Red Peppers | 4 |
+| Green Peppers | 3 |
+
+| Bean | Held |
+| --- | --- |
+| Woo Beans | 6 |
+| Hoo Beans | 3 |
+| Chuckle Beans | 4 |
+| Hee Beans | 6 |
+
+Key items:
+
+Beanbean Map, Peasley's Rose, Beanbean Brooch, Membership Card, Winkle Card, Secret Scroll 1, Secret Scroll 2
+
+### Badges, in the order first got
+
+| # | Name | Held | Worn by |
+| --- | --- | --- | --- |
+| 1 | Bean Badge | 1 |  |
+| 2 | Castle Badge | 1 |  |
+| 3 | Pea Badge | 1 |  |
+| 4 | Bean B. Badge | 1 |  |
+| 5 | Counter Badge | 1 |  |
+| 6 | Charity Badge | 1 |  |
+| 7 | Spike Badge | 6 |  |
+| 8 | Spiny Badge A | 1 |  |
+| 9 | High-End Badge | 1 |  |
+| 10 | Ohoracle Badge | 1 |  |
+| 11 | Bros. Badge | 1 |  |
+| 12 | Muscle Badge | 1 |  |
+| 13 | Piranha Swing | 1 |  |
+| 14 | Brilliant Badge | 1 |  |
+| 15 | Soulful Bros. | 1 |  |
+| 16 | Spiny Badge AA | 1 | Mario |
+| 17 | General Badge | 1 | Luigi |
+
+### Pants, in the order first got
+
+| # | Name | Held | Worn by |
+| --- | --- | --- | --- |
+| 1 | Work Pants | 0 |  |
+| 2 | Work Jeans | 0 |  |
+| 3 | Blue Jeans | 0 |  |
+| 4 | Bean Trousers | 0 |  |
+| 5 | School Slacks | 0 |  |
+| 6 | Wool Trousers | 1 |  |
+| 7 | Plaid Trousers | 1 |  |
+| 8 | Shroom Bells | 1 |  |
+| 9 | Street Jeans | 1 |  |
+| 10 | Queen B. Jeans | 1 | Luigi |
+| 11 | Peasley Slacks | 1 | Mario |
+
+### Accessories, in the order first got
+
+| # | Name | Held | Worn by |
+| --- | --- | --- | --- |
+| 1 | Greed Wallet | 1 |  |
+| 2 | Bonus Ring | 1 | Luigi |
+| 3 | Excite Spring | 1 |  |
+| 4 | Great Force | 1 | Mario |
+| 5 | Power Grip | 1 |  |
+| 6 | Cobalt Necktie | 1 |  |
+
+### Blocks and beans: 278 of 472
+
+| Area | Collected | Left |
+| --- | --- | --- |
+| Stardust Fields | 16 / 16 | 0 |
+| Unnamed area | 8 / 9 | 1 |
+| Stardust Fields Beanbean Side | 3 / 3 | 0 |
+| Hoohoo Village | 3 / 3 | 0 |
+| Beanbean Castle Town | 5 / 18 | 13 |
+| Beanbean Castle | 6 / 16 | 10 |
+| Hoohoo Mountain Summit | 1 / 1 | 0 |
+| Hoohoo Mountain Hoohooros Gate | 44 / 60 | 16 |
+| Hoohoo Mountain Watering Hole | 1 / 2 | 1 |
+| Guffawha Ruins Area | 2 / 2 | 0 |
+| Hoohoo Mountain Track's End | 2 / 2 | 0 |
+| NE Beanbean | 6 / 9 | 3 |
+| Chucklehuck Woods Underground | 2 / 2 | 0 |
+| Chucklehuck Woods | 22 / 46 | 24 |
+| NW Beanbean | 5 / 7 | 2 |
+| West Beanbean | 2 / 4 | 2 |
+| SW Beanbean | 3 / 9 | 6 |
+| North Beanbean | 2 / 2 | 0 |
+| South Beanbean | 5 / 12 | 7 |
+| East Beanbean | 3 / 9 | 6 |
+| SE Beanbean | 4 / 11 | 7 |
+| Chateau de Chucklehuck Hallway | 0 / 1 | 1 |
+| Chateau de Chucklehuck | 1 / 6 | 5 |
+| Chateau de Chucklehuck Cellars | 0 / 1 | 1 |
+| Chucklehuck Woods Tiny Hole | 3 / 3 | 0 |
+| Chucklehuck Woods Chuckalola | 4 / 7 | 3 |
+| Chucklehuck Woods Winkle Area | 0 / 1 | 1 |
+| Oho Oasis | 0 / 2 | 2 |
+| Oho Ocean Seabed | 9 / 18 | 9 |
+| Woohoo Hooniversity | 18 / 39 | 21 |
+| Woohoo Hooniversity Shutter #2 | 0 / 2 | 2 |
+| Woohoo Hooniversity Corridor | 1 / 2 | 1 |
+| Woohoo Hooniversity Main Lab | 3 / 3 | 0 |
+| Beanbean Airport Entrance | 0 / 1 | 1 |
+| Beanbean Airport | 8 / 11 | 3 |
+| Beanbean Airport Tarmac | 4 / 5 | 1 |
+| Gwarhar Lagoon | 13 / 23 | 10 |
+| Gwarhar Lagoon Southern Beach | 1 / 1 | 0 |
+| Woohoo Hooniversity Basement | 1 / 1 | 0 |
+| Teehee Valley Entrance | 2 / 3 | 1 |
+| Teehee Valley | 3 / 12 | 9 |
+| Teehee Valley Landing Site | 4 / 6 | 2 |
+| Teehee Valley Fungitown Side | 0 / 1 | 1 |
+| S.S. Chuckola | 4 / 4 | 0 |
+| Little Fungitown Embassy | 0 / 1 | 1 |
+| Little Fungitown Lift | 0 / 1 | 1 |
+| Guffawha Ruins | 1 / 1 | 0 |
+| Joke's End | 27 / 35 | 8 |
+| Joke's End First Floor | 1 / 1 | 0 |
+| Joke's End Second Floor | 1 / 1 | 0 |
+| Joke's End Fifth Floor | 3 / 3 | 0 |
+| South Beanbean Harhall's Studio | 1 / 2 | 1 |
+| Woohoo Hooniversity Entrance | 4 / 4 | 0 |
+| Bowser's Castle Entrance | 2 / 3 | 1 |
+| Bowser's Castle | 8 / 18 | 10 |
+| Bowser's Castle Lava Passage | 2 / 2 | 0 |
+| Bowser's Castle Great Door | 2 / 2 | 0 |
+| Bowser's Castle Wendy's Room | 2 / 2 | 0 |
+
+Still waiting, in areas where something was collected:
+
+**Unnamed area (1):** Cackletta's Soul
+
+**Beanbean Castle Town (13):** Beanbean Castle Town Beanstone 4, Beanbean Castle Town Beanstone 5, Beanbean Castle Town Beanstone 3, Beanbean Castle Town Beanstone 1, Beanbean Castle Town Beanstone 2, Beanbean Castle Town Beanstone 10, Beanbean Castle Town Beanstone 6, Beanbean Castle Town Beanstone 7, Beanbean Castle Town Beanstone 8, Beanbean Castle Town Beanstone 9, Beanbean Castle Town West Side House Block 1, Beanbean Castle Town West Side House Block 2, Beanbean Castle Town West Side House Block 3
+
+**Beanbean Castle (10):** Beanbean Castle Town Mini Mario Block 1, Beanbean Castle Town Mini Mario Block 2, Beanbean Castle Town Mini Mario Block 3, Beanbean Castle Town Mini Mario Block 4, Beanbean Castle Town Mini Mario Block 5, Sewers Prison Room Coin Block, Sewers Prison Room Block 1, Sewers Prison Room Block 2, Sewers Prison Room Block 3, Sewers Prison Room Block 4
+
+**Hoohoo Mountain Hoohooros Gate (16):** Hoohoo Mountain Hoohooros Room Digspot 1, Hoohoo Mountain Hoohooros Room Digspot 2, Hoohoo Mountain Before Hoohooros Block, Hoohoo Mountain Before Hoohooros Coin Block, Hoohoo Mountain Before Hoohooros Digspot, Hoohoo Mountain Room 2 Digspot 2, Hoohoo Mountain Base Boostatue Room Digspot 2, Hoohoo Mountain Base Boostatue Room Digspot 3 (Right Side), Hoohoo Village North Cave Room 2 Digspot, Hoohoo Village Super Hammer Cave Block, Hoohoo Mountain Base Boostatue Cave Coin Block 2, Hoohoo Village Super Hammer Cave Digspot, Hoohoo Mountain Base Minecart Cave Digspot, Hoohoo Mountain Fountain Room 2 Block, Hoohoo Mountain Fountain Room 2 Digspot, Hoohoo Mountain Past Hoohooros Connector Room Digspot 2
+
+**Hoohoo Mountain Watering Hole (1):** Hoohoo Mountain Fountain Room Block 1
+
+**NE Beanbean (3):** Beanbean Outskirts NE Digspot 2, Beanbean Outskirts North Beach Digspot 1, Beanbean Outskirts North Beach Digspot 2
+
+**Chucklehuck Woods (24):** Chucklehuck Woods Solo Luigi Cave Room 2 Block, Chucklehuck Woods Room 2 Block, Chucklehuck Woods Room 2 Digspot, Chucklehuck Woods Pipe Room Digspot 1, Chucklehuck Woods Pipe Room Digspot 2, Chucklehuck Woods Room 7 Digspot 1, Chucklehuck Woods Room 7 Digspot 2, Chucklehuck Woods Room 8 Digspot, Chucklehuck Woods East of Chuckleroot Digspot, Chucklehuck Woods Northeast of Chuckleroot Digspot 1, Chucklehuck Woods Northeast of Chuckleroot Digspot 2, Chucklehuck Woods Northeast of Chuckleroot Digspot 3, Chucklehuck Woods Northeast of Chuckleroot Digspot 4, Chucklehuck Woods White Fruit Room Digspot 1, Chucklehuck Woods White Fruit Room Digspot 2, Chucklehuck Woods White Fruit Room Digspot 3, Chucklehuck Woods Southwest of Chuckleroot Block, Chucklehuck Woods Wiggler room Digspot 1, Chucklehuck Woods Wiggler room Digspot 2, Winkle Area Outside Colloseum Block, Chucklehuck Woods Koopa Room Digspot, Chucklehuck Woods Winkle Cave Block 1, Chucklehuck Woods Room 1 Digspot, Winkle Area Colloseum Digspot
+
+**NW Beanbean (2):** Beanbean Outskirts Entrance to Hoohoo Mountain Base Digspot 2, Beanbean Outskirts Pipe 2 Room Digspot
+
+**West Beanbean (2):** Beanbean Outskirts W Digspot 2, Beanbean Outskirts W Digspot 3
+
+**SW Beanbean (6):** Beanbean Outskirts SW Digspot 2, Beanbean Outskirts SW Digspot 3, Beanbean Outskirts Brooch Guards Room Digspot 1, Beanbean Outskirts Chateau Entrance Digspot 1, Beanbean Outskirts Chateau Entrance Digspot 2, Beanbean Outskirts Pipe 4 Room Digspot
+
+**South Beanbean (7):** Beanbean Outskirts S Room 2 Digspot 3, Beanbean Outskirts S Room 2 Coin Block, Beanbean Outskirts S Room 2 Block 2, Beanbean Outskirts S Room 2 Block 1, Cackletta's Soul, Beanbean Outskirts S Room 2 Digspot 2, Beanbean Outskirts S Room 2 Digspot 1
+
+**East Beanbean (6):** Beanbean Outskirts South Beach Digspot, Cackletta's Soul, Cackletta's Soul, Cackletta's Soul, Cackletta's Soul, Cackletta's Soul
+
+**SE Beanbean (7):** Beanbean Outskirts SE Digspot 3, Beanbean Outskirts Surf Beach Digspot 1, Beanbean Outskirts Surf Beach Block, Beanbean Outskirts Surf Beach Digspot 2, Beanbean Outskirts Surf Beach Digspot 3, Beanbean Outskirts South of Hooniversity Guards Digspot 1, Beanbean Outskirts South of Hooniversity Guards Digspot 3
+
+**Chateau de Chucklehuck (5):** Chateau Popple Room Coin Block 1, Chateau Popple Fight Room Block 1, Chateau Popple Room Coin Block 2, Chateau Popple Fight Room Block 2, Chateau Goblet Room Digspot
+
+**Chucklehuck Woods Chuckalola (3):** Chucklehuck Woods Past Chuckleroot Block 2, Chucklehuck Woods Past Chuckleroot Block 4, Chucklehuck Woods Past Chuckleroot Block 5
+
+**Oho Ocean Seabed (9):** Oho Ocean Spike Room Digspot 2, Oho Ocean North Whirlpool Block 1, Oho Ocean North Whirlpool Block 2, Oho Ocean North Whirlpool Block 3, Oho Ocean North Whirlpool Block 4, Oho Ocean North Whirlpool Digspot 1, Oho Ocean North Whirlpool Digspot 2, Oho Ocean South Whirlpool Digspot 5, Oho Ocean South Whirlpool Digspot 6
+
+**Woohoo Hooniversity (21):** Woohoo Hooniversity Star Room Block 3, Woohoo Hooniversity South Of Star Room Block, Woohoo Hooniversity Barrel Puzzle Entrance Digspot 1, Woohoo Hooniversity Barrel Puzzle Entrance Digspot 2, Woohoo Hooniversity West of Star Room 2 Digspot, Woohoo Hooniversity West of Star Room 3 Digspot, Woohoo Hooniversity West of Star Room 4 Digspot 1, Woohoo Hooniversity West of Star Room 4 Digspot 2, Woohoo Hooniversity West of Star Room 5 Digspot, Woohoo Hooniversity Entrance to Mini Mario Room Digspot 1, Woohoo Hooniversity Entrance to Mini Mario Room Digspot 2, Woohoo Hooniversity Mini Mario Puzzle Digspot, Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 1, Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 2, Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 3, Woohoo Hooniversity Mini Mario Puzzle Secret Area Block 4, Woohoo Hooniversity Past Cackletta Room 2 Digspot, Woohoo Hooniversity Basement Room 1 Digspot, Woohoo Hooniversity Basement Room 2 Digspot, Woohoo Hooniversity Popple Room Digspot 1, Woohoo Hooniversity Popple Room Digspot 2
+
+**Woohoo Hooniversity Corridor (1):** Woohoo Hooniversity Entrance to Mini Mario Room 2 Digspot
+
+**Beanbean Airport (3):** Airport Lobby Digspot, Airport Westside Digspot 5, Airport Eastside Digspot 5
+
+**Beanbean Airport Tarmac (1):** Airport Center Digspot 5
+
+**Gwarhar Lagoon (10):** Gwarhar Lagoon Massage Parlor Entrance Digspot, Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 1, Gwarhar Lagoon Fire Dash Puzzle Room 1 Digspot 2, Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 1, Gwarhar Lagoon Fire Dash Puzzle Room 3 Digspot 2, Gwarhar Lagoon East of Stone Bridge Block, Gwarhar Lagoon First Underwater Area Room 1 Block, Gwarhar Lagoon Second Underwater Area Room 3 Block 1, Gwarhar Lagoon Second Underwater Area Room 3 Block 2, Gwarhar Lagoon Second Underwater Area Room 3 Block 3
+
+**Teehee Valley Entrance (1):** Teehee Valley Room 1 Digspot 2
+
+**Teehee Valley (9):** Teehee Valley Before Birdo Digspot 1, Teehee Valley Before Birdo Digspot 2, Teehee Valley Before Birdo Digspot 3, Teehee Valley Before Birdo Digspot 4, Teehee Valley Entrance To Hoohoo Mountain Digspot, Teehee Valley Upper Maze Room 2 Digspot 1, Teehee Valley Upper Maze Room 2 Digspot 2, Teehee Valley Upper Maze Room 1 Block, Teehee Valley Trunkle Room Digspot
+
+**Teehee Valley Landing Site (2):** Teehee Valley Past Ultra Hammer Rock Digspot 2 (Post-Birdo), Teehee Valley Past Ultra Hammer Rock Digspot 3
+
+**Joke's End (8):** Joke's End Pipe Digspot, Joke's End Staircase Digspot, Joke's End First Boiler Room Digspot 2, Joke's End Furnace Room 1 Block 3, Joke's End South of Bridge Room Block, Joke's End Solo Mario Room 2 Block 3, Joke's End Second Boiler Room Digspot 2, Joke's End Jojora Room Digspot
+
+**South Beanbean Harhall's Studio (1):** Beanbean Outskirts Before Harhall Digspot 2
+
+**Bowser's Castle Entrance (1):** Bowser's Castle Entrance Digspot
+
+**Bowser's Castle (10):** Bowser's Castle Iggy & Morton Hallway Block 1, Bowser's Castle Iggy & Morton Hallway Block 2, Bowser's Castle Iggy & Morton Hallway Digspot, Bowser's Castle Past Morton Block, Bowser's Castle Roy Corridor Block 1, Bowser's Castle Roy Corridor Block 2, Bowser's Castle Wendy & Larry Hallway Digspot, Bowser's Castle Morton Room 1 Digspot, Bowser's Castle Mini Mario Maze Block 1, Bowser's Castle Larry Room Block
+
+### Named events: 49 of 62
+
+**Done (49):** Beanbean Outskirts Farm Room Mole Reward 1, Beanbean Outskirts Farm Room Mole Reward 2, Beanbean Outskirts Thunderhand Mole, Hoohoo Village Hammers, Beanbean Outskirts NE Solo Mario Mole 1, Beanbean Outskirts NE Solo Mario Mole 2, Beanbean Outskirts Super Hammer Upgrade, Beanbean Outskirts Ultra Hammer Upgrade, Hoohoo Mountain Peasley's Rose, Beanbean Outskirts Solo Luigi Cave Mole, Beanbean Outskirts Bean Fruit 7, Beanbean Outskirts Secret Scroll 1, Beanbean Outskirts Secret Scroll 2, S.S. Chuckola Membership Card, Hoohoo Mountain Base Mole Near Teehee Valley, Beanstar Piece Harhall, Chateau Red Goblet, Chateau Green Goblet, Chucklehuck Woods Red Chuckola Fruit, Chucklehuck Woods Purple Chuckola Fruit, Chucklehuck Woods White Chuckola Fruit, Coffee Shop Brew Reward 1, Coffee Shop Brew Reward 2, Coffee Shop Brew Reward 3, Coffee Shop Brew Reward 5, Coffee Shop Brew Reward 6, Coffee Shop Brew Reward 7, Beanbean Castle Peach's Extra Dress, Beanbean Castle Fake Beanstar, Beanstar Piece Winkle Area, Beanbean Castle Beanbean Brooch, North Ocean Whirlpool Mole, Gwarhar Lagoon Green Pearl Bean, Gwarhar Lagoon Red Pearl Bean, Beanstar Piece Hermie, Gwarhar Lagoon Spangle, Gwarhar Lagoon Spangle Reward, Joke's End Mole Reward 1, Joke's End Mole Reward 2, Yoshi Theater Orange Yoshi, Yoshi Theater Red Yoshi, Yoshi Theater Blue Yoshi, Yoshi Theater Purple Yoshi, Yoshi Theater Green Yoshi, Yoshi Theater Azure Yoshi, Yoshi Theater Yellow Yoshi, Beanstar Piece Yoshi Theater, Oho Oasis Firebrand, Oho Oasis Thunderhand
+
+**Not done (13):** Hoohoo Village Mole Behind Turtle, Harhall's Pants, Beanbean Outskirts Boostatue Mole, Beanbean Castle Town Beanlet 1, Beanbean Castle Town Beanlet 2, Beanbean Castle Town Beanlet 3, Beanbean Castle Town Beanlet 4, Beanbean Castle Town Beanlet 5, Beanbean Castle Town Beanlet Reward, Coffee Shop Brew Reward 4, Surf Minigame, Bowser's Castle Lemmy Room Mole, Beanbean Castle Town Beanstone Reward
+
+## What is left
+
+For file 1. The save is at the last save point before the finale, and holds nothing that says whether the final battle was ever won.
+
+| What | Left |
+| --- | --- |
+| Blocks and bean spots | 194 |
+| Named events | 13 |
+
+**Badges never held (26):** Beauty Badge, Bowser Fang, Bowser Fist, Bros. Life, Bros. Respect, Bros. Rock, Chuckola Badge, Grab Badge, Hand Aura, Lucky Bros., Lucky Ribbon, Mari-Lui Badge, Miracle Badge, Mush Badge, Mush Badge A, Mush Badge AA, Oh-Pah Badge, Oho Jee Symbol, Power Badge, Salvage Badge, Sarge Badge, School Emblem, Sledge Heart, Steady Badge, Tank Badge, Wonder Badge
+
+**Pants never held (35):** #1 Trousers, Ancient Pants, Anuboo Jeans, B. Brand Jeans, Bean Pants, Beanstar Pants, Bubbles's Gear, Casual Coral, Casual Slacks, Chuckola Pants, Hard Pants, Harhall's Pants, Heart Jeans, Heart Slacks, Heavy Slacks, Hermetic Pants, Iron Pants, Jeanie Jeans, Jeaniest Jeans, Light Slacks, Mushluck Pants, Mushwin Pants, Oho Gear, Oho Jee Wear, Parasol Pants, Peachy Jeans, Piranha Suit, Random Slacks, Safe Guard, Safety Slacks, Scandal Jeans, Shroom Pants, Shroom Slacks, Smart Pants, Tropic Slacks
+
+**Accessories never held (1):** Game Boy Horror SP
+
+## Shared settings and records
+
+| Item | Value |
+| --- | --- |
+| Mario Bros. top score | 79,530 |
+| Easy Sleep | on |
+| Rumble | off |
+| Mario Bros. Auto Sleep | on |
+
+## Every byte
+
+The save has 575 bytes that are neither 0x00 nor 0xFF. This is what each of them is.
+
+| Kind | Bytes | Share |
+| --- | --- | --- |
+| Progress, decoded in this report | 195 | 33.9% |
+| Markers and checksums | 11 | 1.9% |
+| Named, but not progress (positions, menu copies) | 30 | 5.2% |
+| Story flags and script variables with no known name | 197 | 34.3% |
+| Not identified | 16 | 2.8% |
+| Another file, not covered by this report | 126 | 21.9% |
+
+| Block | Kind | Bytes |
+| --- | --- | --- |
+| File 1: block and bean flags | Progress, decoded in this report | 52 |
+| File 1: items | Progress, decoded in this report | 17 |
+| File 1: badge counts | Progress, decoded in this report | 17 |
+| File 1: badges in order got | Progress, decoded in this report | 16 |
+| File 1: Mario: stats | Progress, decoded in this report | 14 |
+| File 1: Luigi: stats | Progress, decoded in this report | 14 |
+| File 1: pants in order got | Progress, decoded in this report | 10 |
+| File 1: pants counts | Progress, decoded in this report | 6 |
+| File 1: accessory counts | Progress, decoded in this report | 6 |
+| File 1: accessories in order got | Progress, decoded in this report | 5 |
+| File 1: Mario: level and gear | Progress, decoded in this report | 4 |
+| File 1: Luigi: level and gear | Progress, decoded in this report | 4 |
+| File 1: beans | Progress, decoded in this report | 4 |
+| Mario Bros. record | Progress, decoded in this report | 4 |
+| File 1: Mario: experience | Progress, decoded in this report | 3 |
+| File 1: Mario: ability bits | Progress, decoded in this report | 3 |
+| File 1: Luigi: experience | Progress, decoded in this report | 3 |
+| File 1: Luigi: ability bits | Progress, decoded in this report | 3 |
+| File 1: key items | Progress, decoded in this report | 3 |
+| File 1: play time | Progress, decoded in this report | 3 |
+| File 1: coins | Progress, decoded in this report | 2 |
+| Which files exist | Progress, decoded in this report | 1 |
+| Options | Progress, decoded in this report | 1 |
+| Game marker | Markers and checksums | 6 |
+| File 1: slot number, checksum, marker | Markers and checksums | 3 |
+| Options checksum | Markers and checksums | 1 |
+| Mario Bros. record checksum | Markers and checksums | 1 |
+| File 1: where each brother stands | Named, but not progress (positions, menu copies) | 12 |
+| File 1: status shown on the file screen | Named, but not progress (positions, menu copies) | 8 |
+| File 1: Mario: copied gear effects | Named, but not progress (positions, menu copies) | 4 |
+| File 1: Luigi: copied gear effects | Named, but not progress (positions, menu copies) | 4 |
+| File 1: who leads, and field state | Named, but not progress (positions, menu copies) | 2 |
+| File 1: story flags | Story flags and script variables with no known name | 137 |
+| File 1: script variables | Story flags and script variables with no known name | 60 |
+| File 1: Mario: unidentified | Not identified | 6 |
+| File 1: Luigi: unidentified | Not identified | 6 |
+| File 1: Mario: unidentified word | Not identified | 2 |
+| File 1: Luigi: unidentified word | Not identified | 2 |
+| File 3 | Another file, not covered by this report | 126 |
+
+## Save file
+
+| Item | Value |
+| --- | --- |
+| File | mario-luigi.sav |
+| SHA-256 | 26fbb8d57c64eec8372982c20df3f83719367c15dcbf2856f830eacbf1202fe4 |
+| File 1 | passes its checksum |
+
+## Appendix: files and methodology
+
+### Files
+
+This report covers file 1. The save also holds an early-game file 3, which is left out.
+
+Everything for this report is in one folder. The game ROM is not included.
+
+| File | What it is |
+|---|---|
+| `index.html`, `report.md` | The report. |
+| `input/mario-luigi.sav` | The 8 KiB cartridge save, as dumped from the cartridge with an Epilogue GB Operator. |
+| `input/screen.json` | Values read from the game's own screens, compared with the decoding by `verify.py`. |
+| `data/save.json` | Everything decoded from the save, including all 472 block and bean flags. |
+| `data/tables.json` | Item, gear and place names, level-up gains, and the block and event lists. |
+| `decode.py` | Save to `data/save.json`. |
+| `tables.py` | Rebuilds `data/tables.json` from your own ROM and a clone of the randomizer. |
+| `render.py` | `data/save.json` and this file to the report. |
+| `verify.py` | Checks on the decoding. |
+| `account.py`, `data/coverage.json` | What every non-blank byte of the save is. |
+| `screens/`, `screens.py`, `emu.c` | The screenshots, the script that captures them, and the small mGBA driver it uses. |
+| `tool/` | A browser page that builds this report from any save, running `decode.py` and `render.py` with [Pyodide](https://pyodide.org). The save stays in the browser. |
+| `README.md` | How to run the scripts. |
+
+The ROM used has SHA-256 `af9066e7eacdab919e92987db8856d038e4b75d4ed011259c893702085a886be`, and the save
+`26fbb8d57c64eec8372982c20df3f83719367c15dcbf2856f830eacbf1202fe4`.
+
+### Sources
+
+- [jellees/mlss](https://github.com/jellees/mlss), a community decompilation (commit `2c847b9`): the save
+  container and checksums (`src/menu/save.cpp`), the structures (`include/common.h`), the script engine's
+  flag store (`src/event/event.h`) and the ROM addresses of the name tables.
+- The Mario & Luigi world in [Archipelago](https://github.com/ArchipelagoMW/Archipelago) (commit
+  `9694ed3`), a randomizer: which flag belongs to which block, bean spot or event, and what they are called.
+
+Only names, numbers and addresses were copied into this folder.
+
+### Save layout
+
+An EEPROM dump holds every 8-byte block backwards. Offsets here are after turning each block round.
+
+| Offset | Content |
+|---|---|
+| `0x0000` | `MALRPG`, which files exist, options, and a checksum of `0x08` to `0x0E`. |
+| `0x0010` | Files 1, 2 and 3, `0x6F8` bytes each. |
+| `0x1FF8` | Mario Bros. top score, a second byte, and a checksum. |
+
+Each file is its number, a checksum, `AD`, then `0x6F0` bytes of data. The checksum is the low byte of
+the sum of the data.
+
+| Offset in a file's data | Content |
+|---|---|
+| `0x000` | Who is leading, and where each brother stands. |
+| `0x01C` | Mario then Luigi, `0x3C` bytes each: experience, stats, level, pants, badge, accessory. |
+| `0x0A4` | Coins, items, beans, key items, gear counts, and the order gear was first got. |
+| `0x1D8` | 7,008 flags. The 472 block and bean-spot flags start 4,960 flags in. |
+| `0x544` | Script variables. |
+| `0x6EC` | Play time in frames, 60 to a second. |
+
+The flags and variables are a straight copy of the script engine's memory, so a randomizer that
+watches work RAM to see what a player has collected also says where each thing is in the save.
+
+### Checks
+
+`verify.py` confirms the checksums, that no brother's base stat is below the fixed level-up gains, that
+base stats plus the worn pants and badge give the stored totals, and that the decoding matches the game.
+
+For the last part, copies of the game and save were run in mGBA 0.10.2. The file select screen, the
+status, item, bean and key item screens and the options screen were read by eye. After loading file 1,
+all three copied regions (stats and inventory, flags, variables) matched work RAM byte for byte, and the
+Mario Bros. record matched the game's own copy at `0x0203FFF8`.
+
+The block flags were not tested one by one. The evidence for them is that the early-game file 3 has flags
+set only in the early areas.
+
+### Where the stats came from
+
+The level-up table holds fixed gains for each brother and level, and level 1 holds the starting stats.
+What the player picks at each level-up, and what coffee adds, are not stored apart: only the sum can be
+recovered, as the base stat minus the table.
+
+### Not decoded
+
+- The names of most of the 7,008 story flags and of the script variables.
+- What the nine ability bits per brother stand for.
+- A few words in each brother's record.
+- The second value stored beside the Mario Bros. top score.
+- Coffee blends and the Winkle card count, which the randomizer reads from variables that were not
+  confirmed to mean the same in the original game.
+- Whether the final battle was won. The game offers no save afterwards.
+
+### Reproducing
+
+```sh
+uv run tables.py --rom /path/to/mario-luigi.gba --randomizer /path/to/Archipelago
+uv run decode.py
+uv run account.py
+uv run render.py
+uv run verify.py
+cc -O2 emu.c -o emu -lmgba
+uv run screens.py --rom /path/to/mario-luigi.gba --emu ./emu
+```
+
+The screenshots show the game's artwork, which belongs to Nintendo. This analysis was done with
+Claude Code.
+
