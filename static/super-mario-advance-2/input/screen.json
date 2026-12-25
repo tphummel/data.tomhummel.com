@@ -1,0 +1,22 @@
+{
+ "_note": "Read by eye from the game running this save. A mark is M (Mario) or L (Luigi) per exit box, - for an empty box, then coin yes/no for the dragon coin mark.",
+ "choose_a_game": {"smw_top_score": 558810, "bros_top_score": 20000, "bros_phase": 3},
+ "choose_a_file": {"A": [2, 9], "B": [5, 27], "C": [2, 7]},
+ "status": {"A": {"time": "0:50:44", "score": 62200, "mario": 9, "luigi": 0},
+            "B": {"time": "1:36:38", "score": 127750, "mario": 27, "luigi": 0},
+            "C": {"time": "0:25:53", "score": 0, "mario": 5, "luigi": 2}},
+ "in_level": {"A": {"lives": 4, "goal_stars": 76, "coins": 85, "character": "Mario"},
+              "B": {"lives": 3, "goal_stars": 65, "coins": 99, "character": "Mario"},
+              "C": {"lives": 5, "goal_stars": 75, "coins": 0, "character": "Luigi"}},
+ "rows": {
+  "A": {"YOSHI'S ISLAND 1": "M no", "YELLOW SWITCH PALACE": "M", "YOSHI'S ISLAND 2": "M no", "YOSHI'S ISLAND 3": "M no", "YOSHI'S ISLAND 4": "M yes", "#1 IGGY'S CASTLE": "M no",
+        "DONUT PLAINS 1": "M- no", "DONUT PLAINS 2": "M- no", "DONUT GHOST HOUSE": "M- no"},
+  "B": {"YOSHI'S ISLAND 1": "M yes", "YELLOW SWITCH PALACE": "M", "YOSHI'S ISLAND 2": "M yes", "YOSHI'S ISLAND 3": "M yes", "YOSHI'S ISLAND 4": "M yes", "#1 IGGY'S CASTLE": "M yes",
+        "DONUT PLAINS 1": "M- yes", "DONUT PLAINS 2": "M- no", "DONUT GHOST HOUSE": "M- no", "DONUT PLAINS 3": "M no", "DONUT PLAINS 4": "M no", "#2 MORTON'S CASTLE": "M no",
+        "VANILLA DOME 1": "M- no", "VANILLA DOME 2": "M- no", "VANILLA GHOST HOUSE": "M no", "VANILLA DOME 3": "M yes", "VANILLA DOME 4": "M no", "#3 LEMMY'S CASTLE": "M no",
+        "CHEESE BRIDGE AREA": "M- no", "COOKIE MOUNTAIN": "M no", "#4 LUDWIG'S CASTLE": "M no",
+        "FOREST OF ILLUSION 1": "MM no", "FOREST OF ILLUSION 2": "M- no", "FOREST OF ILLUSION 3": "M- no", "FOREST GHOST HOUSE": "-M no", "FOREST OF ILLUSION 4": "M- no"},
+  "C": {"YOSHI'S ISLAND 1": "L no", "YELLOW SWITCH PALACE": "M", "YOSHI'S ISLAND 2": "M no", "YOSHI'S ISLAND 3": "M no", "YOSHI'S ISLAND 4": "L yes", "#1 IGGY'S CASTLE": "M no",
+        "DONUT PLAINS 1": "M- no"}
+ }
+}

@@ -1,0 +1,1637 @@
+{
+ "worlds": [
+  "Yoshi's Island",
+  "Donut Plains",
+  "Vanilla Dome",
+  "Twin Bridges",
+  "Forest of Illusion",
+  "Chocolate Island",
+  "Valley of Bowser",
+  "Star World",
+  "Special Zone"
+ ],
+ "castles": [
+  37,
+  7,
+  64,
+  14,
+  32,
+  26,
+  52
+ ],
+ "levels": [
+  {
+   "id": 40,
+   "name": "YOSHI'S HOUSE",
+   "world": 0,
+   "order": [
+    0,
+    0,
+    0
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 41,
+   "name": "YOSHI'S ISLAND 1",
+   "world": 0,
+   "order": [
+    0,
+    1,
+    1
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 1
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 20,
+   "name": "YELLOW SWITCH PALACE",
+   "world": 0,
+   "order": [
+    0,
+    2,
+    2
+   ],
+   "kind": "switch",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 2
+    }
+   ],
+   "dragon": false
+  },
+  {
+   "id": 42,
+   "name": "YOSHI'S ISLAND 2",
+   "world": 0,
+   "order": [
+    0,
+    3,
+    3
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 3
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 39,
+   "name": "YOSHI'S ISLAND 3",
+   "world": 0,
+   "order": [
+    0,
+    4,
+    4
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 4
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 38,
+   "name": "YOSHI'S ISLAND 4",
+   "world": 0,
+   "order": [
+    0,
+    5,
+    5
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 5
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 37,
+   "name": "#1 IGGY'S CASTLE",
+   "world": 0,
+   "order": [
+    0,
+    6,
+    6
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 6
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 21,
+   "name": "DONUT PLAINS 1",
+   "world": 1,
+   "order": [
+    1,
+    0,
+    7
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 7
+    },
+    {
+     "secret": true,
+     "bit": 8
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 10,
+   "name": "DONUT SECRET 1",
+   "world": 1,
+   "order": [
+    1,
+    1,
+    16
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 16
+    },
+    {
+     "secret": true,
+     "bit": 17
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 19,
+   "name": "DONUT SECRET HOUSE",
+   "world": 1,
+   "order": [
+    1,
+    2,
+    18
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 18
+    },
+    {
+     "secret": true,
+     "bit": 19
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 22,
+   "name": "STAR ROAD",
+   "world": 1,
+   "order": [
+    1,
+    3,
+    113
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 9,
+   "name": "DONUT PLAINS 2",
+   "world": 1,
+   "order": [
+    1,
+    4,
+    9
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 9
+    },
+    {
+     "secret": true,
+     "bit": 10
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 8,
+   "name": "GREEN SWITCH PALACE",
+   "world": 1,
+   "order": [
+    1,
+    5,
+    40
+   ],
+   "kind": "switch",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 40
+    }
+   ],
+   "dragon": false
+  },
+  {
+   "id": 4,
+   "name": "DONUT GHOST HOUSE",
+   "world": 1,
+   "order": [
+    1,
+    6,
+    11
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 12
+    },
+    {
+     "secret": true,
+     "bit": 11
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 3,
+   "name": "TOP SECRET AREA",
+   "world": 1,
+   "order": [
+    1,
+    7,
+    112
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 47,
+   "name": "DONUT SECRET 2",
+   "world": 1,
+   "order": [
+    1,
+    8,
+    20
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 20
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 5,
+   "name": "DONUT PLAINS 3",
+   "world": 1,
+   "order": [
+    1,
+    9,
+    13
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 13
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 6,
+   "name": "DONUT PLAINS 4",
+   "world": 1,
+   "order": [
+    1,
+    10,
+    14
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 14
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 7,
+   "name": "#2 MORTON'S CASTLE",
+   "world": 1,
+   "order": [
+    1,
+    11,
+    15
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 15
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 62,
+   "name": "VANILLA DOME 1",
+   "world": 2,
+   "order": [
+    2,
+    0,
+    21
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 21
+    },
+    {
+     "secret": true,
+     "bit": 22
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 45,
+   "name": "VANILLA SECRET 1",
+   "world": 2,
+   "order": [
+    2,
+    1,
+    29
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 29
+    },
+    {
+     "secret": true,
+     "bit": 30
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 44,
+   "name": "STAR ROAD",
+   "world": 2,
+   "order": [
+    2,
+    2,
+    114
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 60,
+   "name": "VANILLA DOME 2",
+   "world": 2,
+   "order": [
+    2,
+    3,
+    23
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 23
+    },
+    {
+     "secret": true,
+     "bit": 24
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 63,
+   "name": "RED SWITCH PALACE",
+   "world": 2,
+   "order": [
+    2,
+    4,
+    41
+   ],
+   "kind": "switch",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 41
+    }
+   ],
+   "dragon": false
+  },
+  {
+   "id": 43,
+   "name": "VANILLA GHOST HOUSE",
+   "world": 2,
+   "order": [
+    2,
+    5,
+    25
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 25
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 46,
+   "name": "VANILLA DOME 3",
+   "world": 2,
+   "order": [
+    2,
+    6,
+    26
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 26
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 61,
+   "name": "VANILLA DOME 4",
+   "world": 2,
+   "order": [
+    2,
+    7,
+    27
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 27
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 1,
+   "name": "VANILLA SECRET 2",
+   "world": 2,
+   "order": [
+    2,
+    8,
+    31
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 31
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 2,
+   "name": "VANILLA SECRET 3",
+   "world": 2,
+   "order": [
+    2,
+    9,
+    32
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 32
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 11,
+   "name": "VANILLA FORTRESS",
+   "world": 2,
+   "order": [
+    2,
+    10,
+    33
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 33
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 64,
+   "name": "#3 LEMMY'S CASTLE",
+   "world": 2,
+   "order": [
+    2,
+    11,
+    28
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 28
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 15,
+   "name": "CHEESE BRIDGE AREA",
+   "world": 3,
+   "order": [
+    3,
+    0,
+    37
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 37
+    },
+    {
+     "secret": true,
+     "bit": 38
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 17,
+   "name": "SODA LAKE",
+   "world": 3,
+   "order": [
+    3,
+    1,
+    96
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 96
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 18,
+   "name": "STAR ROAD",
+   "world": 3,
+   "order": [
+    3,
+    2,
+    115
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 16,
+   "name": "COOKIE MOUNTAIN",
+   "world": 3,
+   "order": [
+    3,
+    3,
+    39
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 39
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 12,
+   "name": "BUTTER BRIDGE 1",
+   "world": 3,
+   "order": [
+    3,
+    4,
+    34
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 34
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 13,
+   "name": "BUTTER BRIDGE 2",
+   "world": 3,
+   "order": [
+    3,
+    5,
+    35
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 35
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 14,
+   "name": "#4 LUDWIG'S CASTLE",
+   "world": 3,
+   "order": [
+    3,
+    6,
+    36
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 36
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 66,
+   "name": "FOREST OF ILLUSION 1",
+   "world": 4,
+   "order": [
+    4,
+    0,
+    42
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 42
+    },
+    {
+     "secret": true,
+     "bit": 43
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 68,
+   "name": "FOREST OF ILLUSION 2",
+   "world": 4,
+   "order": [
+    4,
+    1,
+    44
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 44
+    },
+    {
+     "secret": true,
+     "bit": 45
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 69,
+   "name": "BLUE SWITCH PALACE",
+   "world": 4,
+   "order": [
+    4,
+    2,
+    55
+   ],
+   "kind": "switch",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 55
+    }
+   ],
+   "dragon": false
+  },
+  {
+   "id": 71,
+   "name": "FOREST OF ILLUSION 3",
+   "world": 4,
+   "order": [
+    4,
+    3,
+    46
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 46
+    },
+    {
+     "secret": true,
+     "bit": 47
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 65,
+   "name": "FOREST GHOST HOUSE",
+   "world": 4,
+   "order": [
+    4,
+    4,
+    48
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 48
+    },
+    {
+     "secret": true,
+     "bit": 49
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 67,
+   "name": "FOREST OF ILLUSION 4",
+   "world": 4,
+   "order": [
+    4,
+    5,
+    50
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 50
+    },
+    {
+     "secret": true,
+     "bit": 51
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 70,
+   "name": "FOREST SECRET AREA",
+   "world": 4,
+   "order": [
+    4,
+    6,
+    52
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 52
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 31,
+   "name": "FOREST FORTRESS",
+   "world": 4,
+   "order": [
+    4,
+    7,
+    53
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 53
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 30,
+   "name": "STAR ROAD",
+   "world": 4,
+   "order": [
+    4,
+    8,
+    54
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 32,
+   "name": "#5 ROY'S CASTLE",
+   "world": 4,
+   "order": [
+    4,
+    9,
+    97
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 97
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 34,
+   "name": "CHOCOLATE ISLAND 1",
+   "world": 5,
+   "order": [
+    5,
+    0,
+    98
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 98
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 33,
+   "name": "CHOCO-GHOST HOUSE",
+   "world": 5,
+   "order": [
+    5,
+    1,
+    99
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 99
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 36,
+   "name": "CHOCOLATE ISLAND 2",
+   "world": 5,
+   "order": [
+    5,
+    2,
+    70
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 70
+    },
+    {
+     "secret": true,
+     "bit": 71
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 59,
+   "name": "CHOCOLATE SECRET",
+   "world": 5,
+   "order": [
+    5,
+    3,
+    79
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 79
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 35,
+   "name": "CHOCOLATE ISLAND 3",
+   "world": 5,
+   "order": [
+    5,
+    4,
+    72
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 72
+    },
+    {
+     "secret": true,
+     "bit": 73
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 27,
+   "name": "CHOCOLATE FORTRESS",
+   "world": 5,
+   "order": [
+    5,
+    5,
+    74
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 74
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 29,
+   "name": "CHOCOLATE ISLAND 4",
+   "world": 5,
+   "order": [
+    5,
+    6,
+    75
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 75
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 28,
+   "name": "CHOCOLATE ISLAND 5",
+   "world": 5,
+   "order": [
+    5,
+    7,
+    76
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 76
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 26,
+   "name": "#6 WENDY'S CASTLE",
+   "world": 5,
+   "order": [
+    5,
+    8,
+    77
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 77
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 24,
+   "name": "SUNKEN GHOST SHIP",
+   "world": 6,
+   "order": [
+    6,
+    0,
+    78
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 78
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 58,
+   "name": "VALLEY OF BOWSER 1",
+   "world": 6,
+   "order": [
+    6,
+    1,
+    56
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 56
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 57,
+   "name": "VALLEY OF BOWSER 2",
+   "world": 6,
+   "order": [
+    6,
+    2,
+    57
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 57
+    },
+    {
+     "secret": true,
+     "bit": 58
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 53,
+   "name": "VALLEY FORTRESS",
+   "world": 6,
+   "order": [
+    6,
+    3,
+    65
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 65
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 56,
+   "name": "VALLEY GHOST HOUSE",
+   "world": 6,
+   "order": [
+    6,
+    4,
+    59
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 59
+    },
+    {
+     "secret": true,
+     "bit": 60
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 55,
+   "name": "VALLEY OF BOWSER 3",
+   "world": 6,
+   "order": [
+    6,
+    5,
+    61
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 61
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 51,
+   "name": "VALLEY OF BOWSER 4",
+   "world": 6,
+   "order": [
+    6,
+    6,
+    62
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 62
+    },
+    {
+     "secret": true,
+     "bit": 63
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 48,
+   "name": "STAR ROAD",
+   "world": 6,
+   "order": [
+    6,
+    7,
+    68
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 52,
+   "name": "#7 LARRY'S CASTLE",
+   "world": 6,
+   "order": [
+    6,
+    8,
+    64
+   ],
+   "kind": "castle",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 64
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 50,
+   "name": "BACK DOOR",
+   "world": 6,
+   "order": [
+    6,
+    9,
+    66
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 49,
+   "name": "FRONT DOOR",
+   "world": 6,
+   "order": [
+    6,
+    10,
+    69
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 91,
+   "name": "STAR ROAD",
+   "world": 7,
+   "order": [
+    7,
+    0,
+    80
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 88,
+   "name": "STAR WORLD 1",
+   "world": 7,
+   "order": [
+    7,
+    1,
+    81
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 81
+    },
+    {
+     "secret": true,
+     "bit": 82
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 83,
+   "name": "STAR ROAD",
+   "world": 7,
+   "order": [
+    7,
+    2,
+    83
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 84,
+   "name": "STAR WORLD 2",
+   "world": 7,
+   "order": [
+    7,
+    3,
+    84
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 84
+    },
+    {
+     "secret": true,
+     "bit": 85
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 82,
+   "name": "STAR ROAD",
+   "world": 7,
+   "order": [
+    7,
+    4,
+    86
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 86,
+   "name": "STAR WORLD 3",
+   "world": 7,
+   "order": [
+    7,
+    5,
+    87
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 87
+    },
+    {
+     "secret": true,
+     "bit": 88
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 87,
+   "name": "STAR ROAD",
+   "world": 7,
+   "order": [
+    7,
+    6,
+    89
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 89,
+   "name": "STAR WORLD 4",
+   "world": 7,
+   "order": [
+    7,
+    7,
+    90
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 90
+    },
+    {
+     "secret": true,
+     "bit": 91
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 92,
+   "name": "STAR ROAD",
+   "world": 7,
+   "order": [
+    7,
+    8,
+    92
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 90,
+   "name": "STAR WORLD 5",
+   "world": 7,
+   "order": [
+    7,
+    9,
+    93
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 93
+    },
+    {
+     "secret": true,
+     "bit": 94
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 85,
+   "name": "STAR ROAD",
+   "world": 7,
+   "order": [
+    7,
+    10,
+    95
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 77,
+   "name": "STAR ROAD",
+   "world": 8,
+   "order": [
+    8,
+    0,
+    100
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  },
+  {
+   "id": 78,
+   "name": "GNARLY",
+   "world": 8,
+   "order": [
+    8,
+    1,
+    101
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 101
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 79,
+   "name": "TUBULAR",
+   "world": 8,
+   "order": [
+    8,
+    2,
+    102
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 102
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 80,
+   "name": "WAY COOL",
+   "world": 8,
+   "order": [
+    8,
+    3,
+    103
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 103
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 81,
+   "name": "AWESOME",
+   "world": 8,
+   "order": [
+    8,
+    4,
+    104
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 104
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 76,
+   "name": "GROOVY",
+   "world": 8,
+   "order": [
+    8,
+    5,
+    105
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 105
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 75,
+   "name": "MONDO",
+   "world": 8,
+   "order": [
+    8,
+    6,
+    106
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 106
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 74,
+   "name": "OUTRAGEOUS",
+   "world": 8,
+   "order": [
+    8,
+    7,
+    107
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 107
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 73,
+   "name": "FUNKY",
+   "world": 8,
+   "order": [
+    8,
+    8,
+    108
+   ],
+   "kind": "exit",
+   "exits": [
+    {
+     "secret": false,
+     "bit": 108
+    }
+   ],
+   "dragon": true
+  },
+  {
+   "id": 72,
+   "name": "STAR ROAD",
+   "world": 8,
+   "order": [
+    8,
+    9,
+    109
+   ],
+   "kind": "other",
+   "exits": [],
+   "dragon": false
+  }
+ ]
+}
