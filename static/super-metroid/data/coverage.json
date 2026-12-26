@@ -1,0 +1,534 @@
+{
+ "kinds": {
+  "progress": "Progress and records",
+  "settings": "Settings and working state",
+  "check": "Checksums, inverses and their second copies",
+  "leftover": "Never written by the game"
+ },
+ "carts": {
+  "cart-1.srm": {
+   "totals": {
+    "progress": 374,
+    "settings": 31,
+    "check": 31,
+    "leftover": 3008
+   },
+   "regions": [
+    {
+     "name": "Checksums",
+     "offset": 0,
+     "size": 16,
+     "kind": "check",
+     "bytes": 16
+    },
+    {
+     "name": "File A: Items and beams",
+     "offset": 16,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 4
+    },
+    {
+     "name": "File A: Controller layout",
+     "offset": 32,
+     "size": 14,
+     "kind": "settings",
+     "bytes": 7
+    },
+    {
+     "name": "File A: Energy, ammunition and clock",
+     "offset": 46,
+     "size": 34,
+     "kind": "progress",
+     "bytes": 5
+    },
+    {
+     "name": "File A: Options and working values",
+     "offset": 80,
+     "size": 32,
+     "kind": "settings",
+     "bytes": 2
+    },
+    {
+     "name": "File A: Events and bosses",
+     "offset": 112,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 1
+    },
+    {
+     "name": "File A: Save and map stations",
+     "offset": 328,
+     "size": 24,
+     "kind": "progress",
+     "bytes": 1
+    },
+    {
+     "name": "File A: Game state",
+     "offset": 352,
+     "size": 6,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File A: Explored maps",
+     "offset": 364,
+     "size": 327,
+     "kind": "progress",
+     "bytes": 5
+    },
+    {
+     "name": "File B: Items and beams",
+     "offset": 1644,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 12
+    },
+    {
+     "name": "File B: Controller layout",
+     "offset": 1660,
+     "size": 14,
+     "kind": "settings",
+     "bytes": 7
+    },
+    {
+     "name": "File B: Energy, ammunition and clock",
+     "offset": 1674,
+     "size": 34,
+     "kind": "progress",
+     "bytes": 20
+    },
+    {
+     "name": "File B: Options and working values",
+     "offset": 1708,
+     "size": 32,
+     "kind": "settings",
+     "bytes": 2
+    },
+    {
+     "name": "File B: Events and bosses",
+     "offset": 1740,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 9
+    },
+    {
+     "name": "File B: Collected items",
+     "offset": 1820,
+     "size": 64,
+     "kind": "progress",
+     "bytes": 7
+    },
+    {
+     "name": "File B: Opened doors",
+     "offset": 1884,
+     "size": 72,
+     "kind": "progress",
+     "bytes": 16
+    },
+    {
+     "name": "File B: Save and map stations",
+     "offset": 1956,
+     "size": 24,
+     "kind": "progress",
+     "bytes": 6
+    },
+    {
+     "name": "File B: Game state",
+     "offset": 1980,
+     "size": 6,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File B: Where the file resumes",
+     "offset": 1986,
+     "size": 4,
+     "kind": "progress",
+     "bytes": 2
+    },
+    {
+     "name": "File B: Item-load counter",
+     "offset": 1990,
+     "size": 2,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File B: Explored maps",
+     "offset": 1992,
+     "size": 327,
+     "kind": "progress",
+     "bytes": 267
+    },
+    {
+     "name": "File C: Items and beams",
+     "offset": 3272,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 4
+    },
+    {
+     "name": "File C: Controller layout",
+     "offset": 3288,
+     "size": 14,
+     "kind": "settings",
+     "bytes": 7
+    },
+    {
+     "name": "File C: Energy, ammunition and clock",
+     "offset": 3302,
+     "size": 34,
+     "kind": "progress",
+     "bytes": 2
+    },
+    {
+     "name": "File C: Options and working values",
+     "offset": 3336,
+     "size": 32,
+     "kind": "settings",
+     "bytes": 2
+    },
+    {
+     "name": "File C: Game state",
+     "offset": 3608,
+     "size": 6,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File C: Where the file resumes",
+     "offset": 3614,
+     "size": 4,
+     "kind": "progress",
+     "bytes": 1
+    },
+    {
+     "name": "Space after the three files",
+     "offset": 4900,
+     "size": 3260,
+     "kind": "leftover",
+     "bytes": 3008
+    },
+    {
+     "name": "Game completion flag",
+     "offset": 8160,
+     "size": 12,
+     "kind": "progress",
+     "bytes": 12
+    },
+    {
+     "name": "Second copy of the checksums",
+     "offset": 8176,
+     "size": 16,
+     "kind": "check",
+     "bytes": 15
+    }
+   ]
+  },
+  "cart-2.srm": {
+   "totals": {
+    "progress": 831,
+    "settings": 35,
+    "check": 29,
+    "leftover": 121
+   },
+   "regions": [
+    {
+     "name": "Checksums",
+     "offset": 0,
+     "size": 16,
+     "kind": "check",
+     "bytes": 16
+    },
+    {
+     "name": "File A: Items and beams",
+     "offset": 16,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 12
+    },
+    {
+     "name": "File A: Controller layout",
+     "offset": 32,
+     "size": 14,
+     "kind": "settings",
+     "bytes": 7
+    },
+    {
+     "name": "File A: Energy, ammunition and clock",
+     "offset": 46,
+     "size": 34,
+     "kind": "progress",
+     "bytes": 19
+    },
+    {
+     "name": "File A: Options and working values",
+     "offset": 80,
+     "size": 32,
+     "kind": "settings",
+     "bytes": 2
+    },
+    {
+     "name": "File A: Events and bosses",
+     "offset": 112,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 9
+    },
+    {
+     "name": "File A: Collected items",
+     "offset": 192,
+     "size": 64,
+     "kind": "progress",
+     "bytes": 9
+    },
+    {
+     "name": "File A: Opened doors",
+     "offset": 256,
+     "size": 72,
+     "kind": "progress",
+     "bytes": 14
+    },
+    {
+     "name": "File A: Save and map stations",
+     "offset": 328,
+     "size": 24,
+     "kind": "progress",
+     "bytes": 5
+    },
+    {
+     "name": "File A: Game state",
+     "offset": 352,
+     "size": 6,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File A: Where the file resumes",
+     "offset": 358,
+     "size": 4,
+     "kind": "progress",
+     "bytes": 2
+    },
+    {
+     "name": "File A: Item-load counter",
+     "offset": 362,
+     "size": 2,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File A: Explored maps",
+     "offset": 364,
+     "size": 327,
+     "kind": "progress",
+     "bytes": 221
+    },
+    {
+     "name": "File B: Items and beams",
+     "offset": 1644,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 12
+    },
+    {
+     "name": "File B: Controller layout",
+     "offset": 1660,
+     "size": 14,
+     "kind": "settings",
+     "bytes": 7
+    },
+    {
+     "name": "File B: Energy, ammunition and clock",
+     "offset": 1674,
+     "size": 34,
+     "kind": "progress",
+     "bytes": 17
+    },
+    {
+     "name": "File B: Options and working values",
+     "offset": 1708,
+     "size": 32,
+     "kind": "settings",
+     "bytes": 2
+    },
+    {
+     "name": "File B: Events and bosses",
+     "offset": 1740,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 8
+    },
+    {
+     "name": "File B: Collected items",
+     "offset": 1820,
+     "size": 64,
+     "kind": "progress",
+     "bytes": 9
+    },
+    {
+     "name": "File B: Opened doors",
+     "offset": 1884,
+     "size": 72,
+     "kind": "progress",
+     "bytes": 12
+    },
+    {
+     "name": "File B: Save and map stations",
+     "offset": 1956,
+     "size": 24,
+     "kind": "progress",
+     "bytes": 4
+    },
+    {
+     "name": "File B: Game state",
+     "offset": 1980,
+     "size": 6,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File B: Where the file resumes",
+     "offset": 1986,
+     "size": 4,
+     "kind": "progress",
+     "bytes": 1
+    },
+    {
+     "name": "File B: Item-load counter",
+     "offset": 1990,
+     "size": 2,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File B: Explored maps",
+     "offset": 1992,
+     "size": 327,
+     "kind": "progress",
+     "bytes": 155
+    },
+    {
+     "name": "File C: Items and beams",
+     "offset": 3272,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 12
+    },
+    {
+     "name": "File C: Controller layout",
+     "offset": 3288,
+     "size": 14,
+     "kind": "settings",
+     "bytes": 7
+    },
+    {
+     "name": "File C: Energy, ammunition and clock",
+     "offset": 3302,
+     "size": 34,
+     "kind": "progress",
+     "bytes": 19
+    },
+    {
+     "name": "File C: Options and working values",
+     "offset": 3336,
+     "size": 32,
+     "kind": "settings",
+     "bytes": 2
+    },
+    {
+     "name": "File C: Events and bosses",
+     "offset": 3368,
+     "size": 16,
+     "kind": "progress",
+     "bytes": 9
+    },
+    {
+     "name": "File C: Collected items",
+     "offset": 3448,
+     "size": 64,
+     "kind": "progress",
+     "bytes": 7
+    },
+    {
+     "name": "File C: Opened doors",
+     "offset": 3512,
+     "size": 72,
+     "kind": "progress",
+     "bytes": 14
+    },
+    {
+     "name": "File C: Save and map stations",
+     "offset": 3584,
+     "size": 24,
+     "kind": "progress",
+     "bytes": 5
+    },
+    {
+     "name": "File C: Game state",
+     "offset": 3608,
+     "size": 6,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File C: Where the file resumes",
+     "offset": 3614,
+     "size": 4,
+     "kind": "progress",
+     "bytes": 2
+    },
+    {
+     "name": "File C: Item-load counter",
+     "offset": 3618,
+     "size": 2,
+     "kind": "settings",
+     "bytes": 1
+    },
+    {
+     "name": "File C: Explored maps",
+     "offset": 3620,
+     "size": 327,
+     "kind": "progress",
+     "bytes": 242
+    },
+    {
+     "name": "File C: Unused tail of the file",
+     "offset": 3947,
+     "size": 953,
+     "kind": "leftover",
+     "bytes": 1
+    },
+    {
+     "name": "Space after the three files",
+     "offset": 4900,
+     "size": 3260,
+     "kind": "leftover",
+     "bytes": 120
+    },
+    {
+     "name": "Game completion flag",
+     "offset": 8160,
+     "size": 12,
+     "kind": "progress",
+     "bytes": 12
+    },
+    {
+     "name": "Last file chosen",
+     "offset": 8172,
+     "size": 4,
+     "kind": "settings",
+     "bytes": 2
+    },
+    {
+     "name": "Second copy of the checksums",
+     "offset": 8176,
+     "size": 16,
+     "kind": "check",
+     "bytes": 13
+    }
+   ]
+  }
+ }
+}
