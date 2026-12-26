@@ -338,6 +338,10 @@ def main():
     md, page = build(save, appendix)
     (HERE / "report.md").write_text(md)
     (HERE / "index.html").write_text(page)
+    import sys
+    sys.path.insert(0, str(HERE.parent / "shared"))
+    import reportkit
+    reportkit.finish(HERE)
 
 
 if __name__ == "__main__":

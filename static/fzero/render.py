@@ -249,6 +249,10 @@ def main():
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
         f"<title>F-Zero: Maximum Velocity</title><style>{ffta.CSS}</style><body>"
         + "\n".join(doc.html) + "</body></html>\n")
+    import sys
+    sys.path.insert(0, str(HERE.parent / "shared"))
+    import reportkit
+    reportkit.finish(HERE)
     print("wrote report.md and index.html")
 
 

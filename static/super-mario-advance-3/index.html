@@ -27,9 +27,19 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em}
-</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Super Mario Advance 3: Yoshi&#x27;s Island</h1><dl><div><dt>Points</dt><dd>742 / 6,000</dd></div><div><dt>Levels cleared</dt><dd>8 / 60</dd></div><div><dt>Levels at 100</dt><dd>2</dd></div><div><dt>Lives</dt><dd>50</dd></div><div><dt>Deaths</dt><dd>107</dd></div><div><dt>Items held</dt><dd>22</dd></div><div><dt>Files used</dt><dd>3</dd></div></dl><p class="kicker">Figures above are file A</p></header>
+
+.shelf-link{margin:0 0 14px;font-size:.85rem}
+.shelf-link a{text-decoration:none;letter-spacing:.04em}
+.shelf-link a:hover{text-decoration:underline}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0;font-size:.9rem}
+nav.jump a{white-space:nowrap}
+html{scroll-behavior:smooth}
+h2[id]{scroll-margin-top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav.jump,.shelf-link{display:none}}
+</style></head><body><!--reportkit--><p class="shelf-link"><a href="/shelf/">← The Game Boy shelf</a></p><header><p class="kicker">Cartridge save report</p><h1>Super Mario Advance 3: Yoshi&#x27;s Island</h1><dl><div><dt>Points</dt><dd>742 / 6,000</dd></div><div><dt>Levels cleared</dt><dd>8 / 60</dd></div><div><dt>Levels at 100</dt><dd>2</dd></div><div><dt>Lives</dt><dd>50</dd></div><div><dt>Deaths</dt><dd>107</dd></div><div><dt>Items held</dt><dd>22</dd></div><div><dt>Files used</dt><dd>3</dd></div></dl><p class="kicker">Figures above are file A</p></header><nav class="jump" aria-label="Sections"><a href="#from-the-game">From the game</a><a href="#files">The files</a><a href="#file-a">File A</a><a href="#file-b">File B</a><a href="#file-c">File C</a><a href="#compare">Where the files differ</a><a href="#shared">Shared by all files</a><a href="#left">What is left</a><a href="#bytes">Every byte</a><a href="#save">Save file</a><a href="#appendix">Appendix: files and methodology</a></nav>
 <p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
-<h2>From the game</h2>
+<h2 id="from-the-game">From the game</h2>
 <div class="screens"><figure><img src="screens/choose.png" width="480" height="320" alt="Choose a Game, with the Mario Bros. records"><figcaption>Choose a Game, with the Mario Bros. records</figcaption></figure><figure><img src="screens/files.png" width="480" height="320" alt="The file menu"><figcaption>The file menu</figcaption></figure><figure><img src="screens/scores.png" width="480" height="320" alt="File A&#x27;s World 1 scores"><figcaption>File A&#x27;s World 1 scores</figcaption></figure><figure><img src="screens/items.png" width="480" height="320" alt="File A&#x27;s inventory, in 2-1"><figcaption>File A&#x27;s inventory, in 2-1</figcaption></figure><figure><img src="screens/eggs.png" width="480" height="320" alt="File B back in 1-1, with its carried eggs"><figcaption>File B back in 1-1, with its carried eggs</figcaption></figure></div><p><small>Game screens © Nintendo.</small></p>
 <h2 id="files">The files</h2>
 <div class="scroll"><table><thead><tr><th></th><th>File A</th><th>File B</th><th>File C</th></tr></thead><tbody><tr><td>Points</td><td>742</td><td>246</td><td>68</td></tr><tr><td>Levels cleared</td><td>8</td><td>4</td><td>2</td></tr><tr><td>Levels at 100 points</td><td>2</td><td>0</td><td>0</td></tr><tr><td>Lives</td><td>50</td><td>4</td><td>2</td></tr><tr><td>Coins</td><td>4</td><td>89</td><td>54</td></tr><tr><td>Deaths</td><td>107</td><td>14</td><td>3</td></tr><tr><td>Items held</td><td>22</td><td>0</td><td>0</td></tr><tr><td>Eggs carried</td><td>0</td><td>6</td><td>0</td></tr><tr><td>Controls</td><td>Patient</td><td>Patient</td><td>Patient</td></tr><tr><td>Last level entered</td><td>2-1</td><td>1-1</td><td>1-1</td></tr></tbody></table></div>

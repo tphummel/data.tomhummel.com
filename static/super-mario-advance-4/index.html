@@ -37,9 +37,19 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em}
-</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Super Mario Advance 4</h1><p class="kicker">Super Mario Bros. 3</p><dl><div><dt>Game beaten</dt><dd>yes</dd></div><div><dt>Levels and forts</dt><dd>76 of 76</dd></div><div><dt>Score</dt><dd>4,258,510</dd></div><div><dt>Lives</dt><dd>49</dd></div><div><dt>Items held</dt><dd>14</dd></div><div><dt>World-e levels</dt><dd>0</dd></div></dl><p class="kicker">About cartridge 2, file 1. <a href="#e-reader">World-e and the e-Reader levels</a></p></header>
+
+.shelf-link{margin:0 0 14px;font-size:.85rem}
+.shelf-link a{text-decoration:none;letter-spacing:.04em}
+.shelf-link a:hover{text-decoration:underline}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0;font-size:.9rem}
+nav.jump a{white-space:nowrap}
+html{scroll-behavior:smooth}
+h2[id]{scroll-margin-top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav.jump,.shelf-link{display:none}}
+</style></head><body><!--reportkit--><p class="shelf-link"><a href="/shelf/">← The Game Boy shelf</a></p><header><p class="kicker">Cartridge save report</p><h1>Super Mario Advance 4</h1><p class="kicker">Super Mario Bros. 3</p><dl><div><dt>Game beaten</dt><dd>yes</dd></div><div><dt>Levels and forts</dt><dd>76 of 76</dd></div><div><dt>Score</dt><dd>4,258,510</dd></div><div><dt>Lives</dt><dd>49</dd></div><div><dt>Items held</dt><dd>14</dd></div><div><dt>World-e levels</dt><dd>0</dd></div></dl><p class="kicker">About cartridge 2, file 1. <a href="#e-reader">World-e and the e-Reader levels</a></p></header><nav class="jump" aria-label="Sections"><a href="#from-the-game">From the game</a><a href="#cart-2-file-1">The finished file: cartridge 2, file 1</a><a href="#e-reader">World-e and the e-Reader levels</a><a href="#files">The other files</a><a href="#shared">Shared by the three files</a><a href="#left">What is left</a><a href="#maps">Map reference</a><a href="#bytes">Every byte</a><a href="#save">Save file</a><a href="#appendix">Appendix: files and methodology</a><a href="#methodology">Methodology</a></nav>
 <p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
-<h2>From the game</h2>
+<h2 id="from-the-game">From the game</h2>
 <div class="screens"><figure><img src="screens/title.png" width="480" height="320" alt="The finished file&#x27;s cartridge: four stars for a 4,258,510 top score"><figcaption>The finished file&#x27;s cartridge: four stars for a 4,258,510 top score</figcaption></figure><figure><img src="screens/files-2.png" width="480" height="320" alt="File 1, marked with stars as beaten"><figcaption>File 1, marked with stars as beaten</figcaption></figure><figure><img src="screens/world.png" width="480" height="320" alt="A beaten file picks any world"><figcaption>A beaten file picks any world</figcaption></figure><figure><img src="screens/world-e.png" width="480" height="320" alt="World-e on this cartridge: no coins, all three Toad Houses locked"><figcaption>World-e on this cartridge: no coins, all three Toad Houses locked</figcaption></figure><figure><img src="screens/level-card.png" width="480" height="320" alt="World-e waiting for a level card"><figcaption>World-e waiting for a level card</figcaption></figure></div><p class="kicker">Game artwork © Nintendo</p>
 <h2 id="cart-2-file-1">The finished file: cartridge 2, file 1</h2>
 <p>Game beaten. World 6, 76 of the 76 stages in the eight worlds cleared.</p>
@@ -172,7 +182,7 @@ code{font-size:.9em}
 <h2 id="save">Save file</h2>
 <div class="scroll"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Cartridge 1 file</td><td>cart-1.sav</td></tr><tr><td>SHA-256</td><td>942aba3f35c793d938554153291d8e77cc70a2bef1012a821ad77e5f10b752fd</td></tr><tr><td>Shared block</td><td>2 of 2 copies pass their checksum</td></tr><tr><td>Saves of the three files</td><td>6 of 6 places hold a save that passes its checksum</td></tr><tr><td>Cartridge 2 file</td><td>cart-2.sav</td></tr><tr><td>SHA-256</td><td>6bca79c733a28020ec0ed99a6245f764cf937b7c420ad296bcb2f2444fa33c08</td></tr><tr><td>Shared block</td><td>2 of 2 copies pass their checksum</td></tr><tr><td>Saves of the three files</td><td>6 of 6 places hold a save that passes its checksum</td></tr></tbody></table></div>
 <h2 id="appendix">Appendix: files and methodology</h2>
-<h2>Methodology</h2>
+<h2 id="methodology">Methodology</h2>
 <h3>What was read</h3>
 <p>Two cartridge saves of the same game (USA, game code <code>AX4E</code>, revision 0), dumped with a GB Operator. Each is
 128 KiB of flash memory.</p>

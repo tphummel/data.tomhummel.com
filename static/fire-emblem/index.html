@@ -29,9 +29,19 @@ td b{color:var(--gold)}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em}
-</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Fire Emblem</h1><dl><div><dt>Play time</dt><dd>18:26:45</dd></div><div><dt>Route</dt><dd>Eliwood</dd></div><div><dt>Difficulty</dt><dd>Normal</dd></div><div><dt>Units</dt><dd>27</dd></div><div><dt>Enemies defeated</dt><dd>660</dd></div><div><dt>Files used</dt><dd>3</dd></div></dl><p class="kicker">Figures above are file 2</p></header>
+
+.shelf-link{margin:0 0 14px;font-size:.85rem}
+.shelf-link a{text-decoration:none;letter-spacing:.04em}
+.shelf-link a:hover{text-decoration:underline}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0;font-size:.9rem}
+nav.jump a{white-space:nowrap}
+html{scroll-behavior:smooth}
+h2[id]{scroll-margin-top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav.jump,.shelf-link{display:none}}
+</style></head><body><!--reportkit--><p class="shelf-link"><a href="/shelf/">← The Game Boy shelf</a></p><header><p class="kicker">Cartridge save report</p><h1>Fire Emblem</h1><dl><div><dt>Play time</dt><dd>18:26:45</dd></div><div><dt>Route</dt><dd>Eliwood</dd></div><div><dt>Difficulty</dt><dd>Normal</dd></div><div><dt>Units</dt><dd>27</dd></div><div><dt>Enemies defeated</dt><dd>660</dd></div><div><dt>Files used</dt><dd>3</dd></div></dl><p class="kicker">Figures above are file 2</p></header><nav class="jump" aria-label="Sections"><a href="#from-the-game">From the game</a><a href="#runs">Two runs at Eliwood&#x27;s tale</a><a href="#files">The three files</a><a href="#file-1">File 1</a><a href="#file-2">File 2</a><a href="#file-3">File 3</a><a href="#suspended">Suspended battle</a><a href="#shared">Shared by all files</a><a href="#left">What is left</a><a href="#bytes">Every byte</a><a href="#save">Save file</a><a href="#appendix">Appendix: files and methodology</a></nav>
 <p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
-<h2>From the game</h2>
+<h2 id="from-the-game">From the game</h2>
 <div class="screens"><figure><img src="screens/title.png" width="480" height="320" alt="Title screen"><figcaption>Title screen</figcaption></figure><figure><img src="screens/files.png" width="480" height="320" alt="The three files, with file 3&#x27;s play time"><figcaption>The three files, with file 3&#x27;s play time</figcaption></figure><figure><img src="screens/history.png" width="480" height="320" alt="Battle History for Eliwood&#x27;s tale"><figcaption>Battle History for Eliwood&#x27;s tale</figcaption></figure><figure><img src="screens/stats.png" width="480" height="320" alt="Eliwood in file 3"><figcaption>Eliwood in file 3</figcaption></figure><figure><img src="screens/chapter.png" width="480" height="320" alt="File 3 at the start of chapter 15"><figcaption>File 3 at the start of chapter 15</figcaption></figure></div>
 <h2 id="runs">Two runs at Eliwood&#x27;s tale</h2>
 <p>File 1 was the first run. It got stuck: Eliwood was too weak to get through the final boss fight.</p>

@@ -33,9 +33,19 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em}
-</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Super Mario Advance</h1><dl><div><dt>Current level</dt><dd>2-2</dd></div><div><dt>Levels cleared</dt><dd>4 of 20</dd></div><div><dt>Ace Coins</dt><dd>15 of 100</dd></div><div><dt>Lives</dt><dd>5</dd></div><div><dt>Files used</dt><dd>1 of 3</dd></div><div><dt>Super Mario 2 top score</dt><dd>180,590</dd></div><div><dt>Mario Bros. top score</dt><dd>78,020</dd></div></dl><p class="kicker">Level, coins and lives are file A.</p></header>
+
+.shelf-link{margin:0 0 14px;font-size:.85rem}
+.shelf-link a{text-decoration:none;letter-spacing:.04em}
+.shelf-link a:hover{text-decoration:underline}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0;font-size:.9rem}
+nav.jump a{white-space:nowrap}
+html{scroll-behavior:smooth}
+h2[id]{scroll-margin-top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav.jump,.shelf-link{display:none}}
+</style></head><body><!--reportkit--><p class="shelf-link"><a href="/shelf/">← The Game Boy shelf</a></p><header><p class="kicker">Cartridge save report</p><h1>Super Mario Advance</h1><dl><div><dt>Current level</dt><dd>2-2</dd></div><div><dt>Levels cleared</dt><dd>4 of 20</dd></div><div><dt>Ace Coins</dt><dd>15 of 100</dd></div><div><dt>Lives</dt><dd>5</dd></div><div><dt>Files used</dt><dd>1 of 3</dd></div><div><dt>Super Mario 2 top score</dt><dd>180,590</dd></div><div><dt>Mario Bros. top score</dt><dd>78,020</dd></div></dl><p class="kicker">Level, coins and lives are file A.</p></header><nav class="jump" aria-label="Sections"><a href="#from-the-game">From the game</a><a href="#files">The files</a><a href="#file-a">File A</a><a href="#shared">Shared by every file</a><a href="#bytes">Every byte</a><a href="#save">Save file</a><a href="#appendix">Appendix: files and methodology</a></nav>
 <p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
-<h2>From the game</h2>
+<h2 id="from-the-game">From the game</h2>
 <div class="screens"><figure><img src="screens/files.png" width="480" height="320" alt="File select: file A at World 2-2, and the Super Mario 2 top score"><figcaption>File select: file A at World 2-2, and the Super Mario 2 top score</figcaption></figure><figure><img src="screens/player.png" width="480" height="320" alt="Player select, with file A&#x27;s 5 lives"><figcaption>Player select, with file A&#x27;s 5 lives</figcaption></figure><figure><img src="screens/map.png" width="480" height="320" alt="File A&#x27;s level map. The current level, 2-2, blinks; the star marks all five Ace Coins"><figcaption>File A&#x27;s level map. The current level, 2-2, blinks; the star marks all five Ace Coins</figcaption></figure><figure><img src="screens/level.png" width="480" height="320" alt="Where file A picks up: World 2-2 with a score of 0"><figcaption>Where file A picks up: World 2-2 with a score of 0</figcaption></figure><figure><img src="screens/mariobros.png" width="480" height="320" alt="Mario Bros. Classic, the second game on the cartridge"><figcaption>Mario Bros. Classic, the second game on the cartridge</figcaption></figure></div>
 <p class="kicker">Screens © Nintendo</p>
 <h2 id="files">The files</h2>

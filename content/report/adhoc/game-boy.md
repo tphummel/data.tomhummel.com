@@ -4,7 +4,7 @@ date: 2026-12-24T09:00:00-08:00
 tags: ["games"]
 ---
 
-Data decoded from my Game Boy save files.
+Data decoded from my Game Boy save files. [See them all on the shelf](/shelf/).
 
 <!--more-->
 

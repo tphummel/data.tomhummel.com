@@ -30,9 +30,19 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em}
-</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Metroid: Zero Mission</h1><dl><div><dt>Cleared on</dt><dd>Normal</dd></div><div><dt>Best clear</dt><dd>4:14:09</dd></div><div><dt>Items</dt><dd>53%</dd></div><div><dt>Time on file</dt><dd>4:09:02</dd></div><div><dt>Energy</dt><dd>599</dd></div><div><dt>Missiles</dt><dd>130</dd></div><div><dt>Files used</dt><dd>3</dd></div></dl><p class="kicker">Figures above are file A</p></header>
+
+.shelf-link{margin:0 0 14px;font-size:.85rem}
+.shelf-link a{text-decoration:none;letter-spacing:.04em}
+.shelf-link a:hover{text-decoration:underline}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0;font-size:.9rem}
+nav.jump a{white-space:nowrap}
+html{scroll-behavior:smooth}
+h2[id]{scroll-margin-top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav.jump,.shelf-link{display:none}}
+</style></head><body><!--reportkit--><p class="shelf-link"><a href="/shelf/">← The Game Boy shelf</a></p><header><p class="kicker">Cartridge save report</p><h1>Metroid: Zero Mission</h1><dl><div><dt>Cleared on</dt><dd>Normal</dd></div><div><dt>Best clear</dt><dd>4:14:09</dd></div><div><dt>Items</dt><dd>53%</dd></div><div><dt>Time on file</dt><dd>4:09:02</dd></div><div><dt>Energy</dt><dd>599</dd></div><div><dt>Missiles</dt><dd>130</dd></div><div><dt>Files used</dt><dd>3</dd></div></dl><p class="kicker">Figures above are file A</p></header><nav class="jump" aria-label="Sections"><a href="#from-the-game">From the game</a><a href="#files">The three files</a><a href="#file-a">File A</a><a href="#file-b">File B</a><a href="#file-c">File C</a><a href="#unlocks">Unlocks shared by all files</a><a href="#maps">Map reference</a><a href="#bytes">Every byte</a><a href="#save">Save file</a><a href="#appendix">Appendix: files and methodology</a></nav>
 <p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
-<h2>From the game</h2>
+<h2 id="from-the-game">From the game</h2>
 <div class="screens"><figure><img src="screens/title.png" width="480" height="320" alt="Title screen"><figcaption>Title screen</figcaption></figure><figure><img src="screens/files.png" width="480" height="320" alt="The three files on the file select screen"><figcaption>The three files on the file select screen</figcaption></figure><figure><img src="screens/ingame.png" width="480" height="320" alt="Where file A picks up"><figcaption>Where file A picks up</figcaption></figure><figure><img src="screens/map.png" width="480" height="320" alt="File A&#x27;s map screen"><figcaption>File A&#x27;s map screen</figcaption></figure><figure><img src="screens/status.png" width="480" height="320" alt="File A&#x27;s status screen"><figcaption>File A&#x27;s status screen</figcaption></figure></div>
 <h2 id="files">The three files</h2>
 <div class="scroll"><table><thead><tr><th></th><th>File A</th><th>File B</th><th>File C</th></tr></thead><tbody><tr><td>Difficulty</td><td>Normal</td><td>Normal</td><td>Easy</td></tr><tr><td>Cleared on</td><td>Normal</td><td>not yet</td><td>not yet</td></tr><tr><td>Time on file</td><td>4:09:02</td><td>3:21:21</td><td>0:28:17</td></tr><tr><td>Saved in</td><td>Chozodia</td><td>Chozodia</td><td>Brinstar</td></tr><tr><td>Item percentage</td><td>53%</td><td>59%</td><td>3%</td></tr><tr><td>Energy</td><td>599 / 599</td><td>999 / 999</td><td>85 / 99</td></tr><tr><td>Missiles</td><td>130 / 130</td><td>99 / 155</td><td>1 / 5</td></tr><tr><td>Super Missiles</td><td>12 / 12</td><td>1 / 10</td><td>0 / 0</td></tr><tr><td>Power Bombs</td><td>4 / 4</td><td>0 / 0</td><td>0 / 0</td></tr><tr><td>Map explored</td><td>956 / 1180 squares (81%)</td><td>844 / 1180 squares (71%)</td><td>51 / 1180 squares (4%)</td></tr><tr><td>Hatches opened</td><td>385</td><td>358</td><td>23</td></tr></tbody></table></div>

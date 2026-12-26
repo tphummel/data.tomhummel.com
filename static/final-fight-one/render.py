@@ -212,6 +212,10 @@ def main():
     md, page = build(load("data/save.json"), load("data/tables.json"), (HERE / "METHODOLOGY.md").read_text())
     (HERE / "report.md").write_text(md)
     (HERE / "index.html").write_text(page)
+    import sys
+    sys.path.insert(0, str(HERE.parent / "shared"))
+    import reportkit
+    reportkit.finish(HERE)
     print("wrote report.md and index.html")
 
 

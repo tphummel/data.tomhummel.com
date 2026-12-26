@@ -26,10 +26,20 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em;overflow-wrap:anywhere}
-</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Tetris DX</h1><dl><div><dt>Profile</dt><dd>ZZZZZZZZ</dd></div><div><dt>Power</dt><dd>0</dd></div><div><dt>Total lines</dt><dd>0</dd></div><div><dt>Finished games</dt><dd>5 or more</dd></div><div><dt>Best Marathon</dt><dd>134</dd></div></dl></header>
+
+.shelf-link{margin:0 0 14px;font-size:.85rem}
+.shelf-link a{text-decoration:none;letter-spacing:.04em}
+.shelf-link a:hover{text-decoration:underline}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0;font-size:.9rem}
+nav.jump a{white-space:nowrap}
+html{scroll-behavior:smooth}
+h2[id]{scroll-margin-top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav.jump,.shelf-link{display:none}}
+</style></head><body><!--reportkit--><p class="shelf-link"><a href="/shelf/">← The Game Boy shelf</a></p><header><p class="kicker">Cartridge save report</p><h1>Tetris DX</h1><dl><div><dt>Profile</dt><dd>ZZZZZZZZ</dd></div><div><dt>Power</dt><dd>0</dd></div><div><dt>Total lines</dt><dd>0</dd></div><div><dt>Finished games</dt><dd>5 or more</dd></div><div><dt>Best Marathon</dt><dd>134</dd></div></dl></header><nav class="jump" aria-label="Sections"><a href="#from-the-game">From the game</a><a href="#tracked">What a profile records</a><a href="#profiles">Profiles</a><a href="#records">Record tables</a><a href="#left">Never tried</a><a href="#cart2">The second cartridge</a><a href="#erase">A hidden erase button</a><a href="#bytes">Every byte</a><a href="#save">Save file</a><a href="#appendix">Appendix: files and methodology</a><a href="#files-and-methodology">Files and methodology</a></nav>
 <p>This came from a used cartridge, so the games in it were most likely played by an earlier owner.</p>
 <p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
-<h2>From the game</h2>
+<h2 id="from-the-game">From the game</h2>
 <div class="screens"><figure><img src="screens/data.png" width="480" height="432" alt="Profile 1 and its DATA panel"><figcaption>Profile 1 and its DATA panel</figcaption></figure><figure><img src="screens/records.png" width="480" height="432" alt="The only record table with anything in it"><figcaption>The only record table with anything in it</figcaption></figure></div>
 <p>Tetris © Elorg and The Tetris Company. Tetris DX © Nintendo. Screenshots are of the game running this save.</p>
 <h2 id="tracked">What a profile records</h2>
@@ -69,7 +79,7 @@ code{font-size:.9em;overflow-wrap:anywhere}
 <h2 id="save">Save file</h2>
 <div class="scroll"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>File</td><td>cart1.sav</td></tr><tr><td>SHA-256</td><td>e5f64943624f546e4b324cb9d3dad5dc6293e2b6b01185ed8304a15d0a43e5e7</td></tr><tr><td>Header</td><td>present</td></tr><tr><td>Profile checksums</td><td>1 pass</td></tr><tr><td>Record table checksums</td><td>1 pass</td></tr></tbody></table></div>
 <h2 id="appendix">Appendix: files and methodology</h2>
-<h2>Files and methodology</h2>
+<h2 id="files-and-methodology">Files and methodology</h2>
 <h3>Files</h3>
 <table>
 <thead>

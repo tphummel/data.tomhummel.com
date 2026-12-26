@@ -30,9 +30,19 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 pre{background:var(--card);border:1px solid var(--line);padding:10px;overflow-x:auto;font-size:.8rem}
 code{font-size:.9em}
-</style></head><body><header><p class="kicker">Cartridge save report</p><h1>Metroid Fusion</h1><dl><div><dt>Cleared</dt><dd>yes</dd></div><div><dt>Items</dt><dd>51%</dd></div><div><dt>Time on file</dt><dd>5:05:55</dd></div><div><dt>Energy</dt><dd>1199</dd></div><div><dt>Missiles</dt><dd>165</dd></div><div><dt>Power Bombs</dt><dd>28</dd></div><div><dt>Files used</dt><dd>2</dd></div></dl><p class="kicker">Figures above are file A</p></header>
+
+.shelf-link{margin:0 0 14px;font-size:.85rem}
+.shelf-link a{text-decoration:none;letter-spacing:.04em}
+.shelf-link a:hover{text-decoration:underline}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0;font-size:.9rem}
+nav.jump a{white-space:nowrap}
+html{scroll-behavior:smooth}
+h2[id]{scroll-margin-top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav.jump,.shelf-link{display:none}}
+</style></head><body><!--reportkit--><p class="shelf-link"><a href="/shelf/">← The Game Boy shelf</a></p><header><p class="kicker">Cartridge save report</p><h1>Metroid Fusion</h1><dl><div><dt>Cleared</dt><dd>yes</dd></div><div><dt>Items</dt><dd>51%</dd></div><div><dt>Time on file</dt><dd>5:05:55</dd></div><div><dt>Energy</dt><dd>1199</dd></div><div><dt>Missiles</dt><dd>165</dd></div><div><dt>Power Bombs</dt><dd>28</dd></div><div><dt>Files used</dt><dd>2</dd></div></dl><p class="kicker">Figures above are file A</p></header><nav class="jump" aria-label="Sections"><a href="#from-the-game">From the game</a><a href="#files">The files</a><a href="#file-a">File A</a><a href="#file-c">File C</a><a href="#maps">Map reference</a><a href="#bytes">Every byte</a><a href="#save">Save file</a><a href="#appendix">Appendix: files and methodology</a></nav>
 <p>Have a save of your own? <a href="tool/">Build a report from it</a>.</p>
-<h2>From the game</h2>
+<h2 id="from-the-game">From the game</h2>
 <div class="screens"><figure><img src="screens/title.png" width="480" height="320" alt="Title screen"><figcaption>Title screen</figcaption></figure><figure><img src="screens/files.png" width="480" height="320" alt="The file select screen"><figcaption>The file select screen</figcaption></figure><figure><img src="screens/ingame.png" width="480" height="320" alt="Where file A picks up"><figcaption>Where file A picks up</figcaption></figure><figure><img src="screens/map.png" width="480" height="320" alt="File A&#x27;s map screen"><figcaption>File A&#x27;s map screen</figcaption></figure><figure><img src="screens/status.png" width="480" height="320" alt="File A&#x27;s status screen"><figcaption>File A&#x27;s status screen</figcaption></figure></div>
 <h2 id="files">The files</h2>
 <div class="scroll"><table><thead><tr><th></th><th>File A</th><th>File B</th><th>File C</th></tr></thead><tbody><tr><td>Cleared</td><td>yes</td><td>empty</td><td>not yet</td></tr><tr><td>Time on file</td><td>5:05:55</td><td>empty</td><td>0:05:59</td></tr><tr><td>Saved in</td><td>Main Deck</td><td>empty</td><td>Main Deck</td></tr><tr><td>Item percentage</td><td>51%</td><td>empty</td><td>2%</td></tr><tr><td>Energy</td><td>1199 / 1199</td><td>empty</td><td>99 / 99</td></tr><tr><td>Missiles</td><td>164 / 165</td><td>empty</td><td>20 / 20</td></tr><tr><td>Power Bombs</td><td>26 / 28</td><td>empty</td><td>10 / 10</td></tr><tr><td>Security level</td><td>4</td><td>empty</td><td>0</td></tr><tr><td>Map explored</td><td>871 / 1030 squares (84%)</td><td>empty</td><td>54 / 1036 squares (5%)</td></tr></tbody></table></div>
