@@ -1,0 +1,3989 @@
+{
+ "snes": {
+  "source": "alttp.srm",
+  "sha256": "8b9bedbc707495a1a24337f69af7385b42c51a2485593b410ddbede7fc7807da",
+  "files": [
+   {
+    "items": {
+     "Bow": "Bow and arrows",
+     "Boomerang": "Red boomerang",
+     "Hookshot": "Hookshot",
+     "Mushroom or powder": "Magic powder",
+     "Fire Rod": "",
+     "Ice Rod": "Ice Rod",
+     "Bombos": "",
+     "Ether": "",
+     "Quake": "Quake",
+     "Lamp": "Lamp",
+     "Hammer": "Magic hammer",
+     "Shovel or flute": "Shovel",
+     "Bug net": "Bug-catching net",
+     "Book": "Book of Mudora",
+     "Cane of Somaria": "",
+     "Cane of Byrna": "",
+     "Cape": "",
+     "Mirror": "Magic mirror",
+     "Gloves": "Power Glove",
+     "Boots": "Pegasus Boots",
+     "Flippers": "Zora's flippers",
+     "Moon Pearl": "Moon Pearl",
+     "Sword": "Master Sword",
+     "Shield": "Fire shield",
+     "Mail": "Green mail"
+    },
+    "item_bytes": {
+     "340": 2,
+     "341": 2,
+     "342": 1,
+     "344": 2,
+     "345": 0,
+     "346": 1,
+     "347": 0,
+     "348": 0,
+     "349": 1,
+     "34A": 1,
+     "34B": 1,
+     "34C": 1,
+     "34D": 1,
+     "34E": 1,
+     "350": 0,
+     "351": 0,
+     "352": 0,
+     "353": 2,
+     "354": 1,
+     "355": 1,
+     "356": 1,
+     "357": 1,
+     "359": 2,
+     "35A": 2,
+     "35B": 0
+    },
+    "bottles": [
+     "red potion",
+     "red potion",
+     "empty",
+     "none"
+    ],
+    "bombs": 10,
+    "arrows": 16,
+    "rupees": 999,
+    "bomb_upgrades": 0,
+    "arrow_upgrades": 0,
+    "wishing_rupees": 0,
+    "heart_pieces_held": 3,
+    "hearts": 11,
+    "health": 7.0,
+    "magic": 128,
+    "magic_use": "normal",
+    "pendants": [
+     "Courage (green)",
+     "Power (blue)",
+     "Wisdom (red)"
+    ],
+    "crystals": [
+     "Palace of Darkness",
+     "Swamp Palace"
+    ],
+    "dungeons": [
+     {
+      "name": "Sewers",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Hyrule Castle",
+      "compass": false,
+      "big_key": true,
+      "map": true,
+      "keys": 0
+     },
+     {
+      "name": "Eastern Palace",
+      "compass": true,
+      "big_key": true,
+      "map": true,
+      "keys": 0
+     },
+     {
+      "name": "Desert Palace",
+      "compass": true,
+      "big_key": true,
+      "map": true,
+      "keys": 0
+     },
+     {
+      "name": "Castle Tower",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Swamp Palace",
+      "compass": false,
+      "big_key": true,
+      "map": true,
+      "keys": 0
+     },
+     {
+      "name": "Palace of Darkness",
+      "compass": true,
+      "big_key": true,
+      "map": true,
+      "keys": 0
+     },
+     {
+      "name": "Misery Mire",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Skull Woods",
+      "compass": true,
+      "big_key": false,
+      "map": true,
+      "keys": 0
+     },
+     {
+      "name": "Ice Palace",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Tower of Hera",
+      "compass": true,
+      "big_key": true,
+      "map": true,
+      "keys": 0
+     },
+     {
+      "name": "Thieves' Town",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Turtle Rock",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Ganon's Tower",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     }
+    ],
+    "rooms": {
+     "1": 12,
+     "2": 15,
+     "6": 2050,
+     "7": 2063,
+     "8": 1,
+     "9": 28,
+     "10": 32799,
+     "11": 8207,
+     "17": 8197,
+     "18": 31,
+     "22": 50191,
+     "23": 15,
+     "25": 49215,
+     "26": 61567,
+     "27": 142,
+     "32": 2050,
+     "33": 33807,
+     "34": 32771,
+     "38": 32783,
+     "39": 63,
+     "40": 32799,
+     "42": 24639,
+     "43": 49179,
+     "47": 33275,
+     "48": 33802,
+     "49": 32783,
+     "50": 32799,
+     "51": 2050,
+     "52": 31,
+     "53": 33951,
+     "54": 58399,
+     "55": 62623,
+     "56": 50186,
+     "58": 32799,
+     "59": 10,
+     "64": 11,
+     "65": 15,
+     "66": 12,
+     "67": 58509,
+     "74": 8207,
+     "75": 24591,
+     "80": 5,
+     "81": 15,
+     "82": 15,
+     "83": 9231,
+     "84": 15,
+     "85": 31,
+     "86": 33807,
+     "87": 8227,
+     "88": 61487,
+     "90": 2049,
+     "96": 5,
+     "97": 15,
+     "98": 15,
+     "99": 33802,
+     "102": 31,
+     "103": 31,
+     "104": 16415,
+     "106": 33077,
+     "112": 8,
+     "113": 33819,
+     "114": 33823,
+     "115": 1055,
+     "116": 31,
+     "117": 31,
+     "118": 191,
+     "119": 32799,
+     "128": 1084,
+     "129": 15,
+     "130": 15,
+     "131": 15,
+     "132": 15,
+     "133": 16415,
+     "135": 1055,
+     "153": 50439,
+     "168": 8223,
+     "169": 8223,
+     "170": 31,
+     "176": 9231,
+     "184": 32789,
+     "185": 32783,
+     "186": 33804,
+     "192": 9231,
+     "200": 2049,
+     "201": 15,
+     "208": 32799,
+     "216": 5,
+     "217": 3,
+     "218": 2,
+     "224": 8222,
+     "225": 527,
+     "226": 527,
+     "227": 2,
+     "228": 15,
+     "229": 15,
+     "230": 15,
+     "231": 15,
+     "234": 15,
+     "240": 15,
+     "241": 15,
+     "242": 1,
+     "243": 2,
+     "244": 32769,
+     "245": 32770,
+     "256": 2,
+     "257": 2,
+     "258": 2,
+     "259": 26,
+     "260": 18,
+     "261": 32890,
+     "262": 61440,
+     "263": 61442,
+     "264": 2,
+     "265": 130,
+     "266": 32799,
+     "267": 31,
+     "271": 2,
+     "273": 2,
+     "274": 1,
+     "276": 2,
+     "277": 1,
+     "279": 15,
+     "280": 1,
+     "281": 3,
+     "282": 32773,
+     "284": 2,
+     "285": 387,
+     "286": 1,
+     "287": 3,
+     "288": 32799,
+     "289": 2,
+     "290": 2,
+     "292": 19,
+     "293": 2
+    },
+    "screens": {
+     "2": 32,
+     "3": 64,
+     "19": 32,
+     "27": 96,
+     "40": 64,
+     "48": 64,
+     "55": 34,
+     "58": 32,
+     "59": 64,
+     "91": 64,
+     "94": 32,
+     "104": 64,
+     "116": 2,
+     "128": 96
+    },
+    "locations": [
+     {
+      "name": "Blind's Hideout - Top",
+      "room": 285,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Blind's Hideout - Left",
+      "room": 285,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Blind's Hideout - Right",
+      "room": 285,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Blind's Hideout - Far Left",
+      "room": 285,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Blind's Hideout - Far Right",
+      "room": 285,
+      "mask": 256,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Secret Passage",
+      "room": 85,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Lamp",
+      "done": true
+     },
+     {
+      "name": "Waterfall Fairy - Left",
+      "room": 276,
+      "mask": 16,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Waterfall Fairy - Right",
+      "room": 276,
+      "mask": 32,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "King's Tomb",
+      "room": 275,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Magic Cape",
+      "done": false
+     },
+     {
+      "name": "Floodgate Chest",
+      "room": 267,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": true
+     },
+     {
+      "name": "Link's House",
+      "room": 260,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Lamp",
+      "done": true
+     },
+     {
+      "name": "Kakariko Tavern",
+      "room": 259,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Bottle",
+      "done": true
+     },
+     {
+      "name": "Chicken House",
+      "room": 264,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Boomerang",
+      "done": false
+     },
+     {
+      "name": "Aginah's Cave",
+      "room": 266,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Sahasrahla's Hut - Left",
+      "room": 261,
+      "mask": 16,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": true
+     },
+     {
+      "name": "Sahasrahla's Hut - Middle",
+      "room": 261,
+      "mask": 32,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": true
+     },
+     {
+      "name": "Sahasrahla's Hut - Right",
+      "room": 261,
+      "mask": 64,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": true
+     },
+     {
+      "name": "Kakariko Well - Top",
+      "room": 47,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Kakariko Well - Left",
+      "room": 47,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Kakariko Well - Middle",
+      "room": 47,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Kakariko Well - Right",
+      "room": 47,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Kakariko Well - Bottom",
+      "room": 47,
+      "mask": 256,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": true
+     },
+     {
+      "name": "Lost Woods Hideout",
+      "room": 225,
+      "mask": 512,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Lumberjack Tree",
+      "room": 226,
+      "mask": 512,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Cave 45",
+      "room": 283,
+      "mask": 1024,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Graveyard Cave",
+      "room": 283,
+      "mask": 512,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Checkerboard Cave",
+      "room": 294,
+      "mask": 512,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Far Left",
+      "room": 291,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Left",
+      "room": 291,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Right",
+      "room": 291,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Far Right",
+      "room": 291,
+      "mask": 128,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Generous Guy",
+      "room": 291,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Ice Rod Cave",
+      "room": 288,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Ice Rod",
+      "done": true
+     },
+     {
+      "name": "Bonk Rock Cave",
+      "room": 292,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Desert Palace - Big Chest",
+      "room": 115,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Power Glove",
+      "done": true
+     },
+     {
+      "name": "Desert Palace - Torch",
+      "room": 115,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": true
+     },
+     {
+      "name": "Desert Palace - Map Chest",
+      "room": 116,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": true
+     },
+     {
+      "name": "Desert Palace - Compass Chest",
+      "room": 133,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": true
+     },
+     {
+      "name": "Desert Palace - Big Key Chest",
+      "room": 117,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": true
+     },
+     {
+      "name": "Desert Palace - Boss",
+      "room": 51,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": true
+     },
+     {
+      "name": "Eastern Palace - Compass Chest",
+      "room": 168,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": true
+     },
+     {
+      "name": "Eastern Palace - Big Chest",
+      "room": 169,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Bow",
+      "done": true
+     },
+     {
+      "name": "Eastern Palace - Cannonball Chest",
+      "room": 185,
+      "mask": 16,
+      "kind": "chest",
+      "item": "100 rupees",
+      "done": false
+     },
+     {
+      "name": "Eastern Palace - Big Key Chest",
+      "room": 184,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": true
+     },
+     {
+      "name": "Eastern Palace - Map Chest",
+      "room": 170,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": true
+     },
+     {
+      "name": "Eastern Palace - Boss",
+      "room": 200,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": true
+     },
+     {
+      "name": "Hyrule Castle - Boomerang Chest",
+      "room": 113,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Boomerang",
+      "done": true
+     },
+     {
+      "name": "Hyrule Castle - Map Chest",
+      "room": 114,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": true
+     },
+     {
+      "name": "Hyrule Castle - Zelda's Chest",
+      "room": 128,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Lamp",
+      "done": true
+     },
+     {
+      "name": "Sewers - Dark Cross",
+      "room": 50,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Sewers - Secret Room - Left",
+      "room": 17,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Sewers - Secret Room - Middle",
+      "room": 17,
+      "mask": 32,
+      "kind": "chest",
+      "item": "300 rupees",
+      "done": false
+     },
+     {
+      "name": "Sewers - Secret Room - Right",
+      "room": 17,
+      "mask": 64,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Sanctuary",
+      "room": 18,
+      "mask": 16,
+      "kind": "chest",
+      "item": "item 3F",
+      "done": true
+     },
+     {
+      "name": "Castle Tower - Room 03",
+      "room": 224,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Castle Tower - Dark Maze",
+      "room": 208,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Spectacle Rock Cave",
+      "room": 234,
+      "mask": 1024,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Far Left",
+      "room": 239,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Left",
+      "room": 239,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Right",
+      "room": 239,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Far Right",
+      "room": 239,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Middle",
+      "room": 239,
+      "mask": 256,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Upper - Left",
+      "room": 255,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Upper - Right",
+      "room": 255,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Spiral Cave",
+      "room": 254,
+      "mask": 16,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Tower of Hera - Basement Cage",
+      "room": 135,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": true
+     },
+     {
+      "name": "Tower of Hera - Map Chest",
+      "room": 119,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": true
+     },
+     {
+      "name": "Tower of Hera - Big Key Chest",
+      "room": 135,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": true
+     },
+     {
+      "name": "Tower of Hera - Compass Chest",
+      "room": 39,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Compass",
+      "done": true
+     },
+     {
+      "name": "Tower of Hera - Big Chest",
+      "room": 39,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Moon Pearl",
+      "done": true
+     },
+     {
+      "name": "Tower of Hera - Boss",
+      "room": 7,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": true
+     },
+     {
+      "name": "Hype Cave - Top",
+      "room": 286,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Hype Cave - Middle Right",
+      "room": 286,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Hype Cave - Middle Left",
+      "room": 286,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Hype Cave - Bottom",
+      "room": 286,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Hype Cave - Generous Guy",
+      "room": 286,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Peg Cave",
+      "room": 295,
+      "mask": 1024,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Pyramid Fairy - Left",
+      "room": 278,
+      "mask": 16,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Pyramid Fairy - Right",
+      "room": 278,
+      "mask": 32,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Brewery",
+      "room": 262,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Red boomerang",
+      "done": false
+     },
+     {
+      "name": "C-Shaped House",
+      "room": 284,
+      "mask": 16,
+      "kind": "chest",
+      "item": "300 rupees",
+      "done": false
+     },
+     {
+      "name": "Chest Game",
+      "room": 262,
+      "mask": 1024,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Mire Shed - Left",
+      "room": 269,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Mire Shed - Right",
+      "room": 269,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Superbunny Cave - Top",
+      "room": 248,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Superbunny Cave - Bottom",
+      "room": 248,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Spike Cave",
+      "room": 279,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Cane of Byrna",
+      "done": false
+     },
+     {
+      "name": "Hookshot Cave - Top Right",
+      "room": 60,
+      "mask": 16,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Hookshot Cave - Top Left",
+      "room": 60,
+      "mask": 32,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Hookshot Cave - Bottom Right",
+      "room": 60,
+      "mask": 128,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Hookshot Cave - Bottom Left",
+      "room": 60,
+      "mask": 64,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Mimic Cave",
+      "room": 268,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Entrance",
+      "room": 40,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Swamp Palace - Map Chest",
+      "room": 55,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": true
+     },
+     {
+      "name": "Swamp Palace - Big Chest",
+      "room": 54,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Hookshot",
+      "done": true
+     },
+     {
+      "name": "Swamp Palace - Compass Chest",
+      "room": 70,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Big Key Chest",
+      "room": 53,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": true
+     },
+     {
+      "name": "Swamp Palace - West Chest",
+      "room": 52,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Swamp Palace - Flooded Room - Left",
+      "room": 118,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Swamp Palace - Flooded Room - Right",
+      "room": 118,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Swamp Palace - Waterfall Room",
+      "room": 102,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Swamp Palace - Boss",
+      "room": 6,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": true
+     },
+     {
+      "name": "Thieves' Town - Big Key Chest",
+      "room": 219,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Map Chest",
+      "room": 219,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Compass Chest",
+      "room": 220,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Ambush Chest",
+      "room": 203,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Attic",
+      "room": 101,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Big Chest",
+      "room": 68,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Titan's Mitt",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Blind's Cell",
+      "room": 69,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Boss",
+      "room": 172,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Compass Chest",
+      "room": 103,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": true
+     },
+     {
+      "name": "Skull Woods - Map Chest",
+      "room": 88,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": true
+     },
+     {
+      "name": "Skull Woods - Big Chest",
+      "room": 88,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Fire Rod",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Pot Prison",
+      "room": 87,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Skull Woods - Pinball Room",
+      "room": 104,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Skull Woods - Big Key Chest",
+      "room": 87,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Bridge Room",
+      "room": 89,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Boss",
+      "room": 41,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Compass Chest",
+      "room": 46,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Freezor Chest",
+      "room": 126,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Big Chest",
+      "room": 158,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Blue Mail",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Iced T Room",
+      "room": 174,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Spike Room",
+      "room": 95,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Big Key Chest",
+      "room": 31,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Map Chest",
+      "room": 63,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Boss",
+      "room": 222,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Big Chest",
+      "room": 195,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Cane of Somaria",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Map Chest",
+      "room": 195,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Main Lobby",
+      "room": 194,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Bridge Chest",
+      "room": 162,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Spike Chest",
+      "room": 179,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Compass Chest",
+      "room": 193,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Big Key Chest",
+      "room": 209,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Boss",
+      "room": 144,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Compass Chest",
+      "room": 214,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Roller Room - Left",
+      "room": 183,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Roller Room - Right",
+      "room": 183,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Chain Chomps",
+      "room": 182,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Big Key Chest",
+      "room": 20,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Big Chest",
+      "room": 36,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Red Shield",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Crystaroller Room",
+      "room": 4,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Eye Bridge - Bottom Left",
+      "room": 213,
+      "mask": 128,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Eye Bridge - Bottom Right",
+      "room": 213,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Eye Bridge - Top Left",
+      "room": 213,
+      "mask": 32,
+      "kind": "chest",
+      "item": "5 rupees",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Eye Bridge - Top Right",
+      "room": 213,
+      "mask": 16,
+      "kind": "chest",
+      "item": "1 rupee",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Boss",
+      "room": 164,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Shooter Room",
+      "room": 9,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - The Arena - Bridge",
+      "room": 42,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Stalfos Basement",
+      "room": 10,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Big Key Chest",
+      "room": 58,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - The Arena - Ledge",
+      "room": 42,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Map Chest",
+      "room": 43,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Compass Chest",
+      "room": 26,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Compass",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Dark Basement - Left",
+      "room": 106,
+      "mask": 16,
+      "kind": "chest",
+      "item": "1 arrow",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Dark Basement - Right",
+      "room": 106,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Dark Maze - Top",
+      "room": 25,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Dark Maze - Bottom",
+      "room": 25,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Big Chest",
+      "room": 26,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Hammer",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Harmless Hellway",
+      "room": 26,
+      "mask": 64,
+      "kind": "chest",
+      "item": "5 rupees",
+      "done": true
+     },
+     {
+      "name": "Palace of Darkness - Boss",
+      "room": 90,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": true
+     },
+     {
+      "name": "Ganons Tower - Bob's Torch",
+      "room": 140,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Hope Room - Left",
+      "room": 140,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Hope Room - Right",
+      "room": 140,
+      "mask": 64,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Tile Room",
+      "room": 141,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Compass Room - Top Left",
+      "room": 157,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Compass Room - Top Right",
+      "room": 157,
+      "mask": 32,
+      "kind": "chest",
+      "item": "1 rupee",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Compass Room - Bottom Left",
+      "room": 157,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Compass Room - Bottom Right",
+      "room": 157,
+      "mask": 128,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - DMs Room - Top Left",
+      "room": 123,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - DMs Room - Top Right",
+      "room": 123,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - DMs Room - Bottom Left",
+      "room": 123,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - DMs Room - Bottom Right",
+      "room": 123,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Map Chest",
+      "room": 139,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Firesnake Room",
+      "room": 125,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Randomizer Room - Top Left",
+      "room": 124,
+      "mask": 16,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Randomizer Room - Top Right",
+      "room": 124,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Randomizer Room - Bottom Left",
+      "room": 124,
+      "mask": 64,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Randomizer Room - Bottom Right",
+      "room": 124,
+      "mask": 128,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Bob's Chest",
+      "room": 140,
+      "mask": 128,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Big Chest",
+      "room": 140,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Red Mail",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Big Key Room - Left",
+      "room": 28,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Big Key Room - Right",
+      "room": 28,
+      "mask": 64,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Big Key Chest",
+      "room": 28,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Mini Helmasaur Room - Left",
+      "room": 61,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Mini Helmasaur Room - Right",
+      "room": 61,
+      "mask": 32,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Pre-Moldorm Chest",
+      "room": 61,
+      "mask": 64,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Validation Chest",
+      "room": 77,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 22",
+      "room": 22,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 22",
+      "room": 22,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 126",
+      "room": 126,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 5",
+      "room": 5,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 317",
+      "room": 317,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 301",
+      "room": 301,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 179",
+      "room": 179,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 91",
+      "room": 91,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Flute Spot",
+      "screen": 42,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Sunken Treasure",
+      "screen": 59,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Zora's Ledge",
+      "screen": 129,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Lake Hylia Island",
+      "screen": 53,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Maze Race",
+      "screen": 40,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Desert Ledge",
+      "screen": 48,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Master Sword Pedestal",
+      "screen": 128,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "",
+      "done": true
+     },
+     {
+      "name": "Spectacle Rock",
+      "screen": 3,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Pyramid",
+      "screen": 91,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Digging Game",
+      "screen": 104,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Bumper Cave Ledge",
+      "screen": 74,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Floating Island",
+      "screen": 5,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     }
+    ],
+    "slot": 1,
+    "name": "Tom",
+    "release": "SNES",
+    "progress": 3,
+    "progress_text": "Agahnim defeated",
+    "objective": "get all seven crystals",
+    "flags": 119,
+    "flags2": 3,
+    "start_point": 1,
+    "dark_world": false,
+    "follower": 0,
+    "deaths": {
+     "Sewers": 0,
+     "Hyrule Castle": 0,
+     "Eastern Palace": 7,
+     "Desert Palace": 3,
+     "Castle Tower": 2,
+     "Swamp Palace": 6,
+     "Palace of Darkness": 18,
+     "Misery Mire": 0,
+     "Skull Woods": 0,
+     "Ice Palace": 0,
+     "Tower of Hera": 1,
+     "Thieves' Town": 0,
+     "Turtle Rock": 0,
+     "Ganon's Tower": 0
+    },
+    "deaths_current": 8,
+    "finished_count": null
+   }
+  ],
+  "release": "SNES",
+  "checks": [
+   {
+    "block": "File 1",
+    "copy": 1,
+    "ok": true
+   },
+   {
+    "block": "File 1",
+    "copy": 2,
+    "ok": true
+   }
+  ],
+  "copies": {
+   "1": true
+  }
+ },
+ "gba": {
+  "source": "alttp-gba.sav",
+  "sha256": "e07712eee8da9dcd1a0586b867e1a5699655250864453d1d2a0c65bad64d9d0d",
+  "files": [
+   {
+    "items": {
+     "Bow": "Bow and arrows",
+     "Boomerang": "Blue boomerang",
+     "Hookshot": "",
+     "Mushroom or powder": "Magic powder",
+     "Fire Rod": "",
+     "Ice Rod": "",
+     "Bombos": "",
+     "Ether": "",
+     "Quake": "",
+     "Lamp": "Lamp",
+     "Hammer": "",
+     "Shovel or flute": "",
+     "Bug net": "Bug-catching net",
+     "Book": "",
+     "Cane of Somaria": "",
+     "Cane of Byrna": "",
+     "Cape": "",
+     "Mirror": "",
+     "Gloves": "",
+     "Boots": "",
+     "Flippers": "",
+     "Moon Pearl": "",
+     "Sword": "Fighter's sword",
+     "Shield": "Fighter's shield",
+     "Mail": "Green mail"
+    },
+    "item_bytes": {
+     "340": 2,
+     "341": 1,
+     "342": 0,
+     "344": 2,
+     "345": 0,
+     "346": 0,
+     "347": 0,
+     "348": 0,
+     "349": 0,
+     "34A": 1,
+     "34B": 0,
+     "34C": 0,
+     "34D": 1,
+     "34E": 0,
+     "350": 0,
+     "351": 0,
+     "352": 0,
+     "353": 0,
+     "354": 0,
+     "355": 0,
+     "356": 0,
+     "357": 0,
+     "359": 1,
+     "35A": 1,
+     "35B": 0
+    },
+    "bottles": [
+     "blue potion",
+     "empty",
+     "none",
+     "none"
+    ],
+    "bombs": 9,
+    "arrows": 3,
+    "rupees": 38,
+    "bomb_upgrades": 0,
+    "arrow_upgrades": 0,
+    "wishing_rupees": 0,
+    "heart_pieces_held": 2,
+    "hearts": 4,
+    "health": 2.0,
+    "magic": 128,
+    "magic_use": "normal",
+    "pendants": [],
+    "crystals": [],
+    "dungeons": [
+     {
+      "name": "Sewers",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Hyrule Castle",
+      "compass": false,
+      "big_key": true,
+      "map": true,
+      "keys": 0
+     },
+     {
+      "name": "Eastern Palace",
+      "compass": true,
+      "big_key": true,
+      "map": true,
+      "keys": 0
+     },
+     {
+      "name": "Desert Palace",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Castle Tower",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Swamp Palace",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Palace of Darkness",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Misery Mire",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Skull Woods",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Ice Palace",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Tower of Hera",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Thieves' Town",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Turtle Rock",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     },
+     {
+      "name": "Ganon's Tower",
+      "compass": false,
+      "big_key": false,
+      "map": false,
+      "keys": 0
+     }
+    ],
+    "rooms": {
+     "1": 12,
+     "2": 15,
+     "8": 15,
+     "17": 8197,
+     "18": 31,
+     "24": 32778,
+     "33": 41999,
+     "34": 49155,
+     "47": 483,
+     "50": 32799,
+     "65": 15,
+     "66": 12,
+     "80": 5,
+     "81": 15,
+     "82": 8207,
+     "85": 31,
+     "96": 4101,
+     "97": 40975,
+     "98": 12303,
+     "112": 8,
+     "113": 33819,
+     "114": 33823,
+     "128": 1084,
+     "129": 15,
+     "130": 15,
+     "153": 16387,
+     "168": 8223,
+     "169": 8223,
+     "170": 31,
+     "184": 49173,
+     "185": 53263,
+     "186": 33804,
+     "201": 15,
+     "225": 527,
+     "226": 5,
+     "227": 2,
+     "242": 32769,
+     "243": 49154,
+     "244": 32769,
+     "245": 32770,
+     "256": 15,
+     "257": 15,
+     "258": 2,
+     "259": 32794,
+     "260": 31,
+     "261": 32890,
+     "262": 61440,
+     "263": 61442,
+     "264": 32787,
+     "265": 143,
+     "267": 3,
+     "274": 1,
+     "277": 1,
+     "280": 1,
+     "281": 3,
+     "285": 483,
+     "287": 3,
+     "289": 2,
+     "290": 15
+    },
+    "screens": {
+     "27": 32,
+     "40": 64
+    },
+    "locations": [
+     {
+      "name": "Blind's Hideout - Top",
+      "room": 285,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Blind's Hideout - Left",
+      "room": 285,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Blind's Hideout - Right",
+      "room": 285,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Blind's Hideout - Far Left",
+      "room": 285,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Blind's Hideout - Far Right",
+      "room": 285,
+      "mask": 256,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Secret Passage",
+      "room": 85,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Lamp",
+      "done": true
+     },
+     {
+      "name": "Waterfall Fairy - Left",
+      "room": 276,
+      "mask": 16,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Waterfall Fairy - Right",
+      "room": 276,
+      "mask": 32,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "King's Tomb",
+      "room": 275,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Magic Cape",
+      "done": false
+     },
+     {
+      "name": "Floodgate Chest",
+      "room": 267,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Link's House",
+      "room": 260,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Lamp",
+      "done": true
+     },
+     {
+      "name": "Kakariko Tavern",
+      "room": 259,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Bottle",
+      "done": true
+     },
+     {
+      "name": "Chicken House",
+      "room": 264,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Boomerang",
+      "done": true
+     },
+     {
+      "name": "Aginah's Cave",
+      "room": 266,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Sahasrahla's Hut - Left",
+      "room": 261,
+      "mask": 16,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": true
+     },
+     {
+      "name": "Sahasrahla's Hut - Middle",
+      "room": 261,
+      "mask": 32,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": true
+     },
+     {
+      "name": "Sahasrahla's Hut - Right",
+      "room": 261,
+      "mask": 64,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": true
+     },
+     {
+      "name": "Kakariko Well - Top",
+      "room": 47,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Kakariko Well - Left",
+      "room": 47,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Kakariko Well - Middle",
+      "room": 47,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Kakariko Well - Right",
+      "room": 47,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": true
+     },
+     {
+      "name": "Kakariko Well - Bottom",
+      "room": 47,
+      "mask": 256,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": true
+     },
+     {
+      "name": "Lost Woods Hideout",
+      "room": 225,
+      "mask": 512,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Lumberjack Tree",
+      "room": 226,
+      "mask": 512,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Cave 45",
+      "room": 283,
+      "mask": 1024,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Graveyard Cave",
+      "room": 283,
+      "mask": 512,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Checkerboard Cave",
+      "room": 294,
+      "mask": 512,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Far Left",
+      "room": 291,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Left",
+      "room": 291,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Right",
+      "room": 291,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Far Right",
+      "room": 291,
+      "mask": 128,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Mini Moldorm Cave - Generous Guy",
+      "room": 291,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Ice Rod Cave",
+      "room": 288,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Ice Rod",
+      "done": false
+     },
+     {
+      "name": "Bonk Rock Cave",
+      "room": 292,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Desert Palace - Big Chest",
+      "room": 115,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Power Glove",
+      "done": false
+     },
+     {
+      "name": "Desert Palace - Torch",
+      "room": 115,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Desert Palace - Map Chest",
+      "room": 116,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Desert Palace - Compass Chest",
+      "room": 133,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Desert Palace - Big Key Chest",
+      "room": 117,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Desert Palace - Boss",
+      "room": 51,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Eastern Palace - Compass Chest",
+      "room": 168,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": true
+     },
+     {
+      "name": "Eastern Palace - Big Chest",
+      "room": 169,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Bow",
+      "done": true
+     },
+     {
+      "name": "Eastern Palace - Cannonball Chest",
+      "room": 185,
+      "mask": 16,
+      "kind": "chest",
+      "item": "100 rupees",
+      "done": false
+     },
+     {
+      "name": "Eastern Palace - Big Key Chest",
+      "room": 184,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": true
+     },
+     {
+      "name": "Eastern Palace - Map Chest",
+      "room": 170,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": true
+     },
+     {
+      "name": "Eastern Palace - Boss",
+      "room": 200,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Hyrule Castle - Boomerang Chest",
+      "room": 113,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Boomerang",
+      "done": true
+     },
+     {
+      "name": "Hyrule Castle - Map Chest",
+      "room": 114,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": true
+     },
+     {
+      "name": "Hyrule Castle - Zelda's Chest",
+      "room": 128,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Lamp",
+      "done": true
+     },
+     {
+      "name": "Sewers - Dark Cross",
+      "room": 50,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": true
+     },
+     {
+      "name": "Sewers - Secret Room - Left",
+      "room": 17,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Sewers - Secret Room - Middle",
+      "room": 17,
+      "mask": 32,
+      "kind": "chest",
+      "item": "300 rupees",
+      "done": false
+     },
+     {
+      "name": "Sewers - Secret Room - Right",
+      "room": 17,
+      "mask": 64,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Sanctuary",
+      "room": 18,
+      "mask": 16,
+      "kind": "chest",
+      "item": "item 3F",
+      "done": true
+     },
+     {
+      "name": "Castle Tower - Room 03",
+      "room": 224,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Castle Tower - Dark Maze",
+      "room": 208,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Spectacle Rock Cave",
+      "room": 234,
+      "mask": 1024,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Far Left",
+      "room": 239,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Left",
+      "room": 239,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Right",
+      "room": 239,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Far Right",
+      "room": 239,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Lower - Middle",
+      "room": 239,
+      "mask": 256,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Upper - Left",
+      "room": 255,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Paradox Cave Upper - Right",
+      "room": 255,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Spiral Cave",
+      "room": 254,
+      "mask": 16,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Tower of Hera - Basement Cage",
+      "room": 135,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Tower of Hera - Map Chest",
+      "room": 119,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Tower of Hera - Big Key Chest",
+      "room": 135,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Tower of Hera - Compass Chest",
+      "room": 39,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Tower of Hera - Big Chest",
+      "room": 39,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Moon Pearl",
+      "done": false
+     },
+     {
+      "name": "Tower of Hera - Boss",
+      "room": 7,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Hype Cave - Top",
+      "room": 286,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Hype Cave - Middle Right",
+      "room": 286,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Hype Cave - Middle Left",
+      "room": 286,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Hype Cave - Bottom",
+      "room": 286,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Hype Cave - Generous Guy",
+      "room": 286,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Peg Cave",
+      "room": 295,
+      "mask": 1024,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Pyramid Fairy - Left",
+      "room": 278,
+      "mask": 16,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Pyramid Fairy - Right",
+      "room": 278,
+      "mask": 32,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Brewery",
+      "room": 262,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Red boomerang",
+      "done": false
+     },
+     {
+      "name": "C-Shaped House",
+      "room": 284,
+      "mask": 16,
+      "kind": "chest",
+      "item": "300 rupees",
+      "done": false
+     },
+     {
+      "name": "Chest Game",
+      "room": 262,
+      "mask": 1024,
+      "kind": "item",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Mire Shed - Left",
+      "room": 269,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Mire Shed - Right",
+      "room": 269,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Superbunny Cave - Top",
+      "room": 248,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Superbunny Cave - Bottom",
+      "room": 248,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Spike Cave",
+      "room": 279,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Cane of Byrna",
+      "done": false
+     },
+     {
+      "name": "Hookshot Cave - Top Right",
+      "room": 60,
+      "mask": 16,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Hookshot Cave - Top Left",
+      "room": 60,
+      "mask": 32,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Hookshot Cave - Bottom Right",
+      "room": 60,
+      "mask": 128,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Hookshot Cave - Bottom Left",
+      "room": 60,
+      "mask": 64,
+      "kind": "chest",
+      "item": "50 rupees",
+      "done": false
+     },
+     {
+      "name": "Mimic Cave",
+      "room": 268,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Entrance",
+      "room": 40,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Map Chest",
+      "room": 55,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Big Chest",
+      "room": 54,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Hookshot",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Compass Chest",
+      "room": 70,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Big Key Chest",
+      "room": 53,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - West Chest",
+      "room": 52,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Flooded Room - Left",
+      "room": 118,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Flooded Room - Right",
+      "room": 118,
+      "mask": 32,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Waterfall Room",
+      "room": 102,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Swamp Palace - Boss",
+      "room": 6,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Big Key Chest",
+      "room": 219,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Map Chest",
+      "room": 219,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Compass Chest",
+      "room": 220,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Ambush Chest",
+      "room": 203,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Attic",
+      "room": 101,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Big Chest",
+      "room": 68,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Titan's Mitt",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Blind's Cell",
+      "room": 69,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Thieves' Town - Boss",
+      "room": 172,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Compass Chest",
+      "room": 103,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Map Chest",
+      "room": 88,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Big Chest",
+      "room": 88,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Fire Rod",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Pot Prison",
+      "room": 87,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Pinball Room",
+      "room": 104,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Big Key Chest",
+      "room": 87,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Bridge Room",
+      "room": 89,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Skull Woods - Boss",
+      "room": 41,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Compass Chest",
+      "room": 46,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Freezor Chest",
+      "room": 126,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Big Chest",
+      "room": 158,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Blue Mail",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Iced T Room",
+      "room": 174,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Spike Room",
+      "room": 95,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Big Key Chest",
+      "room": 31,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Map Chest",
+      "room": 63,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Ice Palace - Boss",
+      "room": 222,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Big Chest",
+      "room": 195,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Cane of Somaria",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Map Chest",
+      "room": 195,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Main Lobby",
+      "room": 194,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Bridge Chest",
+      "room": 162,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Spike Chest",
+      "room": 179,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Compass Chest",
+      "room": 193,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Big Key Chest",
+      "room": 209,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Misery Mire - Boss",
+      "room": 144,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Compass Chest",
+      "room": 214,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Roller Room - Left",
+      "room": 183,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Roller Room - Right",
+      "room": 183,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Chain Chomps",
+      "room": 182,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Big Key Chest",
+      "room": 20,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Big Chest",
+      "room": 36,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Red Shield",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Crystaroller Room",
+      "room": 4,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Eye Bridge - Bottom Left",
+      "room": 213,
+      "mask": 128,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Eye Bridge - Bottom Right",
+      "room": 213,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Eye Bridge - Top Left",
+      "room": 213,
+      "mask": 32,
+      "kind": "chest",
+      "item": "5 rupees",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Eye Bridge - Top Right",
+      "room": 213,
+      "mask": 16,
+      "kind": "chest",
+      "item": "1 rupee",
+      "done": false
+     },
+     {
+      "name": "Turtle Rock - Boss",
+      "room": 164,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Shooter Room",
+      "room": 9,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - The Arena - Bridge",
+      "room": 42,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Stalfos Basement",
+      "room": 10,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Big Key Chest",
+      "room": 58,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - The Arena - Ledge",
+      "room": 42,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Map Chest",
+      "room": 43,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Compass Chest",
+      "room": 26,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Dark Basement - Left",
+      "room": 106,
+      "mask": 16,
+      "kind": "chest",
+      "item": "1 arrow",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Dark Basement - Right",
+      "room": 106,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Dark Maze - Top",
+      "room": 25,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Dark Maze - Bottom",
+      "room": 25,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Big Chest",
+      "room": 26,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Hammer",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Harmless Hellway",
+      "room": 26,
+      "mask": 64,
+      "kind": "chest",
+      "item": "5 rupees",
+      "done": false
+     },
+     {
+      "name": "Palace of Darkness - Boss",
+      "room": 90,
+      "mask": 2048,
+      "kind": "boss",
+      "item": "Heart Container",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Bob's Torch",
+      "room": 140,
+      "mask": 1024,
+      "kind": "item",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Hope Room - Left",
+      "room": 140,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Hope Room - Right",
+      "room": 140,
+      "mask": 64,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Tile Room",
+      "room": 141,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Compass Room - Top Left",
+      "room": 157,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Compass Room - Top Right",
+      "room": 157,
+      "mask": 32,
+      "kind": "chest",
+      "item": "1 rupee",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Compass Room - Bottom Left",
+      "room": 157,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Compass Room - Bottom Right",
+      "room": 157,
+      "mask": 128,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - DMs Room - Top Left",
+      "room": 123,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - DMs Room - Top Right",
+      "room": 123,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - DMs Room - Bottom Left",
+      "room": 123,
+      "mask": 64,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - DMs Room - Bottom Right",
+      "room": 123,
+      "mask": 128,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Map Chest",
+      "room": 139,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Dungeon map",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Firesnake Room",
+      "room": 125,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Randomizer Room - Top Left",
+      "room": 124,
+      "mask": 16,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Randomizer Room - Top Right",
+      "room": 124,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Randomizer Room - Bottom Left",
+      "room": 124,
+      "mask": 64,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Randomizer Room - Bottom Right",
+      "room": 124,
+      "mask": 128,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Bob's Chest",
+      "room": 140,
+      "mask": 128,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Big Chest",
+      "room": 140,
+      "mask": 16,
+      "kind": "big chest",
+      "item": "Red Mail",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Big Key Room - Left",
+      "room": 28,
+      "mask": 32,
+      "kind": "chest",
+      "item": "10 arrows",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Big Key Room - Right",
+      "room": 28,
+      "mask": 64,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Big Key Chest",
+      "room": 28,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Big key",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Mini Helmasaur Room - Left",
+      "room": 61,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Mini Helmasaur Room - Right",
+      "room": 61,
+      "mask": 32,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Pre-Moldorm Chest",
+      "room": 61,
+      "mask": 64,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Ganons Tower - Validation Chest",
+      "room": 77,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 22",
+      "room": 22,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 22",
+      "room": 22,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Compass",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 126",
+      "room": 126,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 5",
+      "room": 5,
+      "mask": 16,
+      "kind": "chest",
+      "item": "3 bombs",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 317",
+      "room": 317,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 301",
+      "room": 301,
+      "mask": 16,
+      "kind": "chest",
+      "item": "20 rupees",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 179",
+      "room": 179,
+      "mask": 32,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Unlisted chest, room 91",
+      "room": 91,
+      "mask": 16,
+      "kind": "chest",
+      "item": "Small key",
+      "done": false
+     },
+     {
+      "name": "Flute Spot",
+      "screen": 42,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Sunken Treasure",
+      "screen": 59,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Zora's Ledge",
+      "screen": 129,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Lake Hylia Island",
+      "screen": 53,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Maze Race",
+      "screen": 40,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": true
+     },
+     {
+      "name": "Desert Ledge",
+      "screen": 48,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Master Sword Pedestal",
+      "screen": 128,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "",
+      "done": false
+     },
+     {
+      "name": "Spectacle Rock",
+      "screen": 3,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Pyramid",
+      "screen": 91,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Digging Game",
+      "screen": 104,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Bumper Cave Ledge",
+      "screen": 74,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     },
+     {
+      "name": "Floating Island",
+      "screen": 5,
+      "mask": 64,
+      "kind": "overworld",
+      "item": "Piece of Heart",
+      "done": false
+     }
+    ],
+    "slot": 1,
+    "release": "GBA",
+    "name": "TOM",
+    "text_speed": 0,
+    "backlight": 1
+   }
+  ],
+  "release": "GBA",
+  "checks": [
+   {
+    "block": "Four Swords record",
+    "copy": 1,
+    "ok": true
+   },
+   {
+    "block": "File 1 game data",
+    "copy": 1,
+    "ok": true
+   },
+   {
+    "block": "File 1 header",
+    "copy": 1,
+    "ok": true
+   },
+   {
+    "block": "Four Swords record",
+    "copy": 2,
+    "ok": true
+   },
+   {
+    "block": "File 1 game data",
+    "copy": 2,
+    "ok": true
+   },
+   {
+    "block": "File 1 header",
+    "copy": 2,
+    "ok": true
+   }
+  ],
+  "copies_identical": true,
+  "four_swords_record": "00 00 01 01 00 04 4c 49 4e 4b 00 00"
+ }
+}

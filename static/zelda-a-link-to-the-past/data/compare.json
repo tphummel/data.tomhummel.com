@@ -1,0 +1,220 @@
+{
+ "roms": [
+  {
+   "release": "SNES",
+   "bytes": 1048576,
+   "title": "THE LEGEND OF ZELDA",
+   "sha256": "66871d66be19ad2c34c927d6b14cd8eb6fc3181965b6e517cb361f7316009cfb"
+  },
+  {
+   "release": "GBA",
+   "bytes": 8388608,
+   "title": "GBAZELDA\u0000\u0000\u0000\u0000AZLE",
+   "sha256": "f328f8f07d736288a00c80d31cc1630f3aa02aaf20efdcba73d31dae832b5d76"
+  }
+ ],
+ "verbatim_bytes": 83579,
+ "banks": [
+  3532,
+  2832,
+  3023,
+  144,
+  3831,
+  3243,
+  1649,
+  1063,
+  3799,
+  9598,
+  6430,
+  0,
+  206,
+  10697,
+  3101,
+  421,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  16384,
+  0,
+  174,
+  8214,
+  0,
+  2240,
+  1648,
+  1350
+ ],
+ "graphics": [
+  {
+   "name": "Link",
+   "tiles": 827,
+   "found": 827
+  },
+  {
+   "name": "Enemies, people and objects",
+   "tiles": 5812,
+   "found": 5402
+  },
+  {
+   "name": "Backgrounds",
+   "tiles": 5118,
+   "found": 4437
+  }
+ ],
+ "stats": [
+  {
+   "name": "Sprite hit points",
+   "bytes": 243,
+   "differs": 0
+  },
+  {
+   "name": "Sprite bump damage",
+   "bytes": 243,
+   "differs": 0
+  },
+  {
+   "name": "Damage Link takes, by class and mail",
+   "bytes": 30,
+   "differs": 0
+  },
+  {
+   "name": "Damage enemies take, by class",
+   "bytes": 128,
+   "differs": 0
+  },
+  {
+   "name": "Sprite flags, table 1",
+   "bytes": 243,
+   "differs": 0
+  },
+  {
+   "name": "Sprite flags, table 2",
+   "bytes": 243,
+   "differs": 3
+  },
+  {
+   "name": "Sprite flags, table 3",
+   "bytes": 243,
+   "differs": 1
+  },
+  {
+   "name": "Sprite flags, table 4",
+   "bytes": 243,
+   "differs": 0
+  },
+  {
+   "name": "Sprite flags, table 5",
+   "bytes": 243,
+   "differs": 0
+  }
+ ],
+ "tables": [
+  {
+   "name": "Chest contents (168 chests)",
+   "bytes": 504,
+   "whole": true,
+   "pieces": 31,
+   "pieces_found": 31
+  },
+  {
+   "name": "Rooms where pits hurt",
+   "bytes": 114,
+   "whole": true,
+   "pieces": 7,
+   "pieces_found": 7
+  },
+  {
+   "name": "Exit: rooms",
+   "bytes": 158,
+   "whole": true,
+   "pieces": 9,
+   "pieces_found": 9
+  },
+  {
+   "name": "Exit: screens",
+   "bytes": 79,
+   "whole": true,
+   "pieces": 4,
+   "pieces_found": 4
+  },
+  {
+   "name": "Overworld entrances: areas",
+   "bytes": 258,
+   "whole": true,
+   "pieces": 16,
+   "pieces_found": 16
+  },
+  {
+   "name": "Overworld entrances: destinations",
+   "bytes": 129,
+   "whole": true,
+   "pieces": 8,
+   "pieces_found": 8
+  },
+  {
+   "name": "Overworld graphics set per area",
+   "bytes": 128,
+   "whole": true,
+   "pieces": 8,
+   "pieces_found": 8
+  },
+  {
+   "name": "Indoor entrances: rooms",
+   "bytes": 266,
+   "whole": false,
+   "pieces": 16,
+   "pieces_found": 4
+  },
+  {
+   "name": "Indoor entrances: Link's position",
+   "bytes": 266,
+   "whole": false,
+   "pieces": 16,
+   "pieces_found": 0
+  },
+  {
+   "name": "Overworld sign messages",
+   "bytes": 256,
+   "whole": false,
+   "pieces": 16,
+   "pieces_found": 0
+  },
+  {
+   "name": "Overworld 16x16 block definitions",
+   "bytes": 30016,
+   "whole": false,
+   "pieces": 1876,
+   "pieces_found": 5
+  },
+  {
+   "name": "Overworld 32x32 block definitions",
+   "bytes": 8192,
+   "whole": false,
+   "pieces": 512,
+   "pieces_found": 0
+  },
+  {
+   "name": "Room header pointers",
+   "bytes": 640,
+   "whole": false,
+   "pieces": 40,
+   "pieces_found": 0
+  }
+ ],
+ "room_sprites": {
+  "lists": 185,
+  "found": 168
+ },
+ "overworld_sprites": {
+  "lists": 164,
+  "found": 153
+ },
+ "room_layouts": {
+  "rooms": 264,
+  "found": 0
+ }
+}
