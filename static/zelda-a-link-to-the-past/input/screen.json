@@ -1,0 +1,11 @@
+{
+  "note": "Read off screens/*.png",
+  "snes": {"name": "Tom", "rupees": 999, "bombs": 10, "arrows": 16, "hearts": 11, "heart_pieces_held": 3,
+           "crystals": 2, "lift": 2, "sword": "Master Sword", "shield": "Fire shield", "mail": "Green mail",
+           "items_shown": ["Bow and arrows", "Red boomerang", "Hookshot", "Magic powder", "Ice Rod", "Quake", "Lamp",
+                           "Magic hammer", "Shovel", "Bug-catching net", "Book of Mudora", "Magic mirror",
+                           "Pegasus Boots", "Power Glove", "Zora's flippers", "Moon Pearl"]},
+  "gba": {"name": "TOM", "rupees": 38, "bombs": 9, "arrows": 3, "hearts": 4, "heart_pieces_held": 2, "lift": 1,
+          "sword": "Fighter's sword", "shield": "Fighter's shield", "mail": "Green mail",
+          "items_shown": ["Bow and arrows", "Blue boomerang", "Magic powder", "Lamp", "Bug-catching net"]}
+}

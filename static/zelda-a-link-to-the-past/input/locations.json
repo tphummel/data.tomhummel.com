@@ -1,0 +1,931 @@
+{
+"uw": {
+"Blind's Hideout - Top": [
+285,
+16
+],
+"Blind's Hideout - Left": [
+285,
+32
+],
+"Blind's Hideout - Right": [
+285,
+64
+],
+"Blind's Hideout - Far Left": [
+285,
+128
+],
+"Blind's Hideout - Far Right": [
+285,
+256
+],
+"Secret Passage": [
+85,
+16
+],
+"Waterfall Fairy - Left": [
+276,
+16
+],
+"Waterfall Fairy - Right": [
+276,
+32
+],
+"King's Tomb": [
+275,
+16
+],
+"Floodgate Chest": [
+267,
+16
+],
+"Link's House": [
+260,
+16
+],
+"Kakariko Tavern": [
+259,
+16
+],
+"Chicken House": [
+264,
+16
+],
+"Aginah's Cave": [
+266,
+16
+],
+"Sahasrahla's Hut - Left": [
+261,
+16
+],
+"Sahasrahla's Hut - Middle": [
+261,
+32
+],
+"Sahasrahla's Hut - Right": [
+261,
+64
+],
+"Kakariko Well - Top": [
+47,
+16
+],
+"Kakariko Well - Left": [
+47,
+32
+],
+"Kakariko Well - Middle": [
+47,
+64
+],
+"Kakariko Well - Right": [
+47,
+128
+],
+"Kakariko Well - Bottom": [
+47,
+256
+],
+"Lost Woods Hideout": [
+225,
+512
+],
+"Lumberjack Tree": [
+226,
+512
+],
+"Cave 45": [
+283,
+1024
+],
+"Graveyard Cave": [
+283,
+512
+],
+"Checkerboard Cave": [
+294,
+512
+],
+"Mini Moldorm Cave - Far Left": [
+291,
+16
+],
+"Mini Moldorm Cave - Left": [
+291,
+32
+],
+"Mini Moldorm Cave - Right": [
+291,
+64
+],
+"Mini Moldorm Cave - Far Right": [
+291,
+128
+],
+"Mini Moldorm Cave - Generous Guy": [
+291,
+1024
+],
+"Ice Rod Cave": [
+288,
+16
+],
+"Bonk Rock Cave": [
+292,
+16
+],
+"Desert Palace - Big Chest": [
+115,
+16
+],
+"Desert Palace - Torch": [
+115,
+1024
+],
+"Desert Palace - Map Chest": [
+116,
+16
+],
+"Desert Palace - Compass Chest": [
+133,
+16
+],
+"Desert Palace - Big Key Chest": [
+117,
+16
+],
+"Desert Palace - Desert Tiles 1 Pot Key": [
+99,
+1024
+],
+"Desert Palace - Beamos Hall Pot Key": [
+83,
+1024
+],
+"Desert Palace - Desert Tiles 2 Pot Key": [
+67,
+1024
+],
+"Desert Palace - Boss": [
+51,
+2048
+],
+"Eastern Palace - Compass Chest": [
+168,
+16
+],
+"Eastern Palace - Big Chest": [
+169,
+16
+],
+"Eastern Palace - Dark Square Pot Key": [
+186,
+1024
+],
+"Eastern Palace - Dark Eyegore Key Drop": [
+153,
+1024
+],
+"Eastern Palace - Cannonball Chest": [
+185,
+16
+],
+"Eastern Palace - Big Key Chest": [
+184,
+16
+],
+"Eastern Palace - Map Chest": [
+170,
+16
+],
+"Eastern Palace - Boss": [
+200,
+2048
+],
+"Hyrule Castle - Boomerang Chest": [
+113,
+16
+],
+"Hyrule Castle - Boomerang Guard Key Drop": [
+113,
+1024
+],
+"Hyrule Castle - Map Chest": [
+114,
+16
+],
+"Hyrule Castle - Map Guard Key Drop": [
+114,
+1024
+],
+"Hyrule Castle - Zelda's Chest": [
+128,
+16
+],
+"Hyrule Castle - Big Key Drop": [
+128,
+1024
+],
+"Sewers - Dark Cross": [
+50,
+16
+],
+"Sewers - Key Rat Key Drop": [
+33,
+1024
+],
+"Sewers - Secret Room - Left": [
+17,
+16
+],
+"Sewers - Secret Room - Middle": [
+17,
+32
+],
+"Sewers - Secret Room - Right": [
+17,
+64
+],
+"Sanctuary": [
+18,
+16
+],
+"Castle Tower - Room 03": [
+224,
+16
+],
+"Castle Tower - Dark Maze": [
+208,
+16
+],
+"Castle Tower - Dark Archer Key Drop": [
+192,
+1024
+],
+"Castle Tower - Circle of Pots Key Drop": [
+176,
+1024
+],
+"Spectacle Rock Cave": [
+234,
+1024
+],
+"Paradox Cave Lower - Far Left": [
+239,
+16
+],
+"Paradox Cave Lower - Left": [
+239,
+32
+],
+"Paradox Cave Lower - Right": [
+239,
+64
+],
+"Paradox Cave Lower - Far Right": [
+239,
+128
+],
+"Paradox Cave Lower - Middle": [
+239,
+256
+],
+"Paradox Cave Upper - Left": [
+255,
+16
+],
+"Paradox Cave Upper - Right": [
+255,
+32
+],
+"Spiral Cave": [
+254,
+16
+],
+"Tower of Hera - Basement Cage": [
+135,
+1024
+],
+"Tower of Hera - Map Chest": [
+119,
+16
+],
+"Tower of Hera - Big Key Chest": [
+135,
+16
+],
+"Tower of Hera - Compass Chest": [
+39,
+32
+],
+"Tower of Hera - Big Chest": [
+39,
+16
+],
+"Tower of Hera - Boss": [
+7,
+2048
+],
+"Hype Cave - Top": [
+286,
+16
+],
+"Hype Cave - Middle Right": [
+286,
+32
+],
+"Hype Cave - Middle Left": [
+286,
+64
+],
+"Hype Cave - Bottom": [
+286,
+128
+],
+"Hype Cave - Generous Guy": [
+286,
+1024
+],
+"Peg Cave": [
+295,
+1024
+],
+"Pyramid Fairy - Left": [
+278,
+16
+],
+"Pyramid Fairy - Right": [
+278,
+32
+],
+"Brewery": [
+262,
+16
+],
+"C-Shaped House": [
+284,
+16
+],
+"Chest Game": [
+262,
+1024
+],
+"Mire Shed - Left": [
+269,
+16
+],
+"Mire Shed - Right": [
+269,
+32
+],
+"Superbunny Cave - Top": [
+248,
+16
+],
+"Superbunny Cave - Bottom": [
+248,
+32
+],
+"Spike Cave": [
+279,
+16
+],
+"Hookshot Cave - Top Right": [
+60,
+16
+],
+"Hookshot Cave - Top Left": [
+60,
+32
+],
+"Hookshot Cave - Bottom Right": [
+60,
+128
+],
+"Hookshot Cave - Bottom Left": [
+60,
+64
+],
+"Mimic Cave": [
+268,
+16
+],
+"Swamp Palace - Entrance": [
+40,
+16
+],
+"Swamp Palace - Map Chest": [
+55,
+16
+],
+"Swamp Palace - Pot Row Pot Key": [
+56,
+1024
+],
+"Swamp Palace - Trench 1 Pot Key": [
+55,
+1024
+],
+"Swamp Palace - Hookshot Pot Key": [
+54,
+1024
+],
+"Swamp Palace - Big Chest": [
+54,
+16
+],
+"Swamp Palace - Compass Chest": [
+70,
+16
+],
+"Swamp Palace - Trench 2 Pot Key": [
+53,
+1024
+],
+"Swamp Palace - Big Key Chest": [
+53,
+16
+],
+"Swamp Palace - West Chest": [
+52,
+16
+],
+"Swamp Palace - Flooded Room - Left": [
+118,
+16
+],
+"Swamp Palace - Flooded Room - Right": [
+118,
+32
+],
+"Swamp Palace - Waterfall Room": [
+102,
+16
+],
+"Swamp Palace - Waterway Pot Key": [
+22,
+1024
+],
+"Swamp Palace - Boss": [
+6,
+2048
+],
+"Thieves' Town - Big Key Chest": [
+219,
+32
+],
+"Thieves' Town - Map Chest": [
+219,
+16
+],
+"Thieves' Town - Compass Chest": [
+220,
+16
+],
+"Thieves' Town - Ambush Chest": [
+203,
+16
+],
+"Thieves' Town - Hallway Pot Key": [
+188,
+1024
+],
+"Thieves' Town - Spike Switch Pot Key": [
+171,
+1024
+],
+"Thieves' Town - Attic": [
+101,
+16
+],
+"Thieves' Town - Big Chest": [
+68,
+16
+],
+"Thieves' Town - Blind's Cell": [
+69,
+16
+],
+"Thieves' Town - Boss": [
+172,
+2048
+],
+"Skull Woods - Compass Chest": [
+103,
+16
+],
+"Skull Woods - Map Chest": [
+88,
+32
+],
+"Skull Woods - Big Chest": [
+88,
+16
+],
+"Skull Woods - Pot Prison": [
+87,
+32
+],
+"Skull Woods - Pinball Room": [
+104,
+16
+],
+"Skull Woods - Big Key Chest": [
+87,
+16
+],
+"Skull Woods - West Lobby Pot Key": [
+86,
+1024
+],
+"Skull Woods - Bridge Room": [
+89,
+16
+],
+"Skull Woods - Spike Corner Key Drop": [
+57,
+1024
+],
+"Skull Woods - Boss": [
+41,
+2048
+],
+"Ice Palace - Jelly Key Drop": [
+14,
+1024
+],
+"Ice Palace - Compass Chest": [
+46,
+16
+],
+"Ice Palace - Conveyor Key Drop": [
+62,
+1024
+],
+"Ice Palace - Freezor Chest": [
+126,
+16
+],
+"Ice Palace - Big Chest": [
+158,
+16
+],
+"Ice Palace - Iced T Room": [
+174,
+16
+],
+"Ice Palace - Many Pots Pot Key": [
+159,
+1024
+],
+"Ice Palace - Spike Room": [
+95,
+16
+],
+"Ice Palace - Big Key Chest": [
+31,
+16
+],
+"Ice Palace - Hammer Block Key Drop": [
+63,
+1024
+],
+"Ice Palace - Map Chest": [
+63,
+16
+],
+"Ice Palace - Boss": [
+222,
+2048
+],
+"Misery Mire - Big Chest": [
+195,
+16
+],
+"Misery Mire - Map Chest": [
+195,
+32
+],
+"Misery Mire - Main Lobby": [
+194,
+16
+],
+"Misery Mire - Bridge Chest": [
+162,
+16
+],
+"Misery Mire - Spikes Pot Key": [
+179,
+1024
+],
+"Misery Mire - Spike Chest": [
+179,
+16
+],
+"Misery Mire - Fishbone Pot Key": [
+161,
+1024
+],
+"Misery Mire - Conveyor Crystal Key Drop": [
+193,
+1024
+],
+"Misery Mire - Compass Chest": [
+193,
+16
+],
+"Misery Mire - Big Key Chest": [
+209,
+16
+],
+"Misery Mire - Boss": [
+144,
+2048
+],
+"Turtle Rock - Compass Chest": [
+214,
+16
+],
+"Turtle Rock - Roller Room - Left": [
+183,
+16
+],
+"Turtle Rock - Roller Room - Right": [
+183,
+32
+],
+"Turtle Rock - Pokey 1 Key Drop": [
+182,
+1024
+],
+"Turtle Rock - Chain Chomps": [
+182,
+16
+],
+"Turtle Rock - Pokey 2 Key Drop": [
+19,
+1024
+],
+"Turtle Rock - Big Key Chest": [
+20,
+16
+],
+"Turtle Rock - Big Chest": [
+36,
+16
+],
+"Turtle Rock - Crystaroller Room": [
+4,
+16
+],
+"Turtle Rock - Eye Bridge - Bottom Left": [
+213,
+128
+],
+"Turtle Rock - Eye Bridge - Bottom Right": [
+213,
+64
+],
+"Turtle Rock - Eye Bridge - Top Left": [
+213,
+32
+],
+"Turtle Rock - Eye Bridge - Top Right": [
+213,
+16
+],
+"Turtle Rock - Boss": [
+164,
+2048
+],
+"Palace of Darkness - Shooter Room": [
+9,
+16
+],
+"Palace of Darkness - The Arena - Bridge": [
+42,
+32
+],
+"Palace of Darkness - Stalfos Basement": [
+10,
+16
+],
+"Palace of Darkness - Big Key Chest": [
+58,
+16
+],
+"Palace of Darkness - The Arena - Ledge": [
+42,
+16
+],
+"Palace of Darkness - Map Chest": [
+43,
+16
+],
+"Palace of Darkness - Compass Chest": [
+26,
+32
+],
+"Palace of Darkness - Dark Basement - Left": [
+106,
+16
+],
+"Palace of Darkness - Dark Basement - Right": [
+106,
+32
+],
+"Palace of Darkness - Dark Maze - Top": [
+25,
+16
+],
+"Palace of Darkness - Dark Maze - Bottom": [
+25,
+32
+],
+"Palace of Darkness - Big Chest": [
+26,
+16
+],
+"Palace of Darkness - Harmless Hellway": [
+26,
+64
+],
+"Palace of Darkness - Boss": [
+90,
+2048
+],
+"Ganons Tower - Conveyor Cross Pot Key": [
+139,
+1024
+],
+"Ganons Tower - Bob's Torch": [
+140,
+1024
+],
+"Ganons Tower - Hope Room - Left": [
+140,
+32
+],
+"Ganons Tower - Hope Room - Right": [
+140,
+64
+],
+"Ganons Tower - Tile Room": [
+141,
+16
+],
+"Ganons Tower - Compass Room - Top Left": [
+157,
+16
+],
+"Ganons Tower - Compass Room - Top Right": [
+157,
+32
+],
+"Ganons Tower - Compass Room - Bottom Left": [
+157,
+64
+],
+"Ganons Tower - Compass Room - Bottom Right": [
+157,
+128
+],
+"Ganons Tower - Conveyor Star Pits Pot Key": [
+123,
+1024
+],
+"Ganons Tower - DMs Room - Top Left": [
+123,
+16
+],
+"Ganons Tower - DMs Room - Top Right": [
+123,
+32
+],
+"Ganons Tower - DMs Room - Bottom Left": [
+123,
+64
+],
+"Ganons Tower - DMs Room - Bottom Right": [
+123,
+128
+],
+"Ganons Tower - Map Chest": [
+139,
+16
+],
+"Ganons Tower - Double Switch Pot Key": [
+155,
+1024
+],
+"Ganons Tower - Firesnake Room": [
+125,
+16
+],
+"Ganons Tower - Randomizer Room - Top Left": [
+124,
+16
+],
+"Ganons Tower - Randomizer Room - Top Right": [
+124,
+32
+],
+"Ganons Tower - Randomizer Room - Bottom Left": [
+124,
+64
+],
+"Ganons Tower - Randomizer Room - Bottom Right": [
+124,
+128
+],
+"Ganons Tower - Bob's Chest": [
+140,
+128
+],
+"Ganons Tower - Big Chest": [
+140,
+16
+],
+"Ganons Tower - Big Key Room - Left": [
+28,
+32
+],
+"Ganons Tower - Big Key Room - Right": [
+28,
+64
+],
+"Ganons Tower - Big Key Chest": [
+28,
+16
+],
+"Ganons Tower - Mini Helmasaur Room - Left": [
+61,
+16
+],
+"Ganons Tower - Mini Helmasaur Room - Right": [
+61,
+32
+],
+"Ganons Tower - Mini Helmasaur Key Drop": [
+61,
+1024
+],
+"Ganons Tower - Pre-Moldorm Chest": [
+61,
+64
+],
+"Ganons Tower - Validation Chest": [
+77,
+16
+]
+},
+"npc": {
+"Mushroom": 4096,
+"King Zora": 2,
+"Sahasrahla": 16,
+"Blacksmith": 1024,
+"Magic Bat": 32768,
+"Sick Kid": 4,
+"Library": 128,
+"Potion Shop": 8192,
+"Old Man": 1,
+"Ether Tablet": 256,
+"Catfish": 32,
+"Stumpy": 8,
+"Bombos Tablet": 512
+},
+"ow": {
+"Flute Spot": 42,
+"Sunken Treasure": 59,
+"Zora's Ledge": 129,
+"Lake Hylia Island": 53,
+"Maze Race": 40,
+"Desert Ledge": 48,
+"Master Sword Pedestal": 128,
+"Spectacle Rock": 3,
+"Pyramid": 91,
+"Digging Game": 104,
+"Bumper Cave Ledge": 74,
+"Floating Island": 5
+},
+"misc": {
+"Bottle Merchant": [
+969,
+2
+],
+"Purple Chest": [
+969,
+16
+],
+"Link's Uncle": [
+966,
+1
+],
+"Hobo": [
+969,
+1
+]
+}
+}

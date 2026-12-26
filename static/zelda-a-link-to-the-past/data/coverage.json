@@ -1,0 +1,131 @@
+{
+ "kinds": {
+  "progress": "Read and reported",
+  "check": "Checksums and markers",
+  "copy": "Second copy of a decoded part",
+  "state": "Working state, meaning only partly known",
+  "unknown": "Not identified"
+ },
+ "SNES": {
+  "regions": [
+   {
+    "name": "Elsewhere",
+    "kind": "unknown",
+    "bytes": 3
+   },
+   {
+    "name": "File 1: Checksum",
+    "kind": "check",
+    "bytes": 2
+   },
+   {
+    "name": "File 1: Games-played counters",
+    "kind": "progress",
+    "bytes": 7
+   },
+   {
+    "name": "File 1: Items, counters and dungeon fields",
+    "kind": "progress",
+    "bytes": 41
+   },
+   {
+    "name": "File 1: Marker 0x55AA",
+    "kind": "check",
+    "bytes": 2
+   },
+   {
+    "name": "File 1: Name",
+    "kind": "progress",
+    "bytes": 6
+   },
+   {
+    "name": "File 1: Overworld flags",
+    "kind": "progress",
+    "bytes": 15
+   },
+   {
+    "name": "File 1: Room flags",
+    "kind": "progress",
+    "bytes": 198
+   },
+   {
+    "name": "File 1: Story progress",
+    "kind": "progress",
+    "bytes": 5
+   },
+   {
+    "name": "Mirror of the three files",
+    "kind": "copy",
+    "bytes": 276
+   },
+   {
+    "name": "Which file is in use",
+    "kind": "state",
+    "bytes": 1
+   }
+  ],
+  "totals": {
+   "progress": 272,
+   "check": 4,
+   "copy": 276,
+   "state": 1,
+   "unknown": 3
+  }
+ },
+ "GBA": {
+  "regions": [
+   {
+    "name": "Block checksums and Four Swords record",
+    "kind": "check",
+    "bytes": 51
+   },
+   {
+    "name": "File 1: Name",
+    "kind": "progress",
+    "bytes": 3
+   },
+   {
+    "name": "File 1: Text speed and backlight",
+    "kind": "progress",
+    "bytes": 1
+   },
+   {
+    "name": "File 1: header, other fields",
+    "kind": "unknown",
+    "bytes": 2
+   },
+   {
+    "name": "File 1: items, flags and counters",
+    "kind": "progress",
+    "bytes": 21
+   },
+   {
+    "name": "File 1: room flags",
+    "kind": "progress",
+    "bytes": 90
+   },
+   {
+    "name": "File 1: saved place, story and counters",
+    "kind": "state",
+    "bytes": 66
+   },
+   {
+    "name": "Header text",
+    "kind": "check",
+    "bytes": 32
+   },
+   {
+    "name": "Second copy of the whole save",
+    "kind": "copy",
+    "bytes": 266
+   }
+  ],
+  "totals": {
+   "progress": 115,
+   "check": 83,
+   "copy": 266,
+   "state": 66,
+   "unknown": 2
+  }
+ }
+}
