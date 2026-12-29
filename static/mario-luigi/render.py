@@ -355,6 +355,10 @@ def main():
     md, page = build(save, (HERE / "METHODOLOGY.md").read_text(), only=1)
     (HERE / "report.md").write_text(md)
     (HERE / "index.html").write_text(page)
+    import sys
+    sys.path.insert(0, str(HERE.parent / "shared"))
+    import reportkit
+    reportkit.finish(HERE)
     print("wrote report.md and index.html")
 
 
