@@ -177,12 +177,13 @@ def render(data):
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Game Boy shelf</title>
+<link rel="canonical" href="https://data.tomhummel.com/report/adhoc/game-boy/">
 <meta name="description" content="Every Game Boy save report in one place: what is finished, what is one thing from done, and where the hours went.">
 <style>{CSS}</style></head><body>
 <header class="top"><p class="kicker">Game Boy, Game Boy Color and Game Boy Advance</p>
 <h1>The shelf</h1>
 <p class="lede">Each cartridge here was read straight from its save file. Pick one for its full report; the
-screenshots are the game running that save. <a href="/report/adhoc/game-boy/">The write-up of the whole project</a>.</p>
+screenshots are the game running that save.</p>
 <dl class="strip">{"".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in strip)}</dl></header>
 
 <h2 id="cartridges">Cartridges</h2>

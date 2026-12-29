@@ -1,6 +1,6 @@
 # The Game Boy shelf
 
-`index.html`, published at `/shelf/`, is a card for every save report: screenshot, status,
+`index.html` is the Game Boy post's page (`content/report/adhoc/game-boy.md` uses `layouts/_default/shelf.html`, which outputs this file; it is also reachable at `/shelf/`). It is a card for every save report: screenshot, status,
 three headline figures and play time, with a filter, a sort, a play-time chart and a list of
 games that are one item short of done.
 

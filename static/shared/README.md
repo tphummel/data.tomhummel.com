@@ -1,7 +1,7 @@
 # Shared report scaffolding
 
 `reportkit.py` is the finishing pass every report's `render.py` runs at the end of `main()`:
-a jump nav built from the page's `<h2>` headings, a link back to `/shelf/`, and their CSS, in one place.
+a jump nav built from the page's `<h2>` headings, a link back to the shelf (the Game Boy post), and their CSS, in one place.
 It edits `index.html` in place, is safe to run twice, and is not part of `build()`, so the in-browser
 report builder (`tool/`) still produces a standalone page.
 

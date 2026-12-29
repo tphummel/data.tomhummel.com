@@ -4,7 +4,7 @@ Every report has its own decode.py and render.py, and each renders its own page.
 module holds what they should all have in common, applied to the finished index.html:
 
 * a jump nav built from the page's own <h2> headings (skipped when the page has one),
-* a link back to the shelf at /shelf/,
+* a link back to the shelf, which is the Game Boy post at /report/adhoc/game-boy/,
 * the CSS for both, in one place.
 
 It is a post-processing pass, so it is safe to run twice, and it is not part of build():
@@ -67,7 +67,7 @@ def jump_nav(page):
         f'<a href="#{n}">{t}</a>' for n, t in found) + "</nav>"
 
 
-def finish(here, shelf="/shelf/"):
+def finish(here, shelf="/report/adhoc/game-boy/"):
     """Add the shared nav, shelf link and CSS to <here>/index.html, in place."""
     path = Path(here) / "index.html"
     page = path.read_text()
