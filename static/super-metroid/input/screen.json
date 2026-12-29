@@ -1,0 +1,12 @@
+{
+  "cart-1.srm": {
+    "A": {"energy": 99, "tanks": 0, "time": "00:01"},
+    "B": {"energy": 75, "tanks": 14, "time": "01:53"},
+    "C": {"energy": 99, "tanks": 0, "time": "00:00"}
+  },
+  "cart-2.srm": {
+    "A": {"energy": 99, "tanks": 6, "time": "01:29"},
+    "B": {"energy": 59, "tanks": 5, "time": "00:55"},
+    "C": null
+  }
+}
