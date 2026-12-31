@@ -1,0 +1,122 @@
+[
+  {
+    "file": "players/tohu/player.json",
+    "endpoint": "https://playactivate.com/api/player/tohu",
+    "fetched_utc": "2026-12-31T21:45:22Z"
+  },
+  {
+    "file": "players/tohu/player-location-49.json",
+    "endpoint": "https://playactivate.com/api/player/tohu/location/49",
+    "fetched_utc": "2026-12-31T21:45:22Z"
+  },
+  {
+    "file": "players/tohu/player-locations.json",
+    "endpoint": "https://playactivate.com/api/player/tohu/locations",
+    "fetched_utc": "2026-12-31T21:45:23Z"
+  },
+  {
+    "file": "players/tohu/player-badges-49.json",
+    "endpoint": "https://playactivate.com/api/player/tohu/badges/49",
+    "fetched_utc": "2026-12-31T21:45:23Z"
+  },
+  {
+    "file": "location-49-games.json",
+    "endpoint": "https://playactivate.com/api/location/49/games",
+    "fetched_utc": "2026-12-31T21:45:23Z"
+  },
+  {
+    "file": "location-49-rooms.json",
+    "endpoint": "https://playactivate.com/api/location/49/rooms",
+    "fetched_utc": "2026-12-31T21:45:24Z"
+  },
+  {
+    "file": "location-49-badges.json",
+    "endpoint": "https://playactivate.com/api/location/49/badges",
+    "fetched_utc": "2026-12-31T21:45:24Z"
+  },
+  {
+    "file": "location-49-rewards.json",
+    "endpoint": "https://playactivate.com/api/location/49/rewards",
+    "fetched_utc": "2026-12-31T21:45:24Z"
+  },
+  {
+    "file": "players/kingbroforce/player.json",
+    "endpoint": "https://playactivate.com/api/player/kingbroforce",
+    "fetched_utc": "2026-12-31T21:48:32Z"
+  },
+  {
+    "file": "players/kingbroforce/player-location-49.json",
+    "endpoint": "https://playactivate.com/api/player/kingbroforce/location/49",
+    "fetched_utc": "2026-12-31T21:48:35Z"
+  },
+  {
+    "file": "players/kingbroforce/player-locations.json",
+    "endpoint": "https://playactivate.com/api/player/kingbroforce/locations",
+    "fetched_utc": "2026-12-31T21:48:38Z"
+  },
+  {
+    "file": "players/kingbroforce/player-badges-49.json",
+    "endpoint": "https://playactivate.com/api/player/kingbroforce/badges/49",
+    "fetched_utc": "2026-12-31T21:48:42Z"
+  },
+  {
+    "file": "players/kingwarcraft/player.json",
+    "endpoint": "https://playactivate.com/api/player/kingwarcraft",
+    "fetched_utc": "2026-12-31T21:48:45Z"
+  },
+  {
+    "file": "players/kingwarcraft/player-location-49.json",
+    "endpoint": "https://playactivate.com/api/player/kingwarcraft/location/49",
+    "fetched_utc": "2026-12-31T21:48:48Z"
+  },
+  {
+    "file": "players/kingwarcraft/player-locations.json",
+    "endpoint": "https://playactivate.com/api/player/kingwarcraft/locations",
+    "fetched_utc": "2026-12-31T21:48:51Z"
+  },
+  {
+    "file": "players/kingwarcraft/player-badges-49.json",
+    "endpoint": "https://playactivate.com/api/player/kingwarcraft/badges/49",
+    "fetched_utc": "2026-12-31T21:48:55Z"
+  },
+  {
+    "file": "players/neelahu/player.json",
+    "endpoint": "https://playactivate.com/api/player/neelahu",
+    "fetched_utc": "2026-12-31T21:50:31Z"
+  },
+  {
+    "file": "players/neelahu/player-location-49.json",
+    "endpoint": "https://playactivate.com/api/player/neelahu/location/49",
+    "fetched_utc": "2026-12-31T21:50:34Z"
+  },
+  {
+    "file": "players/neelahu/player-locations.json",
+    "endpoint": "https://playactivate.com/api/player/neelahu/locations",
+    "fetched_utc": "2026-12-31T21:50:38Z"
+  },
+  {
+    "file": "players/neelahu/player-badges-49.json",
+    "endpoint": "https://playactivate.com/api/player/neelahu/badges/49",
+    "fetched_utc": "2026-12-31T21:50:41Z"
+  },
+  {
+    "file": "players/patrick-maloney/player.json",
+    "endpoint": "https://playactivate.com/api/player/Patrick%20Maloney",
+    "fetched_utc": "2026-12-31T21:51:44Z"
+  },
+  {
+    "file": "players/patrick-maloney/player-location-49.json",
+    "endpoint": "https://playactivate.com/api/player/Patrick%20Maloney/location/49",
+    "fetched_utc": "2026-12-31T21:51:48Z"
+  },
+  {
+    "file": "players/patrick-maloney/player-locations.json",
+    "endpoint": "https://playactivate.com/api/player/Patrick%20Maloney/locations",
+    "fetched_utc": "2026-12-31T21:51:51Z"
+  },
+  {
+    "file": "players/patrick-maloney/player-badges-49.json",
+    "endpoint": "https://playactivate.com/api/player/Patrick%20Maloney/badges/49",
+    "fetched_utc": "2026-12-31T21:51:54Z"
+  }
+]

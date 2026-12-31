@@ -1,0 +1,139 @@
+{{- /* Combines the players in data/activate/players.json using the newest snapshot
+       under data/activate/raw/<date>/. No network access. */ -}}
+{{- $date := "" -}}
+{{- range $k, $_ := site.Data.activate.raw -}}{{- if gt $k $date -}}{{- $date = $k -}}{{- end -}}{{- end -}}
+{{- $s := index site.Data.activate.raw $date -}}
+{{- $games := index $s "location-49-games" -}}
+{{- $rooms := index $s "location-49-rooms" -}}
+{{- $players := slice -}}
+{{- $score := newScratch -}}
+{{- range $p := site.Data.activate.players -}}
+  {{- $raw := index $s "players" $p.dir -}}
+  {{- $loc := index $raw "player-location-49" -}}
+  {{- range $loc.scores -}}{{- $score.Set (printf "%s:%v:%v" $p.dir .gameId .levelId) .highScore -}}{{- end -}}
+  {{- $players = $players | append (dict "dir" $p.dir "name" $p.name "account" $p.account
+        "profile" (index $raw "player") "loc" $loc "badges" (index $raw "player-badges-49")) -}}
+{{- end -}}
+
+<style>
+  .act { overflow-x: auto; }
+  .act table { font-size: 0.82em; }
+  .act th, .act td { padding: 4px 6px; text-align: right; white-space: nowrap; word-break: normal; }
+  .act th:first-child, .act td:first-child { text-align: left; }
+  .act .wrap td:first-child { white-space: normal; min-width: 14em; }
+</style>
+
+<p>Snapshot taken {{ $date }}.</p>
+
+<h2 id="profiles">Profiles</h2>
+<div class="act"><table>
+  <thead><tr><th></th>{{ range $players }}<th><a href="https://playactivate.com/scores/{{ .account }}/49/scores">{{ .name }}</a></th>{{ end }}</tr></thead>
+  <tbody>
+    <tr><td>Account</td>{{ range $players }}<td>{{ .account }}</td>{{ end }}</tr>
+    <tr><td>Rank</td>{{ range $players }}<td>{{ .profile.rank }}</td>{{ end }}</tr>
+    <tr><td>Total score</td>{{ range $players }}<td>{{ lang.FormatNumber 0 .loc.totalScore }}</td>{{ end }}</tr>
+    <tr><td>Standing</td>{{ range $players }}<td>{{ lang.FormatNumber 0 .loc.standing }}</td>{{ end }}</tr>
+    <tr><td>Levels with a score</td>{{ range $players }}<td>{{ len .loc.scores }}</td>{{ end }}</tr>
+    <tr><td>Stars</td>{{ range $players }}<td>{{ lang.FormatNumber 0 .profile.stars }}</td>{{ end }}</tr>
+    <tr><td>Coins</td>{{ range $players }}<td>{{ lang.FormatNumber 0 .profile.coins }}</td>{{ end }}</tr>
+    <tr><td>Badges earned</td>{{ range $players }}<td>{{ len (where .badges "status" true) }} of {{ len .badges }}</td>{{ end }}</tr>
+  </tbody>
+</table></div>
+
+<h2 id="badges">Badges</h2>
+<p>Trophy progress, as badges completed out of badges required.</p>
+<div class="act"><table>
+  <thead><tr><th>Trophy</th>{{ range $players }}<th>{{ .name }}</th>{{ end }}</tr></thead>
+  <tbody>
+  {{ range $tier := slice "bronze" "silver" "gold" "platinum" }}
+    <tr><td>{{ title $tier }}</td>
+    {{- range $players -}}
+      {{- $t := index .loc.trophyProgress $tier -}}
+      <td>{{ if $t.earned }}✅{{ else }}{{ $t.completedBadges }}/{{ $t.requiredBadges }}{{ end }}</td>
+    {{- end -}}
+    </tr>
+  {{ end }}
+  </tbody>
+</table></div>
+
+{{ $some := slice }}{{ $none := slice }}
+{{ range $b := (index $players 0).badges }}
+  {{ $have := slice }}
+  {{ range $p := $players }}
+    {{ range where (where $p.badges "id" $b.id) "status" true }}{{ $have = $have | append $p.dir }}{{ end }}
+  {{ end }}
+  {{ if $have }}{{ $some = $some | append (dict "badge" $b "have" $have "count" (len $have)) }}
+  {{ else }}{{ $none = $none | append $b }}{{ end }}
+{{ end }}
+
+<p>Badges earned by at least one of us.</p>
+<div class="act"><table class="wrap">
+  <thead><tr><th>Badge</th>{{ range $players }}<th>{{ .name }}</th>{{ end }}</tr></thead>
+  <tbody>
+  {{ range $row := sort $some "count" "desc" }}
+    <tr><td><strong>{{ $row.badge.name }}</strong><br><small>{{ $row.badge.description }}</small></td>
+    {{- range $players }}<td>{{ if in $row.have .dir }}✅{{ else }}·{{ end }}</td>{{ end -}}
+    </tr>
+  {{ end }}
+  </tbody>
+</table></div>
+<details>
+  <summary>{{ len $none }} badges none of us has yet</summary>
+  <ul>{{ range $none }}<li><strong>{{ .name }}</strong>: {{ .description }}</li>{{ end }}</ul>
+</details>
+
+<h2 id="rooms">Room by room</h2>
+<p>We mostly play together, so each cell is the best score any of us has on that level. Hover over a score to see who has played it. A dot means none of us has a score there yet.</p>
+
+{{- /* Best score and who has one, per game level */ -}}
+{{ $team := newScratch }}
+{{ range $g := $games }}
+  {{ range $l := $g.levels }}
+    {{ $top := 0 }}{{ $who := slice }}
+    {{ range $p := $players }}
+      {{ with $score.Get (printf "%s:%v:%v" $p.dir $g.id $l) }}
+        {{ $who = $who | append $p.name }}
+        {{ if gt . $top }}{{ $top = . }}{{ end }}
+      {{ end }}
+    {{ end }}
+    {{ if $who }}
+      {{ $team.Set (printf "%v:%v" $g.id $l) (dict "score" $top "who" (delimit $who ", ")) }}
+      {{ $team.Add (printf "room:%v" $g.roomId) 1 }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+<div class="act"><table>
+  <thead><tr><th>Room</th><th>Levels played</th><th>Levels in room</th></tr></thead>
+  <tbody>
+  {{ range $room := $rooms }}
+    {{ $n := 0 }}{{ range where $games "roomId" $room.id }}{{ $n = add $n (len .levels) }}{{ end }}
+    <tr><td><a href="#{{ urlize $room.name }}">{{ $room.name }}</a></td><td>{{ $team.Get (printf "room:%v" $room.id) | default 0 }}</td><td>{{ $n }}</td></tr>
+  {{ end }}
+  </tbody>
+</table></div>
+
+{{ range $room := $rooms }}
+  {{ $inRoom := sort (where $games "roomId" $room.id) "roomIndex" }}
+  <h3 id="{{ urlize $room.name }}">{{ $room.name }}</h3>
+  <div class="act"><table>
+    <thead><tr><th>Game</th>{{ range seq 10 }}<th>{{ . }}</th>{{ end }}</tr></thead>
+    <tbody>
+    {{ range $g := where $inRoom "type" 0 }}
+      <tr><td>{{ $g.name }}</td>
+      {{- range $l := $g.levels -}}
+        {{- with $team.Get (printf "%v:%v" $g.id $l) -}}
+          <td title="{{ .who }}">{{ lang.FormatNumber 0 .score }}</td>
+        {{- else -}}
+          <td>·</td>
+        {{- end -}}
+      {{- end -}}
+      </tr>
+    {{ end }}
+    </tbody>
+  </table></div>
+  {{ with where $inRoom "type" 4 }}
+    <p><small><strong>One-level games:</strong>
+    {{ range $i, $g := . }}{{ if $i }}, {{ end }}{{ $g.name }} {{ with $team.Get (printf "%v:0" $g.id) }}<span title="{{ .who }}">{{ lang.FormatNumber 0 .score }}</span>{{ else }}·{{ end }}{{ end }}</small></p>
+  {{ end }}
+{{ end }}
