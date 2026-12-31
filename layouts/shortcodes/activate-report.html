@@ -20,6 +20,7 @@
   .act table { font-size: 0.82em; }
   .act th, .act td { padding: 4px 6px; text-align: right; white-space: nowrap; word-break: normal; }
   .act th:first-child, .act td:first-child { text-align: left; }
+  .act .group td { font-weight: bold; text-align: left; }
   .act .wrap td:first-child { white-space: normal; min-width: 14em; }
 </style>
 
@@ -30,7 +31,7 @@
   <thead><tr><th></th>{{ range $players }}<th><a href="https://playactivate.com/scores/{{ .account }}/49/scores">{{ .name }}</a></th>{{ end }}</tr></thead>
   <tbody>
     <tr><td>Account</td>{{ range $players }}<td>{{ .account }}</td>{{ end }}</tr>
-    <tr><td>Rank</td>{{ range $players }}<td>{{ .profile.rank }}</td>{{ end }}</tr>
+    <tr><td>Rank</td>{{ range $players }}<td>{{ .loc.playerRank }}</td>{{ end }}</tr>
     <tr><td>Total score</td>{{ range $players }}<td>{{ lang.FormatNumber 0 .loc.totalScore }}</td>{{ end }}</tr>
     <tr><td>Standing</td>{{ range $players }}<td>{{ lang.FormatNumber 0 .loc.standing }}</td>{{ end }}</tr>
     <tr><td>Levels with a score</td>{{ range $players }}<td>{{ len .loc.scores }}</td>{{ end }}</tr>
@@ -83,57 +84,82 @@
 </details>
 
 <h2 id="rooms">Room by room</h2>
-<p>We mostly play together, so each cell is the best score any of us has on that level. Hover over a score to see who has played it. A dot means none of us has a score there yet.</p>
-
-{{- /* Best score and who has one, per game level */ -}}
-{{ $team := newScratch }}
-{{ range $g := $games }}
-  {{ range $l := $g.levels }}
-    {{ $top := 0 }}{{ $who := slice }}
-    {{ range $p := $players }}
-      {{ with $score.Get (printf "%s:%v:%v" $p.dir $g.id $l) }}
-        {{ $who = $who | append $p.name }}
-        {{ if gt . $top }}{{ $top = . }}{{ end }}
-      {{ end }}
-    {{ end }}
-    {{ if $who }}
-      {{ $team.Set (printf "%v:%v" $g.id $l) (dict "score" $top "who" (delimit $who ", ")) }}
-      {{ $team.Add (printf "room:%v" $g.roomId) 1 }}
-    {{ end }}
-  {{ end }}
-{{ end }}
-
-<div class="act"><table>
-  <thead><tr><th>Room</th><th>Levels played</th><th>Levels in room</th></tr></thead>
-  <tbody>
-  {{ range $room := $rooms }}
-    {{ $n := 0 }}{{ range where $games "roomId" $room.id }}{{ $n = add $n (len .levels) }}{{ end }}
-    <tr><td><a href="#{{ urlize $room.name }}">{{ $room.name }}</a></td><td>{{ $team.Get (printf "room:%v" $room.id) | default 0 }}</td><td>{{ $n }}</td></tr>
-  {{ end }}
-  </tbody>
-</table></div>
+<p>Each player's best score per level. A dot means no score.</p>
+<p>{{ range $r := $rooms }}<a href="#{{ urlize $r.name }}">{{ $r.name }}</a> · {{ end }}<a href="#together">Together</a></p>
 
 {{ range $room := $rooms }}
   {{ $inRoom := sort (where $games "roomId" $room.id) "roomIndex" }}
+  {{ $played := slice }}{{ $unplayed := slice }}
+  {{ range $g := $inRoom }}
+    {{ $any := false }}
+    {{ range $l := $g.levels }}{{ range $p := $players }}{{ if $score.Get (printf "%s:%v:%v" $p.dir $g.id $l) }}{{ $any = true }}{{ end }}{{ end }}{{ end }}
+    {{ if $any }}{{ $played = $played | append $g }}{{ else }}{{ $unplayed = $unplayed | append $g }}{{ end }}
+  {{ end }}
+
   <h3 id="{{ urlize $room.name }}">{{ $room.name }}</h3>
-  <div class="act"><table>
-    <thead><tr><th>Game</th>{{ range seq 10 }}<th>{{ . }}</th>{{ end }}</tr></thead>
-    <tbody>
-    {{ range $g := where $inRoom "type" 0 }}
-      <tr><td>{{ $g.name }}</td>
-      {{- range $l := $g.levels -}}
-        {{- with $team.Get (printf "%v:%v" $g.id $l) -}}
-          <td title="{{ .who }}">{{ lang.FormatNumber 0 .score }}</td>
-        {{- else -}}
-          <td>·</td>
+
+  {{ range $g := where $played "type" 0 }}
+    <h4>{{ $g.name }}</h4>
+    <div class="act"><table>
+      <thead><tr><th>Level</th>{{ range $g.levels }}<th>{{ add . 1 }}</th>{{ end }}</tr></thead>
+      <tbody>
+      {{ range $p := $players }}
+        <tr><td>{{ $p.name }}</td>
+        {{- range $l := $g.levels -}}
+          {{- $v := $score.Get (printf "%s:%v:%v" $p.dir $g.id $l) -}}
+          <td>{{ if $v }}{{ lang.FormatNumber 0 $v }}{{ else }}·{{ end }}</td>
         {{- end -}}
+        </tr>
+      {{ end }}
+      </tbody>
+    </table></div>
+  {{ end }}
+
+  {{ with where $played "type" 4 }}
+    <h4>One-level games</h4>
+    <div class="act"><table>
+      <thead><tr><th>Game</th>{{ range $players }}<th>{{ .name }}</th>{{ end }}</tr></thead>
+      <tbody>
+      {{ range $g := . }}
+        <tr><td>{{ $g.name }}</td>
+        {{- range $p := $players -}}
+          {{- $v := $score.Get (printf "%s:%v:0" $p.dir $g.id) -}}
+          <td>{{ if $v }}{{ lang.FormatNumber 0 $v }}{{ else }}·{{ end }}</td>
+        {{- end -}}
+        </tr>
+      {{ end }}
+      </tbody>
+    </table></div>
+  {{ end }}
+
+  {{ with $unplayed }}
+    <p><small>Not played by any of us: {{ range $i, $g := . }}{{ if $i }}, {{ end }}{{ $g.name }}{{ if eq (int $g.type) 4 }} (one-level){{ end }}{{ end }}.</small></p>
+  {{ end }}
+{{ end }}
+
+<h2 id="together">Together</h2>
+<p>The best score any of us has on each level. Hover over a score to see who has played it. One-level games show under level 1.</p>
+<div class="act"><table>
+  <thead><tr><th>Game</th>{{ range seq 10 }}<th>{{ . }}</th>{{ end }}</tr></thead>
+  <tbody>
+  {{ range $room := $rooms }}
+    <tr class="group"><td colspan="11">{{ $room.name }}</td></tr>
+    {{ range $g := sort (where $games "roomId" $room.id) "roomIndex" }}
+      <tr><td>{{ $g.name }}{{ if eq (int $g.type) 4 }} (one-level){{ end }}</td>
+      {{- range $i := seq 0 9 -}}
+        {{- if in $g.levels (float $i) -}}
+          {{- $top := 0 }}{{ $who := slice -}}
+          {{- range $p := $players -}}
+            {{- with $score.Get (printf "%s:%v:%v" $p.dir $g.id $i) -}}
+              {{- $who = $who | append $p.name -}}
+              {{- if gt . $top }}{{ $top = . }}{{ end -}}
+            {{- end -}}
+          {{- end -}}
+          {{- if $who -}}<td title="{{ delimit $who ", " }}">{{ lang.FormatNumber 0 $top }}</td>{{- else -}}<td>·</td>{{- end -}}
+        {{- else -}}<td></td>{{- end -}}
       {{- end -}}
       </tr>
     {{ end }}
-    </tbody>
-  </table></div>
-  {{ with where $inRoom "type" 4 }}
-    <p><small><strong>One-level games:</strong>
-    {{ range $i, $g := . }}{{ if $i }}, {{ end }}{{ $g.name }} {{ with $team.Get (printf "%v:0" $g.id) }}<span title="{{ .who }}">{{ lang.FormatNumber 0 .score }}</span>{{ else }}·{{ end }}{{ end }}</small></p>
   {{ end }}
-{{ end }}
+  </tbody>
+</table></div>
