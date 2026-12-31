@@ -83,6 +83,81 @@
   <ul>{{ range $none }}<li><strong>{{ .name }}</strong>: {{ .description }}</li>{{ end }}</ul>
 </details>
 
+<h2 id="changes">Changes over time</h2>
+{{ $dates := slice }}{{ range $k, $_ := site.Data.activate.raw }}{{ $dates = $dates | append $k }}{{ end }}
+{{ $dates = sort $dates }}
+{{ if lt (len $dates) 2 }}
+<p>Only one snapshot so far ({{ $date }}). Differences appear here after the next one.</p>
+{{ else }}
+<p>Total score at each snapshot.</p>
+<div class="act"><table>
+  <thead><tr><th>Snapshot</th>{{ range $players }}<th>{{ .name }}</th>{{ end }}</tr></thead>
+  <tbody>
+  {{ range $d := $dates }}
+    <tr><td>{{ $d }}</td>
+    {{- range $p := $players -}}
+      <td>{{ with index site.Data.activate.raw $d "players" $p.dir }}{{ lang.FormatNumber 0 (index . "player-location-49").totalScore }}{{ else }}·{{ end }}</td>
+    {{- end -}}
+    </tr>
+  {{ end }}
+  </tbody>
+</table></div>
+
+{{/* One block per pair of neighbouring snapshots, newest first */}}
+{{ range $n := seq (sub (len $dates) 1) 1 }}
+  {{ if gt $n 0 }}
+  {{ $newDate := index $dates $n }}{{ $oldDate := index $dates (sub $n 1) }}
+  {{ $new := index site.Data.activate.raw $newDate }}{{ $old := index site.Data.activate.raw $oldDate }}
+  {{ $names := newScratch }}
+  {{ range index $new "location-49-games" }}{{ $names.Set (printf "g%v" .id) . }}{{ end }}
+  {{ range index $new "location-49-rooms" }}{{ $names.Set (printf "r%v" .id) .name }}{{ end }}
+  <details{{ if eq $n (sub (len $dates) 1) }} open{{ end }}>
+    <summary>{{ $oldDate }} to {{ $newDate }}</summary>
+    {{ range $p := $players }}
+      {{ $a := index $old "players" $p.dir }}{{ $b := index $new "players" $p.dir }}
+      {{ if and $a $b }}
+        {{ $al := index $a "player-location-49" }}{{ $bl := index $b "player-location-49" }}
+        {{ $was := newScratch }}
+        {{ range $al.scores }}{{ $was.Set (printf "%v:%v" .gameId .levelId) .highScore }}{{ end }}
+        {{ $rows := slice }}{{ $added := 0 }}{{ $better := 0 }}
+        {{ range $s := $bl.scores }}
+          {{ $prev := $was.Get (printf "%v:%v" $s.gameId $s.levelId) }}
+          {{ if or (not $prev) (gt $s.highScore $prev) }}
+            {{ if $prev }}{{ $better = add $better 1 }}{{ else }}{{ $added = add $added 1 }}{{ end }}
+            {{ $g := $names.Get (printf "g%v" $s.gameId) }}
+            {{ $rows = $rows | append (dict "room" ($names.Get (printf "r%v" $g.roomId)) "game" $g.name "level" (add (int $s.levelId) 1) "was" $prev "now" $s.highScore
+                  "key" (printf "%03d:%03d:%03d" (int $g.roomId) (int $g.roomIndex) (int $s.levelId))) }}
+          {{ end }}
+        {{ end }}
+        {{ $badges := slice }}
+        {{ range where (index $b "player-badges-49") "status" true }}
+          {{ if not (where (where (index $a "player-badges-49") "id" .id) "status" true) }}{{ $badges = $badges | append .name }}{{ end }}
+        {{ end }}
+        <h4>{{ $p.name }}</h4>
+        {{ if and (eq $al.totalScore $bl.totalScore) (not $rows) (not $badges) }}
+        <p>No new scores or badges.</p>
+        {{ else }}
+        <p>Score {{ lang.FormatNumber 0 $al.totalScore }} → {{ lang.FormatNumber 0 $bl.totalScore }},
+          rank {{ $al.playerRank }} → {{ $bl.playerRank }},
+          standing {{ lang.FormatNumber 0 $al.standing }} → {{ lang.FormatNumber 0 $bl.standing }}.
+          New levels: {{ $added }}. Improved: {{ $better }}.
+          {{ with $badges }}New badges: {{ delimit . ", " }}.{{ end }}</p>
+        {{ end }}
+        {{ with $rows }}
+        <div class="act"><table>
+          <thead><tr><th>Game</th><th>Level</th><th>Before</th><th>After</th></tr></thead>
+          <tbody>
+          {{ range sort . "key" }}<tr><td>{{ .room }}: {{ .game }}</td><td>{{ .level }}</td><td>{{ if .was }}{{ lang.FormatNumber 0 .was }}{{ else }}new{{ end }}</td><td>{{ lang.FormatNumber 0 .now }}</td></tr>{{ end }}
+          </tbody>
+        </table></div>
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  </details>
+  {{ end }}
+{{ end }}
+{{ end }}
+
 <h2 id="rooms">Room by room</h2>
 <p>Each player's best score per level. A dot means no score.</p>
 <p>{{ range $r := $rooms }}<a href="#{{ urlize $r.name }}">{{ $r.name }}</a> · {{ end }}<a href="#together">Together</a></p>
