@@ -2,6 +2,7 @@
 title: "Game Boy"
 date: 2026-12-24T09:00:00-08:00
 tags: ["games"]
+layout: "shelf"
 ---
 
 Data decoded from my Game Boy save files.

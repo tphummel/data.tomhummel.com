@@ -194,6 +194,10 @@ class Doc:
         md, page = self.output(title, (here / "METHODOLOGY.md").read_text())
         (here / "report.md").write_text(md)
         (here / "index.html").write_text(page)
+        import sys
+        sys.path.insert(0, str(here.parent.parent / "shared"))
+        import reportkit
+        reportkit.finish(here)
         print("wrote report.md and index.html")
 
     def own_save_link(self):
