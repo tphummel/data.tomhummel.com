@@ -1,0 +1,172 @@
+{{- /* Renders the newest snapshot under data/immaculate-grid/raw/<date>/. */ -}}
+{{- $snapshots := index site.Data "immaculate-grid" "raw" -}}
+{{- $captures := slice -}}{{- range $k, $_ := $snapshots -}}{{- $captures = $captures | append $k -}}{{- end -}}
+{{- $captures = sort $captures -}}
+{{- $captured := index $captures (sub (len $captures) 1) -}}
+{{- $s := index $snapshots $captured -}}
+
+{{- /* One pass over first attempts, in grid order */ -}}
+{{- $t := newScratch -}}
+{{- $t.Set "scored" slice -}}
+{{- $t.Set "months" slice -}}{{- $t.Set "years" slice -}}
+{{- range $a := $s.attempts -}}
+  {{- $id := int $a.gridId -}}
+  {{- if and (isset $a "score") (ne $id ($t.Get "lastid" | default 0)) -}}
+    {{- $t.Set "lastid" $id -}}
+    {{- $t.Add "scored" (slice $a) -}}
+    {{- $nine := eq (int $a.score) 9 -}}
+    {{- range $kind, $key := dict "months" (substr $a.date 0 7) "years" (substr $a.date 0 4) -}}
+      {{- if not ($t.Get (printf "n:%s" $key)) -}}{{- $t.Add $kind (slice $key) -}}{{- end -}}
+      {{- $t.Add (printf "n:%s" $key) 1 -}}
+      {{- $t.Add (printf "score:%s" $key) (float $a.score) -}}
+      {{- $t.Add (printf "rarity:%s" $key) (float $a.rarity) -}}
+      {{- if $nine -}}{{- $t.Add (printf "nines:%s" $key) 1 -}}{{- end -}}
+    {{- end -}}
+    {{- $t.Add "sumscore" (float $a.score) -}}{{- $t.Add "sumrarity" (float $a.rarity) -}}
+    {{- $t.Add (printf "dist:%d" (int $a.score)) 1 -}}
+    {{- /* A run of 9s needs consecutive grid numbers */ -}}
+    {{- $next := eq $id (add ($t.Get "nprev" | default -1) 1) -}}
+    {{- $t.Set "nprev" $id -}}
+    {{- $t.Set "nrun" (cond $nine (cond $next (add ($t.Get "nrun" | default 0) 1) 1) 0) -}}
+    {{- if gt ($t.Get "nrun") ($t.Get "nbest" | default 0) -}}{{- $t.Set "nbest" ($t.Get "nrun") -}}{{- $t.Set "nbestend" $a.date -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Playing streaks count consecutive grids with a rarity, as the site does */ -}}
+{{- range $a := $s.attempts -}}
+  {{- $id := int $a.gridId -}}
+  {{- if and (isset $a "rarity") (ne $id ($t.Get "previd" | default 0)) -}}
+    {{- $t.Set "run" (cond (eq $id (add ($t.Get "previd" | default -1) 1)) (add ($t.Get "run" | default 0) 1) 1) -}}
+    {{- $t.Set "previd" $id -}}
+    {{- if gt ($t.Get "run") ($t.Get "best" | default 0) -}}{{- $t.Set "best" ($t.Get "run") -}}{{- $t.Set "bestend" $a.date -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $scored := $t.Get "scored" -}}
+{{- $total := len $scored -}}
+{{- $first := index $scored 0 -}}{{- $last := index $scored (sub $total 1) -}}
+{{- $nines := $t.Get "dist:9" | default 0 -}}
+
+<style>
+  .ig-tiles { display: flex; flex-wrap: wrap; gap: 12px; }
+  .ig-tiles div { border: 1px solid #ddd; border-radius: 6px; padding: 8px 14px; }
+  .ig-tiles strong { display: block; font-size: 1.6em; }
+  .ig table { font-size: 0.85em; }
+  .ig th, .ig td { text-align: right; }
+  .ig th:first-child, .ig td:first-child { text-align: left; }
+  .ig-chart { width: 100%; height: auto; }
+  .ig-chart text { font-size: 12px; fill: #52514e; }
+  .ig-chart .hit { fill: transparent; }
+  .ig-chart g:hover circle.dot { r: 6px; }
+</style>
+
+<p>{{ $first.date }} to {{ $last.date }}. Captured {{ $captured }}.</p>
+
+<div class="ig-tiles">
+  <div>Grids scored<strong>{{ lang.FormatNumber 0 $total }}</strong></div>
+  <div>Average score<strong>{{ lang.FormatNumber 2 (div ($t.Get "sumscore") $total) }}</strong>of 9</div>
+  <div>Average rarity<strong>{{ lang.FormatNumber 0 (div ($t.Get "sumrarity") $total) }}</strong>lower is rarer</div>
+  <div>9 out of 9<strong>{{ lang.FormatNumber 0 $nines }}</strong>{{ lang.FormatNumber 0 (div (mul 100.0 $nines) $total) }}% of grids</div>
+  <div>Current playing streak<strong>{{ lang.FormatNumber 0 ($t.Get "run") }}</strong>grids</div>
+</div>
+<p>Longest playing streak: {{ $t.Get "best" }} grids, ending {{ $t.Get "bestend" }}.
+Longest run of 9 out of 9: {{ $t.Get "nbest" }} grids, ending {{ $t.Get "nbestend" }}.</p>
+
+<h2 id="trends">Trends</h2>
+{{- $months := $t.Get "months" -}}
+{{- $n := len $months -}}
+{{ range $chart := slice (dict "key" "score" "title" "Average score by month" "lo" 4.0 "hi" 9.0 "ticks" (slice 4 5 6 7 8 9) "dec" 2)
+                         (dict "key" "rarity" "title" "Average rarity by month (lower is rarer)" "lo" 0.0 "hi" 500.0 "ticks" (slice 0 100 200 300 400 500) "dec" 0) }}
+  <h3>{{ $chart.title }}</h3>
+  {{- $points := slice -}}{{- $marks := slice -}}
+  {{- range $i, $m := $months -}}
+    {{- $v := div ($t.Get (printf "%s:%s" $chart.key $m)) ($t.Get (printf "n:%s" $m)) -}}
+    {{- $x := add 44.0 (div (mul (float $i) 740.0) (sub $n 1)) -}}
+    {{- $y := sub 210.0 (div (mul (sub (math.Min $v $chart.hi) $chart.lo) 195.0) (sub $chart.hi $chart.lo)) -}}
+    {{- $points = $points | append (printf "%.1f,%.1f" $x $y) -}}
+    {{- $marks = $marks | append (dict "x" $x "y" $y "label" (printf "%s: %s (%d grids)" $m (lang.FormatNumber $chart.dec $v) (int ($t.Get (printf "n:%s" $m))))) -}}
+  {{- end }}
+  <svg class="ig-chart" viewBox="0 0 800 240" role="img" aria-label="{{ $chart.title }}">
+    {{- range $tick := $chart.ticks -}}
+      {{- $y := sub 210.0 (div (mul (sub (float $tick) $chart.lo) 195.0) (sub $chart.hi $chart.lo)) }}
+      <line x1="44" x2="784" y1="{{ printf "%.1f" $y }}" y2="{{ printf "%.1f" $y }}" stroke="#e5e4e0"/>
+      <text x="36" y="{{ printf "%.1f" (add $y 4) }}" text-anchor="end">{{ $tick }}</text>
+    {{- end -}}
+    {{- range $i, $m := $months -}}{{- if hasSuffix $m "-01" }}
+      <text x="{{ printf "%.1f" (add 44.0 (div (mul (float $i) 740.0) (sub $n 1))) }}" y="232" text-anchor="middle">{{ substr $m 0 4 }}</text>
+    {{- end -}}{{- end }}
+    <polyline fill="none" stroke="#2a78d6" stroke-width="2" points="{{ delimit $points " " }}"/>
+    {{- range $marks }}
+      <g><title>{{ .label }}</title><circle class="hit" cx="{{ printf "%.1f" .x }}" cy="{{ printf "%.1f" .y }}" r="9"/><circle class="dot" cx="{{ printf "%.1f" .x }}" cy="{{ printf "%.1f" .y }}" r="3" fill="#2a78d6"/></g>
+    {{- end }}
+  </svg>
+{{ end }}
+
+<h3>By year</h3>
+<div class="ig"><table>
+  <thead><tr><th>Year</th><th>Grids</th><th>Avg score</th><th>Avg rarity</th><th>9 of 9</th></tr></thead>
+  <tbody>{{ range $y := $t.Get "years" }}{{ $c := $t.Get (printf "n:%s" $y) }}
+    <tr><td>{{ $y }}</td><td>{{ $c }}</td><td>{{ lang.FormatNumber 2 (div ($t.Get (printf "score:%s" $y)) $c) }}</td><td>{{ lang.FormatNumber 0 (div ($t.Get (printf "rarity:%s" $y)) $c) }}</td><td>{{ $t.Get (printf "nines:%s" $y) | default 0 }}</td></tr>{{ end }}
+  </tbody>
+</table></div>
+
+<details class="ig"><summary>By month</summary><table>
+  <thead><tr><th>Month</th><th>Grids</th><th>Avg score</th><th>Avg rarity</th><th>9 of 9</th></tr></thead>
+  <tbody>{{ range $m := $months }}{{ $c := $t.Get (printf "n:%s" $m) }}
+    <tr><td>{{ $m }}</td><td>{{ $c }}</td><td>{{ lang.FormatNumber 2 (div ($t.Get (printf "score:%s" $m)) $c) }}</td><td>{{ lang.FormatNumber 0 (div ($t.Get (printf "rarity:%s" $m)) $c) }}</td><td>{{ $t.Get (printf "nines:%s" $m) | default 0 }}</td></tr>{{ end }}
+  </tbody>
+</table></details>
+
+<h2 id="scores">Scores</h2>
+{{- $max := 1.0 -}}{{- range seq 0 9 -}}{{- $max = math.Max $max (float ($t.Get (printf "dist:%d" .) | default 0)) -}}{{- end }}
+<svg class="ig-chart" viewBox="0 0 800 220" role="img" aria-label="Number of grids by score">
+  <line x1="20" x2="790" y1="190" y2="190" stroke="#c9c8c3"/>
+  {{- range $i := seq 0 9 -}}
+    {{- $c := $t.Get (printf "dist:%d" $i) | default 0 -}}
+    {{- $h := div (mul (float $c) 165.0) $max -}}
+    {{- $x := add 30 (mul $i 76) }}
+    <g><title>Score {{ $i }}: {{ $c }} grids</title>
+      <rect x="{{ $x }}" y="{{ printf "%.1f" (sub 190.0 $h) }}" width="60" height="{{ printf "%.1f" $h }}" rx="3" fill="#2a78d6"/>
+      <text x="{{ add $x 30 }}" y="{{ printf "%.1f" (sub 184.0 $h) }}" text-anchor="middle">{{ $c }}</text>
+      <text x="{{ add $x 30 }}" y="208" text-anchor="middle">{{ $i }}</text>
+    </g>
+  {{- end }}
+</svg>
+
+<h2 id="rarest">Ten rarest grids</h2>
+<div class="ig"><table>
+  <thead><tr><th>Date</th><th>Grid</th><th>Score</th><th>Rarity</th></tr></thead>
+  <tbody>{{ range first 10 (sort $scored "rarity") }}
+    <tr><td>{{ .date }}</td><td>{{ int .gridId }}</td><td>{{ int .score }}</td><td>{{ lang.FormatNumber 0 .rarity }}</td></tr>{{ end }}
+  </tbody>
+</table></div>
+
+<h2 id="players">Most used players</h2>
+<p>As counted by the site.</p>
+<div class="ig"><table>
+  <thead><tr><th>Player</th><th>Times used</th></tr></thead>
+  <tbody>{{ range $p := $s.stats.topPlayers }}
+    <tr><td>{{ with index $s.players $p.id }}<a href="https://www.baseball-reference.com{{ .link }}">{{ .name }}</a>{{ else }}{{ $p.id }}{{ end }}</td><td>{{ int $p.timesUsed }}</td></tr>{{ end }}
+  </tbody>
+</table></div>
+
+<h2 id="teams">Teams and categories</h2>
+<p>The site's top teams and categories by average rarity of my picks.</p>
+<div class="ig"><table>
+  <thead><tr><th>Team</th><th>Avg rarity</th></tr></thead>
+  <tbody>{{ range $s.stats.topTeams }}<tr><td>{{ .team }}</td><td>{{ lang.FormatNumber 1 .avgRarity }}</td></tr>{{ end }}</tbody>
+</table>
+<table>
+  <thead><tr><th>Category</th><th>Avg rarity</th></tr></thead>
+  <tbody>{{ range $s.stats.topCategories }}<tr><td>{{ replace .cat "_" " " }}</td><td>{{ lang.FormatNumber 1 .avgRarity }}</td></tr>{{ end }}</tbody>
+</table></div>
+
+<h2 id="changes">Changes over time</h2>
+{{ if lt (len $captures) 2 }}
+<p>Only one snapshot so far ({{ $captured }}). Differences appear here after the next one.</p>
+{{ else }}
+<div class="ig"><table>
+  <thead><tr><th>Snapshot</th><th>Grids completed</th><th>Avg score</th><th>Avg rarity</th><th>Unique players</th></tr></thead>
+  <tbody>{{ $prev := dict }}{{ range $c := $captures }}{{ $o := (index $snapshots $c).stats.overallStats }}
+    <tr><td>{{ $c }}</td><td>{{ int $o.completedGrids }}{{ with $prev.completedGrids }} (+{{ sub (int $o.completedGrids) (int .) }}){{ end }}</td><td>{{ $o.averageScore }}</td><td>{{ $o.averageRarity }}</td><td>{{ int $o.uniquePlayersUsed }}{{ with $prev.uniquePlayersUsed }} (+{{ sub (int $o.uniquePlayersUsed) (int .) }}){{ end }}</td></tr>{{ $prev = $o }}{{ end }}
+  </tbody>
+</table></div>
+{{ end }}
